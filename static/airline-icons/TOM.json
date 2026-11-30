@@ -1,0 +1,35 @@
+{
+  "code": "TOM",
+  "label": "TUI Airways",
+  "palette": {
+    "R": "#d40e14"
+  },
+  "rows": [
+    "                           RRRR ",
+    "                          RRRRRR",
+    "                          RRRRRR",
+    "                          RRRRRR",
+    "                          RRRRRR",
+    "                           RRRR ",
+    "                                ",
+    " RRRRRRRRR                      ",
+    "RRRRRRRRRRR                     ",
+    "RRRRRRRRRRR                     ",
+    "RRRRRRRRRR                      ",
+    "    RRR                   RR    ",
+    "    RRR                  RRR    ",
+    "    RRRR                 RRR    ",
+    "    RRRR                RRRR    ",
+    "     RRRR               RRRR    ",
+    "     RRRR              RRRRR    ",
+    "      RRRR            RRRRR     ",
+    "      RRRR           RRRRRR     ",
+    "      RRRRR         RRRRRR      ",
+    "       RRRRR       RRRRRRR      ",
+    "        RRRRRRRRRRRRRRRRR       ",
+    "        RRRRRRRRRRRRRRRR        ",
+    "          RRRRRRRRRRRR          ",
+    "           RRRRRRRRRR           ",
+    "             RRRRR              "
+  ]
+}

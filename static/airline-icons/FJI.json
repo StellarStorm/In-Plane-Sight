@@ -1,0 +1,40 @@
+{
+  "code": "FJI",
+  "label": "Fiji Airways",
+  "palette": {
+    "B": "#997758"
+  },
+  "rows": [
+    "            B BBB B            ",
+    "         B   B B B   B         ",
+    "          B  B   B  B          ",
+    "       B  BB BB BB BB  B       ",
+    "     B BB  B  B B  B  BB B     ",
+    "    BB   B  B  B  B  B   BB    ",
+    "                               ",
+    "   BB  BB             BB  BB   ",
+    "    B  B       B       B  B    ",
+    " B   B         B         B   B ",
+    "  BB         B B B         BB  ",
+    "   BB      B   B   B      BB   ",
+    "B    B      B     B      B    B",
+    " BBB      B    B    B      BBB ",
+    "B  BB         BBB         BB  B",
+    "BB   B   BBBB BBB BBBB   B   BB",
+    "B  BB         BBB         BB  B",
+    " BBB      B    B    B      BBB ",
+    "B    B      B     B      B    B",
+    "   BB      B   B   B      BB   ",
+    "  BB         B B B         BB  ",
+    " B   B         B         B   B ",
+    "    B  B       B       B  B    ",
+    "   BB  BB             BB  BB   ",
+    "                               ",
+    "    BB   B  B  B  B  B   BB    ",
+    "     B BB  B  B B  B  BB B     ",
+    "       B  BB BB BB BB  B       ",
+    "          B  B   B  B          ",
+    "         B   B B B   B         ",
+    "            B BBB B            "
+  ]
+}

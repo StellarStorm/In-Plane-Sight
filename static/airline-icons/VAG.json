@@ -1,0 +1,38 @@
+{
+  "code": "VAG",
+  "label": "Vietravel Airlines",
+  "palette": {
+    "O": "#ffc80b",
+    "Y": "#ffe800"
+  },
+  "rows": [
+    "                               O",
+    "                             OOO",
+    "                           OOOYO",
+    "                        OOOOOOYO",
+    "                      OOOOOOOYOO",
+    "                    OOOOOOOOOYOO",
+    "                  OOOOOOOOOOYOOO",
+    "                OOOOOOOOOOOOYOOO",
+    "              OOOOOOOOOOOOOYOOOO",
+    "            OOOOOOOOOOOOOOOYOOOO",
+    "         OOOOOOOOOOOOOOOOOYOOOOO",
+    "       OOOOOOOOOOOOOOOOOOOYOOOOO",
+    "     OOOOOOOOOOOOOOOOOOOOYOOOOOO",
+    "   OOOOOOOOOOOOOOOOOOOOOOYOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOOOYOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOYOOOOOOO",
+    "   OOOOOOOOOOOOOOOOOOOOYOOOOOOOO",
+    "       OOOOOOOOOOOOOOOYYOOOOOOOO",
+    "           OOOOOOOOOOOYOOOOOOOOO",
+    "                OOOOOYYOOOOOOOOO",
+    "                    OYYOOOOOOOOO",
+    "                      YOOOOOOOOO",
+    "                       OOOOOOOOO",
+    "                         OOOOOOO",
+    "                          OOOOOO",
+    "                           OOOOO",
+    "                             OOO",
+    "                              OO"
+  ]
+}

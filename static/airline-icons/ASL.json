@@ -1,0 +1,31 @@
+{
+  "code": "ASL",
+  "label": "Air Serbia",
+  "palette": {
+    "B": "#224e99"
+  },
+  "rows": [
+    "         BBB        BBB         ",
+    "        BBBBB      BBBBB        ",
+    "         BBBB      BBBB         ",
+    "         BBBB      BBBB         ",
+    "         BBBB      BBBB         ",
+    "   BBB   B  B      B  B   BBB   ",
+    " BBBBBBBB   BB    BB   BBBBBBBB ",
+    "BB    BBB    B    B    BBB    BB",
+    " BB     B   BBB  BBB   B     BB ",
+    "  BBBBB BB BB  BB  BB BB BBBBB  ",
+    "          BB   BB    BB         ",
+    "         BB   B  B  BB          ",
+    "        BB B  B  BB B BB        ",
+    "       BBB  B     B   BBB       ",
+    "      BBBB B B     B  BBBB      ",
+    "     BB  BBB  B  BB BBB  BB     ",
+    "              B BB              ",
+    "               BB               ",
+    "              BB B              ",
+    "              B  BB             ",
+    "             B    B             ",
+    "             B    B             "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "ROT",
+  "label": "TAROM",
+  "palette": {
+    "B": "#004d99"
+  },
+  "rows": [
+    "             BBBBBB             ",
+    "          BBB      BBB          ",
+    "        BB            BB        ",
+    "      BB                BB      ",
+    "     BB                  BB     ",
+    "    BB                  BBBB    ",
+    "   BB                  BB  BB   ",
+    "   B                  BB    B   ",
+    "  B                  BBB     B  ",
+    "  B                 BBB      B  ",
+    " B                 BBB        B ",
+    " B                BBBB        B ",
+    " B               BBBB         B ",
+    "B               BBBB           B",
+    "B              BBBBB           B",
+    "B             BBBBB            B",
+    "B            BBBBB             B",
+    "B           BBBBBB             B",
+    "B          BBBBBB              B",
+    " B        BBBBBB              B ",
+    " B   BBBBBBBBBBB              B ",
+    " BBBBBBBBBBBBBBBB             B ",
+    "  B      BBBBBBBBBBBBB       B  ",
+    "  B        BBBBBBBBBBBBBBBBBBB  ",
+    "   B          BBBB          B   ",
+    "   BB          BBB         BB   ",
+    "    BB           BB       BB    ",
+    "     BB            BB    BB     ",
+    "      BB             B  BB      ",
+    "        BB            BB        ",
+    "          BBB      BBB          ",
+    "             BBBBBB             "
+  ]
+}

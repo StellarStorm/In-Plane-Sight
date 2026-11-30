@@ -1,0 +1,31 @@
+{
+  "code": "NOZ",
+  "label": "Norwegian",
+  "palette": {
+    "R": "#e5212d"
+  },
+  "rows": [
+    "                          RRRRRR",
+    "                        RRRRRRRR",
+    "                       RRRRRRRRR",
+    "  RRR                 RRRRRRRRR ",
+    " RRRRRRR             RRRRRRRRRR ",
+    "   RRRRRRRRR         RRRRRRRRR  ",
+    "    RRRRRRRRRRR      RRRRRRRR   ",
+    "      RRRRRRRRRRRR    RRRRRR    ",
+    "        RRRRRRRRRRRRRRRRRRR     ",
+    "         RRRRRRRRRRRRRRRR       ",
+    "   R       RRRRRRRRRRRRR        ",
+    "  R         RRRRRRRRRRRR        ",
+    " RR           RRRRRRRRRR        ",
+    " RR          RRRRRRR RRRR       ",
+    "RR         RRRRRRRR RRRRR       ",
+    "RR       RRRRRRRRR  RRRRRR      ",
+    "RRR    RRRRRRRRRR   RRRRRR      ",
+    "RRRRRRRRRRRRRRR       RRRRR     ",
+    "RRRRRRRRRRRRR          RRRR     ",
+    "RRRRRRRRRRRR             RRR    ",
+    " RRRRRRRRR                RRR   ",
+    "    RRR                         "
+  ]
+}

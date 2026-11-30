@@ -1,0 +1,43 @@
+{
+  "code": "FFM",
+  "label": "Firefly",
+  "palette": {
+    "R": "#ef5713",
+    "O": "#fc9200",
+    "Y": "#ffc200"
+  },
+  "rows": [
+    "         RRRRR       ",
+    "        RRRRRRR      ",
+    "       RROOOOORR     ",
+    "      RROOYYYOORR    ",
+    "      ROOYYYYYOOR    ",
+    "      ROOYYYYYOORR   ",
+    "      ROOYYYYYYOOR   ",
+    "      ROOYYYYYYOOR   ",
+    "      RROYYYYYYYORR  ",
+    "      RROOYYYYYYOOR  ",
+    "       ROOYYYYYYOOR  ",
+    "       RROOYYYYYYOR  ",
+    "        ROOYYYYYYORR ",
+    "        RROOYYYYYORR ",
+    "         RROYYYYYOOR ",
+    "          ROOYYYYOOR ",
+    "          RROOYYYOOR ",
+    "           RROOYYOOR ",
+    "            ROOYYYORR",
+    "            RROOYYORR",
+    "             RROOYORR",
+    "  RRRRR       RROOORR",
+    " RROOORRR      RROORR",
+    "RROOOOOORRR     RRORR",
+    "ROOYYYYOOORRR    RRRR",
+    "RROYYYYYYOORRR   RRRR",
+    "RROOYYYYYYYOORR   RRR",
+    " RROOOYYYYYYOORR   RR",
+    "  RRROOOOOYYYYORR   R",
+    "    RRRRROOOOOOORRR  ",
+    "       RRRRRRRRRORRR ",
+    "            RRRRRRRRR"
+  ]
+}

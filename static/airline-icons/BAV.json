@@ -1,0 +1,37 @@
+{
+  "code": "BAV",
+  "label": "Bamboo Airways",
+  "palette": {
+    "G": "#64af53",
+    "B": "#005b99",
+    "L": "#4ebdec"
+  },
+  "rows": [
+    "                       G GGG    ",
+    "                     GGG GGG    ",
+    "                    GGGG GGG    ",
+    "                   GGGGG GGG    ",
+    "                  GGGGGG GGG    ",
+    "                  GGGGGG GG     ",
+    "                G GGGGGG GG     ",
+    "               GG GGGGGG GG     ",
+    "               GG GGGGGG GG     ",
+    "             G GG GGGGGG G      ",
+    "            GG GG GGGGGG G      ",
+    "           GGG GG GGGGGG G      ",
+    "          GGGG GG GGGGGG G      ",
+    "          GGGG GG GGGGGG        ",
+    "         GGGGG GG GGGGGG        ",
+    "         GGGGG GG GGGGGG        ",
+    "         GGGGG GG GGGGGBLL      ",
+    "      G  GGGGG GBBBBBBBBLLLLLLLL",
+    "      G GGGGBBBBBBBBBBLLLLLLLL  ",
+    "     GG GBBBBBBBBBBBBLLLLLLLL   ",
+    "    GGGBBBBBBBBBBBBLLLLLLLL     ",
+    "   GGBBBBBBBBBBBBBLLLLLLL       ",
+    "  GGBBBBBBBBBBBBLLLLLLL         ",
+    " GBBBBBBBBBBBBLLLLLL            ",
+    "GBBBBBBBBLLLLLLLL               ",
+    "BBBLLLLLLLLL                    "
+  ]
+}

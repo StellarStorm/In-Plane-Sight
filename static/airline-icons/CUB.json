@@ -1,0 +1,34 @@
+{
+  "code": "CUB",
+  "label": "Cubana de Aviacion",
+  "palette": {
+    "R": "#da251e",
+    "B": "#032299"
+  },
+  "rows": [
+    "  BBBBBBBBBBB                  ",
+    "R  BBBBBBBBBBB                 ",
+    "RR  BBBBBBBBBBB                ",
+    " RR  BBBBBBBBBBB               ",
+    " RRR  BBBBBBBBBBB              ",
+    " RRR  BBBBBBBBBBB              ",
+    " RRRR                          ",
+    "  RRRR                         ",
+    "  RRRRR                        ",
+    "  RRRRRR BBBBBBBBBBB           ",
+    "  RRRRRR  BBBBBBBBBBB          ",
+    "  RRRRRRR  BBBBBBBBBBB         ",
+    "   RRRRRRR  BBBBBBBBBBB        ",
+    "   RRRRRRRR  BBBBBBBBBBB       ",
+    "   RRRRRRRRR BBBBBBBBBBB       ",
+    "   RRRRRRRRR                   ",
+    "   RRRRRRRRRR                  ",
+    "    RRRRRRRRRR                 ",
+    "    RRRRRRRRRRR BBBBBBBBBBB    ",
+    "    RRRRRRRRRRRR BBBBBBBBBBB   ",
+    "    RRRRRRRRRRRR  BBBBBBBBBBB  ",
+    "    RRRRRRRRRRRRR  BBBBBBBBBBB ",
+    "     RRRRRRRRRRRRR  BBBBBBBBBBB",
+    "     RRRRRRRRRRRRRR BBBBBBBBBBB"
+  ]
+}

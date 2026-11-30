@@ -1,0 +1,33 @@
+{
+  "code": "HKE",
+  "label": "HK Express",
+  "palette": {
+    "P": "#762d99",
+    "C": "#21b9da"
+  },
+  "rows": [
+    "                PPPPP           ",
+    "              PPPPPPPPP         ",
+    "            PPPPPPPPPPPP        ",
+    "           PPPPPPPPPPPPP        ",
+    "          PPPPPPPPPPPPPP        ",
+    "   P     PPPPPPP    PPPP        ",
+    "  PPP    PPPPPP    PPPPP        ",
+    " PPPPP  PPPPPP    PPPPPP        ",
+    "PPPPPPP PPPPP    PPPPPPP        ",
+    " PPPPP  PPPPP  PPPPPPPP         ",
+    "  PPPP PPPPP PPPPPPPPP          ",
+    "   PPP PPPPP PPPPPPPP           ",
+    "     P PPPPP PPPPPPP        C   ",
+    "       PPPPP PPPPP         CCC  ",
+    "       PPPPP PPP          CCCCC ",
+    "       PPPPPP            P CCCCC",
+    "        PPPPP          PPPP CCC ",
+    "        PPPPPPP      PPPPPP  C  ",
+    "         PPPPPPPPPPPPPPPPPPP    ",
+    "          PPPPPPPPPPPPPPPPP     ",
+    "           PPPPPPPPPPPPPPP      ",
+    "            PPPPPPPPPPPPP       ",
+    "              PPPPPPP           "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "TRA",
+  "label": "Transavia",
+  "palette": {
+    "G": "#05ce78"
+  },
+  "rows": [
+    "           GGGGG           ",
+    "          GGGGGGG          ",
+    "          GGGGGGG          ",
+    "          GGGGGGG          ",
+    "          GGGGGGG          ",
+    "          GGGGGGG          ",
+    "          GGGGGGG          ",
+    "          GGGGGGGGGGGGG    ",
+    "          GGGGGGGGGGGGGG   ",
+    "          GGGGGGGGGGGGGG   ",
+    "          GGGGGGGGGGGGGG   ",
+    "          GGGGGGGGGGGGGG   ",
+    "          GGGGGGGGGGGGG    ",
+    " GGGGGGGGG                 ",
+    "GGGGGGGGGG                 ",
+    "GGGGGGGGGG                 ",
+    "GGGGGGGGGG                 ",
+    "GGGGGGGGGG                 ",
+    " GGGGGGGGG                 ",
+    "    GGGGGG                 ",
+    "    GGGGGG           GGGGG ",
+    "    GGGGGG           GGGGGG",
+    "    GGGGGG           GGGGGG",
+    "    GGGGGGG         GGGGGGG",
+    "     GGGGGGG       GGGGGGG ",
+    "     GGGGGGGG     GGGGGGGG ",
+    "      GGGGGGGGGGGGGGGGGGG  ",
+    "      GGGGGGGGGGGGGGGGGGG  ",
+    "       GGGGGGGGGGGGGGGGG   ",
+    "        GGGGGGGGGGGGGGG    ",
+    "          GGGGGGGGGGG      ",
+    "            GGGGGGG        "
+  ]
+}

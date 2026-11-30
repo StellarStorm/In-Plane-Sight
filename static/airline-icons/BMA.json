@@ -1,0 +1,36 @@
+{
+  "code": "BMA",
+  "label": "BermudAir",
+  "palette": {
+    "C": "#12d4d9"
+  },
+  "rows": [
+    "               CC               ",
+    "               CC               ",
+    "              CCCC              ",
+    "             CCCCCC             ",
+    "             CCCCCC             ",
+    "            CCC  CCC            ",
+    "            CCC  CCC            ",
+    "           CCC    CCC           ",
+    "           CCC    CCC           ",
+    "          CCC      CCC          ",
+    "          CCC      CCC          ",
+    "         CCC        CCC         ",
+    "        CCC          CCC        ",
+    "        CCC          CCC        ",
+    "       CCC            CCC       ",
+    "       CCC            CCC       ",
+    "      CCC  CCCCCCC     CCC      ",
+    "     CCCCCCCCCCCCCCC    CCC     ",
+    "     CCCCCCC       CC   CCC     ",
+    "    CCCCCCC          CC  CCC    ",
+    "    CCCCC                CCC    ",
+    "   CCCCC                  CCC   ",
+    "   CCCC                   CCC   ",
+    "  CCCC                     CCC  ",
+    " CCCC                       CCC ",
+    " CCC                        CCC ",
+    "CCC                          CCC"
+  ]
+}

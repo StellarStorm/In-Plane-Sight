@@ -1,0 +1,30 @@
+{
+  "code": "DLA",
+  "label": "Air Dolomiti",
+  "palette": {
+    "T": "#009eb3"
+  },
+  "rows": [
+    "        TTTTTTTTTT            ",
+    "       TTTTTTTTTT             ",
+    "      TTTTTTTTTTT             ",
+    "     TTTTTTTTTTT              ",
+    "    TTTTTTTTTTT               ",
+    "   TTTTTTTTTTT      TT        ",
+    "  TTTTTTTTTTT      TTTT       ",
+    "  TTTTTTTTTT     TTTTTTT      ",
+    " TTTTTTTTTT    TTTTTTTTTTT    ",
+    "TTTTTTTTTT    TTTTTTTTTTTTTT  ",
+    "            TTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTT    TTTTTTTTTTTTTT  ",
+    " TTTTTTTTTT    TTTTTTTTTTT    ",
+    "  TTTTTTTTTT     TTTTTTT      ",
+    "  TTTTTTTTTTT      TTTT       ",
+    "   TTTTTTTTTTT      TT        ",
+    "    TTTTTTTTTTT               ",
+    "     TTTTTTTTTTT              ",
+    "      TTTTTTTTTTT             ",
+    "       TTTTTTTTTT             ",
+    "        TTTTTTTTTT            "
+  ]
+}

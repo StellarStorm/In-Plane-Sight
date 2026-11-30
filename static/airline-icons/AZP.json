@@ -1,0 +1,41 @@
+{
+  "code": "AZP",
+  "label": "Paranair",
+  "palette": {
+    "R": "#cd1025"
+  },
+  "rows": [
+    "            RR    RR            ",
+    "         RRRRR    RRRRR         ",
+    "       RRRRRRR    RRRRRRR       ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "     RRRRRRRRR    RRRRRRRRR     ",
+    "    RRRRRRRR        RRRRRRRR    ",
+    "   RRRRRRR            RRRRRRR   ",
+    "  RRRRRRR              RRRRRRR  ",
+    "  RRRRR                  RRRRR  ",
+    " RRRRRRR                RRRRRRR ",
+    " RRRRRRRRRRRRR    RRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRR    RRRRRRRRRRRRR ",
+    "RRRRRRRRRRRRRR    RRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRR    RRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRR      RRRRRRRRRRRRR",
+    "RRRRR                      RRRRR",
+    "RRRRR                      RRRRR",
+    "RRRRR                      RRRRR",
+    "RRRRR                      RRRRR",
+    "RRRRR                      RRRRR",
+    " RRRRR                    RRRRR ",
+    " RRRR                      RRRR ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "   RRR                    RRR   ",
+    "    RRRRRRRR        RRRRRRRR    ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "         RRRRRRRRRRRRRR         ",
+    "            RRRRRRRR            "
+  ]
+}

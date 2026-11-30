@@ -1,0 +1,16 @@
+{
+  "code": "BTI",
+  "label": "airBaltic",
+  "palette": {
+    "N": "#2c5099"
+  },
+  "rows": [
+    "    N     NNN      N     N    ",
+    "          N  N     N  N       ",
+    "NN  N N N N  N NN  N NNN N  NN",
+    "  N N NN  NNN    N N  N  N N  ",
+    " NN N N   N  N  NN N  N  N N  ",
+    "N N N N   N  N N N N  N  N N  ",
+    " NN N N   NNN   NN N   N N  NN"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "code": "DAH",
+  "label": "Air Algerie",
+  "palette": {
+    "R": "#e2231a"
+  },
+  "rows": [
+    "           RRRRRRRRRR           ",
+    "       RRRRRRRRRRRRRRRRR        ",
+    "     RR  RRRRRRRRRRRRRRRRR      ",
+    "    R      RRRRRRRRRRRRRRRRR    ",
+    "   R        RRRRRRRRRRRRRRRRR   ",
+    "  R       R  RRRRRRRRRRRRRRRRR  ",
+    " R      RRRR   RRRRRRRRRRRRRRRR ",
+    " R     RRRRRR   RRRRRRRRRRRRRRR ",
+    "R     RRRRRRRRR  RRRRRRRRRRRRRRR",
+    "R     RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "R                              R",
+    "R     RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "R     RRRRRRRRR  RRRRRRRRRRRRRRR",
+    " R     RRRRRR   RRRRRRRRRRRRRRR ",
+    " R      RRRR   RRRRRRRRRRRRRRRR ",
+    "  R       R  RRRRRRRRRRRRRRRRR  ",
+    "   R        RRRRRRRRRRRRRRRRR   ",
+    "    R      RRRRRRRRRRRRRRRRR    ",
+    "     RR  RRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRR        ",
+    "           RRRRRRRRRR           "
+  ]
+}

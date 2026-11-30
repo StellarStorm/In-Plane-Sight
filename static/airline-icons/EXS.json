@@ -1,0 +1,41 @@
+{
+  "code": "EXS",
+  "label": "Jet2",
+  "palette": {
+    "R": "#e2231a"
+  },
+  "rows": [
+    "                     RRRRRRR",
+    "                    RRRRRRRR",
+    "                   RRRRRRRR ",
+    "                   RRR RRRR ",
+    "                  RRRR RRRR ",
+    "                  RRR RRRRR ",
+    "                  RR  RRRRR ",
+    "                  R   RRRR  ",
+    "                            ",
+    "                 RR   RRRR  ",
+    "                 RRR  RRRR  ",
+    "                 RRRR RRR   ",
+    "                 RRRRR RR   ",
+    "                 RRRRR RR   ",
+    "                RRRRRRRRR   ",
+    "                RRRRRRRRR   ",
+    "                RRRRRRRR    ",
+    "                RRRRRRRR    ",
+    "RRRRRRRR        RRRRRRRR    ",
+    "RRRRRRRR        RRRRRRRR    ",
+    "RRRRRRRR       RRRRRRRRR    ",
+    "RRRRRRRR       RRRRRRRR     ",
+    "RRRRRRRR       RRRRRRRR     ",
+    "RRRRRRRR      RRRRRRRRR     ",
+    "RRRRRRRR     RRRRRRRRRR     ",
+    "RRRRRRRRRRRRRRRRRRRRRR      ",
+    "RRRRRRRRRRRRRRRRRRRRRR      ",
+    " RRRRRRRRRRRRRRRRRRRR       ",
+    " RRRRRRRRRRRRRRRRRRR        ",
+    "  RRRRRRRRRRRRRRRRR         ",
+    "    RRRRRRRRRRRRR           ",
+    "      RRRRRRRRR             "
+  ]
+}

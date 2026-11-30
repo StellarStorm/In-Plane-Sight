@@ -1,0 +1,41 @@
+{
+  "code": "BBC",
+  "label": "Biman Bangladesh Airlines",
+  "palette": {
+    "R": "#eb1923"
+  },
+  "rows": [
+    "            RRRRRRRR            ",
+    "         RRRRRRRRRRRRRR         ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR     R",
+    "RRR                RRRRRRR    RR",
+    "R                   RRRRR   RRRR",
+    "RRRRRRRRRRRR         RRR   RRRRR",
+    "RRRRRRRRRR               RRRRRRR",
+    "RRRRRRRRR         RRR   RRRRRRRR",
+    "RRRRRRRR        RRRRRRRRRRRRRRRR",
+    " RRRRR         RRRRRRRRRRRRRRRR ",
+    " RRRR        RRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "         RRRRRRRRRRRRRR         ",
+    "            RRRRRRRR            "
+  ]
+}

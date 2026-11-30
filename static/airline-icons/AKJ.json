@@ -1,0 +1,36 @@
+{
+  "code": "AKJ",
+  "label": "Akasa Air",
+  "palette": {
+    "O": "#ff6300"
+  },
+  "rows": [
+    "                 OOOOO          ",
+    "               OOOOOO           ",
+    "              OOOOOOO           ",
+    "              OOOOOOO           ",
+    "             OOOOOOOO           ",
+    "             OOOOOOOO           ",
+    "             OOOOOOOO           ",
+    "             OOOOOOOOO          ",
+    "             OOOOOOOOO          ",
+    "          O   OOOOOOOOO         ",
+    "         OO   OOOOOOOOO         ",
+    "         OOO   OOOOOOOOO        ",
+    "        OOOO    OOOOOOOO        ",
+    "        OOOO    OOOOOOOOO       ",
+    "       OOOOOO    OOOOOOOO       ",
+    "       OOOOOO    OOOOOOOOO      ",
+    "      OOOOOOO     OOOOOOOOO     ",
+    "     OOOOOOOO     OOOOOOOOO     ",
+    "     OOOOOOOO      OOOOOOOOO    ",
+    "    OOOOOOOO       OOOOOOOOO    ",
+    "    OOOOOOOO        OOOOOOOOO   ",
+    "   OOOOOOOO          OOOOOOOO   ",
+    "  OOOOOOOOO          OOOOOOOOO  ",
+    "  OOOOOOOO            OOOOOOOO  ",
+    " OOOOOOOO              OOOOOOOO ",
+    " OOOOOO                  OOOOOOO",
+    "OOOOO                        OOO"
+  ]
+}

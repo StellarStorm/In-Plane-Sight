@@ -1,0 +1,25 @@
+{
+  "code": "BHS",
+  "label": "Bahamasair",
+  "palette": {
+    "B": "#0399d7",
+    "O": "#fbb040"
+  },
+  "rows": [
+    "B       B                    ",
+    "B       B                    ",
+    "BB   BB BB   BB BB B   BB  BB",
+    "B B B B B B B B B B B B B B  ",
+    "B B B B B B B B B B B B B  B ",
+    "B B B B B B B B B B B B B   B",
+    "BB   BB B B  BB B B B  BB BB ",
+    "                             ",
+    "                        O    ",
+    "                             ",
+    "                     OO O O O",
+    "                    O O O OO ",
+    "                    O O O O  ",
+    "                    O O O O  ",
+    "                     OO O O  "
+  ]
+}

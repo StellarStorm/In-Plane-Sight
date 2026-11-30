@@ -1,0 +1,29 @@
+{
+  "code": "CEB",
+  "label": "Cebu Pacific",
+  "palette": {
+    "B": "#06a7e0",
+    "G": "#039986"
+  },
+  "rows": [
+    "    B                           ",
+    "    BB                          ",
+    "    BBB              GGGGGG     ",
+    "    BBBBB         GGG   GG G    ",
+    "     BBBBBBBBBB             G   ",
+    "B      BBBBB              GGGGG ",
+    "BBBB           BB      GGGGGGGGG",
+    "BBBBBBBBBBBBBBBB     GGGGGGGG  G",
+    " BBBBBBBBBBBB      GGGGGGG      ",
+    "  BBBBBBBBB    B  GGGGGG        ",
+    "             BB  GGGGG          ",
+    "          BBBB  GGGGG           ",
+    "     BBBBBBBB  GGGG             ",
+    "     BBBBBB   GGGG              ",
+    "       BB    GG G               ",
+    "            GG G                ",
+    "            G G                 ",
+    "           G                    ",
+    "          G                     "
+  ]
+}

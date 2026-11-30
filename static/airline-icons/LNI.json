@@ -1,0 +1,41 @@
+{
+  "code": "LNI",
+  "label": "Lion Air",
+  "palette": {
+    "R": "#fb0102"
+  },
+  "rows": [
+    "      RR                    ",
+    "     RRR                    ",
+    "     RRR                    ",
+    "    RRRR         R          ",
+    "    RRRR      RRRRRR R      ",
+    "    RRRR    RRRRRRRRRRR     ",
+    "    RRRR  RRRRRRRR  RRRR    ",
+    "  R  RRR  RRRRRRRR RRRRRR   ",
+    " RR  RRR  RRRRRRRRRRRRRR RRR",
+    " RRR RRRR RRRRRRRRRRRRRRRRRR",
+    " RRR RRRR RRRRRRRRRRRRRRRRRR",
+    " RRR  RRR RRRRRRRRRRRRRR    ",
+    " RRRR RRR RRRRRRRRRRRRRR    ",
+    "  RRR  RRR RRRRRRRRRRRRRR   ",
+    "  RRRR  RR RRRRRRRRRRRRRRR  ",
+    "   RRRR  RR RRRRRRRRRRRR    ",
+    "RR  RRRRR RR RR      RRRR   ",
+    "RRR   RRRR RR  RRRRRR RRR   ",
+    "RRRR   RRR  RRRRRRRRR RRRR  ",
+    " RRRRR   RRR RRRRRRRRR RR   ",
+    "  RRRRRR   RRRRRRRRRRR RR   ",
+    "    RRRRRRR RRRRRRRRRR RRR  ",
+    " RR     RRRRRRRRRRRRRR RR   ",
+    " RRRRRRR    RRRRRRRRRR R    ",
+    "  RRRRRRRRRR RRRRRRRRR R    ",
+    "   RRRRRR   RRRRRRRRR R     ",
+    "          RRR RRRRR  R      ",
+    "    RRRRRRR  R R R RR       ",
+    "     RRRRR  RR R R          ",
+    "          RRR R RR          ",
+    "        RRRR RR RR          ",
+    "            RR  R           "
+  ]
+}

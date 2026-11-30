@@ -1,0 +1,26 @@
+{
+  "code": "AFG",
+  "label": "Ariana Afghan Airlines",
+  "palette": {
+    "B": "#0082c9"
+  },
+  "rows": [
+    "  BBBBBBBBBBB                   ",
+    "     BBBBBBBBBBBBBBBBBBB        ",
+    "        BBBBBBBBBBBBBBB         ",
+    "           BBBBBBBBBBB    BBBBBB",
+    "             BBBBBBBBBBBBBBB    ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBB      ",
+    "   BBBBBBBBBBBBBBBBBBBBB        ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "         BBBBBBBBBBBBBBBBB      ",
+    "        BBBBBBBBBBBBBBB         ",
+    "       BBBBBB  BBBBBB           ",
+    "      BBBB    BBBBBB            ",
+    "     BBB     BBBBB              ",
+    "    B       BBBB                ",
+    "   B       BBB                  ",
+    "           B                    ",
+    "          B                     "
+  ]
+}

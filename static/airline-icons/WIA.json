@@ -1,0 +1,19 @@
+{
+  "code": "WIA",
+  "label": "Winair",
+  "palette": {
+    "R": "#cd2026"
+  },
+  "rows": [
+    "        R               R      ",
+    "                               ",
+    "RR R RR R RRR  RR  RRR  R RRRR ",
+    "RR R RR R RRR  RR RR RR R RR RR",
+    "RR R RR R RR R RR RR RR R RR RR",
+    "RR R RR R RR R RR RRRRR R RRRR ",
+    "RR R RR R RR R RR RR RR R RR R ",
+    "RR R RR R RR  RRR RR RR R RR RR",
+    "RRRRRRR R RR  RRR RR RR R RR RR",
+    " RR RR  R RR  RRR RR RR R RR RR"
+  ]
+}

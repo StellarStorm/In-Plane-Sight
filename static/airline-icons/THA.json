@@ -1,0 +1,41 @@
+{
+  "code": "THA",
+  "label": "Thai Airways",
+  "palette": {
+    "Y": "#ffcc00",
+    "P": "#4c0099",
+    "M": "#cc0099"
+  },
+  "rows": [
+    "                     YYYYYY     ",
+    "                   YYYYYYYYYY   ",
+    "                  YYYPPPPPPYYY  ",
+    "                  YYPPPPPPPPYYY ",
+    "                 YYPPPPPPPPPPYY ",
+    "                 YYPPPPPPPPPPPYY",
+    "         YYYYYYY YYPPYYYPPPPPPYY",
+    "        YYYYYYYYYYYPYYYYYPPPPPYY",
+    "      YYYPPPPPPPYYYYYYYYYYPPPPYY",
+    "     YYYPPPPPPPPPPYYYYYYYYPPPPYY",
+    "     YYPPPPPPYYYPPPPYYYYYPPPPPYY",
+    "    YYPPPPPYYYYYYPPPPYYYPPPPPYY ",
+    "   YYPPPPPYYMMMMMYYPPPPPPPPPYYY ",
+    "  YYYPPPPPYMMMMMMMYYPPPPPPPYYY  ",
+    "YYYPPPPPPPYMMMMMMMMMYYYYYYYY    ",
+    "YYYPPPPPPPYMMMMMMMMMYYYYYYYY    ",
+    "  YYYPPPPPYMMMMMMMYYPPPPPPPYYY  ",
+    "   YYPPPPPYYMMMMMYYPPPPPPPPPYYY ",
+    "    YYPPPPPYYYYYYPPPPYYYPPPPPYY ",
+    "     YYPPPPPPYYYPPPPYYYYYPPPPPYY",
+    "     YYYPPPPPPPPPPYYYYYYYYPPPPYY",
+    "      YYYPPPPPPPYYYYYYYYYYPPPPYY",
+    "        YYYYYYYYYYYPYYYYYPPPPPYY",
+    "         YYYYYYY YYPPYYYPPPPPPYY",
+    "                 YYPPPPPPPPPPPYY",
+    "                 YYPPPPPPPPPPYY ",
+    "                  YYPPPPPPPPYYY ",
+    "                  YYYPPPPPPYYY  ",
+    "                   YYYYYYYYYY   ",
+    "                     YYYYYY     "
+  ]
+}

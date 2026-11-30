@@ -1,0 +1,41 @@
+{
+  "code": "EZY",
+  "label": "easyJet",
+  "palette": {
+    "O": "#ff6600"
+  },
+  "rows": [
+    "             OOOOOOOO           ",
+    "          OOOOOOOOOOOOOO        ",
+    "        OOOOOOOOOOOOOOOOOO      ",
+    "       OOOOOOOOOOOOOOOOOOOO     ",
+    "     OOOOOOOOOOOOOOOOOOOOOOOO   ",
+    "    OOOOOOOOOOO    OOOOOOOOOO   ",
+    "   OOOOOOOOOOO      OOOOOOOOOO  ",
+    "   OOOOOOOOOO        OOOOOOOOOO ",
+    "  OOOOOOOOOOO        OOOOOOOOOO ",
+    "  OOOOOOOOOOO        OOOOOOOOOO ",
+    " OOOOOOOOOOOO       OOOOOOOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO ",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  ",
+    "OOOOOOOOOOOOOO                  ",
+    "OOOOOOOOOOOOO                   ",
+    "OOOOOOOOOOOOO                   ",
+    " OOOOOOOOOOOOO                  ",
+    " OOOOOOOOOOOOOO           OOOO  ",
+    "  OOOOOOOOOOOOOOO       OOOOOOO ",
+    "  OOOOOOOOOOOOOOOOO   OOOOOOOOO ",
+    "  OOOOOOOOOOOOOOOOOOOOOOOOOOOOO ",
+    "   OOOOOOOOOOOOOOOOOOOOOOOOOOOO ",
+    "    OOOOOOOOOOOOOOOOOOOOOOOOOO  ",
+    "    OOOOOOOOOOOOOOOOOOOOOOOOO   ",
+    "      OOOOOOOOOOOOOOOOOOOOOO    ",
+    "       OOOOOOOOOOOOOOOOOOO      ",
+    "         OOOOOOOOOOOOOOO        ",
+    "            OOOOOOOOO           "
+  ]
+}

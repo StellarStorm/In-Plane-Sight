@@ -1,0 +1,33 @@
+{
+  "code": "PTA",
+  "label": "Parata Air",
+  "palette": {
+    "B": "#0023cc"
+  },
+  "rows": [
+    "                BBBBBBBB        ",
+    "              BBBBBBBBBBBB      ",
+    "             BBBBBBBBBBBBBB     ",
+    "            BBBBBBBBBBBBBBBB    ",
+    "           BBBBBBBBBBBBBBBBBB   ",
+    "          BBBBBBBBBBBBBBBBBBBB  ",
+    "         BBBBBBBBBBBBBBBBBBBBBB ",
+    "         BBBBBBBBBBBBBBBBBBBBBB ",
+    "         BBBBBBBBBBBBBBBBBBBBBB ",
+    "        BBBBBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBB                        ",
+    "        BBBBBBBBB              B",
+    "        BBBBBBBBBBBB          BB",
+    "        BBBBBBBBBBBBB        BBB",
+    "        BBBBBBBBBBBBBB      BBBB",
+    "         BBBBBBBBBBBBB     BBBB ",
+    "         BBBBBBBBBBBBB    BBBBB ",
+    "         BBBBBBBBBBBBB   BBBBBB ",
+    "          BBBBBBBBBBBB  BBBBBB  ",
+    "           BBBBBBBBBBB  BBBBB   ",
+    "            BBBBBBBBB  BBBBB    ",
+    "             BBBBBBBB BBBBB     ",
+    "              BBBBBB BBBBB      ",
+    "                BBB BBBB        "
+  ]
+}

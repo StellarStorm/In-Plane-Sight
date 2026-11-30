@@ -1,0 +1,19 @@
+{
+  "code": "FDB",
+  "label": "flydubai",
+  "palette": {
+    "O": "#ff8200",
+    "B": "#00669a"
+  },
+  "rows": [
+    " OOO         B      B           ",
+    "O  O         B      B           ",
+    "OO O O  O  BBB B  B BBB  BB  B O",
+    "O  O O  O B  B B  B B  B   B   O",
+    "O  O O  O B  B B  B B  B BBBBB  ",
+    "O  O O  O B  B B  B B  B B B B  ",
+    "O  O  OOO  BBB  BBB BBB  BBB B  ",
+    "        O                       ",
+    "        O                       "
+  ]
+}

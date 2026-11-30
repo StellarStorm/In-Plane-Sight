@@ -1,0 +1,41 @@
+{
+  "code": "CSC",
+  "label": "Sichuan Airlines",
+  "palette": {
+    "R": "#d7000f"
+  },
+  "rows": [
+    "            RRRRRRRR            ",
+    "         RRRRRRRRRRRRRR         ",
+    "       RRRR          RRRR       ",
+    "      RRR              RRR      ",
+    "     RR                  RR     ",
+    "    RR                    RR    ",
+    "   RR  R                   RR   ",
+    "  RR    RR               R  RR  ",
+    "  RR    RRR           RRRR  RR  ",
+    " RR      RRR       RRR       RR ",
+    " RR       RRR    RRR         RR ",
+    " R          RRR  RR           R ",
+    "RR             RRR            RR",
+    "RR            RRRR            RR",
+    "RRR                          RRR",
+    "RRRR                       RRRRR",
+    "RRRRR          RR         RRRRRR",
+    "RR RRRR      RR  R       RRR  RR",
+    "RR  RRRRRRRRR    R     RRR    RR",
+    "RRR           R  R    RRR  RRRRR",
+    " RRRRRR  RRRRR R R  RRR   RRRRR ",
+    " RRRRRRRRR     R  RR    RRRR RR ",
+    " RR        RR  R     RRRR    RR ",
+    "  RR RRRRRR  R  RRRRR     RRRR  ",
+    "  RRRRRRR    R        RRRRRRRR  ",
+    "   RRR    RR  RRRRRRRRR   RRR   ",
+    "    RR  RRRR              RR    ",
+    "     RRRRR  RRRRRRRRRRRRRRR     ",
+    "      RRR            RRRRR      ",
+    "       RRRR          RRRR       ",
+    "         RRRRRRRRRRRRRR         ",
+    "            RRRRRRRR            "
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "code": "ELY",
+  "label": "El Al",
+  "palette": {
+    "B": "#1d3999"
+  },
+  "rows": [
+    "       BBBBBBBBBBBBBBBBBBBBBBBBB",
+    "       BBBBBBBBBBBBBBBBBBBBBBBB ",
+    "      BBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "      BBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "                                ",
+    "               B                ",
+    "             BBBBB              ",
+    "              BBB               ",
+    "              BBB               ",
+    "             BBBBB              ",
+    "               B                ",
+    "                                ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBB      ",
+    " BBBBBBBBBBBBBBBBBBBBBBBB       ",
+    " BBBBBBBBBBBBBBBBBBBBBBBB       ",
+    "BBBBBBBBBBBBBBBBBBBBBBBB        "
+  ]
+}

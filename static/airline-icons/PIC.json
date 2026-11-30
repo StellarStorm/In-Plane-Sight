@@ -1,0 +1,42 @@
+{
+  "code": "PIC",
+  "label": "Pacific Airlines",
+  "palette": {
+    "O": "#f79633",
+    "N": "#445c99"
+  },
+  "rows": [
+    "                   OOOOOOO  ",
+    "                  OOOOOOO   ",
+    "                 OOOOOOOO   ",
+    "                 OOOOOOO    ",
+    "                OOOOOOOO    ",
+    "               OOOOOOOO     ",
+    "              OOOOOOOOO     ",
+    "             OOOOOOOOO      ",
+    "            OOOOOOOOO       ",
+    "            OOOOOOOOO   N   ",
+    "           OOOOOOOOO    N   ",
+    "          OOOOOOOOOO   NN   ",
+    "         OOOOOOOOOO   NNN   ",
+    "       OOOOOOOOOOOO   NNN   ",
+    "     OOOOOOOOOOOOO   NNNN   ",
+    "   OOOOOOOOOOOOOO    NNNN   ",
+    "OOOOOOOOOOOOOOOOO   NNNNN   ",
+    "                    NNNNNN  ",
+    "                   NNNNNNN  ",
+    "                    NNNNNN  ",
+    " NNNNNNNNNNNNNNNN   NNNNNNN ",
+    "  NNNNNNNNNNNNNNNN   NNNNNN ",
+    "   NNNNNNNNNNNNNNN    NNNNN ",
+    "   NNNNNNNNNNNNNNNN   NNNNNN",
+    "    NNNNNNNNNNNNNNNN   NNNNN",
+    "       NNNNNNNNNNNNN   NNNNN",
+    "             NNNNNNNN   NNNN",
+    "                NNNNN   NNN ",
+    "                  NNNN   NN ",
+    "                    NNN  N  ",
+    "                     NN     ",
+    "                       N    "
+  ]
+}

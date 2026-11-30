@@ -1,0 +1,42 @@
+{
+  "code": "AEE",
+  "label": "Aegean Airlines",
+  "palette": {
+    "b": "#93a5cf",
+    "B": "#003199"
+  },
+  "rows": [
+    "bbb                 ",
+    "  bbbb              ",
+    "    bbbb            ",
+    "     bbbbb          ",
+    "      bbbbb         ",
+    "b      bbbbb        ",
+    "bb      bbbb        ",
+    " bb      bbbb       ",
+    " bbb     bbbbb      ",
+    " bbbb     bbbb      ",
+    "  bbbb    bbbbb     ",
+    "  bbbb     bbbbb    ",
+    "   bbbb    bbbbb    ",
+    "   bbbb     bbbbb   ",
+    "    bbbb     bbbbbb ",
+    "     bbbbb     bbbbb",
+    "     BBBBB     BBBBB",
+    "    BBBB     BBBBBB ",
+    "   BBBB     BBBBB   ",
+    "   BBBB    BBBBB    ",
+    "  BBBB     BBBBB    ",
+    "  BBBB    BBBBB     ",
+    " BBBB     BBBB      ",
+    " BBB     BBBBB      ",
+    " BB      BBBB       ",
+    "BB      BBBB        ",
+    "B      BBBBB        ",
+    "      BBBBB         ",
+    "     BBBBB          ",
+    "    BBBB            ",
+    "  BBBB              ",
+    "BBB                 "
+  ]
+}

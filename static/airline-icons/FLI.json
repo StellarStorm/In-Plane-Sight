@@ -1,0 +1,22 @@
+{
+  "code": "FLI",
+  "label": "Atlantic Airways",
+  "palette": {
+    "R": "#dc0a0f",
+    "N": "#003599"
+  },
+  "rows": [
+    "RRRRRRRRRRRRRRRR                ",
+    "  RRRRRRRRR                     ",
+    "    RRRRR    NNN      NNNNN     ",
+    "           NNNNNN  NNNNNNNNNNNNN",
+    "          NNNNNNNNNNNNNNNNN     ",
+    "         NNNNNNNNNNNNNNNN       ",
+    "          NNNNNNNNNNNNNN        ",
+    "           NNNNNNNNNNNN         ",
+    "          NNNNNNNNNNN           ",
+    "        NNNNNNNNNNN             ",
+    "      NNNNNNNNNNN               ",
+    "  NNNNNNNNNN                    "
+  ]
+}

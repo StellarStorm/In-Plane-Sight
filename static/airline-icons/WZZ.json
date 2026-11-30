@@ -1,0 +1,24 @@
+{
+  "code": "WZZ",
+  "label": "Wizz Air",
+  "palette": {
+    "M": "#c6007e"
+  },
+  "rows": [
+    "              MMM               ",
+    "              M MMMMMMMMMM      ",
+    "MMMM  MMM  MMM           MMMMMMM",
+    "M  M M  M  M M                 M",
+    "M  M M  M M  M  MMMMM         M ",
+    "M  MM   M M MM  M  M   MMMM  M  ",
+    "M  MM M MM  MM M  M   M  M   M  ",
+    "M  M   MMM M M M M   M   M  M   ",
+    "M  M M M M M M M M  M   M  M    ",
+    "M    M M   M M MM  M   M  M     ",
+    " M  M  M  M MMMM   MMMMM  MMMMM ",
+    " M  M  M  M  MM               M ",
+    " M M   M M  M  M              M ",
+    " MMM   MMM  M  MMMMMMMMMMMMMMM  ",
+    "             MM                 "
+  ]
+}

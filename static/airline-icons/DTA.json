@@ -1,0 +1,41 @@
+{
+  "code": "DTA",
+  "label": "TAAG Angola Airlines",
+  "palette": {
+    "R": "#ff3c00"
+  },
+  "rows": [
+    "            RRRRRRRR            ",
+    "         RRRRRRR    RR          ",
+    "       RRRRRR                   ",
+    "      RRRRR                     ",
+    "     RRRRR      RRRRRRRR        ",
+    "    RRRRR      R        RR      ",
+    "   RRRRR                  RR    ",
+    "  RRRRRR                   RR   ",
+    "  R RRRR          RRRRR     RR  ",
+    " RR RRRR         RRRRRRRR    R  ",
+    " R RRRR             RRRRRR   RR ",
+    " R RRRR            RRRRRRRR   R ",
+    "RR RRRR    R      RRRRRRRRRR  RR",
+    "R RRRR    RR       RRRRRRRRR   R",
+    "R RRR    RRR         RRRRRRR   R",
+    "R RRR RRRRRR          RRRRRRR  R",
+    "R RR RRRRRR             RRRRR  R",
+    "R RR RRRRR               RRR   R",
+    "R  RRRRRR                 RR   R",
+    "RR RRRRRRR                 R  RR",
+    " R RRRRRRRR                R  R ",
+    " R  RRRRRRR               R   R ",
+    " RR RRRRRRR               R  RR ",
+    "  R  RRRRRR              R   R  ",
+    "  RR  RRRRR             R   RR  ",
+    "   RR  RRRR            R   RR   ",
+    "    RR  RRR          RR   RR    ",
+    "     RR   RRR     RRR    RR     ",
+    "      RR     RRRRR      RR      ",
+    "       RRR            RRR       ",
+    "         RRRR      RRRR         ",
+    "            RRRRRRRR            "
+  ]
+}

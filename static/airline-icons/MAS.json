@@ -1,0 +1,33 @@
+{
+  "code": "MAS",
+  "label": "Malaysia Airlines",
+  "palette": {
+    "B": "#1a5299"
+  },
+  "rows": [
+    "       BBBBBBBBBBBBBBB          ",
+    "                  BBBBBBB       ",
+    "                  BBBBBBBBB     ",
+    "                  BBBBBBBBB     ",
+    "                  BBBBBBBBB     ",
+    "     BBBBBBBB     BBBBBBBBBB    ",
+    "         BBBB    BBBBBBBBBBB    ",
+    "         BBBB    BBBBBBBBBBB    ",
+    "         BBBB    BBBBBBBBBBB    ",
+    "         BBBB    BBBBBBBBBBB    ",
+    "        BBBBB   BBBBBBBBBBBBB   ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "       BBBBBB BBBBBBBBBBBBBBBBB ",
+    "       BBBBB   BBBBBBBBBBBBB    ",
+    "       BBBB    BBBBBBBBBBBB     ",
+    "       BBBB    BBBBBBBBBBB      ",
+    "       BBBB    BBBBBBBBBBB      ",
+    "      BBBB    BBBBBBBBBB        ",
+    " BBBBBBBBB    BBBBBBBBBB        ",
+    "              BBBBBBBBB         ",
+    "              BBBBBBBBB         ",
+    "             BBBBBBBB           ",
+    "             BBBBBB             ",
+    "BBBBBBBBBBBBBBBB                "
+  ]
+}

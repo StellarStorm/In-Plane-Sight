@@ -1,0 +1,15 @@
+{
+  "code": "MAU",
+  "label": "Air Mauritius",
+  "palette": {
+    "R": "#be2239"
+  },
+  "rows": [
+    "        RRRRR              RR   ",
+    "           RRRRR        RRRRRRRR",
+    "              RRRRR   RRRR      ",
+    "                RRRRRRRRRRR     ",
+    "             RRRRRRRRRRRR  R    ",
+    "RRRRRRRRRRRRRRRRRRRRRRR         "
+  ]
+}

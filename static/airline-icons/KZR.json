@@ -1,0 +1,41 @@
+{
+  "code": "KZR",
+  "label": "Air Astana",
+  "palette": {
+    "G": "#a48c5d"
+  },
+  "rows": [
+    "                         G",
+    "                       GGG",
+    "                      GGGG",
+    "                    GGGGG ",
+    "                   GGGGGG ",
+    "                 GGGGGGG  ",
+    "               GGGGGGGG   ",
+    "              GGGGGGGGGG  ",
+    "            GGGGGGG   GGG ",
+    "           GGGGGG      GGG",
+    "         GGGGGGGG       GG",
+    "       GGGGGGGGGG  GG   GG",
+    "      GGGGGGGGGGG  GG  GGG",
+    "    GGGGGGGGGGGGG   GGGGG ",
+    "  GGGGGGGGGGG        GGG  ",
+    "GGGGGGGGGGGG              ",
+    "GGGGGGGGGGGG              ",
+    "  GGGGGGGGGGG        GGG  ",
+    "    GGGGGGGGGGGGG   GGGGG ",
+    "      GGGGGGGGGGG  GG  GGG",
+    "       GGGGGGGGGG  GG   GG",
+    "         GGGGGGGG       GG",
+    "           GGGGGG      GGG",
+    "            GGGGGGG   GGG ",
+    "              GGGGGGGGGG  ",
+    "               GGGGGGGG   ",
+    "                 GGGGGGG  ",
+    "                   GGGGGG ",
+    "                    GGGGG ",
+    "                      GGGG",
+    "                       GGG",
+    "                         G"
+  ]
+}

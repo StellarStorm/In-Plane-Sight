@@ -1,0 +1,25 @@
+{
+  "code": "GIA",
+  "label": "Garuda Indonesia",
+  "palette": {
+    "N": "#003b99",
+    "T": "#008b99"
+  },
+  "rows": [
+    "NNNNNNNNNNNNN                   ",
+    "             NNN                ",
+    " NNNNNNNNNN     N               ",
+    "           NNNN  NN             ",
+    "               N   N            ",
+    "   TTTTTTTTTT   NN  NN  NNNNN   ",
+    "             TT   NN  N  NNNNNN ",
+    "    TTTTTTTT   TT   N  NN NNNNNN",
+    "            TT   TT  N   NN     ",
+    "      TTTT    TT   T  NN        ",
+    "          TTT   TT  T   N       ",
+    "             TT   T  TT         ",
+    "               T   TT           ",
+    "                TT              ",
+    "                  TT            "
+  ]
+}

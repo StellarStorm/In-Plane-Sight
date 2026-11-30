@@ -1,0 +1,34 @@
+{
+  "code": "RBA",
+  "label": "Royal Brunei Airlines",
+  "palette": {
+    "Y": "#ffe600",
+    "K": "#999999"
+  },
+  "rows": [
+    "              KK     YYYYYYYYYYY",
+    "              K     YYYYYYYYYYY ",
+    "             KKK   YYYYYYYYYYY  ",
+    "             KKK  YYYYYYYYYYY   ",
+    "           KKKKKKK YYYYYYYYY    ",
+    "          KKKKKKKKK YY YYYY     ",
+    "      K    K K K K  Y K YY      ",
+    "      KK K    K    K KK Y       ",
+    "      KK K    K    K KK         ",
+    "       K K    K    K K          ",
+    "       K K    K    K K          ",
+    "       K  K  KKK  K  K          ",
+    "      KKK  KKKKKKK  KKK         ",
+    "      KKK KKKKKKKKK KKK         ",
+    "        KKKKKKKKKKKKK           ",
+    "      YY  KKKKKKKKK             ",
+    "     YYYYY                      ",
+    "    YYYYYYYYYYY                 ",
+    "   YYYYYYYYYYY                  ",
+    "  YYYYYYYYYYY                   ",
+    " YYYYYYYYYYY                    ",
+    "YYYYYYYYYYY                     ",
+    "YYYYYYYYYY                      ",
+    "YYYYYYYYY                       "
+  ]
+}

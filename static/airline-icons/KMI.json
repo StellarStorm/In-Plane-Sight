@@ -1,0 +1,19 @@
+{
+  "code": "KMI",
+  "label": "K-Mile Air",
+  "palette": {
+    "B": "#0053a1"
+  },
+  "rows": [
+    "BB  BB    BB   BB BB BB    BBBBB",
+    "BB  BB    BBB BBB BB BB    BBBBB",
+    "BB BB     BBBBBBB BB BB    BB   ",
+    "BBBB      BB B BB BB BB    BB   ",
+    "BBB    BB BB   BB BB BB    BBBB ",
+    "BBB    BB BB   BB BB BB    BBBB ",
+    "BBBB      BB   BB BB BB    BB   ",
+    "BB BB     BB   BB BB BB    BB   ",
+    "BB  BB    BB   BB BB BBBBB BBBBB",
+    "BB  BB    BB   BB BB BBBBB BBBBB"
+  ]
+}

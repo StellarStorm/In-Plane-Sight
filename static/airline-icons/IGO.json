@@ -1,0 +1,41 @@
+{
+  "code": "IGO",
+  "label": "IndiGo",
+  "palette": {
+    "B": "#001c99"
+  },
+  "rows": [
+    "                              BB",
+    "                              BB",
+    "                                ",
+    "                          BB    ",
+    "                          BB    ",
+    "                                ",
+    "       BB  BB   BB  BB  BB      ",
+    "       BB  BB   BB  BB  BB      ",
+    "                                ",
+    "                                ",
+    "                    BB  BB      ",
+    "                    BB  BB      ",
+    "                                ",
+    "                 BB             ",
+    "                 BB     BB      ",
+    "                        BB      ",
+    "              BB                ",
+    "              BB                ",
+    "                        BB      ",
+    "           BB           BB      ",
+    "           BB                   ",
+    "                                ",
+    "BB  BB  BB                      ",
+    "BB  BB  BB              BB      ",
+    "                        BB      ",
+    "                                ",
+    "        BB                      ",
+    "        BB                      ",
+    "                                ",
+    "                                ",
+    "        BB                      ",
+    "        BB                      "
+  ]
+}

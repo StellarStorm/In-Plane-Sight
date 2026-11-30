@@ -1,0 +1,41 @@
+{
+  "code": "ABY",
+  "label": "Air Arabia",
+  "palette": {
+    "M": "#ff0041"
+  },
+  "rows": [
+    "M                               ",
+    " MMM                            ",
+    " MMMMM                          ",
+    "  MMMMMM                        ",
+    "   MMMMMMM                      ",
+    "    MMMMMMM                     ",
+    "     MMMMMMM                    ",
+    "      MMMMMM                    ",
+    "       MMMMMM                   ",
+    "        MMMMM                   ",
+    "        MMMMM                   ",
+    "         MMMM                   ",
+    "         MMMM                   ",
+    "         MMMM                   ",
+    "         MMMMM                  ",
+    "         MMMMMMMMMM             ",
+    "         MMMMMMMMMMM            ",
+    "       MMMMMMMMMM               ",
+    "    MMMMMMMMMMMMMMMMMM          ",
+    "     MMMMMMMMMMMMMMMMMMM        ",
+    "                 MMMMMMMM       ",
+    "                   MMMMMMM      ",
+    "                     MMMMM      ",
+    "                      MMMMM     ",
+    "                       MMMMM    ",
+    "                        MMMM    ",
+    "                        MMMMM   ",
+    "                         MMMM   ",
+    "                          MMMM  ",
+    "                           MMM  ",
+    "                             MM ",
+    "                               M"
+  ]
+}

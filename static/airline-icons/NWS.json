@@ -1,0 +1,18 @@
+{
+  "code": "NWS",
+  "label": "Nordwind Airlines",
+  "palette": {
+    "R": "#d6181e"
+  },
+  "rows": [
+    "       RRRRRRRRRR        RRRRRRR",
+    "     RRRRR RRRRRR        RRRRRR ",
+    "    RRRRR   RRRRRR      RRRRRR  ",
+    "   RRRRRR   RRRRRR      RRRRRR  ",
+    "   RRRRR     RRRRRR    RRRRRR   ",
+    "  RRRRRR      RRRRR    RRRRRR   ",
+    " RRRRRR       RRRRRR  RRRRRR    ",
+    " RRRRRR        RRRRRR RRRRR     ",
+    "RRRRRR          RRRRRRRRR       "
+  ]
+}

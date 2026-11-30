@@ -1,0 +1,41 @@
+{
+  "code": "SPQ",
+  "label": "Sun PhuQuoc Airways",
+  "palette": {
+    "Y": "#f1c217"
+  },
+  "rows": [
+    "               Y                ",
+    "               YY               ",
+    "              YYY               ",
+    "             YYYY               ",
+    "     YY     YYYYY     YYYY      ",
+    "     YYYY   YYYYY   YYYYYY      ",
+    "     YYYYY YYYYY  YYYYYYYY      ",
+    "     YYYYY YYYY YYYYYYYYY       ",
+    "     YYYYY YYY YYYYYYYYY        ",
+    "      YYYY YY YY                ",
+    "      YYY Y         YYYYYY      ",
+    "      YYY Y  YYYYYY  YYYYYYYY   ",
+    "      YYY   YYYYYYYY   YYYYYYY  ",
+    "YYYYYY YY  YYYYYYYYYY Y YYYYYYYY",
+    " YYYYY YY  YYYYYYYYYY  Y YYYYYY ",
+    " YYYYYY Y YYYYYYYYYYYY YY YYY   ",
+    "  YYYYY Y YYYYYYYYYYYY YYY      ",
+    "   YYYYY  YYYYYYYYYYYY  YYY     ",
+    "    YYYYY  YYYYYYYYYY   YYYY    ",
+    "      YYY  YYYYYYYYYY Y YYYY    ",
+    "         Y  YYYYYYYY  Y YYYYY   ",
+    "     YYY  Y  YYYYYY   Y YYYYY   ",
+    "    YYYYYY           YYY YYYY   ",
+    "   YYYYYYYYYYYY   YY YYY YYYYY  ",
+    "  YYYYYYYYYYY   YYY YYYY    YY  ",
+    "     YYYYY   YYYYY YYYY         ",
+    "           YYYYYYY YYYY         ",
+    "           YYYYYY  YYYY         ",
+    "          YYYYYY   YYYY         ",
+    "          YYYYY    YYYY         ",
+    "          YYY       YY          ",
+    "          Y          Y          "
+  ]
+}

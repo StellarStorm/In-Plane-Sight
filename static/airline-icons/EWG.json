@@ -1,0 +1,29 @@
+{
+  "code": "EWG",
+  "label": "Eurowings",
+  "palette": {
+    "C": "#7cc5d3",
+    "M": "#992755"
+  },
+  "rows": [
+    "          CCCCC                 ",
+    "        CCCCCCC                 ",
+    "       CCCCCCC                  ",
+    "      CCCCCCC   MMMMMMMM        ",
+    "    CCCCCCC    MMMMMMMM         ",
+    "   CCCCCCC    MMMMMMMM          ",
+    "  CCCCCCC   MMMMMMMM    MMMMMMMM",
+    "CCCCCCCC   MMMMMMMM    MMMMMMMM ",
+    " CCCCC    MMMMMMMM    MMMMMMMM  ",
+    "         MMMMMMMM   MMMMMMMM    ",
+    "       MMMMMMMM    MMMMMMMM     ",
+    "      MMMMMMMM    MMMMMMMM      ",
+    "     MMMMMMMM    MMMMMMMM       ",
+    "       MMMM    MMMMMMMM         ",
+    "              MMMMMMMM          ",
+    "             MMMMMMMM           ",
+    "            MMMMMMMM            ",
+    "           MMMMMMMM             ",
+    "            MMMMM               "
+  ]
+}

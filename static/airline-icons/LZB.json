@@ -1,0 +1,43 @@
+{
+  "code": "LZB",
+  "label": "Bulgaria Air",
+  "palette": {
+    "W": "#deddde",
+    "g": "#87c496",
+    "G": "#32a940",
+    "H": "#288c3e",
+    "r": "#e16d61",
+    "R": "#e31d25",
+    "D": "#ac1d23"
+  },
+  "rows": [
+    "W                               ",
+    "W                               ",
+    "WW                              ",
+    " WW                             ",
+    " WWW                            ",
+    "  WWWW                          ",
+    "   WWWWW                        ",
+    "     WWWWW                      ",
+    "   gg WWWWW                     ",
+    "    ggg WWWWWW                  ",
+    "     gggggWWWWWWW       WWWWW   ",
+    "     rgggggGGWWWWWW    WWWWWW W ",
+    "      rrGGGGGGGGWWWWWW WWWWWWWWW",
+    "       rrrrGGGGGGGGWWWW WWWWWW  ",
+    "        rrrrrrGGGGGGGWWW WWW    ",
+    "          rrrrRRRRGGGGGWW W     ",
+    "           rrRRRRRRRGGGGWW      ",
+    "            RRRRRRRRRRGHHWW     ",
+    "              RRRRRRRRDDHHW     ",
+    "                RRRRRDDDDHW     ",
+    "                   RRDDDDHW     ",
+    "                      DDDDW     ",
+    "                     RRDDD      ",
+    "                      RDD       ",
+    "                      DD        ",
+    "                     DD         ",
+    "                   DD           ",
+    "                  D             "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "RXI",
+  "label": "Riyadh Air",
+  "palette": {
+    "P": "#440f9a"
+  },
+  "rows": [
+    "       PPPPP        ",
+    "     PPPPPPPPP      ",
+    "    PPP    PPPP     ",
+    "   PP         PP    ",
+    "  P            PP   ",
+    " P              PP  ",
+    " PPPPPPP         P  ",
+    "        PPP      P  ",
+    "          PP      P ",
+    "P         PP      P ",
+    "P          PP     P ",
+    "P          PP     P ",
+    "P          PP     P ",
+    "P          PP     P ",
+    "P          PP     P ",
+    "P         PP      P ",
+    "P        PP       P ",
+    "P  PPPPPPP        P ",
+    "P     PPPP        P ",
+    "P       PPP       P ",
+    "P        PPP      P ",
+    "P         PPP     P ",
+    "P          PPP    P ",
+    "P           PPP     ",
+    "P             PP    ",
+    " P              PPPP",
+    " PP                 ",
+    "  PP            P   ",
+    "  PPP         PP    ",
+    "   PPPPP    PPP     ",
+    "    PPPPPPPPPP      ",
+    "      PPPPPP        "
+  ]
+}

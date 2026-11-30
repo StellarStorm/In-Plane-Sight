@@ -1,0 +1,41 @@
+{
+  "code": "UBA",
+  "label": "Myanmar National Airlines",
+  "palette": {
+    "Y": "#fdb515"
+  },
+  "rows": [
+    "               YY               ",
+    "           YY YYYY YY           ",
+    "        YYY  YYYYYY  YYY        ",
+    "       YYYYY YYYYYY YYYYY       ",
+    "     Y YYYYY        YYYYY Y     ",
+    "    YY YYY    YYYY    YYY YY    ",
+    "       YY  YYY YY YYY  YY       ",
+    "   YYYY  Y YYY YY YYY Y  YYYY   ",
+    "  YYYYY YY YYY YY YYY YY YYYYY  ",
+    "  YYYY YYYY YY YY YY YYYY YYYY  ",
+    "  YYY    YYY Y YY Y YYY    YYY  ",
+    " Y YY YYY YY YY  YY YY YYY YY Y ",
+    " Y    YYYY  YY    YY  YYYY    Y ",
+    "  YY  YYYYYYY  YY  YYYYYYY  YY  ",
+    " YYY Y     Y  YYYY  Y     Y YYY ",
+    "YYYY YYYYYY  YYYYYY  YYYYYY YYYY",
+    "YYYY YYYYYY  YYYYYY  YYYYYY YYYY",
+    " YYY Y     Y  YYYY  Y     Y YYY ",
+    "  YY  YYYYYYY  YY  YYYYYYY  YY  ",
+    " Y    YYYY  YY    YY  YYYY    Y ",
+    " Y YY YYY YY YY  YY YY YYY YY Y ",
+    "  YYY    YYY Y YY Y YYY    YYY  ",
+    "  YYYY YYYY YY YY YY YYYY YYYY  ",
+    "  YYYYY YY YYY YY YYY YY YYYYY  ",
+    "   YYYY  Y YYY YY YYY Y  YYYY   ",
+    "       YY  YYY YY YYY  YY       ",
+    "    YY YYY    YYYY    YYY YY    ",
+    "     Y YYYYY        YYYYY Y     ",
+    "       YYYYY YYYYYY YYYYY       ",
+    "        YYY  YYYYYY  YYY        ",
+    "           YY YYYY YY           ",
+    "               YY               "
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "QTR",
+  "label": "Qatar Airways",
+  "palette": {
+    "M": "#993069",
+    "S": "#8a9499"
+  },
+  "rows": [
+    "                             MM ",
+    "                           MM   ",
+    "                         MM     ",
+    "                       MM    MMM",
+    "        SSSSSSSS     MM   MMM   ",
+    "                    MM MMM      ",
+    "     SSSSSSSSSSSSSMM MMM        ",
+    "                MM MMM          ",
+    "               MM MM            ",
+    "  SSSSSSSSSSSSMMMMSSSS          ",
+    "             MMMM               ",
+    " SSSSSSSSSSSMMMMMMMMMSSS        ",
+    "           MMMMMMM              ",
+    "SSSSSSSSSSMM MMMMMMSSSSS        ",
+    "         MM   MMMMMMM           ",
+    "        MMM   MMMMMMMMMM        ",
+    "SSSSSSSMMMM   MMMMMMMMMMM       ",
+    "      MMMM    MMMM              ",
+    "SSSSSMMMMM   MMMMMMMMMMMM       ",
+    "     MMMM   MMMMMM              ",
+    " SSSSSMMMSSSSSMMMMMMMMMM        ",
+    "              MMMMMMMMMM        ",
+    "               MMMMM            ",
+    "  SSSSSSSSSSSSSSMMMMMM          ",
+    "                MMMM            ",
+    "     SSSSSSSSSSSSMMMM           ",
+    "                  MM            ",
+    "        SSSSSSSS                "
+  ]
+}

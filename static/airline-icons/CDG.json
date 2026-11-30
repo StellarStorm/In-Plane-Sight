@@ -1,0 +1,41 @@
+{
+  "code": "CDG",
+  "label": "Shandong Airlines",
+  "palette": {
+    "B": "#005299"
+  },
+  "rows": [
+    "            BBBBBB              ",
+    "         BBBBBBBB               ",
+    "       BBBBBBBBB        B       ",
+    "      BBBBBBBBB       BB        ",
+    "     BBBBBBBBBB      BB         ",
+    "    BBBBBBBBBB      BB          ",
+    "   BBBBBBBBBB       B       B   ",
+    "  BBBBBBBBBBB      B      BB    ",
+    "  BBBBBBBBBBB     BB     BB     ",
+    " BBBBBBBBBBBB     B     BB      ",
+    " BBBBBBBBBBBB     B    BB       ",
+    " BBBBBBBBBBBB     B    B      B ",
+    "BBBBBBBBBBBBB     B    B      BB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    "BBBBBBBBBBBBBB    B    B     BBB",
+    " BBBBBBBBBBBBB    B    B     BB ",
+    " BBBBBBBBBBBBB    B    B    BBB ",
+    " BBBBBBBBBBBB     B    B    BBB ",
+    "  BBBBBBBBBB     B    B    BBB  ",
+    "  BBBBBBBBB                BBB  ",
+    "   BBBBBBB                BBB   ",
+    "    BBBBB                BBB    ",
+    "     BBB                BBBB    ",
+    "      BBBBBBBBBBBBBBBBBBBB      ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "         BBBBBBBBBBBBBB         ",
+    "            BBBBBBBB            "
+  ]
+}

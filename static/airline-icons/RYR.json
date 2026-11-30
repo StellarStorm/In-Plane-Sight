@@ -1,0 +1,41 @@
+{
+  "code": "RYR",
+  "label": "Ryanair",
+  "palette": {
+    "Y": "#f1c931"
+  },
+  "rows": [
+    "          YYYYYY                ",
+    "  YYYYY   YYYYYYYYYYY           ",
+    "  YYYYY  YYYYYYYYYYYYYYYY      Y",
+    "  YYYY   YYYYYYYYYYYYYYYYYYYYYY ",
+    "   YYYYYYYYYYYYYYYYYYYYYYYYYY   ",
+    "   YYYYYY           YYYYY       ",
+    "  YYYYYY     YY                 ",
+    "YYYYYYY      YY  YY  YY   YY    ",
+    "YYYYYY      YY  YYY  YY   YY    ",
+    " YYYYY      YY  YY  YYY  YYY    ",
+    " YYYYY     YY  YYY  YY   YY     ",
+    " YYYYY     YY  YY  YY   YYY     ",
+    "  YYYYY    Y   YY  YY   YY      ",
+    "  YYYYYY   Y  YY  YY   YY       ",
+    "   YYYYYY  Y  YY  YY   YY       ",
+    "   YYYYYY     Y  YY   YY        ",
+    "    YYYYY    YY  YY   YY        ",
+    "    YYYYYY   Y   Y   YY         ",
+    "     YYYYY   Y  YY   YY         ",
+    "       YYYY     Y   YY          ",
+    "        YYYY    Y   YY          ",
+    "          YYYY  Y  YY           ",
+    "           YYYY    YY           ",
+    "            YYY    Y            ",
+    "             YYY  YY            ",
+    "              YYY YY            ",
+    "               YY Y             ",
+    "                Y               ",
+    "                YY              ",
+    "                 Y              ",
+    "                 Y              ",
+    "                 Y              "
+  ]
+}

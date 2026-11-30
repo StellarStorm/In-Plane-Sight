@@ -1,0 +1,35 @@
+{
+  "code": "PGT",
+  "label": "Pegasus Airlines",
+  "palette": {
+    "R": "#dc2c2b"
+  },
+  "rows": [
+    "        RRRRRRRRRRRRRRRRRRRRR   ",
+    "        RRRRRRRRRRRRRRRRRRRRRR  ",
+    "          RRRRRRRRRRRRRRRRRRRRR ",
+    "         RRRRRRRRRR   RRRRRRRRRR",
+    "         RRRRRRRRRR   RRRRRRRRRR",
+    "        RRRRRRRRRR     RRRRRRRRR",
+    "        RRRRRRRRRR     RRRRRRRRR",
+    "       RRRRRRRRRR      RRRRRRRRR",
+    "       RRRRRRRRRR     RRRRRRRRRR",
+    "       RRRRRRRRRR     RRRRRRRRR ",
+    "      RRRRRRRRRR     RRRRRRRRRR ",
+    "      RRRRRRRRRR    RRRRRRRRRR  ",
+    "     RRRRRRRRRR  RRRRRRRRRRRR   ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "    RRRRRRRRRRRRRRRRRRRRR       ",
+    "    RRRRRRRRRRRRRRRRRR          ",
+    "    RRRRRRRRRR                  ",
+    "   RRRRRRRRRR                   ",
+    "   RRRRRRRRRR                   ",
+    "  RRRRRRRRRRR                   ",
+    "  RRRRRRRRRR                    ",
+    " RRRRRRRRRRR                    ",
+    " RRRRRRRRRR                     ",
+    " RRRRRRRRRR                     ",
+    "RRRRRRRRRRRR                    ",
+    "RRRRRRRRRRR                     "
+  ]
+}

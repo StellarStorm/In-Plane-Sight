@@ -1,0 +1,19 @@
+{
+  "code": "EWR",
+  "label": "EWA Air",
+  "palette": {
+    "R": "#e1251b"
+  },
+  "rows": [
+    "         R                      ",
+    "         R                      ",
+    "     R   RR         R   RRRR    ",
+    "   RRRRR RR        R   RR  RR   ",
+    "  RRR RR RR  R     R  RR   RR   ",
+    " RRR RRR RR RRR   R  RR   RRR   ",
+    " RRRRRR  RRRR RR  R  RR  RR RR  ",
+    "RRRRRR    RRR RRRR    RRRR   RRR",
+    "  RRRRRR   R   RRR              ",
+    "   RRRR               RRRRRRRR  "
+  ]
+}

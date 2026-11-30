@@ -1,0 +1,24 @@
+{
+  "code": "TCV",
+  "label": "Cabo Verde Airlines",
+  "palette": {
+    "C": "#62d6c2"
+  },
+  "rows": [
+    " CCC    C   CCCC   CCC          ",
+    "C   C  C C  C   C C   C         ",
+    "C      C C  C   C C   C         ",
+    "C     C   C CCCC  C   C         ",
+    "C     CCCCC C   C C   C         ",
+    "C   C C   C C   C C   C         ",
+    " CCC  C   C CCCC   CCC          ",
+    "                                ",
+    "       C   C CCCC CCC  CCC  CCCC",
+    "       C   C C    C  C C  C C   ",
+    "       C   C C    C  C C  C C   ",
+    "        C C  CCC  CCC  C  C CCC ",
+    "        C C  C    C C  C  C C   ",
+    "        C C  C    C  C C  C C   ",
+    "         C   CCCC C  C CCC  CCCC"
+  ]
+}

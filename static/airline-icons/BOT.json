@@ -1,0 +1,42 @@
+{
+  "code": "BOT",
+  "label": "Air Botswana",
+  "palette": {
+    "B": "#3cb4e5",
+    "S": "#999999"
+  },
+  "rows": [
+    "BBBB                      ",
+    "BBBBBBB                   ",
+    "BBBBBBBBBB                ",
+    " BBBBBBBBBBB              ",
+    " BBBBBBBBBB               ",
+    " BBBBBBBB       S         ",
+    "  BBBBB       SSSSS       ",
+    "  BBB       SSSSSSSS      ",
+    "          SSSSSSSSSS      ",
+    "         SSSSSSSSSSSS     ",
+    "        SSSSSSSSSSSSSS    ",
+    "          SSSSSSSSSSSSS   ",
+    "             SSSSSSSSSS   ",
+    "     B         SSSSSSSSS  ",
+    "    BBBB          SSSSSSS ",
+    "    BBBBBBB         SSSSSS",
+    "     BBBBBBBB          SSS",
+    "     BBBBBBBBBB           ",
+    "     BBBBBBBBBBBBB        ",
+    "     BBBBBBBBBBBBBBB      ",
+    "      BBBBBBBBBBBBBBBB    ",
+    "      BBBBBBBBBBBBBBBBBB  ",
+    "      BBBBBBBBBBBBBBBBB   ",
+    "       BBBBBBBBBBBBBBB    ",
+    "       BBBBBBBBBBBBBB     ",
+    "       BBBBBBBBBBBBB      ",
+    "       BBBBBBBBBBBB       ",
+    "        BBBBBBBBBB        ",
+    "        BBBBBBBBB         ",
+    "         BBBBBBB          ",
+    "          BBBBB           ",
+    "           BBB            "
+  ]
+}

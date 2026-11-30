@@ -1,0 +1,22 @@
+{
+  "code": "VLG",
+  "label": "Vueling",
+  "palette": {
+    "S": "#999795",
+    "Y": "#ffcc00"
+  },
+  "rows": [
+    "                S            YY",
+    "                S            YY",
+    "                S              ",
+    "S   S S  S  SS  S S SSS   SSS  ",
+    "S   S S  S S  S S S S  S S  S  ",
+    "S   S S  S SSSS S S S  S S  S  ",
+    " S S  S  S S    S S S  S S  S  ",
+    " S S  S  S S  S S S S  S S  S  ",
+    "  S    SSS  SS  S S S  S  SSS  ",
+    "                            S  ",
+    "                            S  ",
+    "                         SSS   "
+  ]
+}

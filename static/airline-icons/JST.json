@@ -1,0 +1,38 @@
+{
+  "code": "JST",
+  "label": "Jetstar",
+  "palette": {
+    "O": "#ff5111"
+  },
+  "rows": [
+    "                   O           ",
+    "                  OO           ",
+    "                 OOO           ",
+    "                 OOO           ",
+    "                OOOO           ",
+    "               OOOOO           ",
+    "              OOOOOO           ",
+    "             OOOOOOO           ",
+    "             OOOOOOO           ",
+    " OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "  OOOOOOOOOOOOOOOOOOOOOOOOOOO  ",
+    "   OOOOOOOOOOOOOOOOOOOOOOOOO   ",
+    "    OOOOOOOOOOOOOOOOOOOOOO     ",
+    "     OOOOOOOOOOOOOOOOOOOO      ",
+    "      OOOOOOOOOOOOOOOOO        ",
+    "       OOOOOOOOOOOOOOO         ",
+    "        OOOOOOOOOOOOO          ",
+    "       OOOOOOOOOOOOOO          ",
+    "      OOOOOOOOOOOOOOO          ",
+    "      OOOOOOOOOOOOOOO          ",
+    "     OOOOOOOOOOOOOOOO          ",
+    "    OOOOOOO   OOOOOOO          ",
+    "   OOOOOO       OOOOOO         ",
+    "   OOOO          OOOOO         ",
+    "  OOO             OOOO         ",
+    " OOO               OOO         ",
+    "OO                  OOO        ",
+    "                     OO        ",
+    "                      O        "
+  ]
+}

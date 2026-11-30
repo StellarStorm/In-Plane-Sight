@@ -1,0 +1,43 @@
+{
+  "code": "BKP",
+  "label": "Bangkok Airways",
+  "palette": {
+    "B": "#001099",
+    "G": "#99804f",
+    "R": "#e1001e"
+  },
+  "rows": [
+    "             B",
+    "             B",
+    "             B",
+    "             B",
+    "             B",
+    "             B",
+    "             B",
+    "             B",
+    "            BB",
+    "            BB",
+    "           BBB",
+    "          BBBB",
+    "          BBBB",
+    "         BBBBB",
+    "        BBBBBG",
+    "      BBBBBBGG",
+    "     BBBBBB GG",
+    "    BBBBBB GGR",
+    "   BBBBBB GGRR",
+    "  BBBBBB GGRRR",
+    " BBBBBB GGRRRR",
+    " BBBBB GGRRRRR",
+    "BBBBBGGRRRRRRR",
+    "BBBBGGRRRRRRR ",
+    "BBBGGRRR   R  ",
+    "BBBGGRR       ",
+    "BBBGGRR       ",
+    " BBGGR        ",
+    " BBGGR        ",
+    "  BBGGR       ",
+    "   BBGGR      ",
+    "     BGGR     "
+  ]
+}

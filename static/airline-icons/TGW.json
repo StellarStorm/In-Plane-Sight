@@ -1,0 +1,38 @@
+{
+  "code": "TGW",
+  "label": "Scoot",
+  "palette": {
+    "Y": "#ffe900",
+    "K": "#999999"
+  },
+  "rows": [
+    "          YYYYYYYY              ",
+    "       YYYYYYYYYYYYYY           ",
+    "      YYYYYYYYYYYYYYYY          ",
+    "     YYYYYYYYYYYYYYYYYY         ",
+    "    YYYYYYYYYYYYYYYYYYYY        ",
+    "   YYYYYYYYYYYYYYYYYYYYYY       ",
+    "  YYYYYYYYYYYYYYYYYYYYYYYY      ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY     ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY     ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY  KK ",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYKKK ",
+    "YY    YY    YY    YYY    Y  KKKK",
+    "Y  YYYY  YYYY  YY  Y  YY    KKKK",
+    "Y  YYYY  YYYY  YY  Y  YY  YY KK ",
+    "YY   YY  YYYY  YY  Y  YY  YY KK ",
+    "YYYY  Y  YYYY  YY  Y  YY  YY KK ",
+    "YYYY  Y  YYYY  YY  Y  YY  YY KKK",
+    "Y    YYY    YY    YYY    YYY KKK",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY     ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY     ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYY     ",
+    "  YYYYYYYYYYYYYYYYYYYYYYYY      ",
+    "   YYYYYYYYYYYYYYYYYYYYYY       ",
+    "    YYYYYYYYYYYYYYYYYYYY        ",
+    "     YYYYYYYYYYYYYYYYYY         ",
+    "      YYYYYYYYYYYYYYYY          ",
+    "       YYYYYYYYYYYYYY           ",
+    "          YYYYYYYY              "
+  ]
+}

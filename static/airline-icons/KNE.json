@@ -1,0 +1,41 @@
+{
+  "code": "KNE",
+  "label": "flynas",
+  "palette": {
+    "T": "#00b7ac"
+  },
+  "rows": [
+    "        TTTTTTT ",
+    "     TTTTTTTTTTT",
+    "    TTTTTTTTTTTT",
+    "   TTTTTTTTTTTTT",
+    "  TTTTTTTTTTTTT ",
+    "  TTTTTTTT      ",
+    " TTTTTTT        ",
+    " TTTTTT         ",
+    " TTTTT          ",
+    "TTTTTT          ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT   TTT     ",
+    "TTTTT  TTTTT    ",
+    "TTTTT  TTTTT    ",
+    "TTTTT  TTTTT    ",
+    "TTTTT  TTTTT    ",
+    "TTTTT   TTT     ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    "TTTTT           ",
+    " TTT            "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "GFA",
+  "label": "Gulf Air",
+  "palette": {
+    "G": "#a18f63"
+  },
+  "rows": [
+    "                            G",
+    "                           GG",
+    "                          GGG",
+    "                         GGGG",
+    "                        GGGG ",
+    "                       GGGGG ",
+    "                     GGGGGG G",
+    "                    GGGGGG GG",
+    "                   GGGGG  GGG",
+    "                  GGGG  GGGG ",
+    "                 GGGG GGGGG  ",
+    "                GGG  GGGGG   ",
+    "                G  GGGGGG    ",
+    "               G GGGGG       ",
+    "               GGGGG  GG     ",
+    "              GGGG  GGG      ",
+    "              GG  GGGG       ",
+    "             G  GGGGG        ",
+    "             GGGG   G        ",
+    "             GGGGGGGG        ",
+    "            GGGGGGGG         ",
+    "        GGGGGGGGG  G         ",
+    "       G GG GGGGGGG          ",
+    "      GG       GG            ",
+    "         GGGGG  GGG          ",
+    "        GGGGGG   GGGG        ",
+    "       GGGGGG    GGG         ",
+    "      GGGGGG    GGGGGG       ",
+    "      GGGGGG  GGGGGG         ",
+    "   G GGGGGGGG GGGGGGGG       ",
+    " GGG GGGGGG    GGGGG G       ",
+    "GGG GGG          GGGG        "
+  ]
+}

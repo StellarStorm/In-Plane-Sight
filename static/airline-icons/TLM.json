@@ -1,0 +1,41 @@
+{
+  "code": "TLM",
+  "label": "Thai Lion Air",
+  "palette": {
+    "R": "#fb0102"
+  },
+  "rows": [
+    "      RR                    ",
+    "     RRR                    ",
+    "     RRR                    ",
+    "    RRRR         R          ",
+    "    RRRR      RRRRRRRR      ",
+    "    RRRR    RRRRRRRRRRR     ",
+    "    RRRR  RRRRRRRR  RRRR    ",
+    "  R  RRR  RRRRRRRR RRRRRR   ",
+    " RR  RRR  RRRRRRRRRRRRRR RRR",
+    " RR  RRR  RRRRRRRRRRRRRRRRRR",
+    " RRR RRRR RRRRRRRRRRRRRRRRRR",
+    " RRR  RRR RRRRRRRRRRRRRR    ",
+    " RRRR RRR RRRRRRRRRRRRRR    ",
+    "  RRR  RRR RRRRRRRRRRRRRR   ",
+    "  RRRR  RR RRRRRRRRRRRRRRR  ",
+    "   RRRR  RR RRRRRRRRRRRR    ",
+    "RR  RRRR RR RR      RRRR    ",
+    "RRR   RRR RR   RRRRR  RR    ",
+    "RRRR   RRR  RRRRRRRRR RRR   ",
+    " RRRRR   RRR RRRRRRRRR RR   ",
+    "  RRRRRR   RRRRRRRRRRR RR   ",
+    "    RRRRRRR RRRRRRRRRR  RR  ",
+    " RR      RRRRRRRRRRRRR  R   ",
+    " RRRRR      RRRRRRRRRR R    ",
+    "  RRRRRRRRRR RRRRRRRRR R    ",
+    "   RRRRRR    RRRRRRRR R     ",
+    "          RRR RRRRR  R      ",
+    "    RRRRRRR  R R R RR       ",
+    "     RRRRR  RR R R          ",
+    "          RRR R RR          ",
+    "        RRRR RR RR          ",
+    "            RR              "
+  ]
+}

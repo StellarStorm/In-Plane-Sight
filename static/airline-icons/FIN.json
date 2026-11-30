@@ -1,0 +1,23 @@
+{
+  "code": "FIN",
+  "label": "Finnair",
+  "palette": {
+    "B": "#1b0599"
+  },
+  "rows": [
+    "                   BBBBBBBBBBBBB",
+    "                 BBBBBBBBBBBBBB ",
+    "                BBBBBBBBBBBBBB  ",
+    "                BBBBBBBBBBBBB   ",
+    "               BBBBB            ",
+    "              BBBBB             ",
+    "             BBBBBBBBBBBB       ",
+    "            BBBBBBBBBBBB        ",
+    "           BBBBBBBBBBBB         ",
+    "    BBBBBBBBBBBB                ",
+    "   BBBBBBBBBBBB                 ",
+    "  BBBBBBBBBBBB                  ",
+    " BBBBBBBBBBBB                   ",
+    "BBBBBBBBBBBB                    "
+  ]
+}

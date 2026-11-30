@@ -1,0 +1,41 @@
+{
+  "code": "DKH",
+  "label": "Juneyao Air",
+  "palette": {
+    "T": "#dbb587"
+  },
+  "rows": [
+    "            TTTTTTTT            ",
+    "         TTT        TTT         ",
+    "       TT              TT       ",
+    "      T    T    TTTTT    T      ",
+    "     T   TT   TTTTTTT     T     ",
+    "    T    TTTTTTTT  TTTTTT  T    ",
+    "   T     TT   TTTTTTTTTTTTT T   ",
+    "  T   TTTTTTTTTTTTTTTT  TT   T  ",
+    "  T TTTTTTTTTTTTTTT TT  TT   T  ",
+    " T  TT  TTTTTT TT   TT   TTT  T ",
+    " T T   TTTTTT T     T    T  T T ",
+    " T T T TTTTT             T TT T ",
+    "T   TT TTTT TT            TT   T",
+    "T      TTTT  T   TTTTTTTTTTT   T",
+    "T      TTTTTTTT TTTTTTTTTTT    T",
+    "T       TTTTTTTTTTTTTTTTTTT    T",
+    "T   TTT  TTTTTTTTTTTTTTTTTTT   T",
+    "T  T      TTTTTTTTTTTTTTTTTT T T",
+    "T  T T                   TTT T T",
+    "T  TTTTTTTTTTTTTTTTTTTTTTTTTT  T",
+    " T T                          T ",
+    " T  TTTTTTTTTTTTTTTTTTTTTTTT  T ",
+    " T   T        TT   TTTTTT     T ",
+    "  T  T T     T  T TTTTTTT    T  ",
+    "  T  T T     T T TTTT T TT   T  ",
+    "   T  TTT    T  TTT   TTT   T   ",
+    "    T   TT    TTTT         T    ",
+    "     T   TTTTTTTT         T     ",
+    "      T    TTTT          T      ",
+    "       TT              TT       ",
+    "         TTT        TTT         ",
+    "            TTTTTTTT            "
+  ]
+}

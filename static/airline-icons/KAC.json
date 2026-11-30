@@ -1,0 +1,22 @@
+{
+  "code": "KAC",
+  "label": "Kuwait Airways",
+  "palette": {
+    "N": "#2f4399"
+  },
+  "rows": [
+    "NN                             ",
+    "  NN             NNN           ",
+    "    NNN       NNNNNNNNNN       ",
+    "     NNNN  NNNNNNN      NNN    ",
+    "       NNNNNNNN            N   ",
+    "        NNNNNNN                ",
+    "          NNNNNN               ",
+    "           NNNNNN              ",
+    "             NNNNN             ",
+    "               NNNNN           ",
+    "                 NNNNNN        ",
+    "                    NNNNNN     ",
+    "                        NNNNNNN"
+  ]
+}

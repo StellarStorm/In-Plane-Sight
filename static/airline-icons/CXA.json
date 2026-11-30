@@ -1,0 +1,20 @@
+{
+  "code": "CXA",
+  "label": "XiamenAir",
+  "palette": {
+    "B": "#008cd5"
+  },
+  "rows": [
+    "BBBBB              BBBBBBBBBBBB",
+    "    BBB            BBBBBBBBBB  ",
+    "      BB          BBBBBBBBB    ",
+    "       BB         BBBBBBB      ",
+    "         BB     BBBBBBBB       ",
+    "          BBBBBBBBBBBBB        ",
+    "           BBBBBBBBBBB         ",
+    "             BBBBBBBBB         ",
+    "               BBBBBBB        B",
+    "                 BBBBBBBBBBBBB ",
+    "                    BBBBBB     "
+  ]
+}

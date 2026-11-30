@@ -1,0 +1,36 @@
+{
+  "code": "CYP",
+  "label": "Cyprus Airways",
+  "palette": {
+    "G": "#1b997a"
+  },
+  "rows": [
+    "                  G        GG   ",
+    "                 GG      GGG    ",
+    "                GGG     GGG     ",
+    "                GG    GGGG      ",
+    "               GGG   GGGG       ",
+    "        G     GGG   GGG         ",
+    "        G     GG   GG    GGGGGGG",
+    "       GGG    GG  GG  GGGGGGGGG ",
+    "       GGG   GG  GGGGGGGGG      ",
+    "       GGG   G  GG              ",
+    "       GGG  G GG                ",
+    "        G   GG                  ",
+    "        G  GGGGGGGGGGGG         ",
+    "        G GG    GGGGGGGG        ",
+    "        GG          GGGGG       ",
+    "       G                        ",
+    "      G    GGGGGG               ",
+    "     GGGGGGGGGGGGGGGG           ",
+    "    G       GGGGGGGG            ",
+    "   G                            ",
+    "  G    GGGGG                    ",
+    "  GGGGGGGGGGGGG                 ",
+    " G      GGGGG                   ",
+    " G                              ",
+    "G                               ",
+    "G                               ",
+    "G                               "
+  ]
+}

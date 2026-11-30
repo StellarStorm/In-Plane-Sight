@@ -1,0 +1,41 @@
+{
+  "code": "CSZ",
+  "label": "Shenzhen Airlines",
+  "palette": {
+    "R": "#cc0100"
+  },
+  "rows": [
+    "                     RRRRR     ",
+    "             RRRRRRRRRRRRR     ",
+    "             RRRRRRRRR  RRRRR  ",
+    "              RRRRR     RRRRRR ",
+    "                      RR   RRRR",
+    "                         RRRRRR",
+    "                     RRRRRR    ",
+    "                   RRRRR       ",
+    "                 RRRRR         ",
+    "                RRRR   RRR     ",
+    "               RRRRRRRRRRRRR   ",
+    "              RRRRRRRRRRRRRRR  ",
+    "             RRRRRR       RRRR ",
+    "            RRRR    RRRRR   RR ",
+    "           RR   RRRRRRRRRRR RRR",
+    "              RRRRRRRRRRRRR RRR",
+    "           RRRRRRRRRR   RR  RRR",
+    "         RRRRRRR  RRR R    RRR ",
+    "        RRRRRRRR RRR  RRRRRRRR ",
+    "        RRR RRR RRR    RRRRRR  ",
+    "       RRR RRR  RRR            ",
+    "      RRR RRR  RRR             ",
+    "      RRR RRR RRR              ",
+    "     RRR RRR  RRR              ",
+    "    RRR RRR  RRR               ",
+    "    RRR RRR RRR                ",
+    "RRRRRR RRR  RRR                ",
+    " RR   RRR  RRR                 ",
+    "    RRRRR RRR                  ",
+    "   RRRR   RRR                  ",
+    "        RRRR                   ",
+    "      RRRR                     "
+  ]
+}

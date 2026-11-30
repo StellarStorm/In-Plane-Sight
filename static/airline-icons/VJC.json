@@ -1,0 +1,19 @@
+{
+  "code": "VJC",
+  "label": "VietJet Air",
+  "palette": {
+    "R": "#e12127"
+  },
+  "rows": [
+    "       RR       RR  RR       RR ",
+    "                RR           RR ",
+    " RR RR RR  RRR  RRR RR  RRR  RRR",
+    " RR RR RR RR RR RR  RR RR RR RR ",
+    " RR RR RR RRRRR RR  RR RRRRR RR ",
+    "RR RR RR RR    RR  RR RR    RR  ",
+    " RRR  RR RR    RR  RR RR    RR  ",
+    "  R   RR  RRRR  RR RR  RRRR  RR ",
+    "                   RR           ",
+    "                 RRR            "
+  ]
+}

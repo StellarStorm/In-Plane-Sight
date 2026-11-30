@@ -1,0 +1,41 @@
+{
+  "code": "BRU",
+  "label": "Belavia",
+  "palette": {
+    "B": "#455cc7"
+  },
+  "rows": [
+    "             B    B             ",
+    "           B B    B B           ",
+    "         B BBB    BBB B         ",
+    "       B BBBBB    BBBBB B       ",
+    "       BBBBBBB    BBBBBBB       ",
+    "        BBBBBB    BBBBBB        ",
+    "         BBBBB    BBBBB         ",
+    "   BB     BBBB    BBBB     BB   ",
+    "    BB     BBBB  BBBB     BB    ",
+    "  BBBBB     BBB  BBB     BBBBB  ",
+    "   BBBBB                BBBBB   ",
+    " BBBBBBBB              BBBBBBBB ",
+    "  BBBBBBBB    BBBB    BBBBBBBB  ",
+    "BBBBBBBBBB   BBBBBB   BBBBBBBBBB",
+    "        BB   BBBBBB   BB        ",
+    "            BBBBBBBB            ",
+    "            BBBBBBBB            ",
+    "        BB   BBBBBB   BB        ",
+    "BBBBBBBBBB   BBBBBB   BBBBBBBBBB",
+    "  BBBBBBBB    BBBB    BBBBBBBB  ",
+    " BBBBBBBB              BBBBBBBB ",
+    "   BBBBB                BBBBB   ",
+    "  BBBBB     BBB  BBB     BBBBB  ",
+    "    BB     BBBB  BBBB     BB    ",
+    "   BB     BBBB    BBBB     BB   ",
+    "         BBBBB    BBBBB         ",
+    "        BBBBBB    BBBBBB        ",
+    "       BBBBBBB    BBBBBBB       ",
+    "       B BBBBB    BBBBB B       ",
+    "         B BBB    BBB B         ",
+    "           B B    B B           ",
+    "             B    B             "
+  ]
+}

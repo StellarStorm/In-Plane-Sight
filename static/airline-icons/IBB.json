@@ -1,0 +1,18 @@
+{
+  "code": "IBB",
+  "label": "Binter Canarias",
+  "palette": {
+    "G": "#5bac29"
+  },
+  "rows": [
+    "  GGGG                         ",
+    "  GG GG GG        GG           ",
+    "  GG GG           GG           ",
+    " GGGG  GG GGGG  GGGG  GGG  GGGG",
+    " GG GG GG GG GG  GG  GG GG GG  ",
+    " GG GG GG GG GG  GG  GGGGG GG  ",
+    "GG GG GG GG GG  GG  GG    GG   ",
+    "GG GG GG GG GG  GG  GG  G GG   ",
+    "GGGG  GG GG GG   GG  GGG  GG   "
+  ]
+}

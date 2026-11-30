@@ -1,0 +1,41 @@
+{
+  "code": "VOE",
+  "label": "Volotea",
+  "palette": {
+    "R": "#ed164a"
+  },
+  "rows": [
+    "               RR               ",
+    "              RRRR              ",
+    "             RRRRRR             ",
+    "            RRRRRRRR            ",
+    "           RRRRRRRRRR           ",
+    "          RRRRRRRRRRRR          ",
+    "          R RRRRRRRR R          ",
+    "        R R RRRRRRRR R R        ",
+    "        R R R RRRR R R R        ",
+    "        R R R  RR  R R R        ",
+    "     RR R R R  RR  R R R RR     ",
+    "    RRR R R R      R R R RRR    ",
+    "   RRRRRR R R      R R RRRRRR   ",
+    "  RRRRRRR R R      R R RRRRRRR  ",
+    " RRRRRRRR R          R RRRRRRRR ",
+    "RRRRRRRRRRR          RRRRRRRRRRR",
+    "RRRRRRRRRRR          RRRRRRRRRRR",
+    " RRRRRRRR R          R RRRRRRRR ",
+    "  RRRRRRR R R      R R RRRRRRR  ",
+    "   RRRRRR R R      R R RRRRRR   ",
+    "    RRR R R R      R R R RRR    ",
+    "     RR R R R  RR  R R R RR     ",
+    "        R R R  RR  R R R        ",
+    "        R R R RRRR R R R        ",
+    "        R R RRRRRRRR R R        ",
+    "          R RRRRRRRR R          ",
+    "          RRRRRRRRRRRR          ",
+    "           RRRRRRRRRR           ",
+    "            RRRRRRRR            ",
+    "             RRRRRR             ",
+    "              RRRR              ",
+    "               RR               "
+  ]
+}

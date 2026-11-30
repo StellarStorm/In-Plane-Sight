@@ -1,0 +1,33 @@
+{
+  "code": "JNA",
+  "label": "Jin Air",
+  "palette": {
+    "Y": "#d3e92e"
+  },
+  "rows": [
+    " YYYY                      YYYY ",
+    "YYYYYYYY                YYYYYYYY",
+    "YYYYYYYYYY            YYYYYYYYYY",
+    "YYYYYYYYYYYY        YYYYYYYYYYYY",
+    "YYYYYYYYYYYYYY    YYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYY  YYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYY  YYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYY  YYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYY  YYYYYYYYYYYYYYY",
+    " YYYYYYYYYYYYYY  YYYYYYYYYYYYYY ",
+    " YYYYYYYYYYYYY    YYYYYYYYYYYYY ",
+    " YYYYYYYYYYYY      YYYYYYYYYYYY ",
+    "  YYYYYYYYY          YYYYYYYYY  ",
+    "   YYYYYYY    Y  Y    YYYYYYY   ",
+    "    YYYY   YYYY  YYYY   YYYY    ",
+    "         YYYYYY  YYYYYY         ",
+    "       YYYYYYYY  YYYYYYYY       ",
+    "      YYYYYYYYY  YYYYYYYYY      ",
+    "      YYYYYYYYY  YYYYYYYYY      ",
+    "      YYYYYYY      YYYYYYY      ",
+    "      YYYYYYYYY  YYYYYYYYY      ",
+    "      YYYYYYYY    YYYYYYYY      ",
+    "       YYYYYY      YYYYYY       ",
+    "        YYYY        YYYY        "
+  ]
+}
