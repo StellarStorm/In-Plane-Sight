@@ -62,7 +62,7 @@ Every setting is optional. Without a `config.toml`, the defaults below are used.
 | `local_url`        | `"http://localhost:8080/data/aircraft.json"` | dump1090/readsb `aircraft.json` used when `source = "local"`. |
 | `refresh_seconds`  | `15`              | How often aircraft data is refreshed.         |
 | `time_format`      | `"24"`            | `"12"` or `"24"` hour clock.                  |
-| `font_thickness`   | `"normal"`        | LED font weight: `normal` or `broad`.         |
+| `font_thickness`   | `"normal"`        | LED font weight: `normal` or `bold`.          |
 | `aircraft_type_format` | `"code"`      | `code` (e.g. `B738`) or `description` (e.g. `BOEING 737-800`). |
 | `flicker_enabled`  | `true`            | LED flicker effect.                           |
 | `flicker_strength` | `0.1`             | Flicker amount, from 0 to 0.4.                |
