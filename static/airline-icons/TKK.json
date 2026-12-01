@@ -1,0 +1,43 @@
+{
+  "code": "TKK",
+  "label": "Aeroways",
+  "palette": {
+    "M": "#f070a0",
+    "R": "#b02838",
+    "r": "#d05070"
+  },
+  "rows": [
+    "            MMMMMMMM            ",
+    "         MMMMMMMMMMMMMM         ",
+    "       MMMMMMMMMMMMMMMMMM       ",
+    "      MMMMMMMMMMMMMMMMMMMM      ",
+    "     MMMMMMMMMMMMMMMMMMMMMM     ",
+    "    MMMMMMMMM      MMMMMMMMM    ",
+    "   MMMMMMMMMM      MMMMMMMMMM   ",
+    "  MMMMMMMMMM       MMMMMMMMMMM  ",
+    "  MMMMMMMMMM        MMMMMMMMMM  ",
+    " MMMMMMMMMMM        MMMMMMMMMMM ",
+    " MMMMMMMMMMM        MMMMMMMMMMM ",
+    " MMMMMMMMMM    M     MMMMMMMMMM ",
+    "MMMMMMMMMMM    MM    MMMMMMMMMMM",
+    "MMMMMMMMMMM    MM    MMMMMMMMMMM",
+    "MMMMMMMMMM     MM    MMMMMMMMMMM",
+    "MMMMMMMMMM    MMM     MMMMMMMMMM",
+    "MMMMMMMMMM    MMMM    MMMMMMMMMM",
+    "MMMMMMMMMM    MMMM    MMMMMMMMMM",
+    "MMMMMMMMM     MMMM     MMMMMMMMM",
+    "rrrrrrrrr     rrrr     rrrrrrrrr",
+    " rrrrrrrr    rrrrrr    rrrrrrrr ",
+    " rrrrrrr     rrrrrr    rrrrrrrr ",
+    " rrrrrrr     rrrrrr     rrrrrrr ",
+    "  rrrrrr   rrrrrrrrrr   rrrrrr  ",
+    "  rrrrrrrrrrrrrrrrrrrrrrrrrrrr  ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "         RRRRRRRRRRRRRR         ",
+    "            RRRRRRRR            "
+  ]
+}
