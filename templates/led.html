@@ -363,6 +363,7 @@
         }
         #aircraft-type {
           font-size: clamp(14px, 5.6vw, 32px);
+          text-align: center;
         }
         #status-line {
           font-size: clamp(10px, 3.4vw, 18px);
@@ -606,8 +607,30 @@
           el.style.fontSize =
             Math.max(minPx, Math.floor((size * available) / needed)) + "px";
         }
+        // Below this size, one-line text would pack the LEDs edge to edge.
+        var MIN_LED_TEXT_PX = 18;
+        // A long aircraft type wraps onto a second line rather than shrinking
+        // until its LEDs run together, and shrinks only to fit two lines.
         function fitAircraftType() {
-          fitTextToWidth(document.getElementById("aircraft-type"), 9);
+          var el = document.getElementById("aircraft-type");
+          el.style.whiteSpace = "";
+          el.style.lineHeight = "";
+          fitTextToWidth(el, 9);
+          if (parseFloat(getComputedStyle(el).fontSize) >= MIN_LED_TEXT_PX) return;
+          el.style.whiteSpace = "normal";
+          // LED letters can be up to ~1.2em tall (3px minimum pitch), so
+          // wrapped lines need more room than the usual 1.1.
+          el.style.lineHeight = "1.5";
+          el.style.fontSize = "";
+          var size = parseFloat(getComputedStyle(el).fontSize);
+          while (
+            size > 9 &&
+            (el.scrollHeight > 2.5 * parseFloat(getComputedStyle(el).lineHeight) ||
+              el.scrollWidth > el.clientWidth)
+          ) {
+            size = Math.max(9, Math.floor(size * 0.92));
+            el.style.fontSize = size + "px";
+          }
         }
         var SUMMARY_LINES = ["callsign", "aircraft-type", "status-line", "route-line"];
         // The logo never shrinks below this when making room for the text.
@@ -692,6 +715,9 @@
             Math.max(3, (fs * s.scale) / 7),
             adv ? adv / 6 : Infinity,
           ),
+          cells = layoutChars(e, b),
+          lines = cells.length ? cells[cells.length - 1].line + 1 : 1,
+          lineHeight = b.height / lines,
           above = 0,
           below = 0;
         for (var i = 0; i < t.length; i++) {
@@ -699,14 +725,14 @@
           above = Math.max(above, g[0]);
           below = Math.max(below, g.length - 1 - g[0] - 7);
         }
-        // The cap rows stay centred on the line; accents and descenders
+        // The cap rows stay centred on each line; accents and descenders
         // (and the 3px minimum pitch on small text) may spill past it, so
         // the canvas grows to fit them, with 2px for the glow.
-        var capTop = (b.height - 7 * p) / 2,
+        var capTop = (lineHeight - 7 * p) / 2,
+          lastCapTop = capTop + (lines - 1) * lineHeight,
           canvasTop = Math.min(0, capTop - above * p - 2),
           height =
-            Math.max(b.height, capTop + (7 + below) * p + 2) - canvasTop,
-          top = capTop - canvasTop,
+            Math.max(b.height, lastCapTop + (7 + below) * p + 2) - canvasTop,
           ratio = devicePixelRatio || 1;
         c.style.cssText +=
           ";display:block;left:" +
@@ -724,12 +750,17 @@
         o.setTransform(ratio, 0, 0, ratio, 0, 0);
         o.clearRect(0, 0, b.width, height);
         var opacity = s.opacity == null ? 1 : s.opacity,
-          // Bold text uses the same glyphs with bigger LEDs.
-          rad = Math.max(1.25, p * s.radius * (boldDots ? 1.75 : 1)),
+          // Bold text has bigger LEDs. Small text keeps a 1.25px minimum,
+          // but dots never exceed 0.36 of the pitch, so tightly packed text
+          // still reads as separate LEDs.
+          rad = Math.max(
+            Math.min(1.25, p * 0.36),
+            p * s.radius * (boldDots ? 1.75 : 1),
+          ),
           color = s.color;
-        for (var i = 0; i < t.length; i++) {
-          var glyph = glyphFor(t[i]),
-            cursor = i * adv;
+        cells.forEach(function (cell) {
+          var glyph = glyphFor(t[cell.index]),
+            top = capTop - canvasTop + cell.line * lineHeight;
           for (var row = 1; row < glyph.length; row++)
             for (var x = 0; x < 5; x++)
               if (glyph[row][x] === "1") {
@@ -739,7 +770,7 @@
                   opacity *
                   InPlaneSightAirlines.ledBrightness(
                     r.id,
-                    i * 6 + x,
+                    cell.index * 6 + x,
                     y,
                     LED_BRIGHTNESS_VARIATION,
                   );
@@ -748,7 +779,7 @@
                 o.shadowBlur = s.glow;
                 o.beginPath();
                 o.arc(
-                  cursor + x * p + p / 2,
+                  cell.x + x * p + p / 2,
                   top + y * p + p / 2,
                   rad,
                   0,
@@ -757,8 +788,31 @@
                 o.fill();
                 o.restore();
               }
-        }
+        });
       }
+        // Where the browser put each character, so text it wrapped onto
+        // several lines is drawn the same way. Spaces draw nothing.
+        function layoutChars(el, box) {
+          var node = el.firstChild,
+            range = document.createRange(),
+            cells = [],
+            line = 0,
+            lineTop = null;
+          if (!node || node.nodeType !== Node.TEXT_NODE) return cells;
+          for (var i = 0; i < node.length; i++) {
+            if (/\s/.test(node.data[i])) continue;
+            range.setStart(node, i);
+            range.setEnd(node, i + 1);
+            var rect = range.getBoundingClientRect();
+            if (lineTop === null) lineTop = rect.top;
+            else if (rect.top > lineTop + rect.height / 2) {
+              line += 1;
+              lineTop = rect.top;
+            }
+            cells.push({ index: i, line: line, x: rect.left - box.left });
+          }
+          return cells;
+        }
         // A plane seen from above, nose right: tail fins, swept wings.
         var PLANE = [
             "0010000",
