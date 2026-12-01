@@ -29,6 +29,12 @@
       text-shadow: 0 0 8px rgba(77, 255, 180, 0.9);
     }
 
+    .aircraft-icon svg {
+      width: 65%;
+      height: 65%;
+      filter: drop-shadow(0 0 3px currentColor);
+    }
+
     .aircraft-icon.tracked {
       width: 32px;
       height: 32px;
@@ -95,36 +101,29 @@
 
       var markers = {};
 
+      // Top-down helicopter, nose up: crossed rotor blades, cabin, tail boom,
+      // tail rotor.
+      var HELICOPTER_SVG =
+        '<svg viewBox="0 0 24 24" fill="currentColor">' +
+          '<rect x="11.4" y="0.5" width="1.2" height="17" rx="0.6" transform="rotate(45 12 9)"/>' +
+          '<rect x="11.4" y="0.5" width="1.2" height="17" rx="0.6" transform="rotate(-45 12 9)"/>' +
+          '<ellipse cx="12" cy="9" rx="3" ry="4.5"/>' +
+          '<rect x="11.2" y="12" width="1.6" height="9" rx="0.8"/>' +
+          '<rect x="9" y="19.5" width="6" height="1.4" rx="0.7"/>' +
+        '</svg>';
+
       function updateIcon(element, heading, category) {
         var helicopter = InPlaneSightAirlines.isHelicopter(category);
         var helicopterState = String(helicopter);
         if (element.dataset.helicopter !== helicopterState) {
-          element.innerHTML = '';
           element.dataset.helicopter = helicopterState;
-          if (helicopter) {
-            var canvas = document.createElement('canvas');
-            canvas.style.width = '24px';
-            canvas.style.height = '24px';
-            element.appendChild(canvas);
-            InPlaneSightAirlines.load('HELI').then(function (icon) {
-              if (icon && canvas.isConnected) {
-                InPlaneSightAirlines.render(canvas, icon, {
-                  dotScale: 0.68,
-                  showOffLeds: false,
-                  glow: true
-                });
-              }
-            });
-          } else {
-            var plane = document.createElement('div');
-            plane.innerHTML = '&#9992;';
-            element.appendChild(plane);
-          }
+          element.innerHTML = helicopter ? HELICOPTER_SVG : '<div>&#9992;&#xFE0E;</div>';
         }
-        if (!helicopter) {
-          element.firstChild.style.transform =
-            'rotate(' + ((heading || 0) - 90) + 'deg)';
-        }
+        // The helicopter is drawn nose-up; the ✈ glyph points east.
+        // U+FE0E asks for the text glyph, since iOS shows ✈ as a color emoji.
+        var offset = helicopter ? 0 : -90;
+        element.firstChild.style.transform =
+          'rotate(' + ((heading || 0) + offset) + 'deg)';
       }
 
       function makeIcon(heading, category) {
