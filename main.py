@@ -432,4 +432,5 @@ if __name__ == '__main__':
         port=config.port,
         reload=False,
         log_level=config.log_level.lower(),
+        access_log=False,
     )
