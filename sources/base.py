@@ -1,6 +1,8 @@
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 
+from .military import military_branch
+
 
 @dataclass
 class Aircraft:
@@ -21,6 +23,7 @@ class Aircraft:
     destination_display: str | None = None
     on_ground: bool = False
     major_carrier: str | None = None
+    military_branch: str | None = None
 
 
 class SourceError(Exception):
@@ -49,6 +52,7 @@ def parse_aircraft(raw: dict) -> Aircraft:
         vertical_rate_fpm=int(vr) if isinstance(vr, (int, float)) else None,
         category=raw.get('category'),
         on_ground=alt == 'ground',
+        military_branch=military_branch(raw.get('hex', ''), callsign),
     )
 
 

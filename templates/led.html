@@ -1025,10 +1025,14 @@
         callsign.textContent = a.callsign || a.icao.toUpperCase();
         document.getElementById("aircraft-type").textContent =
           InPlaneSight.aircraftType(a) || (a.icao ? "UNKNOWN" : "----");
-        // Only a tracked flight has a status to show.
+        // A tracked flight's status and the service flying a military
+        // aircraft, either of which may be missing.
         var statusLine = document.getElementById("status-line");
-        statusLine.textContent = infoLine;
-        statusLine.style.display = infoLine ? "" : "none";
+        var statusText = [infoLine, a.military_branch]
+          .filter(Boolean)
+          .join(" · ");
+        statusLine.textContent = statusText;
+        statusLine.style.display = statusText ? "" : "none";
         document.getElementById("s-alt").textContent =
           a.altitude_ft != null
             ? (a.altitude_ft / 1000).toFixed(1) + "k ft"

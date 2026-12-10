@@ -143,7 +143,11 @@
           escapeHtml(a.origin_display || a.origin) + '-' +
             escapeHtml(a.destination_display || a.destination) + '</div>'
           : '';
+        var branch = a.military_branch
+          ? '<div class="popup-type">' + escapeHtml(a.military_branch) + '</div>'
+          : '';
         return '<div class="popup-callsign">' + escapeHtml(a.callsign || a.icao) + '</div>'
+             + branch
              + '<div class="popup-type">'     + type                   + '</div>'
              + '<div class="popup-detail">'   + detail                 + '</div>'
              + route;

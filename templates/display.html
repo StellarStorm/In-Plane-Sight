@@ -83,6 +83,12 @@
       text-shadow: none;
     }
     .cell-type { color: rgba(77, 255, 180, 0.55); font-size: 13px; }
+    .military-branch {
+      color: rgba(77, 255, 180, 0.55);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-shadow: none;
+    }
     .cell-hdg { color: rgba(77, 255, 180, 0.65); }
     .cell-dist { color: rgba(77, 255, 180, 0.4); font-size: 13px; }
     .alt-wrap { display: flex; align-items: center; gap: 10px; }
@@ -268,6 +274,12 @@
       var cell = document.createElement('td');
       cell.className = 'cell cell-callsign';
       cell.textContent = item.callsign || item.icao.toUpperCase();
+      if (item.military_branch) {
+        var branch = document.createElement('div');
+        branch.className = 'military-branch';
+        branch.textContent = item.military_branch.toUpperCase();
+        cell.appendChild(branch);
+      }
       return cell;
     }
 
