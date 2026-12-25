@@ -10,40 +10,30 @@ never gets stuck showing an old flight:
   never appeared).
 """
 
-import itertools
+import json
 import re
 import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
+from pathlib import Path
 from threading import Lock
 
-from .airport_codes import airports_near
-from .base import Aircraft, SourceError
-from .flight_phase import NEAR_DESTINATION_NM, FlightPhase
-from .geo import distance_nm
-from .logging_config import get_logger
+from ips.airport_codes import airports_near
+from ips.base import Aircraft, SourceError
+from ips.callsigns import normalize_callsign
+from ips.flight_phase import NEAR_DESTINATION_NM, FlightPhase
+from ips.geo import distance_nm
+from ips.logging_config import get_logger
 
 logger = get_logger(__name__)
+
+STATIC_DIR = Path(__file__).resolve().parent.parent / 'static'
 
 # Airline codes printed on tickets (IATA) and the codes aircraft broadcast in
 # their callsigns (ICAO). Anything not listed here can be typed as the full
 # callsign instead, e.g. "ENY3456".
-IATA_TO_ICAO = {
-    '5X': 'UPS', '9E': 'EDV', 'AA': 'AAL', 'AC': 'ACA', 'AF': 'AFR',
-    'AI': 'AIC', 'AM': 'AMX', 'AS': 'ASA', 'AV': 'AVA', 'AY': 'FIN',
-    'AZ': 'ITY', 'B6': 'JBU', 'BA': 'BAW', 'C5': 'UCA', 'CA': 'CCA',
-    'CM': 'CMP', 'CX': 'CPA', 'CZ': 'CSN', 'DL': 'DAL', 'EI': 'EIN',
-    'EK': 'UAE', 'ET': 'ETH', 'EY': 'ETD', 'F9': 'FFT', 'FR': 'RYR',
-    'FX': 'FDX', 'G4': 'AAY', 'G7': 'GJS', 'HA': 'HAL', 'IB': 'IBE',
-    'JL': 'JAL', 'KE': 'KAL', 'KL': 'KLM', 'LA': 'LAN', 'LH': 'DLH',
-    'LX': 'SWR', 'LY': 'ELY', 'MQ': 'ENY', 'MU': 'CES', 'MX': 'MXY',
-    'NH': 'ANA', 'NK': 'NKS', 'NZ': 'ANZ', 'OH': 'JIA', 'OO': 'SKW',
-    'OS': 'AUA', 'OZ': 'AAR', 'PT': 'PDT', 'QF': 'QFA', 'QR': 'QTR',
-    'QX': 'QXE', 'SK': 'SAS', 'SQ': 'SIA', 'SY': 'SCX', 'TK': 'THY',
-    'TP': 'TAP', 'U2': 'EZY', 'UA': 'UAL', 'VS': 'VIR', 'W6': 'WZZ',
-    'WN': 'SWA', 'WS': 'WJA', 'XP': 'VXP', 'YV': 'ASH', 'YX': 'RPA',
-    'ZW': 'AWI',
-}  # fmt: skip
+with open(STATIC_DIR / 'iata_to_icao.json') as f:
+    iata_to_icao = json.load(f)
 
 _VALID = re.compile(r'^[A-Z0-9]{2,8}$')
 # Three letters then a digit: already an ICAO callsign, e.g. UAL1234.
@@ -68,15 +58,15 @@ def to_callsign(flight: str) -> str | None:
     UA1234 becomes UAL1234. Callsigns (UAL1234) and tail numbers (N12345)
     are used as typed. Returns None if it cannot be a flight.
     """
-    text = ''.join(flight.split()).replace('-', '').upper()
+    text = normalize_callsign(flight).replace('-', '')
     if not _VALID.match(text):
         return None
     if _ICAO_CALLSIGN.match(text):
         return text
     match = _IATA_FLIGHT.match(text)
-    if match and match.group(1) in IATA_TO_ICAO:
+    if match and match.group(1) in iata_to_icao:
         number = match.group(2).lstrip('0') or '0'
-        return IATA_TO_ICAO[match.group(1)] + number
+        return iata_to_icao[match.group(1)] + number
     return text
 
 
@@ -91,7 +81,6 @@ class _Tracked:
     airborne_seen: bool = False
     arrived_at: float | None = None
     path: list[list[float]] = field(default_factory=list)
-    path_id: str = ''
     phase: FlightPhase = field(default_factory=FlightPhase)
 
 
@@ -132,10 +121,9 @@ class FlightTracker:
                 'number (N12345).'
             )
         flight = ' '.join(flight.split()).upper()
-        logger.info('Tracking %s (callsign %s)', flight, callsign)
+        logger.info(f'Tracking {flight} (callsign {callsign})')
         now = self._clock()
         tracked = _Tracked(flight, callsign, started_at=now, last_fetch_at=now)
-        tracked.path_id = _path_id(tracked)
         with self._lock:
             self._tracked = tracked
         self._refresh(tracked)
@@ -145,40 +133,39 @@ class FlightTracker:
     def stop(self) -> None:
         with self._lock:
             if self._tracked is not None:
-                logger.info('Stopped tracking %s', self._tracked.callsign)
+                logger.info(f'Stopped tracking {self._tracked.callsign}')
             self._tracked = None
 
-    def state(
-        self, path_id: str | None = None, path_from: int | None = None
-    ) -> dict | None:
-        """The tracked flight, or None. Ends tracking that has run its course."""
+    def update(self) -> None:
+        """Look the flight up again if it is due, and end tracking that has
+        run its course. The server calls this every second."""
         with self._lock:
             tracked = self._tracked
-            due = (
-                tracked is not None
-                and self._clock() - tracked.last_fetch_at
-                >= self._refresh_seconds
-            )
-            if due:
-                # Set before looking up, so other polls don't look up too.
-                tracked.last_fetch_at = self._clock()
-        if due:
+        if tracked is None:
+            return
+        if self._clock() - tracked.last_fetch_at >= self._refresh_seconds:
+            tracked.last_fetch_at = self._clock()
             self._refresh(tracked)
         with self._lock:
-            tracked = self._tracked
-            if tracked is None:
+            if self._tracked is not tracked:  # stopped or replaced meanwhile
+                return
+            reason = self._end_reason(tracked, self._clock())
+            if reason is None:
+                return
+            logger.info(f'Stopped tracking {tracked.callsign}: {reason}')
+            self._tracked = None
+        if reason == 'arrived' and self._on_arrived is not None:
+            self._on_arrived(tracked.callsign)
+
+    def state(self, with_path: bool = False) -> dict | None:
+        """The tracked flight, or None. with_path adds every position it has
+        been seen at."""
+        with self._lock:
+            if self._tracked is None:
                 return None
-            now = self._clock()
-            reason = self._end_reason(tracked, now)
-            if reason is not None:
-                logger.info('Stopped tracking %s: %s', tracked.callsign, reason)
-                self._tracked = None
-                if reason == 'arrived' and self._on_arrived is not None:
-                    self._on_arrived(tracked.callsign)
-                return None
-            snapshot = self._snapshot(tracked, now)
-            if path_from is not None:
-                snapshot.update(_path_slice(tracked, path_id, path_from))
+            snapshot = self._snapshot(self._tracked, self._clock())
+            if with_path:
+                snapshot['path'] = list(self._tracked.path)
             return snapshot
 
     def _snapshot(self, tracked: _Tracked, now: float) -> dict:
@@ -200,7 +187,7 @@ class FlightTracker:
         try:
             matches = self._lookup(tracked.callsign)
         except SourceError as error:
-            logger.warning('Could not look up %s: %s', tracked.callsign, error)
+            logger.warning(f'Could not look up {tracked.callsign}: {error}')
             return
         with self._lock:
             if self._tracked is tracked:  # not stopped or replaced meanwhile
@@ -235,7 +222,6 @@ class FlightTracker:
                 return
             aircraft = matches[0]
             tracked.path = []
-            tracked.path_id = _path_id(tracked, aircraft.icao)
             tracked.airborne_seen = False
             tracked.phase = FlightPhase()
         _record_position(tracked, aircraft)
@@ -305,31 +291,11 @@ def _landing(aircraft: Aircraft, phase: FlightPhase) -> bool:
     )
 
 
-_path_numbers = itertools.count()
-
-
-def _path_id(tracked: _Tracked, icao: str = '') -> str:
-    # Never reused, so a map that missed a reset cannot join two paths.
-    return f'{tracked.started_at:.3f}-{icao}-{next(_path_numbers)}'
-
-
 def _record_position(tracked: _Tracked, aircraft: Aircraft) -> None:
     point = [aircraft.lat, aircraft.lon]
     if tracked.path and tracked.path[-1] == point:
         return
     tracked.path.append(point)
     if len(tracked.path) > MAX_PATH_POINTS:
-        tracked.path = tracked.path[::2] + (
-            [point] if len(tracked.path) % 2 == 0 else []
-        )
-        tracked.path_id = _path_id(tracked, aircraft.icao)
-
-
-def _path_slice(tracked: _Tracked, path_id: str | None, start: int) -> dict:
-    if path_id != tracked.path_id or not 0 <= start <= len(tracked.path):
-        start = 0
-    return {
-        'path_id': tracked.path_id,
-        'path_offset': start,
-        'path': tracked.path[start:],
-    }
+        # Every other point; with an even maximum this keeps the newest.
+        tracked.path = tracked.path[::2]

@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>InPlaneSight - Map</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/footer.css">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #0d0d1a; }
-    #map { width: 100vw; height: 100vh; }
+    #map { flex: 1; }
     .home-marker {
       width: 14px;
       height: 14px;
@@ -56,21 +58,14 @@
     .popup-callsign { font-size: 15px; font-weight: bold; color: #4dffb4; letter-spacing: 0.05em; }
     .popup-type     { font-size: 12px; color: #888; margin-top: 1px; }
     .popup-detail   { font-size: 12px; color: #aaa; margin-top: 4px; }
-
-    #status {
-      position: fixed;
-      bottom: 38px;
-      right: 14px;
-      font-family: monospace;
-      font-size: 11px;
-      color: #555;
-      z-index: 1000;
-    }
   </style>
 </head>
 <body>
   <div id="map"></div>
-  <div id="status">loading...</div>
+  <footer>
+    <span id="status">loading...</span>
+    <nav><a href="/">BOARD</a><a href="/track">TRACK</a><a href="/list">LIST</a></nav>
+  </footer>
 
   <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script src="/static/common.js"></script>
@@ -126,23 +121,15 @@
           'rotate(' + ((heading || 0) + offset) + 'deg)';
       }
 
-      function makeIcon(heading, category) {
-        var element = document.createElement('div');
-        element.className = 'aircraft-icon';
-        updateIcon(element, heading, category);
-        return element;
-      }
-
       function makePopup(a) {
         var alt  = a.altitude_ft != null ? a.altitude_ft.toLocaleString() + ' ft' : '-- ft';
         var spd  = a.speed_kts   != null ? a.speed_kts + ' kts' : '';
         var type = escapeHtml(InPlaneSight.aircraftType(a));
         var detail = alt + (spd ? ' · ' + spd : '');
-        var route = a.origin && a.destination
-          ? '<div class="popup-detail">Route: ' +
-          escapeHtml(a.origin_display || a.origin) + '-' +
-            escapeHtml(a.destination_display || a.destination) + '</div>'
-          : '';
+        var route = InPlaneSight.routeLabel(a, '-');
+        if (route) {
+          route = '<div class="popup-detail">Route: ' + escapeHtml(route) + '</div>';
+        }
         var branch = a.military_branch
           ? '<div class="popup-type">' + escapeHtml(a.military_branch) + '</div>'
           : '';
@@ -193,8 +180,6 @@
 
       var trackedMarker = null;
       var followedCallsign = null;
-      var trackPath = [];
-      var trackPathId = null;
 
       function lngLat(position) {
         return position ? [position[1], position[0]] : null;
@@ -255,41 +240,29 @@
         });
       }
 
-      function updateTrackPath(t) {
-        if (!t.tracking || t.path_id === undefined) {
-          trackPath = [];
-          trackPathId = null;
-          return;
-        }
-        if (t.path_id !== trackPathId || t.path_offset === 0) {
-          trackPath = t.path.slice();
-        } else {
-          trackPath = trackPath.slice(0, t.path_offset).concat(t.path);
-        }
-        trackPathId = t.path_id;
-      }
-
-      function trackingUrl() {
-        var url = '/tracking?path_from=' + (trackPathId ? trackPath.length : 0);
-        if (trackPathId) url += '&path_id=' + encodeURIComponent(trackPathId);
-        return url;
-      }
-
       function setRangeVisible(visible) {
         ['aircraft-range-fill', 'aircraft-range-outline'].forEach(function (id) {
           map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none');
         });
       }
 
-      function clearMarkers() {
-        Object.keys(markers).forEach(function (icao) {
-          markers[icao].remove();
-          delete markers[icao];
-        });
+      // Updates an aircraft's marker, adding it to the map if there is none.
+      function placeMarker(marker, a, position, popupOffset) {
+        var isNew = !marker;
+        if (isNew) {
+          var element = document.createElement('div');
+          element.className = 'aircraft-icon';
+          marker = new maplibregl.Marker({ element: element, anchor: 'center' })
+            .setPopup(new maplibregl.Popup({ offset: popupOffset }));
+        }
+        marker.setLngLat(position);
+        updateIcon(marker.getElement(), a.heading, a.category);
+        marker.getPopup().setHTML(makePopup(a));
+        if (isNew) marker.addTo(map);
+        return marker;
       }
 
       function showTracked(t) {
-        updateTrackPath(t);
         var a = t.tracking ? t.aircraft : null;
         if (!a) {
           if (trackedMarker) {
@@ -304,24 +277,13 @@
           }
           return;
         }
-        var flown = unwrapLongitudes(trackPath.map(lngLat));
+        var flown = unwrapLongitudes(t.path.map(lngLat));
         if (!flown.length) flown = [[a.lon, a.lat]];
         // The newest point is the aircraft, on the same copy of the world.
         var position = flown[flown.length - 1];
         a.callsign = t.callsign;
-        var popup = makePopup(a);
-        if (trackedMarker) {
-          trackedMarker.setLngLat(position);
-          updateIcon(trackedMarker.getElement(), a.heading, a.category);
-          trackedMarker.getPopup().setHTML(popup);
-        } else {
-          var element = makeIcon(a.heading, a.category);
-          element.classList.add('tracked');
-          trackedMarker = new maplibregl.Marker({ element: element, anchor: 'center' })
-            .setLngLat(position)
-            .setPopup(new maplibregl.Popup({ offset: 18 }).setHTML(popup))
-            .addTo(map);
-        }
+        trackedMarker = placeMarker(trackedMarker, a, position, 18);
+        trackedMarker.getElement().classList.add('tracked');
 
         setLines('tracked-path', flown.length > 1 ? [flown] : []);
         var planned = [];
@@ -345,20 +307,7 @@
         var seen = {};
         aircraft.forEach(function (a) {
           seen[a.icao] = true;
-          var popup = makePopup(a);
-          if (markers[a.icao]) {
-            markers[a.icao].setLngLat([a.lon, a.lat]);
-            updateIcon(markers[a.icao].getElement(), a.heading, a.category);
-            markers[a.icao].getPopup().setHTML(popup);
-          } else {
-            markers[a.icao] = new maplibregl.Marker({
-              element: makeIcon(a.heading, a.category),
-              anchor: 'center'
-            })
-              .setLngLat([a.lon, a.lat])
-              .setPopup(new maplibregl.Popup({ offset: 14 }).setHTML(popup))
-              .addTo(map);
-          }
+          markers[a.icao] = placeMarker(markers[a.icao], a, [a.lon, a.lat], 14);
         });
         Object.keys(markers).forEach(function (icao) {
           if (!seen[icao]) {
@@ -371,12 +320,12 @@
       // A failed poll leaves the map as it was, rather than treating it as
       // the end of tracking and flying home.
       function refresh() {
-        InPlaneSight.fetchJson(trackingUrl())
+        InPlaneSight.fetchJson('/tracking?path=true')
           .then(function (tracked) {
             showTracked(tracked);
             setRangeVisible(!tracked.tracking);
             if (tracked.tracking) {
-              clearMarkers();
+              showAircraft([]);
               statusEl.textContent = 'tracking ' + tracked.callsign +
                 (tracked.aircraft ? '' : ' (waiting)') +
                 ' · ' + InPlaneSight.formatTime(new Date());

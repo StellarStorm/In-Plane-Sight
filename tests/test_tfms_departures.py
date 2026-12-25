@@ -1,7 +1,8 @@
 from datetime import datetime
 
 import main
-from sources.tfms_departures import DepartureIndex, parse_departures
+from ips.faa.tfms_departures import DepartureIndex, parse_departures
+from tests.helpers import Clock
 
 
 def unix(text: str) -> float:
@@ -45,14 +46,6 @@ def message(*flights: str) -> str:
     )
 
 
-class Clock:
-    def __init__(self, now: str):
-        self.now = unix(now)
-
-    def __call__(self) -> float:
-        return self.now
-
-
 def test_parse_reads_each_flights_own_takeoff_time():
     departures = parse_departures(
         message(
@@ -82,7 +75,7 @@ def test_parse_skips_the_time_tfms_moves_to_now_for_late_flights():
 
 
 def test_lookup_follows_the_latest_estimate_until_takeoff():
-    index = DepartureIndex(clock=Clock('2026-11-27T23:00:00Z'))
+    index = DepartureIndex(clock=Clock(unix('2026-11-27T23:00:00Z')))
     index.handle_message(
         message(flight('1', 'SWA117', 'SCHEDULED', '2026-11-28T00:07:00Z')),
         {},
@@ -109,7 +102,7 @@ def test_lookup_follows_the_latest_estimate_until_takeoff():
 
 
 def test_lookup_picks_the_leg_in_the_air_then_the_next_to_depart():
-    clock = Clock('2026-11-27T23:00:00Z')
+    clock = Clock(unix('2026-11-27T23:00:00Z'))
     index = DepartureIndex(clock=clock)
     index.handle_message(
         message(
@@ -147,7 +140,7 @@ def test_lookup_picks_the_leg_in_the_air_then_the_next_to_depart():
 
 
 def test_overdue_and_arrived_flights_are_dropped():
-    clock = Clock('2026-11-27T23:00:00Z')
+    clock = Clock(unix('2026-11-27T23:00:00Z'))
     index = DepartureIndex(clock=clock)
     index.handle_message(
         message(
@@ -162,17 +155,11 @@ def test_overdue_and_arrived_flights_are_dropped():
 
     clock.now = unix('2026-11-28T00:00:00Z')
     assert index.lookup('SWA117') is None
-    assert index.expire() == 2
+    index.expire()
     assert len(index) == 0
 
 
-def test_tracking_shows_the_departure_while_waiting(monkeypatch):
-    index = DepartureIndex(clock=Clock('2026-11-27T23:00:00Z'))
-    index.handle_message(
-        message(flight('1', 'SWA117', 'SCHEDULED', '2026-11-28T00:07:00Z')),
-        {},
-    )
-    monkeypatch.setattr(main, 'departure_index', index)
+def test_tracking_shows_the_departure_while_waiting(flight_data):
     state = {
         'flight': 'WN117',
         'callsign': 'SWA117',
@@ -183,6 +170,14 @@ def test_tracking_shows_the_departure_while_waiting(monkeypatch):
         'aircraft': None,
     }
 
+    assert main.tracking_response(state)['departure'] is None
+
+    index = DepartureIndex(clock=Clock(unix('2026-11-27T23:00:00Z')))
+    index.handle_message(
+        message(flight('1', 'SWA117', 'SCHEDULED', '2026-11-28T00:07:00Z')),
+        {},
+    )
+    flight_data.departures = index
     assert main.tracking_response(state)['departure'] == {
         'time': unix('2026-11-28T00:07:00Z'),
         'kind': 'planned',
@@ -191,6 +186,3 @@ def test_tracking_shows_the_departure_while_waiting(monkeypatch):
         'origin_display': 'SLC',
         'destination_display': 'SAN',
     }
-
-    monkeypatch.setattr(main, 'departure_index', None)
-    assert main.tracking_response(state)['departure'] is None

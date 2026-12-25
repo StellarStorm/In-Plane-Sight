@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from threading import Lock
 from typing import ClassVar
 
+from ips.callsigns import normalize_callsign
+
 
 @dataclass(frozen=True)
 class FlightRouteUpdate:
@@ -49,7 +51,9 @@ def parse_fixm_message(
             if identification is not None
             else None
         )
-        callsign = xml_callsign or _header(fallback, 'FDPS_FlightId')
+        callsign = normalize_callsign(
+            xml_callsign or _header(fallback, 'FDPS_FlightId')
+        )
         status_element = _child(flight, 'flightStatus')
         status = (
             status_element.get('fdpsFlightStatus', '')
@@ -77,7 +81,7 @@ def parse_fixm_message(
         updates.append(
             FlightRouteUpdate(
                 flight_id=flight_id,
-                callsign=' '.join(callsign.split()).upper(),
+                callsign=callsign,
                 origin=origin.strip().upper() if origin else None,
                 destination=destination.strip().upper()
                 if destination
@@ -118,12 +122,10 @@ class RouteIndex:
         'ARRIVED',
         'INACTIVE',
     }
-    CLEANUP_INTERVAL_SECONDS = 60
 
     def __init__(
         self,
         ttl_seconds: int = 20 * 60 * 60,
-        cleanup_interval_seconds: int = CLEANUP_INTERVAL_SECONDS,
         on_finished: Callable[[str, str | None, str | None], None]
         | None = None,
         clock=time.time,
@@ -133,32 +135,23 @@ class RouteIndex:
         one of its airports is known."""
         self._ttl_seconds = ttl_seconds
         self._on_finished = on_finished
-        self._cleanup_interval_seconds = cleanup_interval_seconds
         self._clock = clock
         self._lock = Lock()
         # flight id -> (latest update, when the FAA sent it)
         self._routes: dict[str, tuple[FlightRouteUpdate, float]] = {}
-        self._flight_ids_by_callsign: dict[str, set[str]] = {}
-        self._last_cleanup_at = self._clock()
 
     def __len__(self) -> int:
         with self._lock:
             return len(self._routes)
 
-    def expire(self) -> int:
+    def expire(self) -> None:
         now = self._clock()
         with self._lock:
-            if now - self._last_cleanup_at < self._cleanup_interval_seconds:
-                return 0
-            expired_ids = [
-                flight_id
-                for flight_id, (_, updated_at) in self._routes.items()
-                if self._expired(updated_at, now)
-            ]
-            for flight_id in expired_ids:
-                self._remove(flight_id)
-            self._last_cleanup_at = now
-            return len(expired_ids)
+            self._routes = {
+                flight_id: (update, updated_at)
+                for flight_id, (update, updated_at) in self._routes.items()
+                if not self._expired(updated_at, now)
+            }
 
     def handle_message(
         self, payload: str | bytes, headers: Mapping[str, object]
@@ -167,11 +160,9 @@ class RouteIndex:
             self.apply(update)
 
     def apply(self, update: FlightRouteUpdate) -> None:
-        self.expire()
         if update.status in self.TERMINAL_STATUSES:
             with self._lock:
-                record = self._routes.get(update.flight_id)
-                self._remove(update.flight_id)
+                record = self._routes.pop(update.flight_id, None)
             known = record[0] if record else None
             origin = update.origin or (known.origin if known else None)
             destination = update.destination or (
@@ -188,62 +179,32 @@ class RouteIndex:
         ):
             return
         with self._lock:
-            self._remove(update.flight_id)
-            self._add(update)
+            self._routes[update.flight_id] = (update, self._clock())
 
     def lookup(self, callsign: str | None) -> tuple[str, str] | None:
-        results = self.lookup_many([callsign])
-        return results.get(' '.join((callsign or '').split()).upper())
+        return self.lookup_many([callsign]).get(normalize_callsign(callsign))
 
     def lookup_many(
         self, callsigns: list[str | None]
     ) -> dict[str, tuple[str, str]]:
         """Routes by callsign. A callsign with more than one different route
         is left out, since there is no telling which is right."""
-        self.expire()
-        normalized_callsigns = {
-            ' '.join((callsign or '').split()).upper()
-            for callsign in callsigns
-            if ' '.join((callsign or '').split())
-        }
         now = self._clock()
-        results = {}
+        wanted = set(map(normalize_callsign, callsigns))
+        routes: dict[str, set[tuple[str, str]]] = {}
         with self._lock:
-            for callsign in normalized_callsigns:
-                flight_ids = [
-                    flight_id
-                    for flight_id in self._flight_ids_by_callsign.get(
-                        callsign, ()
+            for update, updated_at in self._routes.values():
+                if update.callsign in wanted and not self._expired(
+                    updated_at, now
+                ):
+                    routes.setdefault(update.callsign, set()).add(
+                        (update.origin, update.destination)
                     )
-                    if not self._expired(self._routes[flight_id][1], now)
-                ]
-                routes = {
-                    (
-                        self._routes[flight_id][0].origin,
-                        self._routes[flight_id][0].destination,
-                    )
-                    for flight_id in flight_ids
-                }
-                if len(routes) == 1:
-                    results[callsign] = routes.pop()
-        return results
+        return {
+            callsign: found.pop()
+            for callsign, found in routes.items()
+            if len(found) == 1
+        }
 
     def _expired(self, updated_at: float, now: float) -> bool:
         return updated_at <= now - self._ttl_seconds
-
-    def _add(self, update: FlightRouteUpdate) -> None:
-        self._routes[update.flight_id] = (update, self._clock())
-        self._flight_ids_by_callsign.setdefault(update.callsign, set()).add(
-            update.flight_id
-        )
-
-    def _remove(self, flight_id: str) -> None:
-        record = self._routes.pop(flight_id, None)
-        if record is None:
-            return
-        callsign = record[0].callsign
-        flight_ids = self._flight_ids_by_callsign.get(callsign)
-        if flight_ids is not None:
-            flight_ids.discard(flight_id)
-            if not flight_ids:
-                self._flight_ids_by_callsign.pop(callsign, None)

@@ -1,7 +1,7 @@
 import pytest
 
-from sources.base import parse_aircraft
-from sources.military import military_branch
+from ips.base import parse_aircraft
+from ips.military import military_branch
 
 US_MILITARY = 'ae1178'
 US_CIVIL = 'a12345'

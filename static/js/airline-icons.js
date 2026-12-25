@@ -1,10 +1,7 @@
 (function () {
   'use strict';
 
-  var availableCodes = null;
-  var manifestRequest = null;
-  var cache = new Map();
-  var pending = new Map();
+  var requests = new Map();
 
   function getCode(callsign) {
     if (!callsign || callsign.length < 3) {
@@ -17,128 +14,47 @@
     return String(category || '').trim().toUpperCase() === 'A7';
   }
 
-  function loadManifest() {
-    if (availableCodes) {
-      return Promise.resolve(availableCodes);
+  // Fetches each URL once, however many aircraft need it. A failure is not
+  // remembered, so the next call tries again.
+  function fetchOnce(url) {
+    if (!requests.has(url)) {
+      requests.set(url, InPlaneSight.fetchJson(url).catch(function (error) {
+        requests.delete(url);
+        throw error;
+      }));
     }
-    if (manifestRequest) {
-      return manifestRequest;
-    }
-
-    // A failure is not remembered, so the next request tries again.
-    manifestRequest = fetch('/airline-icons')
-      .then(function (response) {
-        if (!response.ok) {
-          throw new Error('/airline-icons returned ' + response.status);
-        }
-        return response.json();
-      })
-      .then(function (codes) {
-        availableCodes = new Set(codes);
-        return availableCodes;
-      })
-      .finally(function () {
-        manifestRequest = null;
-      });
-
-    return manifestRequest;
+    return requests.get(url);
   }
 
-  async function fetchIcon(code, codes) {
-    if (!codes.has(code)) {
-      return Promise.resolve(null);
-    }
-
-    const response = await fetch('/static/airline-icons/' + code + '.json');
-    if (!response.ok) {
-      throw new Error(code + '.json returned ' + response.status);
-    }
-    return response.json();
+  function fetchIcon(code) {
+    return fetchOnce('/static/airline-icons/' + code + '.json');
   }
 
-  function mergeAliasMetadata(icon, metadata) {
-    if (!metadata) {
-      return icon;
-    }
-
-    return Object.assign({}, icon, {
-      code: metadata.code,
-      label: metadata.label
-    });
-  }
-
-  function resolveAlias(code, codes, visitedCodes, metadata) {
-    if (visitedCodes.has(code)) {
-      return Promise.reject(
-        new Error('Circular airline icon alias: ' + code)
-      );
-    }
-
-    visitedCodes.add(code);
-
-    return fetchIcon(code, codes)
-      .then(function (icon) {
-        if (!icon) {
-          return null;
-        }
-
-        var displayMetadata = metadata || {
-          code: icon.code || code,
-          label: icon.label || code
-        };
-
-        if (!icon.alias) {
-          // artworkCode names whose logo it is, which differs from code for
-          // an airline that borrows another's logo by alias.
-          return Object.assign(mergeAliasMetadata(icon, displayMetadata), {
-            artworkCode: code
-          });
-        }
-
-        return resolveAlias(
-          String(icon.alias).toUpperCase(),
-          codes,
-          visitedCodes,
-          displayMetadata
-        );
-      });
-  }
-
-  function resolveIcon(code, codes) {
-    return resolveAlias(code, codes, new Set(), null);
-  }
-
-  function load(code) {
+  // The icon for a code, or null if there is none or it could not be loaded.
+  // artworkCode names whose logo it is, which differs from code for an
+  // airline that borrows another's logo by alias.
+  async function load(code) {
     if (!code) {
-      return Promise.resolve(null);
+      return null;
     }
 
     code = code.toUpperCase();
-
-    if (cache.has(code)) {
-      return Promise.resolve(cache.get(code));
-    }
-    if (pending.has(code)) {
-      return pending.get(code);
-    }
-
-    var request = loadManifest()
-      .then(function (codes) {
-        return resolveIcon(code, codes);
-      })
-      .then(function (icon) {
-        cache.set(code, icon);
-        pending.delete(code);
-        return icon;
-      })
-      .catch(function () {
-        // Not cached, so a failed load is tried again next time.
-        pending.delete(code);
+    try {
+      var codes = await fetchOnce('/airline-icons');
+      if (!codes.includes(code)) {
         return null;
+      }
+      var icon = await fetchIcon(code);
+      var artworkCode = icon.alias || code;
+      var artwork = icon.alias ? await fetchIcon(icon.alias) : icon;
+      return Object.assign({}, artwork, {
+        code: icon.code,
+        label: icon.label,
+        artworkCode: artworkCode
       });
-
-    pending.set(code, request);
-    return request;
+    } catch (error) {
+      return null;
+    }
   }
 
   // majorCarrier is the airline the flight flies for, from the FAA (such as
@@ -146,22 +62,32 @@
   // another airline, that airline's logo replaces the operator's. The FAA
   // also uses codes that are not airlines, such as XAA or XXX for private
   // flights; with no icon for the code, the operator's own logo is kept.
-  function getIcon(callsign, majorCarrier) {
+  async function getIcon(callsign, majorCarrier) {
     var code = getCode(callsign);
-    return load(code).then(function (icon) {
-      // An alias already showing that airline keeps the operator's label,
-      // such as "Envoy Air / American Eagle".
-      if (
-        !majorCarrier ||
-        majorCarrier === code ||
-        (icon && icon.artworkCode === majorCarrier)
-      ) {
-        return icon;
-      }
-      return load(majorCarrier).then(function (majorIcon) {
-        return majorIcon || icon;
-      });
-    });
+    var icon = await load(code);
+    // An alias already showing that airline keeps the operator's label, such
+    // as "Envoy Air / American Eagle".
+    if (
+      !majorCarrier ||
+      majorCarrier === code ||
+      (icon && icon.artworkCode === majorCarrier)
+    ) {
+      return icon;
+    }
+    return await load(majorCarrier) || icon;
+  }
+
+  // The icon to show for an aircraft (null if it could not be loaded), and
+  // whether it should turn to the aircraft's heading.
+  async function iconFor(aircraft) {
+    if (isHelicopter(aircraft.category)) {
+      return { icon: await load('HELI'), rotates: false };
+    }
+    var icon = await getIcon(aircraft.callsign, aircraft.major_carrier);
+    if (icon) {
+      return { icon: icon, rotates: false };
+    }
+    return { icon: await load('GENERIC'), rotates: true };
   }
 
   // Real LEDs vary slightly in brightness. Returns a fixed factor in
@@ -250,15 +176,9 @@
     });
   }
 
-  function clear(canvas) {
-    var context = canvas.getContext('2d');
-    context.clearRect(0, 0, canvas.width, canvas.height);
-  }
-
   window.InPlaneSightAirlines = {
-    clear: clear,
     getCode: getCode,
-    getIcon: getIcon,
+    iconFor: iconFor,
     isHelicopter: isHelicopter,
     ledBrightness: ledBrightness,
     load: load,

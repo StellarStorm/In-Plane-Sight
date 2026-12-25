@@ -20,7 +20,7 @@ live map, and a page for tracking one flight.
 
 It also looks great on a phone!
 
-By default, aircraft positions come from adsb.fi, with adsb.lol as a fallback. No account or API key is needed. Aircraft on the ground are not shown.
+By default, aircraft positions come from adsb.fi, with adsb.lol as a fallback for five minutes whenever adsb.fi fails. No account or API key is needed. Aircraft on the ground are not shown.
 
 ## Getting Started
 
@@ -52,22 +52,7 @@ lon = -74.0060
 radius_nm = 20
 ```
 
-Every setting is optional. Without a `config.toml`, the defaults below are used.
-
-| Setting            | Default           | Description                                   |
-| ------------------ | ----------------- | --------------------------------------------- |
-| `lat`, `lon`       | New York City     | Center of the search area.                    |
-| `radius_nm`        | `20`              | Search radius in nautical miles.              |
-| `source`           | `"internet"`      | ADS-B source: `internet` (adsb.fi, then adsb.lol) or `local` (see below). |
-| `local_url`        | `"http://localhost:8080/data/aircraft.json"` | dump1090/readsb `aircraft.json` used when `source = "local"`. |
-| `refresh_seconds`  | `15`              | How often aircraft data is refreshed.         |
-| `time_format`      | `"24"`            | `"12"` or `"24"` hour clock.                  |
-| `font_thickness`   | `"normal"`        | LED font weight: `normal` or `bold`.          |
-| `aircraft_type_format` | `"code"`      | `code` (e.g. `B738`) or `description` (e.g. `BOEING 737-800`). |
-| `flicker_enabled`  | `true`            | LED flicker effect.                           |
-| `flicker_strength` | `0.1`             | Flicker amount, from 0 to 0.4.                |
-| `host`, `port`     | `0.0.0.0`, `8000` | Address the server listens on.                |
-| `log_level`        | `"INFO"`          | Python logging level, for every part of the app. |
+Every setting is optional. [`config.example.toml`](config.example.toml) describes each one and shows its default.
 
 The app will not start if `config.toml` contains an unknown setting or an invalid value. The error message lists each problem by setting name.
 
@@ -151,7 +136,7 @@ The app only needs each flight's origin and destination, which do not change dur
 | Flight Plan Update Information  | Picks up diversions and route changes.    |
 | Flight Amendment Information    | Picks up diversions and route changes.    |
 
-A flight that took off before the app started has no route until it lands (unless it took off while the app was stopped, since the queue keeps those messages), except a flight you were tracking (see below). To cover overhead flights straight after a restart, you can also add track messages for just the en route centres around you (for example `ZNY` near New York). `Track Messages - 1 Min Update` is much lighter than `Track Messages - ALL`. With [regional airline data](#regional-airline-data-optional) set up, track messages are not needed: TFMS gives every airborne flight its route within a minute or two.
+A flight that took off before the app started has no route until it lands (unless it took off while the app was stopped, since the queue keeps those messages), except a flight you were tracking (see below). To cover overhead flights straight after a restart, you can also add track messages for just the en route centers around you (for example `ZNY` near New York). `Track Messages - 1 Min Update` is much lighter than `Track Messages - ALL`. With [regional airline data](#regional-airline-data-optional) set up, track messages are not needed: TFMS gives every airborne flight its route within a minute or two.
 
 ### Enabling Route Data
 
@@ -182,7 +167,7 @@ The broker's certificate is checked against the Mozilla root certificates instal
 ### Behaviour and Limitations
 
 - The app reads from your persistent queue. Do not run another consumer, such as the FAA Jumpstart kit, on the same queue at the same time.
-- Routes are stored in memory only. The queue is persistent, though, so while the app is stopped the FAA's messages wait in it (up to its size limit) and are read when the app starts again, so flights that departed while it was down get their routes back. Those messages count as new when they are read. Flights near you get their routes back within seconds if you subscribe to track messages for your local centres.
+- Routes are stored in memory only. The queue is persistent, though, so while the app is stopped the FAA's messages wait in it (up to its size limit) and are read when the app starts again, so flights that departed while it was down get their routes back. Those messages count as new when they are read. Flights near you get their routes back within seconds if you subscribe to track messages for your local centers.
 - The one exception is a flight you track: its route is saved to `.in-plane-sight/tracked-routes.json`, so if the app restarts mid-flight and you track it again, its route still shows even though the FAA will not send it again until the flight lands. The board does not resume tracking by itself after a restart. A saved route is used only when the FAA has no route for the flight, and only for the same aircraft (by its ADS-B address), since airlines reuse flight numbers. It is deleted when the FAA reports that flight landed or cancelled (whether or not it is still being tracked; another flight with the same number does not count), or `route_ttl_hours` after it was saved, and it is not used while route data is turned off. The file is written only when a tracked flight's route is first known or changes, so it causes almost no disk writes.
 - A route expires `route_ttl_hours` (default 20) after the app last read a message giving the flight's origin and destination. Looking a route up does not extend it. Expired routes are removed every minute. If you subscribe only to departure messages, keep this longer than the longest flight that may pass overhead; otherwise its route expires before it arrives.
 - With `log_level = "DEBUG"`, each `/aircraft` request logs how many aircraft had a known route and how many routes are stored.

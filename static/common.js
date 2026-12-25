@@ -17,6 +17,14 @@ window.InPlaneSight = {
         return aircraft.aircraft_type || aircraft.description || '';
     },
 
+    // Origin and destination, or '' unless both are known. Works for an
+    // aircraft or a departure.
+    routeLabel(flight, separator) {
+        return flight.origin && flight.destination
+            ? flight.origin_display + separator + flight.destination_display
+            : '';
+    },
+
     // Rejects on a non-OK status, so an upstream outage (503) shows as a
     // failed fetch rather than as an empty sky.
     fetchJson(url) {

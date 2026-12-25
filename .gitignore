@@ -26,3 +26,5 @@ static/airline-icons/*.png
 
 # Don't include local route-specific files
 .in-plane-sight/
+
+.claude

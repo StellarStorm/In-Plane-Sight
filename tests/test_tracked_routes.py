@@ -2,16 +2,17 @@ import json
 
 import pytest
 
-from sources.tracked_routes import TrackedRoutes
+from ips.tracked_routes import TrackedRoutes
+from tests.helpers import Clock
 
 
 @pytest.fixture
 def clock():
-    return [1794760930.0]  # 2026-11-15 16:42:10 UTC
+    return Clock(1794760930.0)  # 2026-11-15 16:42:10 UTC
 
 
 def make_store(path, clock, ttl_seconds=3600):
-    return TrackedRoutes(path, ttl_seconds=ttl_seconds, clock=lambda: clock[0])
+    return TrackedRoutes(path, ttl_seconds=ttl_seconds, clock=clock)
 
 
 def test_routes_survive_a_restart_for_the_same_aircraft(tmp_path, clock):
@@ -54,7 +55,7 @@ def test_writes_only_when_a_route_is_new_or_changes(
 
     monkeypatch.setattr(store, '_save', counting_save)
     store.remember('DAL1', 'a00001', 'KATL', 'KPDX')
-    clock[0] += 15
+    clock.now += 15
     store.remember('DAL1', 'a00001', 'KATL', 'KPDX')
     assert len(writes) == 1
     store.remember('DAL1', 'a00001', 'KATL', 'KJAX')  # diverted
@@ -95,9 +96,9 @@ def test_routes_expire_and_are_dropped_from_the_file(tmp_path, clock):
     path = tmp_path / 'tracked-routes.json'
     store = make_store(path, clock)
     store.remember('DAL1', 'a00001', 'KATL', 'KPDX')
-    clock[0] += 3599
+    clock.now += 3599
     assert store.get('DAL1', 'a00001') == ('KATL', 'KPDX')
-    clock[0] += 1
+    clock.now += 1
     assert store.get('DAL1', 'a00001') is None
     assert make_store(path, clock).get('DAL1', 'a00001') is None
 
@@ -109,9 +110,9 @@ def test_routes_expire_and_are_dropped_from_the_file(tmp_path, clock):
 def test_saved_times_in_the_future_count_as_now(tmp_path, clock):
     path = tmp_path / 'tracked-routes.json'
     make_store(path, clock).remember('DAL1', 'a00001', 'KATL', 'KPDX')
-    clock[0] -= 86400  # the clock went backwards
+    clock.now -= 86400  # the clock went backwards
     store = make_store(path, clock)
-    clock[0] += 3600
+    clock.now += 3600
     assert store.get('DAL1', 'a00001') is None
 
 

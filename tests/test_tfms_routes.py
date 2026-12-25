@@ -1,7 +1,7 @@
-import main
-from sources.base import Aircraft
-from sources.swift_routes import FlightRouteUpdate, RouteIndex
-from sources.tfms_routes import TfmsRouteIndex, parse_routes
+from ips.base import Aircraft
+from ips.faa.fdps_routes import FlightRouteUpdate
+from ips.faa.tfms_routes import TfmsRouteIndex, parse_routes
+from tests.helpers import Clock
 
 # Flight tags trimmed from real TFMS R14 Flight Data messages.
 TFMS_MESSAGE = """<ds:tfmDataService><fltdOutput>
@@ -21,26 +21,8 @@ TFMS_MESSAGE = """<ds:tfmDataService><fltdOutput>
 """
 
 
-class Clock:
-    def __init__(self):
-        self.now = 1000.0
-
-    def __call__(self) -> float:
-        return self.now
-
-
 def aircraft(callsign: str) -> Aircraft:
-    return Aircraft(
-        icao='a1b2c3',
-        callsign=callsign,
-        lat=38.1,
-        lon=-120.5,
-        altitude_ft=20000,
-        speed_kts=400,
-        heading=90,
-        aircraft_type='B38M',
-        vertical_rate_fpm=0,
-    )
+    return Aircraft('a1b2c3', callsign)
 
 
 def test_parse_reads_routes_from_position_updates_only():
@@ -61,23 +43,19 @@ def test_routes_expire_after_ten_minutes_without_an_update():
     assert index.lookup_many(['SWA1982']) == {}
 
 
-def test_tfms_fills_routes_fdps_lacks_and_fdps_wins_a_conflict(monkeypatch):
-    tfms = TfmsRouteIndex()
-    tfms.handle_message(TFMS_MESSAGE, {})
-    fdps = RouteIndex()
-    fdps.apply(FlightRouteUpdate('gufi', 'ASP864', 'KRSW', 'KDTW', 'ACTIVE'))
-    monkeypatch.setattr(main, 'route_index', None)
-    monkeypatch.setattr(main, 'tfms_route_index', tfms)
-
-    routes = main.add_routes([aircraft('SWA1982'), aircraft('ASP864')])
+def test_tfms_fills_routes_fdps_lacks_and_fdps_wins_a_conflict(flight_data):
+    flight_data.tfms_routes.handle_message(TFMS_MESSAGE, {})
+    routes = flight_data.enrich([aircraft('SWA1982'), aircraft('ASP864')])
     assert [(item.origin, item.destination) for item in routes] == [
         ('KSFO', 'KDAL'),
         ('KI69', 'CYYZ'),
     ]
     assert routes[0].origin_display == 'SFO'
 
-    monkeypatch.setattr(main, 'route_index', fdps)
-    routes = main.add_routes([aircraft('SWA1982'), aircraft('ASP864')])
+    flight_data.fdps_routes.apply(
+        FlightRouteUpdate('gufi', 'ASP864', 'KRSW', 'KDTW', 'ACTIVE')
+    )
+    routes = flight_data.enrich([aircraft('SWA1982'), aircraft('ASP864')])
     assert [(item.origin, item.destination) for item in routes] == [
         ('KSFO', 'KDAL'),
         ('KRSW', 'KDTW'),

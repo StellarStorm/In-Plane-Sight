@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InPlaneSight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --board: #06070d;
+        --white: #f4f5f7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #020308;
+      }
+      body {
+        font-family: "Press Start 2P", monospace;
+        color: var(--white);
+      }
+      #board {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        display: grid;
+        grid-template-rows: minmax(0, 1fr) 31%;
+        background-color: var(--board);
+        background-image: radial-gradient(
+          circle,
+          rgba(28, 38, 78, 0.72) 0 1.45px,
+          transparent 1.65px
+        );
+        background-size: 15px 15px;
+        isolation: isolate;
+      }
+      #board::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 20;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0.018) 0,
+          rgba(255, 255, 255, 0.018) 1px,
+          transparent 1px,
+          transparent 4px
+        );
+        mix-blend-mode: screen;
+      }
+      #main-display {
+        min-height: 0;
+        display: grid;
+        grid-template-columns: 28.5% minmax(0, 1fr);
+        gap: clamp(28px, 6vw, 96px);
+        align-items: center;
+        padding: clamp(18px, 2.4vw, 36px);
+      }
+      #logo-frame {
+        width: 100%;
+        aspect-ratio: 1/1;
+        display: grid;
+        place-items: center;
+      }
+      #airline-logo {
+        display: none;
+        width: 88%;
+        height: 88%;
+        transform-origin: center;
+      }
+      #plane-fallback {
+        font-family: sans-serif;
+        font-size: clamp(72px, 10vw, 150px);
+        line-height: 1;
+        color: rgba(136, 153, 212, 0.62);
+        transform: rotate(-90deg);
+      }
+      /* Drawn as LEDs instead; the colors are in TEXT_STYLES in board.js. */
+      #board #callsign,
+      #board #aircraft-type,
+      #board #status-line,
+      #board #route-line,
+      #board .metric-label,
+      #board .metric-value {
+        color: transparent;
+      }
+      .led-text-canvas {
+        position: fixed;
+        z-index: 10;
+        pointer-events: none;
+        image-rendering: pixelated;
+      }
+      #flight-summary {
+        min-width: 0;
+        align-self: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: clamp(20px, 4vh, 48px);
+        padding-right: clamp(10px, 4vw, 64px);
+      }
+      #callsign,
+      #route-line,
+      #aircraft-type,
+      #status-line {
+        overflow: hidden;
+        line-height: 1.1;
+        letter-spacing: 0.035em;
+        white-space: nowrap;
+      }
+      #callsign,
+      #route-line {
+        font-size: clamp(44px, 7.4vw, 80px);
+        line-height: 1.08;
+      }
+      #callsign {
+        font-size: clamp(44px, 7.4vw, 116px);
+      }
+      #aircraft-type {
+        font-size: clamp(26px, 4.1vw, 64px);
+      }
+      #status-line {
+        font-size: clamp(15px, 2vw, 31px);
+      }
+      #progress-bar {
+        display: none;
+        width: 100%;
+        height: clamp(28px, 5vw, 70px);
+      }
+      #telemetry {
+        min-height: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, minmax(0, 1fr));
+        column-gap: clamp(18px, 4vw, 72px);
+        align-items: center;
+        padding: clamp(16px, 2.4vw, 36px);
+        border-top: clamp(4px, 0.5vw, 8px) solid #11141d;
+        background: rgba(2, 4, 10, 0.16);
+      }
+      .metric {
+        min-width: 0;
+        display: flex;
+        align-items: baseline;
+        gap: clamp(10px, 1.5vw, 25px);
+        white-space: nowrap;
+      }
+      .metric-label,
+      .metric-value {
+        font-size: clamp(17px, 2.35vw, 38px);
+        line-height: 1.18;
+      }
+      #empty {
+        display: none;
+        grid-column: 1/-1;
+        align-self: center;
+        justify-self: center;
+        color: rgba(255, 255, 255, 0.22);
+        font-size: clamp(18px, 2vw, 32px);
+        letter-spacing: 0.12em;
+      }
+      #utility {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 30;
+        min-height: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px clamp(16px, 2.4vw, 36px);
+        border-top: 2px solid rgba(50, 75, 95, 0.42);
+        background: rgba(3, 5, 10, 0.94);
+        font-size: clamp(8px, 0.8vw, 12px);
+        letter-spacing: 0.06em;
+      }
+      #status-info,
+      #nav-links {
+        display: flex;
+        align-items: center;
+        gap: clamp(14px, 2vw, 30px);
+      }
+      #status-info {
+        color: rgba(93, 242, 255, 0.48);
+      }
+      #utility a {
+        color: rgba(148, 159, 255, 0.72);
+        text-decoration: none;
+      }
+      #utility a:hover {
+        color: #f4f5f7;
+      }
+      /* LedText.add() tags both the text element and its LED canvas overlay
+         (which lives outside #board) with these classes. #logo-frame is
+         tagged in the markup so the icon dims along with the flight text. */
+      .flicker-enabled .flicker-primary {
+        animation: primary-led-flicker 4.7s steps(1, end) infinite;
+      }
+      .flicker-enabled .flicker-telemetry {
+        animation: telemetry-led-flicker 5.9s steps(1, end) infinite;
+      }
+      /* With steps(1, end) each keyframe's value holds until the next one.
+         Per cycle: one long dip, a quick double blink, and a softer sag. */
+      @keyframes primary-led-flicker {
+        0%,
+        20%,
+        53%,
+        55.5%,
+        84%,
+        100% {
+          opacity: 1;
+        }
+        17%,
+        52%,
+        54% {
+          opacity: var(--flicker-low, 0.9);
+        }
+        80% {
+          opacity: var(--flicker-soft, 0.95);
+        }
+      }
+      @keyframes telemetry-led-flicker {
+        0%,
+        33%,
+        67%,
+        69.5%,
+        94%,
+        100% {
+          opacity: 1;
+        }
+        30%,
+        66%,
+        68% {
+          opacity: var(--flicker-mid, 0.945);
+        }
+        91% {
+          opacity: var(--flicker-soft, 0.95);
+        }
+      }
+      /* Small screens (phone portrait or landscape): put the utility bar in
+         the page flow so it never covers the telemetry. */
+      @media (max-width: 700px), (max-height: 500px) {
+        html,
+        body {
+          height: 100dvh;
+        }
+        #progress-bar {
+          height: 28px;
+        }
+        body {
+          display: flex;
+          flex-direction: column;
+        }
+        #board {
+          flex: 1;
+          min-height: 0;
+          height: auto;
+          width: 100%;
+          background-size: 12px 12px;
+        }
+        #utility {
+          position: static;
+          min-height: 0;
+          font-size: 9px;
+        }
+      }
+      /* Phone landscape: keep the side-by-side layout but size by height.
+         Chosen by orientation, not width, because many phones are under
+         700px wide even when held sideways. */
+      @media (max-height: 500px) and (orientation: landscape) {
+        #main-display {
+          gap: 5vw;
+          padding: 3vh 4vw;
+        }
+        #logo-frame {
+          max-width: 52vh;
+          justify-self: center;
+        }
+        #plane-fallback {
+          font-size: 30vh;
+        }
+        #flight-summary {
+          gap: 3vh;
+        }
+        #callsign,
+        #route-line {
+          font-size: clamp(24px, 14vh, 116px);
+        }
+        #aircraft-type {
+          font-size: clamp(14px, 7.5vh, 64px);
+        }
+        #status-line {
+          font-size: clamp(10px, 4vh, 31px);
+        }
+        #telemetry {
+          padding: 2vh 4vw;
+          border-top-width: 4px;
+          column-gap: 3vw;
+        }
+        .metric {
+          gap: 1vw;
+        }
+        .metric-label,
+        .metric-value {
+          font-size: clamp(9px, min(5vh, 1.9vw), 38px);
+        }
+      }
+      /* Phone portrait: stack the logo above the flight details, and lay the
+         telemetry out as a 2-column grid of label-over-value cells. */
+      @media (max-width: 700px) and (orientation: portrait) {
+        #board {
+          grid-template-rows: minmax(0, 1fr) auto;
+        }
+        #main-display {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-rows: auto auto;
+          align-content: center;
+          justify-items: center;
+          gap: clamp(16px, 4vh, 40px);
+          padding: 20px 16px;
+        }
+        #logo-frame {
+          width: min(46vw, 28vh);
+        }
+        #plane-fallback {
+          font-size: min(30vw, 18vh);
+        }
+        #flight-summary {
+          width: 100%;
+          align-items: center;
+          gap: clamp(10px, 2.2vh, 24px);
+          padding-right: 0;
+        }
+        #flight-summary > div {
+          max-width: 100%;
+        }
+        #callsign,
+        #route-line {
+          font-size: clamp(24px, 10vw, 56px);
+        }
+        #aircraft-type {
+          font-size: clamp(14px, 5.6vw, 32px);
+          text-align: center;
+        }
+        #status-line {
+          font-size: clamp(10px, 3.4vw, 18px);
+        }
+        #telemetry {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-template-rows: none;
+          gap: clamp(12px, 2.4vh, 24px) 16px;
+          padding: 16px 16px clamp(16px, 3vh, 28px);
+          border-top-width: 4px;
+        }
+        .metric {
+          flex-direction: column;
+          align-items: center;
+          gap: 6px;
+        }
+        .metric:nth-child(5) {
+          grid-column: 1 / -1;
+        }
+        .metric-label,
+        .metric-value {
+          font-size: clamp(11px, 4vw, 22px);
+        }
+        #empty {
+          font-size: 12px;
+          line-height: 1.6;
+          text-align: center;
+          padding: 12px 0;
+        }
+        #utility {
+          flex-wrap: wrap;
+          gap: 8px 16px;
+          padding: 8px 16px;
+        }
+        #status-info {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+        #nav-links {
+          gap: 16px;
+          margin-left: auto;
+        }
+        #utility a {
+          padding: 6px 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flicker-enabled .flicker-primary,
+        .flicker-enabled .flicker-telemetry {
+          animation: none;
+        }
+      }
+    </style>
+    </head>
+
+    <body>
+      <main id="board">
+        <section id="main-display">
+          <div id="logo-frame" class="flicker-primary">
+          <canvas id="airline-logo" width="320" height="320" aria-label="Airline logo"></canvas><span
+            id="plane-fallback">&#9992;&#xFE0E;</span>
+          </div>
+          <div id="flight-summary">
+            <div id="callsign">------</div>
+            <div id="aircraft-type">----</div>
+            <div id="status-line"></div>
+            <div id="route-line"></div>
+            <canvas id="progress-bar" class="flicker-primary" aria-hidden="true"></canvas>
+          </div>
+          </section>
+          <section id="telemetry">
+        <div class="metric">
+          <span class="metric-label">Alt:</span><span class="metric-value" id="s-alt">--</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Spd:</span><span class="metric-value" id="s-spd">--</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Dist:</span><span class="metric-value" id="s-dist">--</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Trk:</span><span class="metric-value" id="s-trk">--</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Vr:</span><span class="metric-value" id="s-vr">--</span>
+        </div>
+        <div id="empty">NO AIRCRAFT IN RANGE</div>
+        </section>
+        </main>
+        <aside id="utility">
+          <div id="status-info">
+        <span id="aircraft-count">-- AIRCRAFT IN RANGE</span><span id="updated">UPDATED --</span>
+        </div>
+        <nav id="nav-links"><a href="/track">TRACK</a><a href="/list">LIST</a><a href="/map">MAP</a></nav>
+        </aside>
+        <script src="/static/common.js"></script>
+        <script src="/static/js/airline-icons.js"></script>
+        <script src="/static/js/led-glyphs.js"></script>
+        <script src="/static/js/led-text.js"></script>
+        <script src="/static/js/board.js"></script>
+    </body>
+</html>

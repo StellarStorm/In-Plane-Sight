@@ -13,7 +13,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from threading import Lock
 
-from .logging_config import get_logger
+from ips.callsigns import normalize_callsign
+from ips.logging_config import get_logger
 
 logger = get_logger(__name__)
 
@@ -37,7 +38,7 @@ class TrackedRoutes:
 
     def get(self, callsign: str, icao: str) -> tuple[str, str] | None:
         with self._lock:
-            route = self._routes.get(_normalize(callsign))
+            route = self._routes.get(normalize_callsign(callsign))
             if (
                 route is None
                 or route.icao != icao.lower()
@@ -51,7 +52,7 @@ class TrackedRoutes:
     ) -> None:
         now = self._clock()
         route = SavedRoute(
-            _normalize(callsign), icao.lower(), origin, destination, now
+            normalize_callsign(callsign), icao.lower(), origin, destination, now
         )
         with self._lock:
             current = self._routes.get(route.callsign)
@@ -74,7 +75,7 @@ class TrackedRoutes:
         airports; None matches any. Flight numbers are reused, so another
         flight finishing must not remove this one's route."""
         with self._lock:
-            route = self._routes.get(_normalize(callsign))
+            route = self._routes.get(normalize_callsign(callsign))
             if route is None:
                 return
             if origin is not None and route.origin != origin.upper():
@@ -83,7 +84,7 @@ class TrackedRoutes:
                 destination.upper()
             ):
                 return
-            del self._routes[route.callsign]
+            self._routes.pop(route.callsign)
             self._save(self._clock())
 
     def _expired(self, route: SavedRoute, now: float) -> bool:
@@ -103,7 +104,7 @@ class TrackedRoutes:
         except FileNotFoundError:
             return {}
         except (OSError, ValueError, KeyError, TypeError) as error:
-            logger.warning('Ignoring saved routes in %s: %s', self._path, error)
+            logger.warning(f'Ignoring saved routes in {self._path}: {error}')
             return {}
         return {
             route.callsign: route
@@ -137,11 +138,7 @@ class TrackedRoutes:
                 os.fsync(file.fileno())
             os.replace(temporary, self._path)
         except OSError as error:
-            logger.warning('Could not save routes to %s: %s', self._path, error)
-
-
-def _normalize(callsign: str) -> str:
-    return ''.join(callsign.split()).upper()
+            logger.warning(f'Could not save routes to {self._path}: {error}')
 
 
 def _format_time(timestamp: float) -> str:

@@ -5,12 +5,9 @@ from dataclasses import dataclass, replace
 from datetime import datetime
 from threading import Lock
 
-from .tfms_carriers import FLIGHT_TAG
+from ips.callsigns import normalize_callsign
+from ips.faa.tfms import parse_flights
 
-ATTRIBUTE = re.compile(
-    r'\b(acid|flightRef|depArpt|arrArpt|msgType|fdTrigger|sensitivity)='
-    r'"([^"]*)"'
-)
 # The takeoff time TFMS expects, with how it knows it: SCHEDULED from the
 # airline's timetable, PROPOSED from the filed flight plan, ESTIMATED or
 # METERED once the airline or air traffic control has updated it, and ACTUAL
@@ -45,30 +42,20 @@ class Departure:
 def parse_departures(payload: str | bytes) -> list[tuple[str, Departure]]:
     """(TFMS flight id, departure) for each flight in a TFMS Flight Data
     message that gives a takeoff time or reports the flight arrived."""
-    if isinstance(payload, bytes):
-        payload = payload.decode('utf-8', 'replace')
-    tags = list(FLIGHT_TAG.finditer(payload))
     departures = []
-    for number, tag in enumerate(tags):
-        attributes = dict(ATTRIBUTE.findall(tag.group(1)))
+    for callsign, attributes, body in parse_flights(payload):
         # Position updates, most of the feed, never carry times.
         if attributes.get('msgType') == 'trackInformation':
-            continue
-        if attributes.get('sensitivity', 'A') != 'A':
             continue
         # When a flight is late with no new estimate, TFMS keeps moving its
         # planned time to the current minute, which would hide the real one.
         if attributes.get('fdTrigger') == 'UPDATE_DEPARTURE_TIMEOUT':
             continue
-        callsign = ' '.join(attributes.get('acid', '').split()).upper()
-        flight_ref = attributes.get('flightRef', '')
-        if not callsign or not flight_ref:
+        flight_ref = attributes.get('flightRef')
+        if not flight_ref:
             continue
-        end = (
-            tags[number + 1].start() if number + 1 < len(tags) else len(payload)
-        )
-        etd = ETD.search(payload, tag.end(), end)
-        status = FLIGHT_STATUS.search(payload, tag.end(), end)
+        etd = ETD.search(body)
+        status = FLIGHT_STATUS.search(body)
         arrived = attributes.get('msgType') == 'arrivalInformation' or (
             status is not None and status.group(1) == 'COMPLETED'
         )
@@ -102,14 +89,10 @@ class DepartureIndex:
     after a restart a flight is unknown until its next update.
     """
 
-    CLEANUP_INTERVAL_SECONDS = 60
-
     def __init__(self, clock=time.time):
         self._clock = clock
         self._lock = Lock()
         self._departures: dict[str, Departure] = {}
-        self._flight_refs_by_callsign: dict[str, set[str]] = {}
-        self._last_cleanup_at = clock()
 
     def __len__(self) -> int:
         with self._lock:
@@ -129,31 +112,19 @@ class DepartureIndex:
             if known.kind == 'departed' or not update.kind:
                 update = replace(update, time=known.time, kind=known.kind)
             update = replace(update, arrived=known.arrived or update.arrived)
-            if known.callsign != update.callsign:
-                self._forget(flight_ref)
         elif not update.kind:
             return
         self._departures[flight_ref] = update
-        self._flight_refs_by_callsign.setdefault(update.callsign, set()).add(
-            flight_ref
-        )
 
-    def expire(self) -> int:
-        """Drop flights that are over. Scans at most once a minute, and
-        returns how many were dropped."""
+    def expire(self) -> None:
+        """Drop flights that are over."""
         now = self._clock()
-        if now - self._last_cleanup_at < self.CLEANUP_INTERVAL_SECONDS:
-            return 0
         with self._lock:
-            over = [
-                flight_ref
+            self._departures = {
+                flight_ref: departure
                 for flight_ref, departure in self._departures.items()
-                if not _current(departure, now)
-            ]
-            for flight_ref in over:
-                self._forget(flight_ref)
-            self._last_cleanup_at = now
-        return len(over)
+                if _current(departure, now)
+            }
 
     def lookup(self, callsign: str | None) -> Departure | None:
         """The flight with this callsign that is in the air or departs next.
@@ -161,30 +132,18 @@ class DepartureIndex:
         Flight numbers are often reused for several legs a day, so a flight
         that took off and has not arrived comes first, then the next one to
         take off."""
-        callsign = ' '.join((callsign or '').split()).upper()
+        callsign = normalize_callsign(callsign)
         now = self._clock()
         with self._lock:
             current = [
-                self._departures[flight_ref]
-                for flight_ref in self._flight_refs_by_callsign.get(
-                    callsign, ()
-                )
-                if _current(self._departures[flight_ref], now)
+                departure
+                for departure in self._departures.values()
+                if departure.callsign == callsign and _current(departure, now)
             ]
         departed = [item for item in current if item.kind == 'departed']
         if departed:
             return max(departed, key=_departure_time)
         return min(current, key=_departure_time, default=None)
-
-    def _forget(self, flight_ref: str) -> None:
-        departure = self._departures.pop(flight_ref, None)
-        if departure is None:
-            return
-        flight_refs = self._flight_refs_by_callsign.get(departure.callsign)
-        if flight_refs is not None:
-            flight_refs.discard(flight_ref)
-            if not flight_refs:
-                del self._flight_refs_by_callsign[departure.callsign]
 
 
 def _departure_time(departure: Departure) -> float:

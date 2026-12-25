@@ -13,7 +13,7 @@ Settings are read from ``config.toml`` (all optional; see
 import os
 import tomllib
 from pathlib import Path
-from typing import Literal
+from typing import Literal, get_args
 
 from pydantic import (
     BaseModel,
@@ -32,7 +32,7 @@ from pydantic_settings import (
     SettingsConfigDict,
 )
 
-from sources.logging_config import get_logger
+from ips.logging_config import get_logger
 
 ENV_PREFIX = 'IPS_'
 # Lets tests and unusual installs point at another file.
@@ -164,15 +164,12 @@ class Config(BaseSettings):
         except ValidationError as error:
             section = info.field_name
             logger.warning(
-                '%s is turned off because the [%s] settings are '
-                'incomplete:\n%s\nFill these in (in config.toml or as IPS_%s_* '
-                'environment variables), or comment the entire [%s] section '
-                'to hide this warning.',
-                FEED_PURPOSES[section],
-                section,
-                describe_errors(error),
-                section.upper(),
-                section,
+                f'{FEED_PURPOSES[section]} is turned off because the '
+                f'[{section}] settings are incomplete:\n'
+                f'{describe_errors(error)}\n'
+                f'Fill these in (in config.toml or as IPS_{section.upper()}_* '
+                f'environment variables), or comment the entire [{section}] '
+                'section to hide this warning.'
             )
             return None
 
@@ -231,11 +228,10 @@ def unknown_env_vars(environ) -> list[str]:
     known = set()
     for name, field in Config.model_fields.items():
         known.add(name)
-        nested = field.annotation
-        if isinstance(nested, type) and issubclass(nested, BaseModel):
-            known.update(f'{name}_{sub}' for sub in nested.model_fields)
-    known.update(f'swift_{sub}' for sub in SwiftConfig.model_fields)
-    known.update(f'tfms_{sub}' for sub in TfmsConfig.model_fields)
+        # The feeds are optional, so their type is `SwiftConfig | None`.
+        for nested in (field.annotation, *get_args(field.annotation)):
+            if isinstance(nested, type) and issubclass(nested, BaseModel):
+                known.update(f'{name}_{sub}' for sub in nested.model_fields)
     return sorted(
         key
         for key in environ

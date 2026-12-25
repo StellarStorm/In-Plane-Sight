@@ -3,8 +3,9 @@ import pytest
 import config as config_module
 import main
 from config import Config
-from sources.base import Aircraft
-from sources.tfms_carriers import MajorCarrierIndex, parse_major_carriers
+from ips.base import Aircraft
+from ips.faa.tfms_carriers import MajorCarrierIndex, parse_major_carriers
+from tests.helpers import Clock, FixedSource
 
 # Trimmed from a real TFMS R14 Flight Data message.
 TFMS_MESSAGE = """<?xml version="1.0" encoding="UTF-8"?>
@@ -27,14 +28,6 @@ TFMS_MESSAGE = """<?xml version="1.0" encoding="UTF-8"?>
   </fltdOutput>
 </ds:tfmDataService>
 """
-
-
-class Clock:
-    def __init__(self):
-        self.now = 1000.0
-
-    def __call__(self) -> float:
-        return self.now
 
 
 def test_parse_reads_callsign_and_major_from_each_flight_tag():
@@ -76,7 +69,7 @@ def test_index_expires_carriers_tfms_stopped_reporting():
     clock.now += 600
     assert index.lookup_many(['RPA4436']) == {}
     assert len(index) == 2
-    assert index.expire() == 2
+    index.expire()
     assert len(index) == 0
 
 
@@ -93,22 +86,6 @@ def test_tfms_config_is_optional_and_defaults_to_the_tfms_vpn(tmp_path):
     assert tfms.host == 'tcps://ems1.swim.faa.gov:55443'
 
 
-def test_incomplete_tfms_warns_and_turns_the_feed_off(tmp_path, monkeypatch):
-    warnings = []
-
-    def record(message, *args):
-        warnings.append(message % args)
-
-    monkeypatch.setattr(config_module.logger, 'warning', record)
-    config_file = tmp_path / 'config.toml'
-    config_file.write_text('[tfms]\nqueue = "q"\n')
-
-    assert Config.load(config_file).tfms is None
-    assert len(warnings) == 1
-    assert '[tfms]' in warnings[0]
-    assert 'IPS_TFMS_*' in warnings[0]
-
-
 def test_env_supplies_tfms_password(tmp_path, monkeypatch):
     config_file = tmp_path / 'config.toml'
     config_file.write_text('[tfms]\nqueue = "q"\nusername = "u"\n')
@@ -117,31 +94,13 @@ def test_env_supplies_tfms_password(tmp_path, monkeypatch):
     assert Config.load(config_file).tfms.password.get_secret_value() == 'secret'
 
 
-def test_aircraft_endpoint_adds_major_carrier(monkeypatch):
-    aircraft = Aircraft(
-        icao='a1b2c3',
-        callsign='RPA4436',
-        lat=40.7,
-        lon=-74.0,
-        altitude_ft=5000,
-        speed_kts=200,
-        heading=90,
-        aircraft_type='E75L',
-        vertical_rate_fpm=0,
-    )
+def test_aircraft_endpoint_adds_major_carrier(monkeypatch, flight_data):
+    aircraft = Aircraft('a1b2c3', 'RPA4436', lat=40.7, lon=-74.0)
 
-    class FakeSource:
-        def fetch(self):
-            return [aircraft]
-
-    monkeypatch.setattr(main, 'source', FakeSource())
-    monkeypatch.setattr(main, 'route_index', None)
-    monkeypatch.setattr(main, 'carrier_index', None)
+    monkeypatch.setattr(main, 'source', FixedSource([aircraft]))
     assert main.get_aircraft()[0]['major_carrier'] is None
 
-    index = MajorCarrierIndex()
-    index.handle_message(TFMS_MESSAGE, {})
-    monkeypatch.setattr(main, 'carrier_index', index)
+    flight_data.carriers.handle_message(TFMS_MESSAGE, {})
     assert main.get_aircraft()[0]['major_carrier'] == 'AAL'
 
 

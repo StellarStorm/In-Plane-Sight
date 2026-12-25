@@ -227,7 +227,7 @@
         </p>
       </form>
 
-      <nav><a href="/">BOARD</a><a href="/map">MAP</a><a href="/list">LIST</a></nav>
+      <nav><a href="/">BOARD</a><a href="/list">LIST</a><a href="/map">MAP</a></nav>
     </main>
 
     <script src="/static/common.js"></script>
@@ -292,9 +292,9 @@
         el.style.display = "block";
         el.setAttribute("aria-label", Math.round(state.progress * 100) + "% of the way");
         document.getElementById("progress-origin").textContent =
-          a.origin_display || a.origin;
+          a.origin_display;
         document.getElementById("progress-destination").textContent =
-          a.destination_display || a.destination;
+          a.destination_display;
         document.getElementById("progress-fill").style.width = percent;
         document.getElementById("progress-plane").style.left = percent;
       }
@@ -318,26 +318,12 @@
         }
         var departure = state.departure;
         if (state.status === "waiting" && departure) {
-          if (departure.origin && departure.destination) {
-            addDetail(
-              details,
-              "Route",
-              (departure.origin_display || departure.origin) +
-                " → " +
-                (departure.destination_display || departure.destination),
-            );
-          }
+          addDetail(details, "Route", InPlaneSight.routeLabel(departure, " → "));
           addDetail(details, "Not yet seen", "Waiting for it to appear on ADS-B");
         }
         if (a) {
-          if (a.origin && a.destination && state.progress == null) {
-            addDetail(
-              details,
-              "Route",
-              (a.origin_display || a.origin) +
-                " → " +
-                (a.destination_display || a.destination),
-            );
+          if (state.progress == null) {
+            addDetail(details, "Route", InPlaneSight.routeLabel(a, " → "));
           }
           addDetail(
             details,

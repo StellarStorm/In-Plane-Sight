@@ -5,34 +5,22 @@ from dataclasses import asdict
 import httpx2
 import pytest
 
-from sources.base import Aircraft, AircraftSource, SourceError, parse_aircraft
-from sources.cache import CachedSource
-from sources.fallback import FallbackSource
-from sources.internet import (
+from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
+from ips.cache import CachedSource
+from ips.fallback import Cooldown, FallbackSource
+from ips.internet import (
     ADSB_FI_CALLSIGN_URL,
     ADSB_LOL_CALLSIGN_URL,
-    AdsbFiSource,
-    AdsbLolSource,
+    InternetSource,
+    area_source,
     lookup_callsign,
 )
-from sources.local import LocalSource
-
-
-def make_aircraft(icao: str) -> Aircraft:
-    return Aircraft(
-        icao=icao,
-        callsign=None,
-        lat=39.95,
-        lon=-75.16,
-        altitude_ft=None,
-        speed_kts=None,
-        heading=None,
-        aircraft_type=None,
-        vertical_rate_fpm=None,
-    )
-
+from ips.local import LocalSource
+from tests.helpers import Clock
 
 REAL_CLIENT = httpx2.Client
+FI_URL = 'https://opendata.adsb.fi/api/v3/lat/1/lon/2/dist/3'
+LOL_URL = 'https://api.adsb.lol/v2/lat/1/lon/2/dist/3'
 
 
 def mock_client(handler) -> httpx2.Client:
@@ -70,9 +58,10 @@ def upstream(monkeypatch):
     payloads: dict[str, object] = {}
     requested_urls: list[str] = []
     monkeypatch.setattr(
-        'sources.internet.httpx2.Client',
+        'ips.internet.httpx2.Client',
         client_factory(json_responder(payloads, requested_urls)),
     )
+    monkeypatch.setattr('ips.internet.primary_cooldown', Cooldown())
     return payloads, requested_urls
 
 
@@ -137,14 +126,6 @@ def test_parse_aircraft_handles_missing_and_ground_values():
 
     assert aircraft == Aircraft(
         icao='',
-        callsign=None,
-        lat=None,
-        lon=None,
-        altitude_ft=None,
-        speed_kts=None,
-        heading=None,
-        aircraft_type=None,
-        vertical_rate_fpm=None,
         on_ground=True,
     )
 
@@ -152,32 +133,8 @@ def test_parse_aircraft_handles_missing_and_ground_values():
     assert asdict(aircraft)['destination'] is None
 
 
-def test_aircraft_route_fields_are_serializable():
-    aircraft = make_aircraft('abc123')
-    aircraft.origin = 'KPHL'
-    aircraft.destination = 'KDEN'
-
-    assert asdict(aircraft)['origin'] == 'KPHL'
-    assert asdict(aircraft)['destination'] == 'KDEN'
-
-
-@pytest.mark.parametrize(
-    ('source_type', 'expected_url'),
-    [
-        (
-            AdsbLolSource,
-            'https://api.adsb.lol/v2/lat/39.95/lon/-75.16/dist/25',
-        ),
-        (
-            AdsbFiSource,
-            'https://opendata.adsb.fi/api/v3/lat/39.95/lon/-75.16/dist/25',
-        ),
-    ],
-)
-def test_internet_sources_parse_aircraft_and_filter_missing_positions(
+def test_internet_source_parses_aircraft_and_filters_missing_positions(
     upstream,
-    source_type: type[AdsbLolSource] | type[AdsbFiSource],
-    expected_url: str,
 ):
     valid_aircraft = {
         'hex': 'abc123',
@@ -197,11 +154,11 @@ def test_internet_sources_parse_aircraft_and_filter_missing_positions(
         ]
     }
     payloads, requested_urls = upstream
-    payloads[expected_url] = payload
+    payloads[LOL_URL] = payload
 
-    aircraft = source_type(39.95, -75.16, 25).fetch()
+    aircraft = InternetSource(LOL_URL).fetch()
 
-    assert requested_urls == [expected_url]
+    assert requested_urls == [LOL_URL]
     assert aircraft == [
         Aircraft(
             icao='abc123',
@@ -229,7 +186,7 @@ def test_local_source_parses_dump1090_aircraft_list(
     requested_urls: list[str] = []
     url = 'http://receiver.test/aircraft.json'
     monkeypatch.setattr(
-        'sources.local.httpx2.Client',
+        'ips.local.httpx2.Client',
         client_factory(json_responder({url: payload}, requested_urls)),
     )
 
@@ -249,8 +206,8 @@ class FailingSource(AircraftSource):
 
 
 def test_cached_source_refetches_when_ttl_expires(monkeypatch):
-    first_result = [make_aircraft('abc123')]
-    second_result = [make_aircraft('def456')]
+    first_result = [Aircraft('abc123')]
+    second_result = [Aircraft('def456')]
     source = SequenceSource([first_result, second_result])
     cached = CachedSource(source, ttl_seconds=1)
     times = iter([10.0, 10.5, 11.0])
@@ -258,7 +215,7 @@ def test_cached_source_refetches_when_ttl_expires(monkeypatch):
     def clock() -> float:
         return next(times)
 
-    monkeypatch.setattr('sources.cache.time.monotonic', clock)
+    monkeypatch.setattr('ips.cache.time.monotonic', clock)
 
     assert cached.fetch() == first_result
     assert cached.fetch() == first_result
@@ -273,7 +230,7 @@ class SlowSource(AircraftSource):
     def fetch(self) -> list[Aircraft]:
         self.fetch_count += 1
         time.sleep(0.1)
-        return [make_aircraft('abc123')]
+        return [Aircraft('abc123')]
 
 
 def test_cached_source_makes_one_upstream_call_for_concurrent_polls():
@@ -293,36 +250,75 @@ def test_cached_source_makes_one_upstream_call_for_concurrent_polls():
 )
 def test_unusable_response_is_a_source_error(upstream, body):
     payloads, _ = upstream
-    url = 'https://api.adsb.lol/v2/lat/1/lon/2/dist/3'
-    payloads[url] = body
+    payloads[LOL_URL] = body
     with pytest.raises(SourceError):
-        AdsbLolSource(1, 2, 3).fetch()
+        InternetSource(LOL_URL).fetch()
 
 
 def test_http_error_is_a_source_error(upstream):
     payloads, _ = upstream
-    payloads['https://api.adsb.lol/v2/lat/1/lon/2/dist/3'] = 503
+    payloads[LOL_URL] = 503
     with pytest.raises(SourceError):
-        AdsbLolSource(1, 2, 3).fetch()
+        InternetSource(LOL_URL).fetch()
 
 
 def test_fallback_is_used_when_primary_sends_garbage(upstream):
     payloads, requested_urls = upstream
-    fi = 'https://opendata.adsb.fi/api/v3/lat/1/lon/2/dist/3'
-    lol = 'https://api.adsb.lol/v2/lat/1/lon/2/dist/3'
-    payloads[fi] = '<html>busy</html>'
-    payloads[lol] = {'ac': [{'hex': 'abc123', 'lat': 1, 'lon': 2}]}
+    payloads[FI_URL] = '<html>busy</html>'
+    payloads[LOL_URL] = {'ac': [{'hex': 'abc123', 'lat': 1, 'lon': 2}]}
 
-    source = FallbackSource(AdsbFiSource(1, 2, 3), AdsbLolSource(1, 2, 3))
+    aircraft = area_source(1, 2, 3).fetch()
 
-    assert [item.icao for item in source.fetch()] == ['abc123']
-    assert requested_urls == [fi, lol]
+    assert [item.icao for item in aircraft] == ['abc123']
+    assert requested_urls == [FI_URL, LOL_URL]
 
 
 def test_fallback_raises_when_both_fail():
-    source = FallbackSource(FailingSource(), FailingSource())
+    source = FallbackSource(FailingSource(), FailingSource(), Cooldown())
     with pytest.raises(SourceError):
         source.fetch()
+
+
+def test_failed_primary_is_left_alone_until_the_cooldown_ends():
+    clock = Clock()
+    primary = FailingSource()
+    fallback = SequenceSource([[Aircraft('one')], [Aircraft('two')], []])
+    source = FallbackSource(primary, fallback, Cooldown(5, clock))
+
+    assert source.fetch() == [Aircraft('one')]
+    clock.now += 5 * 60 - 1
+    assert source.fetch() == [Aircraft('two')]
+    assert primary.fetch_count == 1
+
+    clock.now += 1
+    source.fetch()
+    assert primary.fetch_count == 2
+
+
+def test_recovered_primary_is_used_again():
+    clock = Clock()
+    cooldown = Cooldown(5, clock)
+    cooldown.start()
+    primary = SequenceSource([[Aircraft('primary')]])
+    fallback = SequenceSource([[Aircraft('fallback')]])
+    source = FallbackSource(primary, fallback, cooldown)
+
+    assert source.fetch() == [Aircraft('fallback')]
+    clock.now += 5 * 60
+    assert source.fetch() == [Aircraft('primary')]
+
+
+def test_area_and_callsign_lookups_share_the_cooldown(upstream):
+    payloads, requested_urls = upstream
+    _, lol_callsign = callsign_urls('UAL1')
+    payloads[FI_URL] = 429
+    payloads[LOL_URL] = AIRBORNE
+    payloads[lol_callsign] = AIRBORNE
+
+    area_source(1, 2, 3).fetch()
+    lookup_callsign('UAL1')
+
+    assert requested_urls == [FI_URL, LOL_URL, lol_callsign]
 
 
 def callsign_urls(callsign: str) -> tuple[str, str]:
