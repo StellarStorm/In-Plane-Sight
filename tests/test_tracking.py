@@ -8,6 +8,7 @@ from config import Config, SwiftConfig
 from ips import tracking
 from ips.base import Aircraft, SourceError
 from ips.faa.fdps_routes import FlightRouteUpdate, RouteIndex
+from ips.flight_data import route_progress
 from ips.tracking import FlightTracker, to_callsign
 from tests.helpers import Clock
 
@@ -383,15 +384,13 @@ def test_tracking_settings_have_defaults_and_env_overrides(
 
 
 def test_tracking_endpoints_add_route_and_airport_positions(
-    monkeypatch, clock, lookup
+    monkeypatch, clock, lookup, flight_data
 ):
     test_tracker = FlightTracker(lookup, clock=clock)
     monkeypatch.setattr(main, 'tracker', test_tracker)
-    route_index = RouteIndex()
-    route_index.apply(
+    flight_data.fdps_routes.apply(
         FlightRouteUpdate('gufi', 'UAL1234', 'KEWR', 'KSFO', 'ACTIVE')
     )
-    monkeypatch.setattr(main, 'route_index', route_index)
 
     assert main.get_tracking() == {'tracking': False}
 
@@ -440,20 +439,18 @@ def test_main_forgets_a_saved_route_when_the_tracked_flight_lands(
 
 
 def test_saved_route_fills_in_only_when_the_faa_has_none(
-    monkeypatch, clock, lookup, tracked_routes
+    monkeypatch, clock, lookup, flight_data, tracked_routes
 ):
     monkeypatch.setattr(main, 'tracker', FlightTracker(lookup, clock=clock))
-    route_index = RouteIndex()
-    route_index.apply(
+    flight_data.fdps_routes.apply(
         FlightRouteUpdate('gufi', 'UAL1234', 'KEWR', 'KSFO', 'ACTIVE')
     )
-    monkeypatch.setattr(main, 'route_index', route_index)
     lookup.results = [make_aircraft()]
     main.start_tracking(main.TrackRequest(flight='UA1234'))
     assert tracked_routes.get('UAL1234', 'a1b2c3') == ('KEWR', 'KSFO')
 
     # After a restart the FAA has no route yet; the saved one is used.
-    monkeypatch.setattr(main, 'route_index', RouteIndex())
+    flight_data.fdps_routes = RouteIndex()
     state = main.start_tracking(main.TrackRequest(flight='UA1234'))
     assert state['aircraft']['destination_display'] == 'SFO'
     assert state['destination_position'] == pytest.approx(
@@ -467,26 +464,22 @@ def test_saved_route_fills_in_only_when_the_faa_has_none(
 
     # Live FAA data wins and replaces the saved route.
     lookup.results = [make_aircraft()]
-    route_index = RouteIndex()
-    route_index.apply(
+    flight_data.fdps_routes.apply(
         FlightRouteUpdate('gufi', 'UAL1234', 'KEWR', 'KOAK', 'ACTIVE')
     )
-    monkeypatch.setattr(main, 'route_index', route_index)
     state = main.start_tracking(main.TrackRequest(flight='UA1234'))
     assert state['aircraft']['destination'] == 'KOAK'
     assert tracked_routes.get('UAL1234', 'a1b2c3') == ('KEWR', 'KOAK')
 
 
-def always_available() -> bool:
-    return True
-
-
 def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
     monkeypatch, tracked_routes
 ):
+    consumers = []
+
     class FakeSubscriber:
-        def __init__(self, config, route_index, log_level):
-            pass
+        def __init__(self, config, consumer, log_level):
+            consumers.append(consumer)
 
         def start(self):
             pass
@@ -497,15 +490,16 @@ def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
     swift = SwiftConfig(queue='q', username='u', password='p')
     monkeypatch.setattr(main.config, 'swift', swift)
     monkeypatch.setattr(main, 'FeedSubscriber', FakeSubscriber)
-    monkeypatch.setattr(main, 'solace_available', always_available)
+    monkeypatch.setattr(main, 'feeds', {'swift'})
     tracked_routes.remember('N12345', 'a1b2c3', 'KPAO', 'KSMF')
     tracked_routes.remember('UAL2', 'a00002', 'KEWR', 'KSFO')
     with TestClient(main.app):
-        main.route_index.apply(
+        [route_index] = consumers
+        route_index.apply(
             FlightRouteUpdate('gufi', 'N12345', 'KPAO', 'KSMF', 'COMPLETED')
         )
         # Another flight with the same number does not count.
-        main.route_index.apply(
+        route_index.apply(
             FlightRouteUpdate('gufi2', 'UAL2', 'KSFO', 'KEWR', 'CANCELLED')
         )
     assert tracked_routes.get('N12345', 'a1b2c3') is None
@@ -513,20 +507,19 @@ def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
 
 
 def test_saved_routes_are_not_used_with_route_data_off(
-    monkeypatch, clock, lookup, tracked_routes
+    monkeypatch, clock, lookup, flight_data, tracked_routes
 ):
     monkeypatch.setattr(main, 'tracker', FlightTracker(lookup, clock=clock))
-    monkeypatch.setattr(main, 'route_index', None)
+    flight_data.routes_enabled = False
     tracked_routes.remember('UAL1234', 'a1b2c3', 'KEWR', 'KSFO')
     lookup.results = [make_aircraft()]
     state = main.start_tracking(main.TrackRequest(flight='UA1234'))
     assert state['aircraft']['destination'] is None
 
 
-def test_flight_phase_sees_the_saved_destination(monkeypatch, tracked_routes):
-    monkeypatch.setattr(main, 'route_index', RouteIndex())
+def test_flight_phase_sees_the_saved_destination(flight_data, tracked_routes):
     tracked_routes.remember('UAL1234', 'a1b2c3', 'KEWR', 'KSFO')
-    assert main.destination_position(make_aircraft()) == pytest.approx(
+    assert flight_data.destination_position(make_aircraft()) == pytest.approx(
         (37.62, -122.38), abs=0.1
     )
 
@@ -534,6 +527,6 @@ def test_flight_phase_sees_the_saved_destination(monkeypatch, tracked_routes):
 def test_progress_needs_both_airports_even_after_arrival():
     aircraft = make_aircraft()
     ewr, sfo = (40.69, -74.17), (37.62, -122.38)
-    assert main.route_progress(aircraft, ewr, sfo, 'arrived') == 1.0
-    assert main.route_progress(aircraft, None, sfo, 'arrived') is None
-    assert main.route_progress(aircraft, ewr, None, 'airborne') is None
+    assert route_progress(aircraft, ewr, sfo, 'arrived') == 1.0
+    assert route_progress(aircraft, None, sfo, 'arrived') is None
+    assert route_progress(aircraft, ewr, None, 'airborne') is None

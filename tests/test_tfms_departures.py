@@ -159,13 +159,7 @@ def test_overdue_and_arrived_flights_are_dropped():
     assert len(index) == 0
 
 
-def test_tracking_shows_the_departure_while_waiting(monkeypatch):
-    index = DepartureIndex(clock=Clock(unix('2026-11-27T23:00:00Z')))
-    index.handle_message(
-        message(flight('1', 'SWA117', 'SCHEDULED', '2026-11-28T00:07:00Z')),
-        {},
-    )
-    monkeypatch.setattr(main, 'departure_index', index)
+def test_tracking_shows_the_departure_while_waiting(flight_data):
     state = {
         'flight': 'WN117',
         'callsign': 'SWA117',
@@ -176,6 +170,14 @@ def test_tracking_shows_the_departure_while_waiting(monkeypatch):
         'aircraft': None,
     }
 
+    assert main.tracking_response(state)['departure'] is None
+
+    index = DepartureIndex(clock=Clock(unix('2026-11-27T23:00:00Z')))
+    index.handle_message(
+        message(flight('1', 'SWA117', 'SCHEDULED', '2026-11-28T00:07:00Z')),
+        {},
+    )
+    flight_data.departures = index
     assert main.tracking_response(state)['departure'] == {
         'time': unix('2026-11-28T00:07:00Z'),
         'kind': 'planned',
@@ -184,6 +186,3 @@ def test_tracking_shows_the_departure_while_waiting(monkeypatch):
         'origin_display': 'SLC',
         'destination_display': 'SAN',
     }
-
-    monkeypatch.setattr(main, 'departure_index', None)
-    assert main.tracking_response(state)['departure'] is None

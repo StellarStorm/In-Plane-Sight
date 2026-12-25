@@ -1,6 +1,5 @@
-import main
 from ips.base import Aircraft
-from ips.faa.fdps_routes import FlightRouteUpdate, RouteIndex
+from ips.faa.fdps_routes import FlightRouteUpdate
 from ips.faa.tfms_routes import TfmsRouteIndex, parse_routes
 from tests.helpers import Clock
 
@@ -44,23 +43,19 @@ def test_routes_expire_after_ten_minutes_without_an_update():
     assert index.lookup_many(['SWA1982']) == {}
 
 
-def test_tfms_fills_routes_fdps_lacks_and_fdps_wins_a_conflict(monkeypatch):
-    tfms = TfmsRouteIndex()
-    tfms.handle_message(TFMS_MESSAGE, {})
-    fdps = RouteIndex()
-    fdps.apply(FlightRouteUpdate('gufi', 'ASP864', 'KRSW', 'KDTW', 'ACTIVE'))
-    monkeypatch.setattr(main, 'route_index', None)
-    monkeypatch.setattr(main, 'tfms_route_index', tfms)
-
-    routes = main.add_routes([aircraft('SWA1982'), aircraft('ASP864')])
+def test_tfms_fills_routes_fdps_lacks_and_fdps_wins_a_conflict(flight_data):
+    flight_data.tfms_routes.handle_message(TFMS_MESSAGE, {})
+    routes = flight_data.enrich([aircraft('SWA1982'), aircraft('ASP864')])
     assert [(item.origin, item.destination) for item in routes] == [
         ('KSFO', 'KDAL'),
         ('KI69', 'CYYZ'),
     ]
     assert routes[0].origin_display == 'SFO'
 
-    monkeypatch.setattr(main, 'route_index', fdps)
-    routes = main.add_routes([aircraft('SWA1982'), aircraft('ASP864')])
+    flight_data.fdps_routes.apply(
+        FlightRouteUpdate('gufi', 'ASP864', 'KRSW', 'KDTW', 'ACTIVE')
+    )
+    routes = flight_data.enrich([aircraft('SWA1982'), aircraft('ASP864')])
     assert [(item.origin, item.destination) for item in routes] == [
         ('KSFO', 'KDAL'),
         ('KRSW', 'KDTW'),

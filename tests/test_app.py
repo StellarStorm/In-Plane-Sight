@@ -60,8 +60,8 @@ def test_overhead_aircraft_are_sent_nearest_first(client, monkeypatch):
     assert aircraft[1]['distance_nm'] == pytest.approx(60, abs=0.1)
 
 
-def test_config_only_exposes_public_settings(client, monkeypatch):
-    monkeypatch.setattr(main, 'route_index', None)
+def test_config_only_exposes_public_settings(client, flight_data):
+    flight_data.routes_enabled = False
     body = client.get('/config').json()
     assert set(body) == main.PUBLIC_CONFIG_FIELDS | {'route_enrichment_enabled'}
     assert body['route_enrichment_enabled'] is False

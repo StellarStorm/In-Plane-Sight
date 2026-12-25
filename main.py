@@ -1,7 +1,7 @@
 import asyncio
 import logging
 from contextlib import asynccontextmanager
-from dataclasses import asdict, replace
+from dataclasses import asdict
 from pathlib import Path
 from typing import Annotated
 
@@ -11,19 +11,15 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from config import FEED_PURPOSES, Config, ConfigError
-from ips.airport_codes import airport_display_code, airport_position
+from ips.airport_codes import airport_position
 from ips.base import Aircraft, AircraftSource, SourceError
 from ips.cache import CachedSource
-from ips.callsigns import normalize_callsign
-from ips.faa.fdps_routes import RouteIndex
 from ips.faa.feed_subscriber import (
     FeedConsumers,
     FeedSubscriber,
     solace_available,
 )
-from ips.faa.tfms_carriers import MajorCarrierIndex
-from ips.faa.tfms_departures import DepartureIndex
-from ips.faa.tfms_routes import TfmsRouteIndex
+from ips.flight_data import FlightData, route_progress
 from ips.geo import distance_nm
 from ips.internet import area_source, lookup_callsign
 from ips.local import LocalSource
@@ -68,50 +64,6 @@ except ConfigError as error:
 logging.getLogger().setLevel(config.log_level)
 source = build_source(config)
 logger = get_logger(__name__)
-route_index: RouteIndex | None = None
-carrier_index: MajorCarrierIndex | None = None
-departure_index: DepartureIndex | None = None
-tfms_route_index: TfmsRouteIndex | None = None
-route_ttl_seconds = round(
-    (config.swift.route_ttl_hours if config.swift else 20) * 60 * 60
-)
-tracked_routes = TrackedRoutes(
-    DATA_DIR / 'tracked-routes.json', route_ttl_seconds
-)
-
-
-def forget_tracked_route(
-    callsign: str, origin: str | None = None, destination: str | None = None
-) -> None:
-    tracked_routes.forget(callsign, origin, destination)
-
-
-def destination_position(aircraft: Aircraft) -> tuple[float, float] | None:
-    aircraft = with_saved_route(add_routes([aircraft])[0], aircraft.callsign)
-    return airport_position(aircraft.destination)
-
-
-# Tracked flights are looked up on adsb.fi/adsb.lol even with a local
-# receiver, which only sees nearby aircraft.
-tracker = FlightTracker(
-    lookup_callsign,
-    refresh_seconds=config.refresh_seconds,
-    lost_seconds=config.tracking.lost_minutes * 60,
-    arrived_seconds=config.tracking.arrived_minutes * 60,
-    max_seconds=config.tracking.max_hours * 60 * 60,
-    destination=destination_position,
-    on_arrived=forget_tracked_route,
-)
-
-
-async def advance_tracking() -> None:
-    """Keep recording the tracked flight while no page is open."""
-    while True:
-        await asyncio.sleep(1)
-        try:
-            await asyncio.to_thread(tracker.state)
-        except Exception:
-            logger.exception('Tracking update failed')
 
 
 def feed_available(section: str) -> bool:
@@ -127,26 +79,58 @@ def feed_available(section: str) -> bool:
     return True
 
 
+# The optional FAA feeds that are set up.
+feeds = {section for section in FEED_PURPOSES if feed_available(section)}
+route_ttl_seconds = round(
+    (config.swift.route_ttl_hours if config.swift else 20) * 60 * 60
+)
+flight_data = FlightData(
+    TrackedRoutes(DATA_DIR / 'tracked-routes.json', route_ttl_seconds),
+    route_ttl_seconds,
+    routes_enabled=bool(feeds),
+)
+
+# Tracked flights are looked up on adsb.fi/adsb.lol even with a local
+# receiver, which only sees nearby aircraft.
+tracker = FlightTracker(
+    lookup_callsign,
+    refresh_seconds=config.refresh_seconds,
+    lost_seconds=config.tracking.lost_minutes * 60,
+    arrived_seconds=config.tracking.arrived_minutes * 60,
+    max_seconds=config.tracking.max_hours * 60 * 60,
+    destination=flight_data.destination_position,
+    on_arrived=flight_data.forget_saved_route,
+)
+
+
+async def advance_tracking() -> None:
+    """Keep recording the tracked flight while no page is open."""
+    while True:
+        await asyncio.sleep(1)
+        try:
+            await asyncio.to_thread(tracker.state)
+        except Exception:
+            logger.exception('Tracking update failed')
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    global route_index, carrier_index, departure_index, tfms_route_index
     subscribers = []
-    if feed_available('swift'):
-        route_index = RouteIndex(
-            ttl_seconds=route_ttl_seconds,
-            on_finished=forget_tracked_route,
-        )
+    if 'swift' in feeds:
         subscribers.append(
-            FeedSubscriber(config.swift, route_index, config.log_level)
+            FeedSubscriber(
+                config.swift, flight_data.fdps_routes, config.log_level
+            )
         )
-    if feed_available('tfms'):
-        carrier_index = MajorCarrierIndex()
-        departure_index = DepartureIndex()
-        tfms_route_index = TfmsRouteIndex()
+    if 'tfms' in feeds:
         subscribers.append(
             FeedSubscriber(
                 config.tfms,
-                FeedConsumers(carrier_index, departure_index, tfms_route_index),
+                FeedConsumers(
+                    flight_data.carriers,
+                    flight_data.departures,
+                    flight_data.tfms_routes,
+                ),
                 config.log_level,
                 name='TFMS',
             )
@@ -160,10 +144,6 @@ async def lifespan(app: FastAPI):
         tracking_task.cancel()
         for subscriber in subscribers:
             subscriber.stop()
-        route_index = None
-        carrier_index = None
-        departure_index = None
-        tfms_route_index = None
 
 
 app = FastAPI(lifespan=lifespan)
@@ -203,7 +183,7 @@ def track_view():
 def get_config():
     return {
         **config.model_dump(include=PUBLIC_CONFIG_FIELDS),
-        'route_enrichment_enabled': routes_enabled(),
+        'route_enrichment_enabled': flight_data.routes_enabled,
     }
 
 
@@ -222,15 +202,15 @@ def get_aircraft():
             {'error': 'Aircraft data is unavailable'}, status_code=503
         )
     # The board shows aircraft flying overhead, not traffic at the airport.
-    aircraft = add_carriers(
-        add_routes([item for item in aircraft if not item.on_ground])
+    aircraft = flight_data.enrich(
+        [item for item in aircraft if not item.on_ground]
     )
-    if route_index is not None:
+    if 'swift' in feeds:
         with_routes = sum(1 for item in aircraft if item.origin)
         with_callsigns = sum(1 for item in aircraft if item.callsign)
         logger.debug(
             f'Routes known for {with_routes} of {with_callsigns} aircraft '
-            f'with callsigns ({len(route_index)} stored)'
+            f'with callsigns ({len(flight_data.fdps_routes)} stored)'
         )
     return [
         overhead_response(item)
@@ -255,56 +235,6 @@ def overhead_response(aircraft: Aircraft) -> dict:
             'airborne',
         ),
     }
-
-
-def routes_enabled() -> bool:
-    return route_index is not None or tfms_route_index is not None
-
-
-def add_routes(aircraft: list[Aircraft]) -> list[Aircraft]:
-    """Fill in origin and destination from the FDPS and TFMS feeds, if
-    enabled. FDPS has the filed route, so it wins when the two disagree."""
-    if not routes_enabled():
-        return aircraft
-    callsigns = [item.callsign for item in aircraft]
-    routes = {}
-    if tfms_route_index is not None:
-        routes.update(tfms_route_index.lookup_many(callsigns))
-    if route_index is not None:
-        routes.update(route_index.lookup_many(callsigns))
-    return [
-        with_route(
-            item,
-            *routes.get(normalize_callsign(item.callsign), (None, None)),
-        )
-        for item in aircraft
-    ]
-
-
-def add_carriers(aircraft: list[Aircraft]) -> list[Aircraft]:
-    """Fill in the airline each flight flies for from TFMS, if enabled."""
-    if carrier_index is None:
-        return aircraft
-    carriers = carrier_index.lookup_many([item.callsign for item in aircraft])
-    return [
-        replace(
-            item,
-            major_carrier=carriers.get(normalize_callsign(item.callsign)),
-        )
-        for item in aircraft
-    ]
-
-
-def with_route(
-    aircraft: Aircraft, origin: str | None, destination: str | None
-) -> Aircraft:
-    return replace(
-        aircraft,
-        origin=origin,
-        destination=destination,
-        origin_display=airport_display_code(origin),
-        destination_display=airport_display_code(destination),
-    )
 
 
 class TrackRequest(BaseModel):
@@ -334,31 +264,17 @@ def stop_tracking():
     return {'tracking': False}
 
 
-def with_saved_route(aircraft: Aircraft, callsign: str | None) -> Aircraft:
-    """Fall back to the route saved while tracking when the FAA has none."""
-    if not routes_enabled() or aircraft.destination:
-        return aircraft
-    saved = tracked_routes.get(callsign or '', aircraft.icao)
-    return with_route(aircraft, *saved) if saved else aircraft
-
-
 def tracking_response(state: dict | None) -> dict:
     """The tracked flight with its route, for the board, map and /track."""
     if state is None:
         return {'tracking': False}
     response = {'tracking': True, **state}
     if state['status'] == 'waiting':
-        response['departure'] = departure_for(state['callsign'])
+        response['departure'] = flight_data.departure(state['callsign'])
     if state['aircraft'] is not None:
-        aircraft = add_carriers(add_routes([Aircraft(**state['aircraft'])]))[0]
-        if aircraft.origin and aircraft.destination:
-            tracked_routes.remember(
-                state['callsign'],
-                aircraft.icao,
-                aircraft.origin,
-                aircraft.destination,
-            )
-        aircraft = with_saved_route(aircraft, state['callsign'])
+        aircraft = flight_data.enrich_tracked(
+            Aircraft(**state['aircraft']), state['callsign']
+        )
         response['aircraft'] = asdict(aircraft)
         response['distance_nm'] = distance_from_home(aircraft)
         response['origin_position'] = airport_position(aircraft.origin)
@@ -372,46 +288,6 @@ def tracking_response(state: dict | None) -> dict:
             state['status'],
         )
     return response
-
-
-def departure_for(callsign: str) -> dict | None:
-    """When the flight takes off, from TFMS, for a flight ADS-B has not
-    seen yet."""
-    if departure_index is None:
-        return None
-    departure = departure_index.lookup(callsign)
-    if departure is None:
-        return None
-    return {
-        'time': departure.time,
-        'kind': departure.kind,
-        'origin': departure.origin,
-        'destination': departure.destination,
-        'origin_display': airport_display_code(departure.origin),
-        'destination_display': airport_display_code(departure.destination),
-    }
-
-
-def route_progress(
-    aircraft: Aircraft,
-    origin: tuple[float, float] | None,
-    destination: tuple[float, float] | None,
-    status: str,
-) -> float | None:
-    """How far along its route the flight is, from 0 to 1, or None."""
-    if origin is None or destination is None:
-        return None
-    if status == 'arrived':
-        return 1.0
-    if aircraft.lat is None:
-        return None
-    # Flown over flown plus remaining, rather than over the direct route, so
-    # a detour or hold never pushes it past the end.
-    flown = distance_nm(*origin, aircraft.lat, aircraft.lon)
-    remaining = distance_nm(aircraft.lat, aircraft.lon, *destination)
-    if flown + remaining == 0:
-        return None
-    return flown / (flown + remaining)
 
 
 @app.get('/favicon.ico')

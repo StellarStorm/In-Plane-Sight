@@ -196,7 +196,7 @@ def test_airport_display_code_maps_iata_and_falls_back_to_icao():
 
 
 def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
-    monkeypatch,
+    monkeypatch, flight_data
 ):
     aircraft = Aircraft('abc123', 'SWA42', lat=39.95, lon=-75.16)
 
@@ -205,17 +205,14 @@ def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
             return [aircraft]
 
     monkeypatch.setattr(main, 'source', FakeSource())
-    monkeypatch.setattr(main, 'route_index', None)
     without_swift = main.get_aircraft()
     assert without_swift[0]['origin'] is None
     assert without_swift[0]['destination'] is None
     assert without_swift[0]['progress'] is None
 
-    route_index = RouteIndex()
-    route_index.apply(
+    flight_data.fdps_routes.apply(
         FlightRouteUpdate('flight-uuid-1', 'SWA42', 'KPHL', 'KDEN', 'ACTIVE')
     )
-    monkeypatch.setattr(main, 'route_index', route_index)
     with_swift = main.get_aircraft()
 
     assert with_swift[0]['origin'] == 'KPHL'

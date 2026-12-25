@@ -110,7 +110,7 @@ def test_env_supplies_tfms_password(tmp_path, monkeypatch):
     assert Config.load(config_file).tfms.password.get_secret_value() == 'secret'
 
 
-def test_aircraft_endpoint_adds_major_carrier(monkeypatch):
+def test_aircraft_endpoint_adds_major_carrier(monkeypatch, flight_data):
     aircraft = Aircraft('a1b2c3', 'RPA4436', lat=40.7, lon=-74.0)
 
     class FakeSource:
@@ -118,13 +118,9 @@ def test_aircraft_endpoint_adds_major_carrier(monkeypatch):
             return [aircraft]
 
     monkeypatch.setattr(main, 'source', FakeSource())
-    monkeypatch.setattr(main, 'route_index', None)
-    monkeypatch.setattr(main, 'carrier_index', None)
     assert main.get_aircraft()[0]['major_carrier'] is None
 
-    index = MajorCarrierIndex()
-    index.handle_message(TFMS_MESSAGE, {})
-    monkeypatch.setattr(main, 'carrier_index', index)
+    flight_data.carriers.handle_message(TFMS_MESSAGE, {})
     assert main.get_aircraft()[0]['major_carrier'] == 'AAL'
 
 
