@@ -133,15 +133,6 @@ def test_parse_aircraft_handles_missing_and_ground_values():
     assert asdict(aircraft)['destination'] is None
 
 
-def test_aircraft_route_fields_are_serializable():
-    aircraft = Aircraft('abc123')
-    aircraft.origin = 'KPHL'
-    aircraft.destination = 'KDEN'
-
-    assert asdict(aircraft)['origin'] == 'KPHL'
-    assert asdict(aircraft)['destination'] == 'KDEN'
-
-
 def test_internet_source_parses_aircraft_and_filters_missing_positions(
     upstream,
 ):

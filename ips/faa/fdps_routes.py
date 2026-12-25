@@ -122,12 +122,10 @@ class RouteIndex:
         'ARRIVED',
         'INACTIVE',
     }
-    CLEANUP_INTERVAL_SECONDS = 60
 
     def __init__(
         self,
         ttl_seconds: int = 20 * 60 * 60,
-        cleanup_interval_seconds: int = CLEANUP_INTERVAL_SECONDS,
         on_finished: Callable[[str, str | None, str | None], None]
         | None = None,
         clock=time.time,
@@ -137,31 +135,23 @@ class RouteIndex:
         one of its airports is known."""
         self._ttl_seconds = ttl_seconds
         self._on_finished = on_finished
-        self._cleanup_interval_seconds = cleanup_interval_seconds
         self._clock = clock
         self._lock = Lock()
         # flight id -> (latest update, when the FAA sent it)
         self._routes: dict[str, tuple[FlightRouteUpdate, float]] = {}
-        self._last_cleanup_at = self._clock()
 
     def __len__(self) -> int:
         with self._lock:
             return len(self._routes)
 
-    def expire(self) -> int:
+    def expire(self) -> None:
         now = self._clock()
         with self._lock:
-            if now - self._last_cleanup_at < self._cleanup_interval_seconds:
-                return 0
-            expired_ids = [
-                flight_id
-                for flight_id, (_, updated_at) in self._routes.items()
-                if self._expired(updated_at, now)
-            ]
-            for flight_id in expired_ids:
-                self._routes.pop(flight_id)
-            self._last_cleanup_at = now
-            return len(expired_ids)
+            self._routes = {
+                flight_id: (update, updated_at)
+                for flight_id, (update, updated_at) in self._routes.items()
+                if not self._expired(updated_at, now)
+            }
 
     def handle_message(
         self, payload: str | bytes, headers: Mapping[str, object]
@@ -170,7 +160,6 @@ class RouteIndex:
             self.apply(update)
 
     def apply(self, update: FlightRouteUpdate) -> None:
-        self.expire()
         if update.status in self.TERMINAL_STATUSES:
             with self._lock:
                 record = self._routes.pop(update.flight_id, None)
@@ -200,7 +189,6 @@ class RouteIndex:
     ) -> dict[str, tuple[str, str]]:
         """Routes by callsign. A callsign with more than one different route
         is left out, since there is no telling which is right."""
-        self.expire()
         now = self._clock()
         wanted = set(map(normalize_callsign, callsigns))
         routes: dict[str, set[tuple[str, str]]] = {}

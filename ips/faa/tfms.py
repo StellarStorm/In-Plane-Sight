@@ -50,8 +50,6 @@ class CallsignIndex[T]:
     there is no telling which is right.
     """
 
-    CLEANUP_INTERVAL_SECONDS = 60
-
     def __init__(
         self,
         parse: Callable[[str | bytes], list[tuple[str, T]]],
@@ -64,7 +62,6 @@ class CallsignIndex[T]:
         self._lock = Lock()
         # callsign -> {value: when TFMS last reported it}
         self._values: dict[str, dict[T, float]] = {}
-        self._last_cleanup_at = clock()
 
     def __len__(self) -> int:
         with self._lock:
@@ -78,24 +75,16 @@ class CallsignIndex[T]:
             for callsign, value in self._parse(payload):
                 self._values.setdefault(callsign, {})[value] = now
 
-    def expire(self) -> int:
-        """Drop values TFMS has not reported for ttl_seconds. Scans at most
-        once a minute, and returns how many callsigns were dropped."""
-        now = self._clock()
-        if now - self._last_cleanup_at < self.CLEANUP_INTERVAL_SECONDS:
-            return 0
-        cutoff = now - self._ttl_seconds
-        dropped = 0
+    def expire(self) -> None:
+        """Drop values TFMS has not reported for ttl_seconds."""
+        cutoff = self._clock() - self._ttl_seconds
         with self._lock:
-            for callsign in list(self._values):
-                reports = self._values[callsign]
-                for value in [v for v, at in reports.items() if at <= cutoff]:
-                    reports.pop(value)
-                if not reports:
+            for callsign, reports in list(self._values.items()):
+                current = {v: at for v, at in reports.items() if at > cutoff}
+                if current:
+                    self._values[callsign] = current
+                else:
                     self._values.pop(callsign)
-                    dropped += 1
-            self._last_cleanup_at = now
-        return dropped
 
     def lookup_many(self, callsigns: list[str | None]) -> dict[str, T]:
         """Value by callsign, for callsigns TFMS knows unambiguously."""

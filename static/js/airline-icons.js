@@ -18,17 +18,10 @@
   // remembered, so the next call tries again.
   function fetchOnce(url) {
     if (!requests.has(url)) {
-      requests.set(url, fetch(url)
-        .then(function (response) {
-          if (!response.ok) {
-            throw new Error(url + ' returned ' + response.status);
-          }
-          return response.json();
-        })
-        .catch(function (error) {
-          requests.delete(url);
-          throw error;
-        }));
+      requests.set(url, InPlaneSight.fetchJson(url).catch(function (error) {
+        requests.delete(url);
+        throw error;
+      }));
     }
     return requests.get(url);
   }
@@ -69,40 +62,32 @@
   // another airline, that airline's logo replaces the operator's. The FAA
   // also uses codes that are not airlines, such as XAA or XXX for private
   // flights; with no icon for the code, the operator's own logo is kept.
-  function getIcon(callsign, majorCarrier) {
+  async function getIcon(callsign, majorCarrier) {
     var code = getCode(callsign);
-    return load(code).then(function (icon) {
-      // An alias already showing that airline keeps the operator's label,
-      // such as "Envoy Air / American Eagle".
-      if (
-        !majorCarrier ||
-        majorCarrier === code ||
-        (icon && icon.artworkCode === majorCarrier)
-      ) {
-        return icon;
-      }
-      return load(majorCarrier).then(function (majorIcon) {
-        return majorIcon || icon;
-      });
-    });
+    var icon = await load(code);
+    // An alias already showing that airline keeps the operator's label, such
+    // as "Envoy Air / American Eagle".
+    if (
+      !majorCarrier ||
+      majorCarrier === code ||
+      (icon && icon.artworkCode === majorCarrier)
+    ) {
+      return icon;
+    }
+    return await load(majorCarrier) || icon;
   }
 
   // The icon to show for an aircraft (null if it could not be loaded), and
   // whether it should turn to the aircraft's heading.
-  function iconFor(aircraft) {
+  async function iconFor(aircraft) {
     if (isHelicopter(aircraft.category)) {
-      return load('HELI').then(function (icon) {
-        return { icon: icon, rotates: false };
-      });
+      return { icon: await load('HELI'), rotates: false };
     }
-    return getIcon(aircraft.callsign, aircraft.major_carrier).then(function (icon) {
-      if (icon) {
-        return { icon: icon, rotates: false };
-      }
-      return load('GENERIC').then(function (generic) {
-        return { icon: generic, rotates: true };
-      });
-    });
+    var icon = await getIcon(aircraft.callsign, aircraft.major_carrier);
+    if (icon) {
+      return { icon: icon, rotates: false };
+    }
+    return { icon: await load('GENERIC'), rotates: true };
   }
 
   // Real LEDs vary slightly in brightness. Returns a fixed factor in

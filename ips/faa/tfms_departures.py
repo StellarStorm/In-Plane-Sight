@@ -89,13 +89,10 @@ class DepartureIndex:
     after a restart a flight is unknown until its next update.
     """
 
-    CLEANUP_INTERVAL_SECONDS = 60
-
     def __init__(self, clock=time.time):
         self._clock = clock
         self._lock = Lock()
         self._departures: dict[str, Departure] = {}
-        self._last_cleanup_at = clock()
 
     def __len__(self) -> int:
         with self._lock:
@@ -119,22 +116,15 @@ class DepartureIndex:
             return
         self._departures[flight_ref] = update
 
-    def expire(self) -> int:
-        """Drop flights that are over. Scans at most once a minute, and
-        returns how many were dropped."""
+    def expire(self) -> None:
+        """Drop flights that are over."""
         now = self._clock()
-        if now - self._last_cleanup_at < self.CLEANUP_INTERVAL_SECONDS:
-            return 0
         with self._lock:
-            over = [
-                flight_ref
+            self._departures = {
+                flight_ref: departure
                 for flight_ref, departure in self._departures.items()
-                if not _current(departure, now)
-            ]
-            for flight_ref in over:
-                self._departures.pop(flight_ref)
-            self._last_cleanup_at = now
-        return len(over)
+                if _current(departure, now)
+            }
 
     def lookup(self, callsign: str | None) -> Departure | None:
         """The flight with this callsign that is in the air or departs next.

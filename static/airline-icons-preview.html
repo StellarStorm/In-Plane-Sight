@@ -34,18 +34,12 @@
 </head>
 <body>
   <main id="preview"></main>
+  <script src="/static/common.js"></script>
   <script src="/static/js/airline-icons.js"></script>
   <script>
     var preview = document.getElementById('preview');
 
-  fetch('/airline-icons')
-    .then(function (response) {
-      if (!response.ok) {
-        throw new Error('Unable to load airline icon list');
-      }
-
-      return response.json();
-    })
+  InPlaneSight.fetchJson('/airline-icons')
     .then(function (codes) {
       codes.forEach(function (code) {
         InPlaneSightAirlines.load(code).then(function (icon) {

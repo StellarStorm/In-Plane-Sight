@@ -126,13 +126,6 @@
           'rotate(' + ((heading || 0) + offset) + 'deg)';
       }
 
-      function makeIcon(heading, category) {
-        var element = document.createElement('div');
-        element.className = 'aircraft-icon';
-        updateIcon(element, heading, category);
-        return element;
-      }
-
       function makePopup(a) {
         var alt  = a.altitude_ft != null ? a.altitude_ft.toLocaleString() + ' ft' : '-- ft';
         var spd  = a.speed_kts   != null ? a.speed_kts + ' kts' : '';
@@ -258,11 +251,20 @@
         });
       }
 
-      function clearMarkers() {
-        Object.keys(markers).forEach(function (icao) {
-          markers[icao].remove();
-          delete markers[icao];
-        });
+      // Updates an aircraft's marker, adding it to the map if there is none.
+      function placeMarker(marker, a, position, popupOffset) {
+        var isNew = !marker;
+        if (isNew) {
+          var element = document.createElement('div');
+          element.className = 'aircraft-icon';
+          marker = new maplibregl.Marker({ element: element, anchor: 'center' })
+            .setPopup(new maplibregl.Popup({ offset: popupOffset }));
+        }
+        marker.setLngLat(position);
+        updateIcon(marker.getElement(), a.heading, a.category);
+        marker.getPopup().setHTML(makePopup(a));
+        if (isNew) marker.addTo(map);
+        return marker;
       }
 
       function showTracked(t) {
@@ -285,19 +287,8 @@
         // The newest point is the aircraft, on the same copy of the world.
         var position = flown[flown.length - 1];
         a.callsign = t.callsign;
-        var popup = makePopup(a);
-        if (trackedMarker) {
-          trackedMarker.setLngLat(position);
-          updateIcon(trackedMarker.getElement(), a.heading, a.category);
-          trackedMarker.getPopup().setHTML(popup);
-        } else {
-          var element = makeIcon(a.heading, a.category);
-          element.classList.add('tracked');
-          trackedMarker = new maplibregl.Marker({ element: element, anchor: 'center' })
-            .setLngLat(position)
-            .setPopup(new maplibregl.Popup({ offset: 18 }).setHTML(popup))
-            .addTo(map);
-        }
+        trackedMarker = placeMarker(trackedMarker, a, position, 18);
+        trackedMarker.getElement().classList.add('tracked');
 
         setLines('tracked-path', flown.length > 1 ? [flown] : []);
         var planned = [];
@@ -321,20 +312,7 @@
         var seen = {};
         aircraft.forEach(function (a) {
           seen[a.icao] = true;
-          var popup = makePopup(a);
-          if (markers[a.icao]) {
-            markers[a.icao].setLngLat([a.lon, a.lat]);
-            updateIcon(markers[a.icao].getElement(), a.heading, a.category);
-            markers[a.icao].getPopup().setHTML(popup);
-          } else {
-            markers[a.icao] = new maplibregl.Marker({
-              element: makeIcon(a.heading, a.category),
-              anchor: 'center'
-            })
-              .setLngLat([a.lon, a.lat])
-              .setPopup(new maplibregl.Popup({ offset: 14 }).setHTML(popup))
-              .addTo(map);
-          }
+          markers[a.icao] = placeMarker(markers[a.icao], a, [a.lon, a.lat], 14);
         });
         Object.keys(markers).forEach(function (icao) {
           if (!seen[icao]) {
@@ -352,7 +330,7 @@
             showTracked(tracked);
             setRangeVisible(!tracked.tracking);
             if (tracked.tracking) {
-              clearMarkers();
+              showAircraft([]);
               statusEl.textContent = 'tracking ' + tracked.callsign +
                 (tracked.aircraft ? '' : ' (waiting)') +
                 ' · ' + InPlaneSight.formatTime(new Date());

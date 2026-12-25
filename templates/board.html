@@ -9,7 +9,6 @@
     <style>
       :root {
         --board: #06070d;
-        --frame: #171922;
         --white: #f4f5f7;
       }
       * {
@@ -70,10 +69,6 @@
         aspect-ratio: 1/1;
         display: grid;
         place-items: center;
-        background: transparent;
-        border: 0;
-        box-shadow: none;
-        overflow: visible;
       }
       #airline-logo {
         display: none;
@@ -112,35 +107,28 @@
         gap: clamp(20px, 4vh, 48px);
         padding-right: clamp(10px, 4vw, 64px);
       }
-      #callsign {
-        overflow: hidden;
-        font-size: clamp(44px, 7.4vw, 116px);
-        line-height: 1.08;
-        letter-spacing: 0.035em;
-        white-space: nowrap;
-        text-overflow: clip;
-      }
-      #route-line {
-        overflow: hidden;
-        font-size: clamp(44px, 7.4vw, 80px);
-        line-height: 1.08;
-        letter-spacing: 0.035em;
-        white-space: nowrap;
-        text-overflow: clip;
-      }
-      #aircraft-type {
-        overflow: hidden;
-        font-size: clamp(26px, 4.1vw, 64px);
-        line-height: 1.1;
-        letter-spacing: 0.035em;
-        white-space: nowrap;
-      }
+      #callsign,
+      #route-line,
+      #aircraft-type,
       #status-line {
         overflow: hidden;
-        font-size: clamp(15px, 2vw, 31px);
         line-height: 1.1;
         letter-spacing: 0.035em;
         white-space: nowrap;
+      }
+      #callsign,
+      #route-line {
+        font-size: clamp(44px, 7.4vw, 80px);
+        line-height: 1.08;
+      }
+      #callsign {
+        font-size: clamp(44px, 7.4vw, 116px);
+      }
+      #aircraft-type {
+        font-size: clamp(26px, 4.1vw, 64px);
+      }
+      #status-line {
+        font-size: clamp(15px, 2vw, 31px);
       }
       #progress-bar {
         display: none;
@@ -211,7 +199,7 @@
       #utility a:hover {
         color: #f4f5f7;
       }
-      /* addRenderer() tags both the text element and its LED canvas overlay
+      /* LedText.add() tags both the text element and its LED canvas overlay
          (which lives outside #board) with these classes. #logo-frame is
          tagged in the markup so the icon dims along with the flight text. */
       .flicker-enabled .flicker-primary {
@@ -316,8 +304,6 @@
         #telemetry {
           padding: 2vh 4vw;
           border-top-width: 4px;
-        }
-        #telemetry {
           column-gap: 3vw;
         }
         .metric {

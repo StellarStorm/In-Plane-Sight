@@ -1,25 +1,13 @@
-import math
-from collections import defaultdict
-from functools import lru_cache
+from functools import cache
 
 import airportsdata
 
 from ips.geo import distance_nm
 
 
-@lru_cache(maxsize=1)
-def _airports_by_icao() -> dict[str, dict[str, str]]:
-    return airportsdata.load('ICAO')
-
-
-@lru_cache(maxsize=1)
-def _airports_by_iata() -> dict[str, dict[str, str]]:
-    return airportsdata.load('IATA')
-
-
-@lru_cache(maxsize=1)
-def _airports_by_lid() -> dict[str, dict[str, str]]:
-    return airportsdata.load('LID')
+@cache
+def _airports(code_type: str) -> dict[str, dict]:
+    return airportsdata.load(code_type)
 
 
 def _airport(code: str | None) -> dict | None:
@@ -28,9 +16,7 @@ def _airport(code: str | None) -> dict | None:
     normalized = (code or '').strip().upper()
     if not normalized:
         return None
-    return _airports_by_icao().get(normalized) or _airports_by_lid().get(
-        normalized
-    )
+    return _airports('ICAO').get(normalized) or _airports('LID').get(normalized)
 
 
 def airport_icao(code: str | None) -> str | None:
@@ -40,7 +26,7 @@ def airport_icao(code: str | None) -> str | None:
     normalized = (code or '').strip().upper()
     if not normalized:
         return None
-    airport = _airport(normalized) or _airports_by_iata().get(normalized)
+    airport = _airport(normalized) or _airports('IATA').get(normalized)
     return (airport or {}).get('icao') or normalized
 
 
@@ -59,25 +45,10 @@ def airport_position(icao: str | None) -> tuple[float, float] | None:
     return float(airport['lat']), float(airport['lon'])
 
 
-@lru_cache(maxsize=1)
-def _airports_by_cell() -> dict[tuple[int, int], list[dict]]:
-    cells = defaultdict(list)
-    for airport in _airports_by_icao().values():
-        cells[math.floor(airport['lat']), math.floor(airport['lon'])].append(
-            airport
-        )
-    return cells
-
-
 def airports_near(lat: float, lon: float, radius_nm: float) -> list[dict]:
-    """Airports within radius_nm (up to about 60) of a point, nearest first."""
-    cells = _airports_by_cell()
-    found = []
-    for cell_lat in range(math.floor(lat) - 1, math.floor(lat) + 2):
-        for cell_lon in range(math.floor(lon) - 1, math.floor(lon) + 2):
-            for airport in cells.get((cell_lat, cell_lon), ()):
-                distance = distance_nm(lat, lon, airport['lat'], airport['lon'])
-                if distance <= radius_nm:
-                    found.append((distance, airport))
-    found.sort(key=lambda item: item[0])
-    return [airport for _, airport in found]
+    """Airports with an ICAO code within radius_nm of a point."""
+    return [
+        airport
+        for airport in _airports('ICAO').values()
+        if distance_nm(lat, lon, airport['lat'], airport['lon']) <= radius_nm
+    ]

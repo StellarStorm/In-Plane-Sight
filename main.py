@@ -14,7 +14,6 @@ from ips.airport_codes import airport_position
 from ips.base import Aircraft, AircraftSource, SourceError
 from ips.cache import CachedSource
 from ips.faa.feed_subscriber import (
-    FeedConsumers,
     FeedSubscriber,
     solace_available,
 )
@@ -117,21 +116,18 @@ async def lifespan(app: FastAPI):
     subscribers = []
     if 'swift' in feeds:
         subscribers.append(
-            FeedSubscriber(
-                config.swift, flight_data.fdps_routes, config.log_level
-            )
+            FeedSubscriber(config.swift, [flight_data.fdps_routes], 'FDPS')
         )
     if 'tfms' in feeds:
         subscribers.append(
             FeedSubscriber(
                 config.tfms,
-                FeedConsumers(
+                [
                     flight_data.carriers,
                     flight_data.departures,
                     flight_data.tfms_routes,
-                ),
-                config.log_level,
-                name='TFMS',
+                ],
+                'TFMS',
             )
         )
     for subscriber in subscribers:

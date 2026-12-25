@@ -1,6 +1,7 @@
 import importlib.util
 import shutil
 import tempfile
+import time
 from collections.abc import Mapping
 from pathlib import Path
 from threading import Event, Thread
@@ -11,9 +12,12 @@ from ips.logging_config import get_logger
 if TYPE_CHECKING:
     from config import FeedConfig
 
+logger = get_logger(__name__)
+
 # The FAA's broker compresses the XML about four to five times, which matters
 # for the TFMS feed: it cannot be filtered and sends up to ~1 MB/s.
 COMPRESSION_LEVEL = 9
+EXPIRE_INTERVAL_SECONDS = 60
 
 
 class FeedConsumer(Protocol):
@@ -21,24 +25,7 @@ class FeedConsumer(Protocol):
         self, payload: str | bytes, headers: Mapping[str, object]
     ) -> None: ...
 
-    def expire(self) -> object: ...
-
-
-class FeedConsumers:
-    """Several consumers reading one feed."""
-
-    def __init__(self, *consumers: FeedConsumer):
-        self._consumers = consumers
-
-    def handle_message(
-        self, payload: str | bytes, headers: Mapping[str, object]
-    ) -> None:
-        for consumer in self._consumers:
-            consumer.handle_message(payload, headers)
-
-    def expire(self) -> None:
-        for consumer in self._consumers:
-            consumer.expire()
+    def expire(self) -> None: ...
 
 
 def solace_available() -> bool:
@@ -50,15 +37,15 @@ class FeedSubscriber:
     def __init__(
         self,
         config: 'FeedConfig',
-        consumer: FeedConsumer,
-        log_level: str = 'INFO',
-        name: str = 'FDPS',
+        consumers: list[FeedConsumer],
+        name: str,
     ):
         """Reads a SWIFT queue on a background thread, passing each message
-        to consumer.handle_message. name labels the feed in log messages."""
+        to each consumer. name labels the feed in log messages."""
         self._config = config
-        self._consumer = consumer
+        self._consumers = consumers
         self._name = name
+        self._last_expired_at = time.monotonic()
         self._stop_event = Event()
         self._messaging_service = None
         self._receiver = None
@@ -68,8 +55,6 @@ class FeedSubscriber:
             name=f'swift-{name.lower()}-consumer',
             daemon=True,
         )
-
-        self._logger = get_logger(__name__, log_level)
 
     def start(self) -> None:
         self._thread.start()
@@ -90,14 +75,12 @@ class FeedSubscriber:
             if receiver is not None:
                 receiver.terminate()
         except Exception:
-            self._logger.debug(
-                'Error terminating SWIFT receiver', exc_info=True
-            )
+            logger.debug('Error terminating SWIFT receiver', exc_info=True)
         try:
             if messaging_service is not None:
                 messaging_service.disconnect()
         except Exception:
-            self._logger.debug(
+            logger.debug(
                 'Error disconnecting SWIFT messaging service', exc_info=True
             )
 
@@ -120,7 +103,7 @@ class FeedSubscriber:
             import certifi
 
             if store is not None:
-                self._logger.info('Re-creating the deleted SWIFT trust store')
+                logger.info('Re-creating the deleted SWIFT trust store')
                 store.cleanup()
             store = tempfile.TemporaryDirectory(
                 prefix='in-plane-sight-ca-', ignore_cleanup_errors=True
@@ -131,7 +114,7 @@ class FeedSubscriber:
 
     def _log_certificate_hint(self) -> None:
         if self._config.ca_dir is not None:
-            self._logger.error(
+            logger.error(
                 f"The {self._name} broker's TLS certificate is not trusted by "
                 f'the certificates in ca_dir ({self._config.ca_dir}). Add the '
                 "root certificate that signs the broker's certificate to that "
@@ -139,7 +122,7 @@ class FeedSubscriber:
                 'config.toml to use the built-in roots.'
             )
         else:
-            self._logger.error(
+            logger.error(
                 f"The {self._name} broker's TLS certificate is not trusted by "
                 'the built-in roots. If your network inspects TLS traffic, set '
                 "ca_dir in that feed's section of config.toml to a folder "
@@ -148,17 +131,17 @@ class FeedSubscriber:
 
     def _run(self) -> None:
         while not self._stop_event.is_set():
-            self._consumer.expire()
+            self._expire()
             try:
                 self._connect()
                 while not self._stop_event.is_set():
                     message = self._receiver.receive_message(timeout=1000)
-                    self._consumer.expire()
+                    self._expire()
                     if message is not None:
                         self._handle(message)
             except Exception as error:
                 if not self._stop_event.is_set():
-                    self._logger.exception(
+                    logger.exception(
                         f'SWIFT {self._name} subscriber disconnected; retrying'
                     )
                     if 'certificate' in str(error).lower():
@@ -168,6 +151,14 @@ class FeedSubscriber:
                 self._receiver = None
                 self._messaging_service = None
             self._stop_event.wait(5)
+
+    def _expire(self) -> None:
+        now = time.monotonic()
+        if now - self._last_expired_at < EXPIRE_INTERVAL_SECONDS:
+            return
+        self._last_expired_at = now
+        for consumer in self._consumers:
+            consumer.expire()
 
     def _connect(self) -> None:
         from solace.messaging.config.authentication_strategy import (
@@ -219,7 +210,7 @@ class FeedSubscriber:
             Queue.durable_exclusive_queue(self._config.queue)
         )
         self._receiver.start()
-        self._logger.info(
+        logger.info(
             f'Listening to SWIFT {self._name} queue {self._config.queue}'
         )
 
@@ -228,12 +219,9 @@ class FeedSubscriber:
             payload = message.get_payload_as_string()
             if payload is None:
                 payload = message.get_payload_as_bytes()
-            self._consumer.handle_message(
-                payload, message.get_properties() or {}
-            )
+            for consumer in self._consumers:
+                consumer.handle_message(payload, message.get_properties() or {})
         except Exception:
-            self._logger.exception(
-                f'Unable to process a SWIFT {self._name} message'
-            )
+            logger.exception(f'Unable to process a SWIFT {self._name} message')
         finally:
             self._receiver.ack(message)

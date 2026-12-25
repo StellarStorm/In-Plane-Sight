@@ -478,11 +478,11 @@ def test_saved_route_fills_in_only_when_the_faa_has_none(
 def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
     monkeypatch, tracked_routes
 ):
-    consumers = []
+    subscribed = []
 
     class FakeSubscriber:
-        def __init__(self, config, consumer, log_level):
-            consumers.append(consumer)
+        def __init__(self, config, consumers, name):
+            subscribed.extend(consumers)
 
         def start(self):
             pass
@@ -497,7 +497,7 @@ def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
     tracked_routes.remember('N12345', 'a1b2c3', 'KPAO', 'KSMF')
     tracked_routes.remember('UAL2', 'a00002', 'KEWR', 'KSFO')
     with TestClient(main.app):
-        [route_index] = consumers
+        [route_index] = subscribed
         route_index.apply(
             FlightRouteUpdate('gufi', 'N12345', 'KPAO', 'KSMF', 'COMPLETED')
         )

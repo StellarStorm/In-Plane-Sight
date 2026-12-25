@@ -96,19 +96,22 @@ def test_invalid_toml_is_rejected(config_file):
             '[swift]\nqueue = "q"\nusername = "u"\npassword = "p"\nca_dir = "/no/such/dir"',
             'ca_dir: folder not found: /no/such/dir',
         ),
+        ('[tfms]\nqueue = "q"\n', 'IPS_TFMS_*'),
     ],
 )
-def test_incomplete_swift_warns_and_disables_routes(
+def test_incomplete_feed_warns_and_is_turned_off(
     config_file, monkeypatch, toml, expected
 ):
     warnings = []
-    monkeypatch.setattr(
-        config_module.logger,
-        'warning',
-        lambda message, *args: warnings.append(message % args),
-    )
+
+    def record(message, *args):
+        warnings.append(message % args)
+
+    monkeypatch.setattr(config_module.logger, 'warning', record)
     config_file.write_text(toml)
-    assert Config.load(config_file).swift is None
+    config = Config.load(config_file)
+    assert config.swift is None
+    assert config.tfms is None
     assert len(warnings) == 1
     assert expected in warnings[0]
 

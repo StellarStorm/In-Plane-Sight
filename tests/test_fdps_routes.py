@@ -1,19 +1,14 @@
-import shutil
-from pathlib import Path
-
 import pytest
 
 import main
-from config import Config, SwiftConfig
-from ips.airport_codes import airport_display_code
+from config import Config
 from ips.base import Aircraft
 from ips.faa.fdps_routes import (
     FlightRouteUpdate,
     RouteIndex,
     parse_fixm_message,
 )
-from ips.faa.feed_subscriber import FeedSubscriber
-from tests.helpers import Clock
+from tests.helpers import Clock, FixedSource
 
 ACTIVE_FIXM = """<?xml version="1.0" encoding="UTF-8"?>
 <ns5:MessageCollection xmlns:ns5="http://www.faa.aero/nas/3.0">
@@ -28,16 +23,6 @@ ACTIVE_FIXM = """<?xml version="1.0" encoding="UTF-8"?>
   </message>
 </ns5:MessageCollection>
 """
-
-
-def test_swift_config_is_optional_and_validated(tmp_path):
-    config_file = tmp_path / 'config.toml'
-    config_file.write_text('lat = 40.0\n')
-    assert Config.load(config_file).swift is None
-
-    # An incomplete [swift] section turns route data off instead of failing.
-    config_file.write_text('[swift]\nqueue = "q"\nusername = ""\n')
-    assert Config.load(config_file).swift is None
 
 
 def test_swift_route_ttl_defaults_to_20_hours_and_can_be_set(
@@ -154,7 +139,6 @@ def test_routes_expire_after_the_last_faa_update_not_the_last_lookup():
     clock = Clock()
     route_index = RouteIndex(
         ttl_seconds=100,
-        cleanup_interval_seconds=1,
         clock=clock,
     )
     route_index.apply(
@@ -172,11 +156,12 @@ def test_routes_expire_after_the_last_faa_update_not_the_last_lookup():
     clock.now += 10
     assert route_index.lookup('SWA42') is None  # looked up, never updated
     assert route_index.lookup('AAL1') == ('KJFK', 'KLAX')
+    route_index.expire()
     assert len(route_index) == 1
 
     clock.now += 90
-    assert route_index.expire() == 1
-    assert route_index.lookup('AAL1') is None
+    route_index.expire()
+    assert len(route_index) == 0
 
 
 def test_route_index_ignores_non_active_routes():
@@ -194,23 +179,12 @@ def test_route_index_ignores_non_active_routes():
     assert len(RouteIndex()) == 0
 
 
-def test_airport_display_code_maps_iata_and_falls_back_to_icao():
-    assert airport_display_code('KPHL') == 'PHL'
-    assert airport_display_code('EGLL') == 'LHR'
-    assert airport_display_code('ZZZZ') == 'ZZZZ'
-    assert airport_display_code(None) is None
-
-
 def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
     monkeypatch, flight_data
 ):
     aircraft = Aircraft('abc123', 'SWA42', lat=39.95, lon=-75.16)
 
-    class FakeSource:
-        def fetch(self):
-            return [aircraft]
-
-    monkeypatch.setattr(main, 'source', FakeSource())
+    monkeypatch.setattr(main, 'source', FixedSource([aircraft]))
     without_swift = main.get_aircraft()
     assert without_swift[0]['origin'] is None
     assert without_swift[0]['destination'] is None
@@ -227,49 +201,6 @@ def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
     assert with_swift[0]['destination_display'] == 'DEN'
     # Just west of Philadelphia, at the start of the route to Denver.
     assert with_swift[0]['progress'] == pytest.approx(0, abs=0.02)
-
-
-def test_swift_default_trust_store_holds_certifi_bundle():
-    certifi = pytest.importorskip('certifi')
-    subscriber = FeedSubscriber(
-        SwiftConfig(queue='q', username='u', password='p'), RouteIndex()
-    )
-    folder = Path(subscriber._trust_store_dir())
-    assert subscriber._trust_store_dir() == str(folder)  # created once
-    files = list(folder.iterdir())
-    assert [f.read_bytes() for f in files] == [
-        Path(certifi.where()).read_bytes()
-    ]
-    subscriber._default_trust_store.cleanup()
-    assert not folder.exists()
-
-
-def test_swift_default_trust_store_is_recreated_after_temp_cleanup():
-    pytest.importorskip('certifi')
-    subscriber = FeedSubscriber(
-        SwiftConfig(queue='q', username='u', password='p'), RouteIndex()
-    )
-    # The OS deletes just the file...
-    first = Path(subscriber._trust_store_dir())
-    (first / 'cacert.pem').unlink()
-    second = Path(subscriber._trust_store_dir())
-    assert (second / 'cacert.pem').is_file()
-    assert not first.exists()
-    # ...or the whole folder.
-    shutil.rmtree(second)
-    third = Path(subscriber._trust_store_dir())
-    assert (third / 'cacert.pem').is_file()
-    subscriber._default_trust_store.cleanup()
-    assert not third.exists()
-
-
-def test_swift_configured_ca_dir_is_used_as_is(tmp_path):
-    subscriber = FeedSubscriber(
-        SwiftConfig(queue='q', username='u', password='p', ca_dir=tmp_path),
-        RouteIndex(),
-    )
-    assert subscriber._trust_store_dir() == str(tmp_path)
-    assert subscriber._default_trust_store is None
 
 
 def record_finished(finished):

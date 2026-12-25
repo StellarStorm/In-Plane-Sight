@@ -155,7 +155,7 @@ def test_overdue_and_arrived_flights_are_dropped():
 
     clock.now = unix('2026-11-28T00:00:00Z')
     assert index.lookup('SWA117') is None
-    assert index.expire() == 2
+    index.expire()
     assert len(index) == 0
 
 

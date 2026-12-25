@@ -62,15 +62,6 @@
     .cell { padding: 8px 16px; font-size: 15px; white-space: nowrap; }
     .cell-logo { width: 58px; padding: 4px 0 4px 16px; }
     .logo-canvas { display: block; width: 42px; height: 42px; }
-    .logo-fallback {
-      width: 42px;
-      height: 42px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(77, 255, 180, 0.55);
-      font-size: 20px;
-    }
     .cell-callsign {
       font-size: 19px;
       letter-spacing: 0.12em;
@@ -166,8 +157,7 @@
       .cell-callsign { font-size: 18px; overflow: hidden; text-overflow: ellipsis; }
       .cell-type,
       .cell-route { overflow: hidden; text-overflow: ellipsis; }
-      .logo-canvas,
-      .logo-fallback { width: 44px; height: 44px; }
+      .logo-canvas { width: 44px; height: 44px; }
       .alt-wrap { gap: 6px; }
       .alt-bar { width: 28px; flex: none; }
       #empty { padding: 48px 16px; font-size: 12px; text-align: center; }
@@ -243,7 +233,6 @@
   <script src="/static/common.js"></script>
   <script src="/static/js/airline-icons.js"></script>
   <script>
-    var REFRESH_MS = 15000;
     // Aircraft shown on the last refresh, so only new ones animate in.
     var shownIcaos = new Set();
 
@@ -260,9 +249,10 @@
     }
 
     function buildCallsignCell(item) {
-      var cell = document.createElement('td');
-      cell.className = 'cell cell-callsign';
-      cell.textContent = item.callsign || item.icao.toUpperCase();
+      var cell = makeTextCell(
+        'cell cell-callsign',
+        item.callsign || item.icao.toUpperCase()
+      );
       if (item.military_branch) {
         var branch = document.createElement('div');
         branch.className = 'military-branch';
@@ -368,7 +358,6 @@
 
     InPlaneSight.fetchJson('/config')
       .then(function (config) {
-        REFRESH_MS = config.refresh_seconds * 1000;
         InPlaneSight.configure(config);
         document.getElementById('location').textContent =
           config.lat.toFixed(4) + ', ' + config.lon.toFixed(4) + ' / ' + config.radius_nm + 'nm';
@@ -380,7 +369,7 @@
         tick();
         setInterval(tick, 1000);
         refresh();
-        setInterval(refresh, REFRESH_MS);
+        setInterval(refresh, config.refresh_seconds * 1000);
       })
       .catch(function (error) {
         console.error(error);

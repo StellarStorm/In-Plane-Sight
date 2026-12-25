@@ -12,18 +12,11 @@ import main
 from config import Config, ConfigError
 from ips import logging_config
 from ips.base import Aircraft, AircraftSource, SourceError
+from tests.helpers import FixedSource
 
 
 def make_aircraft(icao: str, on_ground: bool = False) -> Aircraft:
     return Aircraft(icao=icao, lat=39.95, lon=-75.16, on_ground=on_ground)
-
-
-class FixedSource(AircraftSource):
-    def __init__(self, aircraft: list[Aircraft]):
-        self._aircraft = aircraft
-
-    def fetch(self) -> list[Aircraft]:
-        return self._aircraft
 
 
 class DownSource(AircraftSource):
