@@ -6,7 +6,7 @@ from pathlib import Path
 from threading import Event, Lock, Thread
 from typing import TYPE_CHECKING, Protocol
 
-from sources.logging_config import get_logger
+from ips.logging_config import get_logger
 
 if TYPE_CHECKING:
     from config import FeedConfig

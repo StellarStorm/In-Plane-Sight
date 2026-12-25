@@ -6,7 +6,7 @@ from collections.abc import Callable, Iterator, Mapping
 from threading import Lock
 from typing import NamedTuple
 
-from sources.callsigns import normalize_callsign
+from ips.callsigns import normalize_callsign
 
 # Each flight in a TFMS Flight Data message starts with a tag such as
 # <fdm:fltdMessage acid="RPA4436" airline="RPA" major="AAL" ...>. The feed

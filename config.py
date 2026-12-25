@@ -32,7 +32,7 @@ from pydantic_settings import (
     SettingsConfigDict,
 )
 
-from sources.logging_config import get_logger
+from ips.logging_config import get_logger
 
 ENV_PREFIX = 'IPS_'
 # Lets tests and unusual installs point at another file.

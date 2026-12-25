@@ -17,12 +17,12 @@ from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
 from threading import Lock
 
-from sources.airport_codes import airports_near
-from sources.base import Aircraft, SourceError
-from sources.callsigns import normalize_callsign
-from sources.flight_phase import NEAR_DESTINATION_NM, FlightPhase
-from sources.geo import distance_nm
-from sources.logging_config import get_logger
+from ips.airport_codes import airports_near
+from ips.base import Aircraft, SourceError
+from ips.callsigns import normalize_callsign
+from ips.flight_phase import NEAR_DESTINATION_NM, FlightPhase
+from ips.geo import distance_nm
+from ips.logging_config import get_logger
 
 logger = get_logger(__name__)
 

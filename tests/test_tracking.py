@@ -5,10 +5,10 @@ from fastapi.testclient import TestClient
 
 import main
 from config import Config, SwiftConfig
-from sources import tracking
-from sources.base import Aircraft, SourceError
-from sources.faa.fdps_routes import FlightRouteUpdate, RouteIndex
-from sources.tracking import FlightTracker, to_callsign
+from ips import tracking
+from ips.base import Aircraft, SourceError
+from ips.faa.fdps_routes import FlightRouteUpdate, RouteIndex
+from ips.tracking import FlightTracker, to_callsign
 from tests.helpers import Clock
 
 

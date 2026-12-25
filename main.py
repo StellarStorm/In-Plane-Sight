@@ -11,25 +11,25 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from config import FEED_PURPOSES, Config, ConfigError
-from sources.airport_codes import airport_display_code, airport_position
-from sources.base import Aircraft, AircraftSource, SourceError
-from sources.cache import CachedSource
-from sources.callsigns import normalize_callsign
-from sources.faa.fdps_routes import RouteIndex
-from sources.faa.feed_subscriber import (
+from ips.airport_codes import airport_display_code, airport_position
+from ips.base import Aircraft, AircraftSource, SourceError
+from ips.cache import CachedSource
+from ips.callsigns import normalize_callsign
+from ips.faa.fdps_routes import RouteIndex
+from ips.faa.feed_subscriber import (
     FeedConsumers,
     FeedSubscriber,
     solace_available,
 )
-from sources.faa.tfms_carriers import MajorCarrierIndex
-from sources.faa.tfms_departures import DepartureIndex
-from sources.faa.tfms_routes import TfmsRouteIndex
-from sources.geo import distance_nm
-from sources.internet import area_source, lookup_callsign
-from sources.local import LocalSource
-from sources.logging_config import get_logger
-from sources.tracked_routes import TrackedRoutes
-from sources.tracking import FlightTracker
+from ips.faa.tfms_carriers import MajorCarrierIndex
+from ips.faa.tfms_departures import DepartureIndex
+from ips.faa.tfms_routes import TfmsRouteIndex
+from ips.geo import distance_nm
+from ips.internet import area_source, lookup_callsign
+from ips.local import LocalSource
+from ips.logging_config import get_logger
+from ips.tracked_routes import TrackedRoutes
+from ips.tracking import FlightTracker
 
 # Settings the browser pages may see. Never include anything from `swift` or
 # `tfms`.

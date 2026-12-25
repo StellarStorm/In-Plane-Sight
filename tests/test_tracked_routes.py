@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from sources.tracked_routes import TrackedRoutes
+from ips.tracked_routes import TrackedRoutes
 from tests.helpers import Clock
 
 

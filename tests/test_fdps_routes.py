@@ -5,14 +5,14 @@ import pytest
 
 import main
 from config import Config, SwiftConfig
-from sources.airport_codes import airport_display_code
-from sources.base import Aircraft
-from sources.faa.fdps_routes import (
+from ips.airport_codes import airport_display_code
+from ips.base import Aircraft
+from ips.faa.fdps_routes import (
     FlightRouteUpdate,
     RouteIndex,
     parse_fixm_message,
 )
-from sources.faa.feed_subscriber import FeedSubscriber
+from ips.faa.feed_subscriber import FeedSubscriber
 from tests.helpers import Clock
 
 ACTIVE_FIXM = """<?xml version="1.0" encoding="UTF-8"?>

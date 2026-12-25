@@ -1,4 +1,4 @@
-from sources.airport_codes import airport_display_code, airport_position
+from ips.airport_codes import airport_display_code, airport_position
 
 
 def test_airports_are_found_by_icao_code_or_faa_location_id():

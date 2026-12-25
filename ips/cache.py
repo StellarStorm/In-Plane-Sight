@@ -1,7 +1,7 @@
 import threading
 import time
 
-from sources.base import Aircraft, AircraftSource
+from ips.base import Aircraft, AircraftSource
 
 
 class CachedSource(AircraftSource):

@@ -1,7 +1,7 @@
 import main
-from sources.base import Aircraft
-from sources.faa.fdps_routes import FlightRouteUpdate, RouteIndex
-from sources.faa.tfms_routes import TfmsRouteIndex, parse_routes
+from ips.base import Aircraft
+from ips.faa.fdps_routes import FlightRouteUpdate, RouteIndex
+from ips.faa.tfms_routes import TfmsRouteIndex, parse_routes
 from tests.helpers import Clock
 
 # Flight tags trimmed from real TFMS R14 Flight Data messages.

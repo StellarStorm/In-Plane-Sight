@@ -1,7 +1,7 @@
 import pytest
 
-from sources.flight_phase import FlightPhase
-from sources.geo import distance_nm
+from ips.flight_phase import FlightPhase
+from ips.geo import distance_nm
 
 
 class Flight:

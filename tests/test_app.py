@@ -6,8 +6,8 @@ from fastapi.testclient import TestClient
 import config as config_module
 import main
 from config import Config, ConfigError
-from sources import logging_config
-from sources.base import Aircraft, AircraftSource, SourceError
+from ips import logging_config
+from ips.base import Aircraft, AircraftSource, SourceError
 
 
 def make_aircraft(icao: str, on_ground: bool = False) -> Aircraft:

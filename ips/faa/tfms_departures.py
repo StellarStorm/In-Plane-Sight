@@ -5,8 +5,8 @@ from dataclasses import dataclass, replace
 from datetime import datetime
 from threading import Lock
 
-from sources.callsigns import normalize_callsign
-from sources.faa.tfms import parse_flights
+from ips.callsigns import normalize_callsign
+from ips.faa.tfms import parse_flights
 
 # The takeoff time TFMS expects, with how it knows it: SCHEDULED from the
 # airline's timetable, PROPOSED from the filed flight plan, ESTIMATED or

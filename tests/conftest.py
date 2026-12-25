@@ -13,7 +13,7 @@ os.environ['IN_PLANE_SIGHT_CONFIG'] = str(
 import pytest
 
 import main
-from sources.tracked_routes import TrackedRoutes
+from ips.tracked_routes import TrackedRoutes
 
 
 @pytest.fixture(autouse=True)

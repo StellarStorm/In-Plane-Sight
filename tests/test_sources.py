@@ -5,17 +5,17 @@ from dataclasses import asdict
 import httpx2
 import pytest
 
-from sources.base import Aircraft, AircraftSource, SourceError, parse_aircraft
-from sources.cache import CachedSource
-from sources.fallback import FallbackSource
-from sources.internet import (
+from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
+from ips.cache import CachedSource
+from ips.fallback import FallbackSource
+from ips.internet import (
     ADSB_FI_CALLSIGN_URL,
     ADSB_LOL_CALLSIGN_URL,
     InternetSource,
     area_source,
     lookup_callsign,
 )
-from sources.local import LocalSource
+from ips.local import LocalSource
 
 REAL_CLIENT = httpx2.Client
 FI_URL = 'https://opendata.adsb.fi/api/v3/lat/1/lon/2/dist/3'
@@ -57,7 +57,7 @@ def upstream(monkeypatch):
     payloads: dict[str, object] = {}
     requested_urls: list[str] = []
     monkeypatch.setattr(
-        'sources.internet.httpx2.Client',
+        'ips.internet.httpx2.Client',
         client_factory(json_responder(payloads, requested_urls)),
     )
     return payloads, requested_urls
@@ -193,7 +193,7 @@ def test_local_source_parses_dump1090_aircraft_list(
     requested_urls: list[str] = []
     url = 'http://receiver.test/aircraft.json'
     monkeypatch.setattr(
-        'sources.local.httpx2.Client',
+        'ips.local.httpx2.Client',
         client_factory(json_responder({url: payload}, requested_urls)),
     )
 
@@ -222,7 +222,7 @@ def test_cached_source_refetches_when_ttl_expires(monkeypatch):
     def clock() -> float:
         return next(times)
 
-    monkeypatch.setattr('sources.cache.time.monotonic', clock)
+    monkeypatch.setattr('ips.cache.time.monotonic', clock)
 
     assert cached.fetch() == first_result
     assert cached.fetch() == first_result

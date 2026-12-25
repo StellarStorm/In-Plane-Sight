@@ -1,5 +1,5 @@
-from sources.base import Aircraft, AircraftSource, SourceError
-from sources.logging_config import get_logger
+from ips.base import Aircraft, AircraftSource, SourceError
+from ips.logging_config import get_logger
 
 logger = get_logger(__name__)
 

@@ -1,6 +1,6 @@
 import time
 
-from sources.faa.tfms import CallsignIndex, parse_flights
+from ips.faa.tfms import CallsignIndex, parse_flights
 
 
 def parse_major_carriers(payload: str | bytes) -> list[tuple[str, str]]:

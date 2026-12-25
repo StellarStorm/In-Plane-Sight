@@ -2,8 +2,8 @@ from urllib.parse import quote
 
 import httpx2
 
-from sources.base import Aircraft, AircraftSource, SourceError, parse_aircraft
-from sources.fallback import FallbackSource
+from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
+from ips.fallback import FallbackSource
 
 _HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
