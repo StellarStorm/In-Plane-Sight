@@ -21,7 +21,6 @@ swift = [
 
 [dependency-groups]
 dev = [
-    "isort>=9.0.2",
     "pillow>=13.0.0",
     "pytest>=9.1.1",
     "ruff>=0.17.5",
@@ -36,9 +35,8 @@ addopts = "-v"
 [tool.ruff]
 line-length = 80
 
+[tool.ruff.lint]
+extend-select = ["I"]
+
 [tool.ruff.format]
 quote-style = "single"
-
-[tool.isort]
-profile = "black"
-line_length = 80

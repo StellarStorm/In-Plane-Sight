@@ -466,8 +466,7 @@
         <script>
         // How much dimmer the weakest LED is than the brightest (0.18 = 18%).
         var LED_BRIGHTNESS_VARIATION = 0.18;
-        var CENTER = null,
-          prevIcao = null,
+          var prevIcao = null,
           ledTextRenderers = [],
           ledRenderPending = false,
           boldDots = false,
@@ -725,7 +724,7 @@
           above = Math.max(above, g[0]);
           below = Math.max(below, g.length - 1 - g[0] - 7);
         }
-        // The cap rows stay centred on each line; accents and descenders
+          // The cap rows stay centered on each line; accents and descenders
         // (and the 3px minimum pitch on small text) may spill past it, so
         // the canvas grows to fit them, with 2px for the glow.
         var capTop = (lineHeight - 7 * p) / 2,
@@ -888,44 +887,24 @@
         var airlineLogo = document.getElementById("airline-logo"),
           planeFallback = document.getElementById("plane-fallback"),
           callsign = document.getElementById("callsign");
-          function updateLogo(cs, h, category, majorCarrier) {
+          function updateLogo(aircraft) {
           var requestId = ++logoRequestId;
-          currentHeading = h;
           genericIcon = false;
           mainIcon = null;
           planeFallback.style.display = "none";
           airlineLogo.style.display = "block";
           airlineLogo.style.visibility = "hidden";
           airlineLogo.style.transform = "none";
-          if (InPlaneSightAirlines.isHelicopter(category)) {
-            InPlaneSightAirlines.load("HELI").then(function (icon) {
-              if (requestId !== logoRequestId) return;
-              if (!icon) {
-                showFallback(null);
-                return;
-              }
-              renderMainIcon(icon, 0);
-            });
-            return;
-          }
-          InPlaneSightAirlines.getIcon(cs, majorCarrier).then(function (icon) {
+          InPlaneSightAirlines.iconFor(aircraft).then(function (result) {
             if (requestId !== logoRequestId) return;
-            if (icon) {
-            genericIcon = false;
-            renderMainIcon(icon, 0);
-            return;
-          }
-          InPlaneSightAirlines.load("GENERIC").then(function (g) {
-            if (requestId !== logoRequestId) return;
-            if (!g) {
-              showFallback(currentHeading);
+            if (!result.icon) {
+              showFallback(result.rotates ? currentHeading : null);
               return;
             }
-            genericIcon = true;
-            renderMainIcon(g, currentHeading);
+            genericIcon = result.rotates;
+            renderMainIcon(result.icon, result.rotates ? currentHeading : 0);
           });
-        });
-      }
+        }
         function renderMainIcon(icon, rotation) {
           InPlaneSightAirlines.render(airlineLogo, icon, {
             dotScale: 0.58,
@@ -943,17 +922,6 @@
         // size rather than letting CSS stretch it.
         function redrawLogo() {
           if (mainIcon) renderMainIcon(mainIcon, genericIcon ? currentHeading : 0);
-        }
-        function distanceNm(a, b, c, d) {
-          var R = 3440.065,
-            x = ((c - a) * Math.PI) / 180,
-            y = ((d - b) * Math.PI) / 180,
-            v =
-              Math.sin(x / 2) ** 2 +
-              Math.cos((a * Math.PI) / 180) *
-              Math.cos((c * Math.PI) / 180) *
-              Math.sin(y / 2) ** 2;
-          return R * 2 * Math.atan2(Math.sqrt(v), Math.sqrt(1 - v));
         }
         function showEmpty() {
           document.getElementById("main-display").style.visibility = "hidden";
@@ -1004,10 +972,7 @@
           var a = t.aircraft || { icao: "" };
           a.callsign = t.callsign;
           routeProgress = t.progress;
-          a._dist =
-            CENTER && a.lat != null
-              ? distanceNm(CENTER[0], CENTER[1], a.lat, a.lon)
-              : null;
+          a.distance_nm = t.distance_nm;
           showFlight(
             a,
             "TRACKING - " + trackStatus(t),
@@ -1040,7 +1005,7 @@
         document.getElementById("s-spd").textContent =
           a.speed_kts != null ? a.speed_kts + " kt" : "--";
         document.getElementById("s-dist").textContent =
-          a._dist != null ? Math.round(a._dist) + " nm" : "--";
+          a.distance_nm != null ? Math.round(a.distance_nm) + " nm" : "--";
         document.getElementById("s-trk").textContent =
           a.heading != null ? Math.round(a.heading) + "°" : "--";
         document.getElementById("s-vr").textContent =
@@ -1050,15 +1015,12 @@
             " ft/m"
             : "--";
         document.getElementById("route-line").textContent =
-          a.origin && a.destination
-          ? (a.origin_display || a.origin) + "-" +
-              (a.destination_display || a.destination)
-            : "";
+          InPlaneSight.routeLabel(a, "-");
         drawProgress();
         fitHeadlineText();
         scheduleLedTextRender();
         if (logoKey !== prevIcao) {
-          updateLogo(a.callsign, a.heading, a.category, a.major_carrier);
+          updateLogo(a);
           prevIcao = logoKey;
         } else if (genericIcon) {
           airlineLogo.style.transform = "rotate(" + (a.heading || 0) + "deg)";
@@ -1067,15 +1029,7 @@
             "rotate(" + ((a.heading || 0) - 90) + "deg)";
         }
       }
-        function showOverhead(ac) {
-          ac.forEach(function (a) {
-            a._dist = CENTER
-              ? distanceNm(CENTER[0], CENTER[1], a.lat, a.lon)
-              : null;
-          });
-          ac.sort(function (a, b) {
-            return (a._dist || 9999) - (b._dist || 9999);
-          });
+          function showOverhead(ac) {
           render(ac);
           document.getElementById("aircraft-count").textContent =
             ac.length + " AIRCRAFT IN RANGE";
@@ -1136,8 +1090,7 @@
         .then(function () {
           return InPlaneSight.fetchJson("/config");
         })
-        .then(function (cfg) {
-          CENTER = [cfg.lat, cfg.lon];
+          .then(function (cfg) {
           boldDots = cfg.font_thickness === "bold";
           InPlaneSight.configure(cfg);
           initializeLedText();

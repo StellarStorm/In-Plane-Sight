@@ -11,17 +11,13 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from config import FEED_PURPOSES, Config, ConfigError
-from sources import (
-    AdsbFiSource,
-    AdsbLolSource,
-    CachedSource,
-    FallbackSource,
-    LocalSource,
-)
 from sources.airport_codes import airport_display_code, airport_position
 from sources.base import Aircraft, AircraftSource, SourceError
+from sources.cache import CachedSource
+from sources.callsigns import normalize_callsign
 from sources.geo import distance_nm
-from sources.internet import lookup_callsign
+from sources.internet import area_source, lookup_callsign
+from sources.local import LocalSource
 from sources.logging_config import get_logger
 from sources.swift_routes import RouteIndex
 from sources.swift_subscriber import (
@@ -60,10 +56,7 @@ def build_source(config: Config) -> AircraftSource:
     if config.source == 'local':
         base = LocalSource(config.local_url)
     else:
-        base = FallbackSource(
-            AdsbFiSource(config.lat, config.lon, config.radius_nm),
-            AdsbLolSource(config.lat, config.lon, config.radius_nm),
-        )
+        base = area_source(config.lat, config.lon, config.radius_nm)
     return CachedSource(base, ttl_seconds=config.refresh_seconds)
 
 
@@ -126,10 +119,9 @@ def feed_available(section: str) -> bool:
         return False
     if not solace_available():
         logger.error(
-            '%s is turned off: the [%s] section is set but the solace '
-            'package is not installed. Run `uv sync --extra swift`.',
-            FEED_PURPOSES[section],
-            section,
+            f'{FEED_PURPOSES[section]} is turned off: the [{section}] section '
+            'is set but the solace package is not installed. Run '
+            '`uv sync --extra swift`.'
         )
         return False
     return True
@@ -225,7 +217,7 @@ def get_aircraft():
     try:
         aircraft = source.fetch()
     except SourceError as error:
-        logger.warning('Aircraft data unavailable: %s', error)
+        logger.warning(f'Aircraft data unavailable: {error}')
         return JSONResponse(
             {'error': 'Aircraft data is unavailable'}, status_code=503
         )
@@ -234,19 +226,28 @@ def get_aircraft():
         add_routes([item for item in aircraft if not item.on_ground])
     )
     if route_index is not None:
+        with_routes = sum(1 for item in aircraft if item.origin)
+        with_callsigns = sum(1 for item in aircraft if item.callsign)
         logger.debug(
-            'Routes known for %d of %d aircraft with callsigns (%d stored)',
-            sum(1 for item in aircraft if item.origin),
-            sum(1 for item in aircraft if (item.callsign or '').strip()),
-            len(route_index),
+            f'Routes known for {with_routes} of {with_callsigns} aircraft '
+            f'with callsigns ({len(route_index)} stored)'
         )
-    return [with_progress(item) for item in aircraft]
+    return [
+        overhead_response(item)
+        for item in sorted(aircraft, key=distance_from_home)
+    ]
 
 
-def with_progress(aircraft: Aircraft) -> dict:
-    """An overhead aircraft for the views, with how far along its route it is."""
+def distance_from_home(aircraft: Aircraft) -> float:
+    return distance_nm(config.lat, config.lon, aircraft.lat, aircraft.lon)
+
+
+def overhead_response(aircraft: Aircraft) -> dict:
+    """An overhead aircraft for the views, with how far away it is and how
+    far along its route."""
     return {
         **asdict(aircraft),
+        'distance_nm': distance_from_home(aircraft),
         'progress': route_progress(
             aircraft,
             airport_position(aircraft.origin),
@@ -274,9 +275,7 @@ def add_routes(aircraft: list[Aircraft]) -> list[Aircraft]:
     return [
         with_route(
             item,
-            *routes.get(
-                ' '.join((item.callsign or '').split()).upper(), (None, None)
-            ),
+            *routes.get(normalize_callsign(item.callsign), (None, None)),
         )
         for item in aircraft
     ]
@@ -290,9 +289,7 @@ def add_carriers(aircraft: list[Aircraft]) -> list[Aircraft]:
     return [
         replace(
             item,
-            major_carrier=carriers.get(
-                ' '.join((item.callsign or '').split()).upper()
-            ),
+            major_carrier=carriers.get(normalize_callsign(item.callsign)),
         )
         for item in aircraft
     ]
@@ -363,6 +360,7 @@ def tracking_response(state: dict | None) -> dict:
             )
         aircraft = with_saved_route(aircraft, state['callsign'])
         response['aircraft'] = asdict(aircraft)
+        response['distance_nm'] = distance_from_home(aircraft)
         response['origin_position'] = airport_position(aircraft.origin)
         response['destination_position'] = airport_position(
             aircraft.destination

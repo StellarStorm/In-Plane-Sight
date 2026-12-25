@@ -7,14 +7,14 @@ from .military import military_branch
 @dataclass
 class Aircraft:
     icao: str
-    callsign: str | None
-    lat: float | None
-    lon: float | None
-    altitude_ft: int | None
-    speed_kts: int | None
-    heading: float | None
-    aircraft_type: str | None
-    vertical_rate_fpm: int | None
+    callsign: str | None = None
+    lat: float | None = None
+    lon: float | None = None
+    altitude_ft: int | None = None
+    speed_kts: int | None = None
+    heading: float | None = None
+    aircraft_type: str | None = None
+    vertical_rate_fpm: int | None = None
     category: str | None = None
     description: str | None = None
     origin: str | None = None

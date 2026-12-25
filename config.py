@@ -164,15 +164,12 @@ class Config(BaseSettings):
         except ValidationError as error:
             section = info.field_name
             logger.warning(
-                '%s is turned off because the [%s] settings are '
-                'incomplete:\n%s\nFill these in (in config.toml or as IPS_%s_* '
-                'environment variables), or comment the entire [%s] section '
-                'to hide this warning.',
-                FEED_PURPOSES[section],
-                section,
-                describe_errors(error),
-                section.upper(),
-                section,
+                f'{FEED_PURPOSES[section]} is turned off because the '
+                f'[{section}] settings are incomplete:\n'
+                f'{describe_errors(error)}\n'
+                f'Fill these in (in config.toml or as IPS_{section.upper()}_* '
+                f'environment variables), or comment the entire [{section}] '
+                'section to hide this warning.'
             )
             return None
 

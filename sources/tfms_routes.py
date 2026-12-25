@@ -1,12 +1,8 @@
-import re
 import time
 
 from .airport_codes import airport_icao
-from .tfms_carriers import FLIGHT_TAG, CallsignIndex
+from .tfms import CallsignIndex, parse_flights
 
-ATTRIBUTE = re.compile(
-    r'\b(acid|depArpt|arrArpt|msgType|sensitivity)="([^"]*)"'
-)
 # Airborne flights get a position update about once a minute, and 99% of
 # gaps between them are under five minutes.
 ROUTE_TTL_SECONDS = 10 * 60
@@ -20,20 +16,14 @@ def parse_routes(payload: str | bytes) -> list[tuple[str, tuple[str, str]]]:
     earlier or later legs under the same flight number, such as SWA2417 from
     Houston to Birmingham and then on to Las Vegas.
     """
-    if isinstance(payload, bytes):
-        payload = payload.decode('utf-8', 'replace')
     routes = []
-    for tag in FLIGHT_TAG.finditer(payload):
-        attributes = dict(ATTRIBUTE.findall(tag.group(1)))
-        if attributes.get('msgType') != 'trackInformation':
+    for flight in parse_flights(payload):
+        if flight.attributes.get('msgType') != 'trackInformation':
             continue
-        if attributes.get('sensitivity', 'A') != 'A':
-            continue
-        callsign = ' '.join(attributes.get('acid', '').split()).upper()
-        origin = airport_icao(attributes.get('depArpt'))
-        destination = airport_icao(attributes.get('arrArpt'))
-        if callsign and origin and destination:
-            routes.append((callsign, (origin, destination)))
+        origin = airport_icao(flight.attributes.get('depArpt'))
+        destination = airport_icao(flight.attributes.get('arrArpt'))
+        if origin and destination:
+            routes.append((flight.callsign, (origin, destination)))
     return routes
 
 

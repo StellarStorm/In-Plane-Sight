@@ -138,11 +138,10 @@
         var spd  = a.speed_kts   != null ? a.speed_kts + ' kts' : '';
         var type = escapeHtml(InPlaneSight.aircraftType(a));
         var detail = alt + (spd ? ' · ' + spd : '');
-        var route = a.origin && a.destination
-          ? '<div class="popup-detail">Route: ' +
-          escapeHtml(a.origin_display || a.origin) + '-' +
-            escapeHtml(a.destination_display || a.destination) + '</div>'
-          : '';
+        var route = InPlaneSight.routeLabel(a, '-');
+        if (route) {
+          route = '<div class="popup-detail">Route: ' + escapeHtml(route) + '</div>';
+        }
         var branch = a.military_branch
           ? '<div class="popup-type">' + escapeHtml(a.military_branch) + '</div>'
           : '';

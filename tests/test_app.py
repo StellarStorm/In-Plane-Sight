@@ -11,18 +11,7 @@ from sources.base import Aircraft, AircraftSource, SourceError
 
 
 def make_aircraft(icao: str, on_ground: bool = False) -> Aircraft:
-    return Aircraft(
-        icao=icao,
-        callsign=None,
-        lat=39.95,
-        lon=-75.16,
-        altitude_ft=None,
-        speed_kts=None,
-        heading=None,
-        aircraft_type=None,
-        vertical_rate_fpm=None,
-        on_ground=on_ground,
-    )
+    return Aircraft(icao=icao, lat=39.95, lon=-75.16, on_ground=on_ground)
 
 
 class FixedSource(AircraftSource):
@@ -58,6 +47,17 @@ def test_aircraft_on_the_ground_are_left_out(client, monkeypatch):
     )
     response = client.get('/aircraft')
     assert [item['icao'] for item in response.json()] == ['air']
+
+
+def test_overhead_aircraft_are_sent_nearest_first(client, monkeypatch):
+    home = main.config
+    far = Aircraft('far', lat=home.lat + 1, lon=home.lon)
+    near = Aircraft('near', lat=home.lat, lon=home.lon)
+    monkeypatch.setattr(main, 'source', FixedSource([far, near]))
+    aircraft = client.get('/aircraft').json()
+    assert [item['icao'] for item in aircraft] == ['near', 'far']
+    assert aircraft[0]['distance_nm'] == 0
+    assert aircraft[1]['distance_nm'] == pytest.approx(60, abs=0.1)
 
 
 def test_config_only_exposes_public_settings(client, monkeypatch):

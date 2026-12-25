@@ -131,18 +131,18 @@ class SwiftSubscriber:
     def _log_certificate_hint(self) -> None:
         if self._config.ca_dir is not None:
             self._logger.error(
-                "The SWIFT broker's TLS certificate is not trusted by the "
-                'certificates in ca_dir (%s). Add the root certificate that '
-                "signs the broker's certificate to that folder, or remove "
-                'ca_dir from [swift] to use the built-in roots.',
-                self._config.ca_dir,
+                f"The {self._name} broker's TLS certificate is not trusted by "
+                f'the certificates in ca_dir ({self._config.ca_dir}). Add the '
+                "root certificate that signs the broker's certificate to that "
+                "folder, or remove ca_dir from that feed's section of "
+                'config.toml to use the built-in roots.'
             )
         else:
             self._logger.error(
-                "The SWIFT broker's TLS certificate is not trusted by the "
-                'built-in roots. If your network inspects TLS traffic, set '
-                "ca_dir in [swift] to a folder holding your network's root "
-                'certificate (PEM format).'
+                f"The {self._name} broker's TLS certificate is not trusted by "
+                'the built-in roots. If your network inspects TLS traffic, set '
+                "ca_dir in that feed's section of config.toml to a folder "
+                "holding your network's root certificate (PEM format).",
             )
 
     def _run(self) -> None:

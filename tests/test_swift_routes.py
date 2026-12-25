@@ -13,6 +13,7 @@ from sources.swift_routes import (
     parse_fixm_message,
 )
 from sources.swift_subscriber import SwiftSubscriber
+from tests.helpers import Clock
 
 ACTIVE_FIXM = """<?xml version="1.0" encoding="UTF-8"?>
 <ns5:MessageCollection xmlns:ns5="http://www.faa.aero/nas/3.0">
@@ -144,11 +145,11 @@ def test_parse_fixm_ignores_wrong_data_type_and_sensitive_messages():
 
 
 def test_routes_expire_after_the_last_faa_update_not_the_last_lookup():
-    now = [1000.0]
+    clock = Clock()
     route_index = RouteIndex(
         ttl_seconds=100,
         cleanup_interval_seconds=1,
-        clock=lambda: now[0],
+        clock=clock,
     )
     route_index.apply(
         FlightRouteUpdate('gufi-1', 'SWA42', 'KPHL', 'KDEN', 'ACTIVE')
@@ -157,17 +158,17 @@ def test_routes_expire_after_the_last_faa_update_not_the_last_lookup():
         FlightRouteUpdate('gufi-2', 'AAL1', 'KJFK', 'KLAX', 'ACTIVE')
     )
 
-    now[0] += 90
+    clock.now += 90
     assert route_index.lookup(' swa42 ') == ('KPHL', 'KDEN')
     route_index.apply(
         FlightRouteUpdate('gufi-2', 'AAL1', 'KJFK', 'KLAX', 'ACTIVE')
     )
-    now[0] += 10
+    clock.now += 10
     assert route_index.lookup('SWA42') is None  # looked up, never updated
     assert route_index.lookup('AAL1') == ('KJFK', 'KLAX')
     assert len(route_index) == 1
 
-    now[0] += 90
+    clock.now += 90
     assert route_index.expire() == 1
     assert route_index.lookup('AAL1') is None
 
@@ -197,17 +198,7 @@ def test_airport_display_code_maps_iata_and_falls_back_to_icao():
 def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
     monkeypatch,
 ):
-    aircraft = Aircraft(
-        icao='abc123',
-        callsign='SWA42',
-        lat=39.95,
-        lon=-75.16,
-        altitude_ft=12000,
-        speed_kts=210,
-        heading=90,
-        aircraft_type='B738',
-        vertical_rate_fpm=0,
-    )
+    aircraft = Aircraft('abc123', 'SWA42', lat=39.95, lon=-75.16)
 
     class FakeSource:
         def fetch(self):
@@ -343,11 +334,3 @@ def test_a_new_callsign_for_the_same_flight_replaces_the_old_one():
     assert route_index.lookup('SWA42') is None
     assert route_index.lookup('SWA43') == ('KPHL', 'KDEN')
     assert len(route_index) == 1
-
-
-class Clock:
-    def __init__(self, now=1000.0):
-        self.now = now
-
-    def __call__(self):
-        return self.now

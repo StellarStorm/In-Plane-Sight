@@ -4,29 +4,33 @@
 #   IPS_RADIUS_NM=30  IPS_TIME_FORMAT=12  IPS_SWIFT_PASSWORD=...
 
 # --- Search area ---
+# The center of the search area (here New York City), and how far around it
+# to look, in nautical miles.
 lat = 40.7128
 lon = -74.0060
 radius_nm = 20
 
 # --- Aircraft data source ---
 # "internet" uses adsb.fi, with adsb.lol as a fallback.
-# "local" uses a running dump1090-fa or readsb receiver (RTL-SDR). It shows
-# everything the receiver hears, whatever radius_nm is.
+# "local" uses the aircraft.json of a running dump1090-fa or readsb receiver
+# (RTL-SDR), found at local_url. It shows everything the receiver hears,
+# whatever radius_nm is.
 source = "internet"
 local_url = "http://localhost:8080/data/aircraft.json"  # only used when source = "local"
-refresh_seconds = 15
+refresh_seconds = 15      # how often aircraft data is refreshed
 
 # --- Display ---
-time_format = "24"        # "12" or "24"
+time_format = "24"        # "12" or "24" hour clock
 font_thickness = "normal" # "normal" or "bold" (bigger LEDs)
 aircraft_type_format = "code" # "code" (e.g. B738) or "description" (e.g. BOEING 737-800)
-flicker_enabled = true
+flicker_enabled = true    # LED flicker effect
 flicker_strength = 0.1    # 0 to 0.4
 
 # --- Server ---
+# The address the server listens on; 0.0.0.0 is every network interface.
 host = "0.0.0.0"
 port = 8000
-log_level = "INFO"        # DEBUG, INFO, WARNING, ERROR or CRITICAL
+log_level = "INFO"        # for the whole app: DEBUG, INFO, WARNING, ERROR or CRITICAL
 
 # --- Tracking one flight (from /track) ---
 # Tracking ends on its own after the flight lands, loses ADS-B, or runs too long.

@@ -19,6 +19,7 @@ from threading import Lock
 
 from .airport_codes import airports_near
 from .base import Aircraft, SourceError
+from .callsigns import normalize_callsign
 from .flight_phase import NEAR_DESTINATION_NM, FlightPhase
 from .geo import distance_nm
 from .logging_config import get_logger
@@ -68,7 +69,7 @@ def to_callsign(flight: str) -> str | None:
     UA1234 becomes UAL1234. Callsigns (UAL1234) and tail numbers (N12345)
     are used as typed. Returns None if it cannot be a flight.
     """
-    text = ''.join(flight.split()).replace('-', '').upper()
+    text = normalize_callsign(flight).replace('-', '')
     if not _VALID.match(text):
         return None
     if _ICAO_CALLSIGN.match(text):
@@ -132,7 +133,7 @@ class FlightTracker:
                 'number (N12345).'
             )
         flight = ' '.join(flight.split()).upper()
-        logger.info('Tracking %s (callsign %s)', flight, callsign)
+        logger.info(f'Tracking {flight} (callsign {callsign})')
         now = self._clock()
         tracked = _Tracked(flight, callsign, started_at=now, last_fetch_at=now)
         tracked.path_id = _path_id(tracked)
@@ -145,7 +146,7 @@ class FlightTracker:
     def stop(self) -> None:
         with self._lock:
             if self._tracked is not None:
-                logger.info('Stopped tracking %s', self._tracked.callsign)
+                logger.info(f'Stopped tracking {self._tracked.callsign}')
             self._tracked = None
 
     def state(
@@ -171,7 +172,7 @@ class FlightTracker:
             now = self._clock()
             reason = self._end_reason(tracked, now)
             if reason is not None:
-                logger.info('Stopped tracking %s: %s', tracked.callsign, reason)
+                logger.info(f'Stopped tracking {tracked.callsign}: {reason}')
                 self._tracked = None
                 if reason == 'arrived' and self._on_arrived is not None:
                     self._on_arrived(tracked.callsign)
@@ -200,7 +201,7 @@ class FlightTracker:
         try:
             matches = self._lookup(tracked.callsign)
         except SourceError as error:
-            logger.warning('Could not look up %s: %s', tracked.callsign, error)
+            logger.warning(f'Could not look up {tracked.callsign}: {error}')
             return
         with self._lock:
             if self._tracked is tracked:  # not stopped or replaced meanwhile

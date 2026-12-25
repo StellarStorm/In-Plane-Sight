@@ -243,20 +243,9 @@
   <script src="/static/common.js"></script>
   <script src="/static/js/airline-icons.js"></script>
   <script>
-    var CENTER = null;
     var REFRESH_MS = 15000;
     // Aircraft shown on the last refresh, so only new ones animate in.
     var shownIcaos = new Set();
-
-    function distanceNm(lat1, lon1, lat2, lon2) {
-      var radius = 3440.065;
-      var dLat = (lat2 - lat1) * Math.PI / 180;
-      var dLon = (lon2 - lon1) * Math.PI / 180;
-      var value = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-        Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
-        Math.sin(dLon / 2) * Math.sin(dLon / 2);
-      return radius * 2 * Math.atan2(Math.sqrt(value), Math.sqrt(1 - value));
-    }
 
     function toCompass(heading) {
       var directions = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
@@ -283,61 +272,28 @@
       return cell;
     }
 
-      function makeLogoCell(callsign, category, majorCarrier) {
+    function buildLogoCell(item) {
       var cell = document.createElement('td');
       var canvas = document.createElement('canvas');
       cell.className = 'cell-logo';
       canvas.className = 'logo-canvas';
       canvas.setAttribute('aria-label', 'Airline icon');
       cell.appendChild(canvas);
-      return {
-        cell: cell,
-        canvas: canvas,
-        callsign: callsign,
-        category: category,
-        majorCarrier: majorCarrier,
-        heading: null
-      };
-    }
-
-    function showLogoFallback(logo, heading) {
-      var helicopter = InPlaneSightAirlines.isHelicopter(logo.category);
-      InPlaneSightAirlines.load(helicopter ? 'HELI' : 'GENERIC').then(function (icon) {
-        if (!icon) {
+      InPlaneSightAirlines.iconFor(item).then(function (result) {
+        if (!result.icon) {
           return;
         }
-
-        InPlaneSightAirlines.render(logo.canvas, icon, {
+        InPlaneSightAirlines.render(canvas, result.icon, {
           dotScale: 0.72,
           showOffLeds: false,
           glow: true
         });
-
-        if (!helicopter) {
-          logo.canvas.style.transform =
-            'rotate(' + (heading != null ? heading : 0) + 'deg)';
+        if (result.rotates) {
+          canvas.style.transform = 'rotate(' + (item.heading || 0) + 'deg)';
         }
-        logo.canvas.setAttribute('aria-label', icon.label);
+        canvas.setAttribute('aria-label', result.icon.label);
       });
-    }
-
-    function renderLogoCell(logo) {
-      if (InPlaneSightAirlines.isHelicopter(logo.category)) {
-        showLogoFallback(logo, null);
-        return;
-      }
-      InPlaneSightAirlines.getIcon(logo.callsign, logo.majorCarrier).then(function (icon) {
-        if (!icon) {
-          showLogoFallback(logo, logo.heading);
-          return;
-        }
-        InPlaneSightAirlines.render(logo.canvas, icon, {
-          dotScale: 0.72,
-          showOffLeds: false,
-          glow: true
-        });
-        logo.canvas.setAttribute('aria-label', icon.label);
-      });
+      return cell;
     }
 
     function buildAltitudeCell(altitude) {
@@ -376,49 +332,30 @@
 
       aircraft.forEach(function (item) {
         var row = document.createElement('tr');
-        var logo = makeLogoCell(item.callsign, item.category, item.major_carrier);
-        logo.heading = item.heading;
         var speed = item.speed_kts != null ? item.speed_kts + ' kt' : '--';
         var heading = item.heading != null
           ? toCompass(item.heading) + '  ' + Math.round(item.heading) + '\u00b0'
           : '--';
-        var distance = item._dist != null ? Math.round(item._dist) + ' nm' : '--';
 
         row.className = previous.has(item.icao)
           ? 'aircraft-row'
           : 'aircraft-row row-new';
         shownIcaos.add(item.icao);
-        row.appendChild(logo.cell);
+        row.appendChild(buildLogoCell(item));
         row.appendChild(buildCallsignCell(item));
-        row.appendChild(makeTextCell(
-          'cell cell-route',
-          item.origin && item.destination
-            ? (item.origin_display || item.origin) + '-' +
-              (item.destination_display || item.destination)
-            : '',
-        ));
+        row.appendChild(makeTextCell('cell cell-route', InPlaneSight.routeLabel(item, '-')));
         row.appendChild(makeTextCell('cell cell-type', InPlaneSight.aircraftType(item) || '--'));
         row.appendChild(buildAltitudeCell(item.altitude_ft));
         row.appendChild(makeTextCell('cell', speed));
         row.appendChild(makeTextCell('cell cell-hdg', heading));
-        row.appendChild(makeTextCell('cell cell-dist', distance));
+        row.appendChild(makeTextCell('cell cell-dist', Math.round(item.distance_nm) + ' nm'));
         tbody.appendChild(row);
-
-        renderLogoCell(logo);
       });
     }
 
     function refresh() {
       InPlaneSight.fetchJson('/aircraft')
         .then(function (aircraft) {
-          aircraft.forEach(function (item) {
-            item._dist = CENTER
-              ? distanceNm(CENTER[0], CENTER[1], item.lat, item.lon)
-              : null;
-          });
-          aircraft.sort(function (first, second) {
-            return (first._dist || 9999) - (second._dist || 9999);
-          });
           renderRows(aircraft);
           document.getElementById('count').textContent = aircraft.length + ' AIRCRAFT';
           document.getElementById('updated').textContent = 'UPDATED ' + InPlaneSight.formatTime(new Date());
@@ -431,7 +368,6 @@
 
     InPlaneSight.fetchJson('/config')
       .then(function (config) {
-        CENTER = [config.lat, config.lon];
         REFRESH_MS = config.refresh_seconds * 1000;
         InPlaneSight.configure(config);
         document.getElementById('location').textContent =

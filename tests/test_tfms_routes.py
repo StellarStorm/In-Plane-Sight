@@ -2,6 +2,7 @@ import main
 from sources.base import Aircraft
 from sources.swift_routes import FlightRouteUpdate, RouteIndex
 from sources.tfms_routes import TfmsRouteIndex, parse_routes
+from tests.helpers import Clock
 
 # Flight tags trimmed from real TFMS R14 Flight Data messages.
 TFMS_MESSAGE = """<ds:tfmDataService><fltdOutput>
@@ -21,26 +22,8 @@ TFMS_MESSAGE = """<ds:tfmDataService><fltdOutput>
 """
 
 
-class Clock:
-    def __init__(self):
-        self.now = 1000.0
-
-    def __call__(self) -> float:
-        return self.now
-
-
 def aircraft(callsign: str) -> Aircraft:
-    return Aircraft(
-        icao='a1b2c3',
-        callsign=callsign,
-        lat=38.1,
-        lon=-120.5,
-        altitude_ft=20000,
-        speed_kts=400,
-        heading=90,
-        aircraft_type='B38M',
-        vertical_rate_fpm=0,
-    )
+    return Aircraft('a1b2c3', callsign)
 
 
 def test_parse_reads_routes_from_position_updates_only():

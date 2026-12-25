@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from threading import Lock
 from typing import ClassVar
 
+from .callsigns import normalize_callsign
+
 
 @dataclass(frozen=True)
 class FlightRouteUpdate:
@@ -77,7 +79,7 @@ def parse_fixm_message(
         updates.append(
             FlightRouteUpdate(
                 flight_id=flight_id,
-                callsign=' '.join(callsign.split()).upper(),
+                callsign=normalize_callsign(callsign),
                 origin=origin.strip().upper() if origin else None,
                 destination=destination.strip().upper()
                 if destination
@@ -192,8 +194,7 @@ class RouteIndex:
             self._add(update)
 
     def lookup(self, callsign: str | None) -> tuple[str, str] | None:
-        results = self.lookup_many([callsign])
-        return results.get(' '.join((callsign or '').split()).upper())
+        return self.lookup_many([callsign]).get(normalize_callsign(callsign))
 
     def lookup_many(
         self, callsigns: list[str | None]
@@ -201,15 +202,10 @@ class RouteIndex:
         """Routes by callsign. A callsign with more than one different route
         is left out, since there is no telling which is right."""
         self.expire()
-        normalized_callsigns = {
-            ' '.join((callsign or '').split()).upper()
-            for callsign in callsigns
-            if ' '.join((callsign or '').split())
-        }
         now = self._clock()
         results = {}
         with self._lock:
-            for callsign in normalized_callsigns:
+            for callsign in set(map(normalize_callsign, callsigns)):
                 flight_ids = [
                     flight_id
                     for flight_id in self._flight_ids_by_callsign.get(

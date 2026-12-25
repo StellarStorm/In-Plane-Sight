@@ -3,11 +3,18 @@ from urllib.parse import quote
 import httpx2
 
 from .base import Aircraft, AircraftSource, SourceError, parse_aircraft
+from .fallback import FallbackSource
 
 _HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
 }
 
+ADSB_FI_AREA_URL = (
+    'https://opendata.adsb.fi/api/v3/lat/{lat}/lon/{lon}/dist/{radius_nm}'
+)
+ADSB_LOL_AREA_URL = (
+    'https://api.adsb.lol/v2/lat/{lat}/lon/{lon}/dist/{radius_nm}'
+)
 ADSB_LOL_CALLSIGN_URL = 'https://api.adsb.lol/v2/callsign/{callsign}'
 ADSB_FI_CALLSIGN_URL = 'https://opendata.adsb.fi/api/v2/callsign/{callsign}'
 
@@ -34,60 +41,47 @@ def get_json(client: httpx2.Client, url: str) -> object:
         response = client.get(url)
         response.raise_for_status()
         return response.json()
+    except httpx2.HTTPStatusError as error:
+        raise SourceError(
+            f'{url} failed: {response.status_code} {response.reason_phrase}'
+        ) from error
     except httpx2.HTTPError as error:
-        raise SourceError(f'{url}: {error}') from error
+        raise SourceError(f'{url} failed: {error}') from error
     except ValueError as error:
-        raise SourceError(f'{url}: response is not JSON') from error
+        raise SourceError(f'{url} failed: response is not JSON') from error
 
 
-def _fetch_aircraft(url: str) -> list[Aircraft]:
-    transport = httpx2.HTTPTransport(retries=3)
-    with httpx2.Client(
-        timeout=10, headers=_HEADERS, transport=transport
-    ) as client:
-        return parse_payload(get_json(client, url), 'ac')
+class InternetSource(AircraftSource):
+    """Fetches live aircraft data from a free ADS-B service (no API key
+    required)."""
+
+    def __init__(self, url: str):
+        self._url = url
+
+    def fetch(self) -> list[Aircraft]:
+        transport = httpx2.HTTPTransport(retries=3)
+        with httpx2.Client(
+            timeout=10, headers=_HEADERS, transport=transport
+        ) as client:
+            return parse_payload(get_json(client, self._url), 'ac')
+
+
+def area_source(lat: float, lon: float, radius_nm: int) -> AircraftSource:
+    """Aircraft within radius_nm of a point."""
+    return FallbackSource(
+        InternetSource(
+            ADSB_FI_AREA_URL.format(lat=lat, lon=lon, radius_nm=radius_nm)
+        ),
+        InternetSource(
+            ADSB_LOL_AREA_URL.format(lat=lat, lon=lon, radius_nm=radius_nm)
+        ),
+    )
 
 
 def lookup_callsign(callsign: str) -> list[Aircraft]:
-    """Aircraft anywhere in the world using this callsign.
-
-    Looks on adsb.fi, falling back to adsb.lol if it fails.
-    """
-    try:
-        return _fetch_aircraft(
-            ADSB_FI_CALLSIGN_URL.format(callsign=quote(callsign))
-        )
-    except SourceError:
-        return _fetch_aircraft(
-            ADSB_LOL_CALLSIGN_URL.format(callsign=quote(callsign))
-        )
-
-
-class AdsbLolSource(AircraftSource):
-    """Fetches live aircraft data from adsb.lol (free, no API key required)."""
-
-    def __init__(self, lat: float, lon: float, radius_nm: int = 50):
-        self._lat = lat
-        self._lon = lon
-        self._radius_nm = radius_nm
-
-    def fetch(self) -> list[Aircraft]:
-        return _fetch_aircraft(
-            f'https://api.adsb.lol/v2/lat/{self._lat}'
-            f'/lon/{self._lon}/dist/{self._radius_nm}'
-        )
-
-
-class AdsbFiSource(AircraftSource):
-    """Fetches live aircraft data from the free adsb.fi public API."""
-
-    def __init__(self, lat: float, lon: float, radius_nm: int = 50):
-        self._lat = lat
-        self._lon = lon
-        self._radius_nm = radius_nm
-
-    def fetch(self) -> list[Aircraft]:
-        return _fetch_aircraft(
-            f'https://opendata.adsb.fi/api/v3/lat/{self._lat}'
-            f'/lon/{self._lon}/dist/{self._radius_nm}'
-        )
+    """Aircraft anywhere in the world using this callsign."""
+    callsign = quote(callsign)
+    return FallbackSource(
+        InternetSource(ADSB_FI_CALLSIGN_URL.format(callsign=callsign)),
+        InternetSource(ADSB_LOL_CALLSIGN_URL.format(callsign=callsign)),
+    ).fetch()

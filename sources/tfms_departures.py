@@ -5,12 +5,9 @@ from dataclasses import dataclass, replace
 from datetime import datetime
 from threading import Lock
 
-from .tfms_carriers import FLIGHT_TAG
+from .callsigns import normalize_callsign
+from .tfms import parse_flights
 
-ATTRIBUTE = re.compile(
-    r'\b(acid|flightRef|depArpt|arrArpt|msgType|fdTrigger|sensitivity)='
-    r'"([^"]*)"'
-)
 # The takeoff time TFMS expects, with how it knows it: SCHEDULED from the
 # airline's timetable, PROPOSED from the filed flight plan, ESTIMATED or
 # METERED once the airline or air traffic control has updated it, and ACTUAL
@@ -45,30 +42,20 @@ class Departure:
 def parse_departures(payload: str | bytes) -> list[tuple[str, Departure]]:
     """(TFMS flight id, departure) for each flight in a TFMS Flight Data
     message that gives a takeoff time or reports the flight arrived."""
-    if isinstance(payload, bytes):
-        payload = payload.decode('utf-8', 'replace')
-    tags = list(FLIGHT_TAG.finditer(payload))
     departures = []
-    for number, tag in enumerate(tags):
-        attributes = dict(ATTRIBUTE.findall(tag.group(1)))
+    for callsign, attributes, body in parse_flights(payload):
         # Position updates, most of the feed, never carry times.
         if attributes.get('msgType') == 'trackInformation':
-            continue
-        if attributes.get('sensitivity', 'A') != 'A':
             continue
         # When a flight is late with no new estimate, TFMS keeps moving its
         # planned time to the current minute, which would hide the real one.
         if attributes.get('fdTrigger') == 'UPDATE_DEPARTURE_TIMEOUT':
             continue
-        callsign = ' '.join(attributes.get('acid', '').split()).upper()
-        flight_ref = attributes.get('flightRef', '')
-        if not callsign or not flight_ref:
+        flight_ref = attributes.get('flightRef')
+        if not flight_ref:
             continue
-        end = (
-            tags[number + 1].start() if number + 1 < len(tags) else len(payload)
-        )
-        etd = ETD.search(payload, tag.end(), end)
-        status = FLIGHT_STATUS.search(payload, tag.end(), end)
+        etd = ETD.search(body)
+        status = FLIGHT_STATUS.search(body)
         arrived = attributes.get('msgType') == 'arrivalInformation' or (
             status is not None and status.group(1) == 'COMPLETED'
         )
@@ -161,7 +148,7 @@ class DepartureIndex:
         Flight numbers are often reused for several legs a day, so a flight
         that took off and has not arrived comes first, then the next one to
         take off."""
-        callsign = ' '.join((callsign or '').split()).upper()
+        callsign = normalize_callsign(callsign)
         now = self._clock()
         with self._lock:
             current = [

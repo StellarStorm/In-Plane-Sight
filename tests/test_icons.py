@@ -51,7 +51,7 @@ def test_committed_icon_is_valid(path):
 def test_committed_icon_has_no_padding(path):
     icon = load_icon(path)
     if icon['code'] in SENTINEL_CODES:
-        pytest.skip('rotated with heading, so kept centred in a square')
+        pytest.skip('rotated with heading, so kept centered in a square')
     rows = icon['rows']
 
     assert rows[0].strip() and rows[-1].strip()

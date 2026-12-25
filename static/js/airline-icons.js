@@ -164,6 +164,24 @@
     });
   }
 
+  // The icon to show for an aircraft (null if it could not be loaded), and
+  // whether it should turn to the aircraft's heading.
+  function iconFor(aircraft) {
+    if (isHelicopter(aircraft.category)) {
+      return load('HELI').then(function (icon) {
+        return { icon: icon, rotates: false };
+      });
+    }
+    return getIcon(aircraft.callsign, aircraft.major_carrier).then(function (icon) {
+      if (icon) {
+        return { icon: icon, rotates: false };
+      }
+      return load('GENERIC').then(function (generic) {
+        return { icon: generic, rotates: true };
+      });
+    });
+  }
+
   // Real LEDs vary slightly in brightness. Returns a fixed factor in
   // [1 - amount, 1] for the LED at (panel, column, row), so a given dot is
   // always the same brightness, whatever is shown on it.
@@ -250,15 +268,9 @@
     });
   }
 
-  function clear(canvas) {
-    var context = canvas.getContext('2d');
-    context.clearRect(0, 0, canvas.width, canvas.height);
-  }
-
   window.InPlaneSightAirlines = {
-    clear: clear,
     getCode: getCode,
-    getIcon: getIcon,
+    iconFor: iconFor,
     isHelicopter: isHelicopter,
     ledBrightness: ledBrightness,
     load: load,

@@ -15,5 +15,5 @@ class FallbackSource(AircraftSource):
         try:
             return self._primary.fetch()
         except SourceError as error:
-            logger.warning('Primary source failed, using fallback: %s', error)
+            logger.warning(f'Switching to the fallback source. {error}')
             return self._fallback.fetch()

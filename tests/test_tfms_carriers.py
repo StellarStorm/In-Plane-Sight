@@ -5,6 +5,7 @@ import main
 from config import Config
 from sources.base import Aircraft
 from sources.tfms_carriers import MajorCarrierIndex, parse_major_carriers
+from tests.helpers import Clock
 
 # Trimmed from a real TFMS R14 Flight Data message.
 TFMS_MESSAGE = """<?xml version="1.0" encoding="UTF-8"?>
@@ -27,14 +28,6 @@ TFMS_MESSAGE = """<?xml version="1.0" encoding="UTF-8"?>
   </fltdOutput>
 </ds:tfmDataService>
 """
-
-
-class Clock:
-    def __init__(self):
-        self.now = 1000.0
-
-    def __call__(self) -> float:
-        return self.now
 
 
 def test_parse_reads_callsign_and_major_from_each_flight_tag():
@@ -118,17 +111,7 @@ def test_env_supplies_tfms_password(tmp_path, monkeypatch):
 
 
 def test_aircraft_endpoint_adds_major_carrier(monkeypatch):
-    aircraft = Aircraft(
-        icao='a1b2c3',
-        callsign='RPA4436',
-        lat=40.7,
-        lon=-74.0,
-        altitude_ft=5000,
-        speed_kts=200,
-        heading=90,
-        aircraft_type='E75L',
-        vertical_rate_fpm=0,
-    )
+    aircraft = Aircraft('a1b2c3', 'RPA4436', lat=40.7, lon=-74.0)
 
     class FakeSource:
         def fetch(self):
