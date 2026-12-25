@@ -3,9 +3,8 @@ import logging
 from contextlib import asynccontextmanager
 from dataclasses import asdict
 from pathlib import Path
-from typing import Annotated
 
-from fastapi import FastAPI, Query, Request
+from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -104,11 +103,11 @@ tracker = FlightTracker(
 
 
 async def advance_tracking() -> None:
-    """Keep recording the tracked flight while no page is open."""
+    """Follow the tracked flight, whether or not a page is open."""
     while True:
         await asyncio.sleep(1)
         try:
-            await asyncio.to_thread(tracker.state)
+            await asyncio.to_thread(tracker.update)
         except Exception:
             logger.exception('Tracking update failed')
 
@@ -242,11 +241,8 @@ class TrackRequest(BaseModel):
 
 
 @app.get('/tracking')
-def get_tracking(
-    path_id: str | None = None,
-    path_from: Annotated[int | None, Query(ge=0)] = None,
-):
-    return tracking_response(tracker.state(path_id, path_from))
+def get_tracking(path: bool = False):
+    return tracking_response(tracker.state(with_path=path))
 
 
 @app.post('/tracking')

@@ -111,10 +111,12 @@ def test_waiting_until_the_flight_appears(tracker, lookup, clock):
 
     lookup.results = [make_aircraft(altitude_ft=None, on_ground=True)]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['status'] == 'on_ground'  # taxiing out
 
     lookup.results = [make_aircraft()]
     clock.now += 15
+    tracker.update()
     state = tracker.state()
     assert state['status'] == 'airborne'
     assert state['aircraft']['altitude_ft'] == 35000
@@ -127,10 +129,10 @@ def test_lookups_are_rate_limited_to_the_refresh_interval(
     tracker.start('UAL1234')
     tracker.state()
     clock.now += 14
-    tracker.state()
+    tracker.update()
     assert len(lookup.calls) == 1
     clock.now += 1
-    tracker.state()
+    tracker.update()
     assert len(lookup.calls) == 2
 
 
@@ -140,11 +142,14 @@ def test_ends_a_few_minutes_after_landing(tracker, lookup, clock):
 
     lookup.results = [make_aircraft(altitude_ft=None, on_ground=True)]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['status'] == 'arrived'
 
     clock.now += 5 * 60 - 1
+    tracker.update()
     assert tracker.state()['status'] == 'arrived'
     clock.now += 1
+    tracker.update()
     assert tracker.state() is None
 
 
@@ -153,9 +158,11 @@ def test_go_around_cancels_arrival(tracker, lookup, clock):
     tracker.start('UAL1234')
     lookup.results = [make_aircraft(altitude_ft=None, on_ground=True)]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['status'] == 'arrived'
     lookup.results = [make_aircraft(altitude_ft=800, vertical_rate_fpm=1500)]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['status'] == 'airborne'
 
 
@@ -183,8 +190,10 @@ def test_signal_lost_while_landing_counts_as_arrived(
     tracker.start('UAL1234')
     lookup.results = []
     clock.now += 60
+    tracker.update()
     assert tracker.state()['status'] == 'airborne'  # still recent
     clock.now += 90
+    tracker.update()
     assert tracker.state()['status'] == status
 
 
@@ -193,11 +202,13 @@ def test_signal_lost_at_cruise_waits_before_giving_up(tracker, lookup, clock):
     tracker.start('UAL1234')
     lookup.results = []
     clock.now += 150
+    tracker.update()
     state = tracker.state()
     assert state['status'] == 'signal_lost'
     assert state['aircraft']['altitude_ft'] == 35000  # last known
 
     clock.now += 30 * 60 - 150
+    tracker.update()
     assert tracker.state() is None
 
 
@@ -206,6 +217,7 @@ def test_lookup_errors_keep_tracking(tracker, lookup, clock):
     tracker.start('UAL1234')
     lookup.results = SourceError('offline')
     clock.now += 15
+    tracker.update()
     assert tracker.state()['status'] == 'airborne'
 
 
@@ -217,8 +229,10 @@ def test_a_failed_lookup_does_not_stop_tracking_from_starting(tracker, lookup):
 def test_maximum_duration_ends_a_flight_that_never_appears(tracker, clock):
     tracker.start('UAL1234')
     clock.now += 24 * 60 * 60 - 1
+    tracker.update()
     assert tracker.state()['status'] == 'waiting'
     clock.now += 1
+    tracker.update()
     assert tracker.state() is None
 
 
@@ -227,6 +241,7 @@ def test_stays_with_the_same_airframe(tracker, lookup, clock):
     tracker.start('UAL1234')
     lookup.results = [make_aircraft(icao='other'), make_aircraft(icao='first')]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['aircraft']['icao'] == 'first'
 
 
@@ -242,6 +257,7 @@ def test_phase_is_reported_and_resets_on_the_ground(tracker, lookup, clock):
     assert tracker.start('UAL1234')['phase'] == 'climbing'
     lookup.results = [make_aircraft(altitude_ft=None, on_ground=True)]
     clock.now += 15
+    tracker.update()
     assert tracker.state()['phase'] is None
 
 
@@ -259,6 +275,7 @@ def test_phase_uses_the_destination(lookup, clock):
             lookup.results = [
                 make_aircraft(altitude_ft=altitude, vertical_rate_fpm=rate)
             ]
+            tracker.update()
             phase = tracker.state()['phase']
         return phase
 
@@ -267,7 +284,7 @@ def test_phase_uses_the_destination(lookup, clock):
     assert descend_and_hold(None) == 'cruising'
 
 
-def test_path_is_recorded_and_sent_in_increments(tracker, lookup, clock):
+def test_path_records_each_new_position(tracker, lookup, clock):
     lookup.results = [make_aircraft(lon=-80.0)]
     tracker.start('UAL1234')
     assert 'path' not in tracker.state()  # only sent when asked for
@@ -275,22 +292,20 @@ def test_path_is_recorded_and_sent_in_increments(tracker, lookup, clock):
     for lon in (-79.9, -79.9, -79.8):  # an unchanged position is not repeated
         clock.now += 15
         lookup.results = [make_aircraft(lon=lon)]
-        tracker.state()
+        tracker.update()
 
-    full = tracker.state(path_from=0)
-    assert full['path'] == [[41.0, -80.0], [41.0, -79.9], [41.0, -79.8]]
-    assert full['path_offset'] == 0
+    assert tracker.state(with_path=True)['path'] == [
+        [41.0, -80.0],
+        [41.0, -79.9],
+        [41.0, -79.8],
+    ]
 
-    clock.now += 15
-    lookup.results = [make_aircraft(lon=-79.7)]
-    update = tracker.state(full['path_id'], path_from=3)
-    assert update['path_id'] == full['path_id']
-    assert update['path_offset'] == 3
-    assert update['path'] == [[41.0, -79.7]]
 
-    # An unknown id or an index past the end gets the whole path again.
-    assert len(tracker.state('old', path_from=4)['path']) == 4
-    assert len(tracker.state(full['path_id'], path_from=99)['path']) == 4
+def test_reading_the_state_never_looks_the_flight_up(tracker, lookup, clock):
+    tracker.start('UAL1234')
+    clock.now += 60
+    tracker.state()
+    assert len(lookup.calls) == 1
 
 
 def test_parked_aircraft_with_the_callsign_is_ignored_during_a_gap(
@@ -302,6 +317,7 @@ def test_parked_aircraft_with_the_callsign_is_ignored_during_a_gap(
     lookup.results = [
         make_aircraft(icao='parked', altitude_ft=None, on_ground=True)
     ]
+    tracker.update()
     state = tracker.state()
     assert state['status'] == 'airborne'
     assert state['aircraft']['icao'] == 'flying'
@@ -310,36 +326,22 @@ def test_parked_aircraft_with_the_callsign_is_ignored_during_a_gap(
 def test_new_airframe_starts_a_new_path(tracker, lookup, clock):
     lookup.results = [make_aircraft(icao='first', lon=-80.0)]
     tracker.start('UAL1234')
-    first = tracker.state(path_from=0)
     clock.now += tracking.LIVE_SECONDS + 1
     lookup.results = [make_aircraft(icao='second', lon=10.0)]
-    second = tracker.state(first['path_id'], path_from=1)
-    assert second['path_id'] != first['path_id']
-    assert second['path_offset'] == 0
-    assert second['path'] == [[41.0, 10.0]]
+    tracker.update()
+    assert tracker.state(with_path=True)['path'] == [[41.0, 10.0]]
 
 
 def test_long_paths_are_thinned(tracker, lookup, clock, monkeypatch):
     monkeypatch.setattr(tracking, 'MAX_PATH_POINTS', 4)
     lookup.results = [make_aircraft(lon=0.0)]
     tracker.start('UAL1234')
-    path_id = tracker.state(path_from=0)['path_id']
     for lon in (1.0, 2.0, 3.0, 4.0):
         clock.now += 15
         lookup.results = [make_aircraft(lon=lon)]
-        tracker.state()
-    state = tracker.state(path_id, path_from=4)
-    assert state['path_id'] != path_id
-    assert state['path_offset'] == 0
-    assert [lon for _, lon in state['path']] == [0.0, 2.0, 4.0]
-
-    # Thinning again must not bring back an id a map may still hold.
-    ids = {path_id, state['path_id']}
-    for lon in (5.0, 6.0):
-        clock.now += 15
-        lookup.results = [make_aircraft(lon=lon)]
-        tracker.state()
-    assert tracker.state(path_from=0)['path_id'] not in ids
+        tracker.update()
+    path = tracker.state(with_path=True)['path']
+    assert [lon for _, lon in path] == [0.0, 2.0, 4.0]
 
 
 class SlowLookup:
@@ -409,7 +411,7 @@ def test_tracking_endpoints_add_route_and_airport_positions(
     assert state['progress'] == pytest.approx(0.12, abs=0.02)
     assert main.get_tracking()['callsign'] == 'UAL1234'
     assert 'path' not in main.get_tracking()
-    assert main.get_tracking(path_from=0)['path'] == [[41.0, -80.0]]
+    assert main.get_tracking(path=True)['path'] == [[41.0, -80.0]]
 
     assert main.stop_tracking() == {'tracking': False}
     assert main.get_tracking() == {'tracking': False}
@@ -424,8 +426,9 @@ def test_landing_reports_the_callsign_but_stopping_does_not(lookup, clock):
     tracker.start('UAL1234')
     lookup.results = [make_aircraft(altitude_ft=None, on_ground=True)]
     clock.now += 15
-    tracker.state()
+    tracker.update()
     clock.now += 5 * 60
+    tracker.update()
     assert tracker.state() is None
     assert landed == ['UAL1234']
 

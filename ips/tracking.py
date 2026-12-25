@@ -10,7 +10,6 @@ never gets stuck showing an old flight:
   never appeared).
 """
 
-import itertools
 import re
 import time
 from collections.abc import Callable
@@ -92,7 +91,6 @@ class _Tracked:
     airborne_seen: bool = False
     arrived_at: float | None = None
     path: list[list[float]] = field(default_factory=list)
-    path_id: str = ''
     phase: FlightPhase = field(default_factory=FlightPhase)
 
 
@@ -136,7 +134,6 @@ class FlightTracker:
         logger.info(f'Tracking {flight} (callsign {callsign})')
         now = self._clock()
         tracked = _Tracked(flight, callsign, started_at=now, last_fetch_at=now)
-        tracked.path_id = _path_id(tracked)
         with self._lock:
             self._tracked = tracked
         self._refresh(tracked)
@@ -149,37 +146,36 @@ class FlightTracker:
                 logger.info(f'Stopped tracking {self._tracked.callsign}')
             self._tracked = None
 
-    def state(
-        self, path_id: str | None = None, path_from: int | None = None
-    ) -> dict | None:
-        """The tracked flight, or None. Ends tracking that has run its course."""
+    def update(self) -> None:
+        """Look the flight up again if it is due, and end tracking that has
+        run its course. The server calls this every second."""
         with self._lock:
             tracked = self._tracked
-            due = (
-                tracked is not None
-                and self._clock() - tracked.last_fetch_at
-                >= self._refresh_seconds
-            )
-            if due:
-                # Set before looking up, so other polls don't look up too.
-                tracked.last_fetch_at = self._clock()
-        if due:
+        if tracked is None:
+            return
+        if self._clock() - tracked.last_fetch_at >= self._refresh_seconds:
+            tracked.last_fetch_at = self._clock()
             self._refresh(tracked)
         with self._lock:
-            tracked = self._tracked
-            if tracked is None:
+            if self._tracked is not tracked:  # stopped or replaced meanwhile
+                return
+            reason = self._end_reason(tracked, self._clock())
+            if reason is None:
+                return
+            logger.info(f'Stopped tracking {tracked.callsign}: {reason}')
+            self._tracked = None
+        if reason == 'arrived' and self._on_arrived is not None:
+            self._on_arrived(tracked.callsign)
+
+    def state(self, with_path: bool = False) -> dict | None:
+        """The tracked flight, or None. with_path adds every position it has
+        been seen at."""
+        with self._lock:
+            if self._tracked is None:
                 return None
-            now = self._clock()
-            reason = self._end_reason(tracked, now)
-            if reason is not None:
-                logger.info(f'Stopped tracking {tracked.callsign}: {reason}')
-                self._tracked = None
-                if reason == 'arrived' and self._on_arrived is not None:
-                    self._on_arrived(tracked.callsign)
-                return None
-            snapshot = self._snapshot(tracked, now)
-            if path_from is not None:
-                snapshot.update(_path_slice(tracked, path_id, path_from))
+            snapshot = self._snapshot(self._tracked, self._clock())
+            if with_path:
+                snapshot['path'] = list(self._tracked.path)
             return snapshot
 
     def _snapshot(self, tracked: _Tracked, now: float) -> dict:
@@ -236,7 +232,6 @@ class FlightTracker:
                 return
             aircraft = matches[0]
             tracked.path = []
-            tracked.path_id = _path_id(tracked, aircraft.icao)
             tracked.airborne_seen = False
             tracked.phase = FlightPhase()
         _record_position(tracked, aircraft)
@@ -306,31 +301,11 @@ def _landing(aircraft: Aircraft, phase: FlightPhase) -> bool:
     )
 
 
-_path_numbers = itertools.count()
-
-
-def _path_id(tracked: _Tracked, icao: str = '') -> str:
-    # Never reused, so a map that missed a reset cannot join two paths.
-    return f'{tracked.started_at:.3f}-{icao}-{next(_path_numbers)}'
-
-
 def _record_position(tracked: _Tracked, aircraft: Aircraft) -> None:
     point = [aircraft.lat, aircraft.lon]
     if tracked.path and tracked.path[-1] == point:
         return
     tracked.path.append(point)
     if len(tracked.path) > MAX_PATH_POINTS:
-        tracked.path = tracked.path[::2] + (
-            [point] if len(tracked.path) % 2 == 0 else []
-        )
-        tracked.path_id = _path_id(tracked, aircraft.icao)
-
-
-def _path_slice(tracked: _Tracked, path_id: str | None, start: int) -> dict:
-    if path_id != tracked.path_id or not 0 <= start <= len(tracked.path):
-        start = 0
-    return {
-        'path_id': tracked.path_id,
-        'path_offset': start,
-        'path': tracked.path[start:],
-    }
+        # Every other point; with an even maximum this keeps the newest.
+        tracked.path = tracked.path[::2]

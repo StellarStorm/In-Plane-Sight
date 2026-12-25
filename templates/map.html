@@ -192,8 +192,6 @@
 
       var trackedMarker = null;
       var followedCallsign = null;
-      var trackPath = [];
-      var trackPathId = null;
 
       function lngLat(position) {
         return position ? [position[1], position[0]] : null;
@@ -254,26 +252,6 @@
         });
       }
 
-      function updateTrackPath(t) {
-        if (!t.tracking || t.path_id === undefined) {
-          trackPath = [];
-          trackPathId = null;
-          return;
-        }
-        if (t.path_id !== trackPathId || t.path_offset === 0) {
-          trackPath = t.path.slice();
-        } else {
-          trackPath = trackPath.slice(0, t.path_offset).concat(t.path);
-        }
-        trackPathId = t.path_id;
-      }
-
-      function trackingUrl() {
-        var url = '/tracking?path_from=' + (trackPathId ? trackPath.length : 0);
-        if (trackPathId) url += '&path_id=' + encodeURIComponent(trackPathId);
-        return url;
-      }
-
       function setRangeVisible(visible) {
         ['aircraft-range-fill', 'aircraft-range-outline'].forEach(function (id) {
           map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none');
@@ -288,7 +266,6 @@
       }
 
       function showTracked(t) {
-        updateTrackPath(t);
         var a = t.tracking ? t.aircraft : null;
         if (!a) {
           if (trackedMarker) {
@@ -303,7 +280,7 @@
           }
           return;
         }
-        var flown = unwrapLongitudes(trackPath.map(lngLat));
+        var flown = unwrapLongitudes(t.path.map(lngLat));
         if (!flown.length) flown = [[a.lon, a.lat]];
         // The newest point is the aircraft, on the same copy of the world.
         var position = flown[flown.length - 1];
@@ -370,7 +347,7 @@
       // A failed poll leaves the map as it was, rather than treating it as
       // the end of tracking and flying home.
       function refresh() {
-        InPlaneSight.fetchJson(trackingUrl())
+        InPlaneSight.fetchJson('/tracking?path=true')
           .then(function (tracked) {
             showTracked(tracked);
             setRangeVisible(!tracked.tracking);
