@@ -7,7 +7,7 @@ import main
 from config import Config, SwiftConfig
 from sources import tracking
 from sources.base import Aircraft, SourceError
-from sources.swift_routes import FlightRouteUpdate, RouteIndex
+from sources.faa.fdps_routes import FlightRouteUpdate, RouteIndex
 from sources.tracking import FlightTracker, to_callsign
 from tests.helpers import Clock
 
@@ -496,7 +496,7 @@ def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
 
     swift = SwiftConfig(queue='q', username='u', password='p')
     monkeypatch.setattr(main.config, 'swift', swift)
-    monkeypatch.setattr(main, 'SwiftSubscriber', FakeSubscriber)
+    monkeypatch.setattr(main, 'FeedSubscriber', FakeSubscriber)
     monkeypatch.setattr(main, 'solace_available', always_available)
     tracked_routes.remember('N12345', 'a1b2c3', 'KPAO', 'KSMF')
     tracked_routes.remember('UAL2', 'a00002', 'KEWR', 'KSFO')

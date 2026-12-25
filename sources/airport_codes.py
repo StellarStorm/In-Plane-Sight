@@ -4,7 +4,7 @@ from functools import lru_cache
 
 import airportsdata
 
-from .geo import distance_nm
+from sources.geo import distance_nm
 
 
 @lru_cache(maxsize=1)

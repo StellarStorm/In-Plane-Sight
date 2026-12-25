@@ -1,7 +1,7 @@
 import httpx2
 
-from .base import Aircraft, AircraftSource
-from .internet import get_json, parse_payload
+from sources.base import Aircraft, AircraftSource
+from sources.internet import get_json, parse_payload
 
 
 class LocalSource(AircraftSource):

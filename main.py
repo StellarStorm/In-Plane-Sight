@@ -15,19 +15,19 @@ from sources.airport_codes import airport_display_code, airport_position
 from sources.base import Aircraft, AircraftSource, SourceError
 from sources.cache import CachedSource
 from sources.callsigns import normalize_callsign
+from sources.faa.fdps_routes import RouteIndex
+from sources.faa.feed_subscriber import (
+    FeedConsumers,
+    FeedSubscriber,
+    solace_available,
+)
+from sources.faa.tfms_carriers import MajorCarrierIndex
+from sources.faa.tfms_departures import DepartureIndex
+from sources.faa.tfms_routes import TfmsRouteIndex
 from sources.geo import distance_nm
 from sources.internet import area_source, lookup_callsign
 from sources.local import LocalSource
 from sources.logging_config import get_logger
-from sources.swift_routes import RouteIndex
-from sources.swift_subscriber import (
-    FeedConsumers,
-    SwiftSubscriber,
-    solace_available,
-)
-from sources.tfms_carriers import MajorCarrierIndex
-from sources.tfms_departures import DepartureIndex
-from sources.tfms_routes import TfmsRouteIndex
 from sources.tracked_routes import TrackedRoutes
 from sources.tracking import FlightTracker
 
@@ -137,14 +137,14 @@ async def lifespan(app: FastAPI):
             on_finished=forget_tracked_route,
         )
         subscribers.append(
-            SwiftSubscriber(config.swift, route_index, config.log_level)
+            FeedSubscriber(config.swift, route_index, config.log_level)
         )
     if feed_available('tfms'):
         carrier_index = MajorCarrierIndex()
         departure_index = DepartureIndex()
         tfms_route_index = TfmsRouteIndex()
         subscribers.append(
-            SwiftSubscriber(
+            FeedSubscriber(
                 config.tfms,
                 FeedConsumers(carrier_index, departure_index, tfms_route_index),
                 config.log_level,
@@ -180,18 +180,18 @@ async def revalidate(request: Request, call_next):
 
 
 @app.get('/')
-def led_display():
-    return FileResponse(TEMPLATE_DIR / 'led.html')
+def board_view():
+    return FileResponse(TEMPLATE_DIR / 'board.html')
 
 
 @app.get('/list')
 def list_view():
-    return FileResponse(TEMPLATE_DIR / 'display.html')
+    return FileResponse(TEMPLATE_DIR / 'list.html')
 
 
 @app.get('/map')
 def map_view():
-    return FileResponse(TEMPLATE_DIR / 'index.html')
+    return FileResponse(TEMPLATE_DIR / 'map.html')
 
 
 @app.get('/track')

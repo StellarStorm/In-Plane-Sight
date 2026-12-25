@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 
-from .military import military_branch
+from sources.military import military_branch
 
 
 @dataclass

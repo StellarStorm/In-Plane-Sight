@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from threading import Lock
 from typing import ClassVar
 
-from .callsigns import normalize_callsign
+from sources.callsigns import normalize_callsign
 
 
 @dataclass(frozen=True)

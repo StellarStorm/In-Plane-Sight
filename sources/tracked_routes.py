@@ -13,8 +13,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from threading import Lock
 
-from .callsigns import normalize_callsign
-from .logging_config import get_logger
+from sources.callsigns import normalize_callsign
+from sources.logging_config import get_logger
 
 logger = get_logger(__name__)
 

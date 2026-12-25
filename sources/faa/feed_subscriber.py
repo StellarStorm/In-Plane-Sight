@@ -46,7 +46,7 @@ def solace_available() -> bool:
     return importlib.util.find_spec('solace') is not None
 
 
-class SwiftSubscriber:
+class FeedSubscriber:
     def __init__(
         self,
         config: 'FeedConfig',

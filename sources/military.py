@@ -17,7 +17,7 @@ import json
 import re
 from pathlib import Path
 
-from .callsigns import normalize_callsign
+from sources.callsigns import normalize_callsign
 
 STATIC_DIR = Path(__file__).resolve().parent.parent / 'static'
 US_MILITARY_ADDRESSES = range(0xADF7C8, 0xB00000)

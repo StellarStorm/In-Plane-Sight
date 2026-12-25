@@ -7,12 +7,12 @@ import main
 from config import Config, SwiftConfig
 from sources.airport_codes import airport_display_code
 from sources.base import Aircraft
-from sources.swift_routes import (
+from sources.faa.fdps_routes import (
     FlightRouteUpdate,
     RouteIndex,
     parse_fixm_message,
 )
-from sources.swift_subscriber import SwiftSubscriber
+from sources.faa.feed_subscriber import FeedSubscriber
 from tests.helpers import Clock
 
 ACTIVE_FIXM = """<?xml version="1.0" encoding="UTF-8"?>
@@ -228,7 +228,7 @@ def test_aircraft_endpoint_enriches_all_views_from_shared_route_index(
 
 def test_swift_default_trust_store_holds_certifi_bundle():
     certifi = pytest.importorskip('certifi')
-    subscriber = SwiftSubscriber(
+    subscriber = FeedSubscriber(
         SwiftConfig(queue='q', username='u', password='p'), RouteIndex()
     )
     folder = Path(subscriber._trust_store_dir())
@@ -243,7 +243,7 @@ def test_swift_default_trust_store_holds_certifi_bundle():
 
 def test_swift_default_trust_store_is_recreated_after_temp_cleanup():
     pytest.importorskip('certifi')
-    subscriber = SwiftSubscriber(
+    subscriber = FeedSubscriber(
         SwiftConfig(queue='q', username='u', password='p'), RouteIndex()
     )
     # The OS deletes just the file...
@@ -261,7 +261,7 @@ def test_swift_default_trust_store_is_recreated_after_temp_cleanup():
 
 
 def test_swift_configured_ca_dir_is_used_as_is(tmp_path):
-    subscriber = SwiftSubscriber(
+    subscriber = FeedSubscriber(
         SwiftConfig(queue='q', username='u', password='p', ca_dir=tmp_path),
         RouteIndex(),
     )

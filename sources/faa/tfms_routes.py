@@ -1,7 +1,7 @@
 import time
 
-from .airport_codes import airport_icao
-from .tfms import CallsignIndex, parse_flights
+from sources.airport_codes import airport_icao
+from sources.faa.tfms import CallsignIndex, parse_flights
 
 # Airborne flights get a position update about once a minute, and 99% of
 # gaps between them are under five minutes.

@@ -1,7 +1,7 @@
 from datetime import datetime
 
 import main
-from sources.tfms_departures import DepartureIndex, parse_departures
+from sources.faa.tfms_departures import DepartureIndex, parse_departures
 from tests.helpers import Clock
 
 

@@ -4,7 +4,7 @@ import config as config_module
 import main
 from config import Config
 from sources.base import Aircraft
-from sources.tfms_carriers import MajorCarrierIndex, parse_major_carriers
+from sources.faa.tfms_carriers import MajorCarrierIndex, parse_major_carriers
 from tests.helpers import Clock
 
 # Trimmed from a real TFMS R14 Flight Data message.
