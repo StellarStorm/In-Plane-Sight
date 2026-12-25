@@ -6,11 +6,10 @@
   <title>InPlaneSight - List</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/footer.css">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
-      min-height: 100vh;
-      padding-bottom: 40px;
       background-color: #050510;
       background-image: radial-gradient(circle, #0e0e22 1px, transparent 1px);
       background-size: 6px 6px;
@@ -97,27 +96,12 @@
       font-size: 14px;
       letter-spacing: 0.2em;
     }
-    #status-bar {
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-      padding: 7px 28px;
-      border-top: 1px solid rgba(77, 255, 180, 0.08);
-      background: rgba(5, 5, 16, 0.95);
-      color: rgba(77, 255, 180, 0.25);
-      font-size: 10px;
-      letter-spacing: 0.15em;
-    }
-    #status-bar a { color: rgba(77, 255, 180, 0.25); text-decoration: none; }
     /* Phones and small tablets: the 8-column table can't fit, so each row becomes a card:
          [logo] CALLSIGN            DIST
                 TYPE
                 ROUTE
                 ALT        SPEED    TRACK        */
     @media (max-width: 1000px) {
-      body { padding-bottom: 48px; }
       #header {
         flex-wrap: wrap;
         gap: 6px 16px;
@@ -161,12 +145,6 @@
       .alt-wrap { gap: 6px; }
       .alt-bar { width: 28px; flex: none; }
       #empty { padding: 48px 16px; font-size: 12px; text-align: center; }
-      #status-bar {
-        gap: 12px;
-        padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
-        letter-spacing: 0.08em;
-      }
-      #status-bar a { display: inline-block; padding: 4px 0; }
     }
     /* Wider cards (phone landscape, small tablets): move the stats onto the
        callsign line so each card is shorter and more fit on screen. */
@@ -224,11 +202,11 @@
   </table>
   <div id="empty">NO AIRCRAFT IN RANGE</div>
 
-  <div id="status-bar">
+  <footer>
     <span id="count">--</span>
     <span id="updated">--</span>
-    <span><a href="/">LED</a>&nbsp;&nbsp;<a href="/map">MAP</a></span>
-  </div>
+    <nav><a href="/">BOARD</a><a href="/track">TRACK</a><a href="/map">MAP</a></nav>
+  </footer>
 
   <script src="/static/common.js"></script>
   <script src="/static/js/airline-icons.js"></script>

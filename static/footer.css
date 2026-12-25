@@ -1,0 +1,36 @@
+/* The status bar at the bottom of the list and map pages. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2px 20px;
+  margin-top: auto;
+  padding: 8px 28px;
+  border-top: 1px solid rgba(77, 255, 180, 0.25);
+  background: rgba(5, 5, 16, 0.95);
+  color: rgba(77, 255, 180, 0.6);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+footer nav { display: flex; gap: 24px; }
+footer a { padding: 4px 0; color: #4dffb4; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 1000px) {
+  footer {
+    padding: 6px 16px calc(6px + env(safe-area-inset-bottom));
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+}
