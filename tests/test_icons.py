@@ -69,7 +69,7 @@ def test_committed_alias_targets_a_real_icon(path):
     icon = load_icon(path)
     target_path = ICON_DIR / f'{icon["alias"]}.json'
     assert target_path.is_file()
-    # The browser follows chains, but one hop keeps aliases easy to audit.
+    # The browser follows one hop only.
     assert 'alias' not in load_icon(target_path)
 
 

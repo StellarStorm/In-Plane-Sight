@@ -84,7 +84,7 @@ class TrackedRoutes:
                 destination.upper()
             ):
                 return
-            del self._routes[route.callsign]
+            self._routes.pop(route.callsign)
             self._save(self._clock())
 
     def _expired(self, route: SavedRoute, now: float) -> bool:

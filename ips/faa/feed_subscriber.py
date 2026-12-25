@@ -3,7 +3,7 @@ import shutil
 import tempfile
 from collections.abc import Mapping
 from pathlib import Path
-from threading import Event, Lock, Thread
+from threading import Event, Thread
 from typing import TYPE_CHECKING, Protocol
 
 from ips.logging_config import get_logger
@@ -60,7 +60,6 @@ class FeedSubscriber:
         self._consumer = consumer
         self._name = name
         self._stop_event = Event()
-        self._connection_lock = Lock()
         self._messaging_service = None
         self._receiver = None
         self._default_trust_store: tempfile.TemporaryDirectory | None = None
@@ -77,28 +76,30 @@ class FeedSubscriber:
 
     def stop(self) -> None:
         self._stop_event.set()
-        with self._connection_lock:
-            receiver = self._receiver
-            messaging_service = self._messaging_service
-        if receiver is not None:
-            try:
-                receiver.terminate()
-            except Exception:
-                self._logger.debug(
-                    'Error terminating SWIFT receiver',
-                    exc_info=True,
-                )
-        if messaging_service is not None:
-            try:
-                messaging_service.disconnect()
-            except Exception:
-                self._logger.debug(
-                    'Error disconnecting SWIFT messaging service',
-                    exc_info=True,
-                )
+        self._disconnect()
         self._thread.join(timeout=5)
         if self._default_trust_store is not None:
             self._default_trust_store.cleanup()
+
+    def _disconnect(self) -> None:
+        """Called by stop() to interrupt the thread, and by the thread itself
+        in case it connected after that."""
+        receiver = self._receiver
+        messaging_service = self._messaging_service
+        try:
+            if receiver is not None:
+                receiver.terminate()
+        except Exception:
+            self._logger.debug(
+                'Error terminating SWIFT receiver', exc_info=True
+            )
+        try:
+            if messaging_service is not None:
+                messaging_service.disconnect()
+        except Exception:
+            self._logger.debug(
+                'Error disconnecting SWIFT messaging service', exc_info=True
+            )
 
     def _trust_store_dir(self) -> str:
         """Folder of trusted root certificates for the broker's TLS check.
@@ -148,86 +149,13 @@ class FeedSubscriber:
     def _run(self) -> None:
         while not self._stop_event.is_set():
             self._consumer.expire()
-            messaging_service = None
-            receiver = None
             try:
-                from solace.messaging.config.authentication_strategy import (
-                    BasicUserNamePassword,
-                )
-                from solace.messaging.config.retry_strategy import RetryStrategy
-                from solace.messaging.config.solace_properties import (
-                    service_properties,
-                    transport_layer_properties,
-                )
-                from solace.messaging.config.transport_security_strategy import (
-                    TLS,
-                )
-                from solace.messaging.messaging_service import MessagingService
-                from solace.messaging.resources.queue import Queue
-
-                messaging_service = (
-                    MessagingService.builder()
-                    .from_properties(
-                        {
-                            transport_layer_properties.HOST: self._config.host,
-                            service_properties.VPN_NAME: self._config.vpn,
-                            transport_layer_properties.COMPRESSION_LEVEL: COMPRESSION_LEVEL,
-                        }
-                    )
-                    .with_authentication_strategy(
-                        BasicUserNamePassword.of(
-                            self._config.username,
-                            self._config.password.get_secret_value(),
-                        )
-                    )
-                    .with_transport_security_strategy(
-                        TLS.create().with_certificate_validation(
-                            False,
-                            True,
-                            self._trust_store_dir(),
-                        )
-                    )
-                    .with_connection_retry_strategy(
-                        RetryStrategy.parametrized_retry(1, 1000)
-                    )
-                    .with_reconnection_retry_strategy(
-                        RetryStrategy.parametrized_retry(1, 1000)
-                    )
-                    .build()
-                )
-                with self._connection_lock:
-                    self._messaging_service = messaging_service
-                messaging_service.connect()
-
-                receiver = messaging_service.create_persistent_message_receiver_builder().build(
-                    Queue.durable_exclusive_queue(self._config.queue)
-                )
-                receiver.start()
-                with self._connection_lock:
-                    self._receiver = receiver
-                self._logger.info(
-                    f'Listening to SWIFT {self._name} queue '
-                    f'{self._config.queue}'
-                )
-
+                self._connect()
                 while not self._stop_event.is_set():
-                    message = receiver.receive_message(timeout=1000)
+                    message = self._receiver.receive_message(timeout=1000)
                     self._consumer.expire()
-                    if message is None:
-                        continue
-                    try:
-                        payload = message.get_payload_as_string()
-                        if payload is None:
-                            payload = message.get_payload_as_bytes()
-                        self._consumer.handle_message(
-                            payload, message.get_properties() or {}
-                        )
-                    except Exception:
-                        self._logger.exception(
-                            f'Unable to process a SWIFT {self._name} message'
-                        )
-                    finally:
-                        receiver.ack(message)
+                    if message is not None:
+                        self._handle(message)
             except Exception as error:
                 if not self._stop_event.is_set():
                     self._logger.exception(
@@ -236,22 +164,76 @@ class FeedSubscriber:
                     if 'certificate' in str(error).lower():
                         self._log_certificate_hint()
             finally:
-                with self._connection_lock:
-                    self._receiver = None
-                    self._messaging_service = None
-                if receiver is not None:
-                    try:
-                        receiver.terminate()
-                    except Exception:
-                        self._logger.debug(
-                            'Error terminating SWIFT receiver', exc_info=True
-                        )
-                if messaging_service is not None:
-                    try:
-                        messaging_service.disconnect()
-                    except Exception:
-                        self._logger.debug(
-                            'Error disconnecting SWIFT messaging service',
-                            exc_info=True,
-                        )
+                self._disconnect()
+                self._receiver = None
+                self._messaging_service = None
             self._stop_event.wait(5)
+
+    def _connect(self) -> None:
+        from solace.messaging.config.authentication_strategy import (
+            BasicUserNamePassword,
+        )
+        from solace.messaging.config.retry_strategy import RetryStrategy
+        from solace.messaging.config.solace_properties import (
+            service_properties,
+            transport_layer_properties,
+        )
+        from solace.messaging.config.transport_security_strategy import (
+            TLS,
+        )
+        from solace.messaging.messaging_service import MessagingService
+        from solace.messaging.resources.queue import Queue
+
+        self._messaging_service = (
+            MessagingService.builder()
+            .from_properties(
+                {
+                    transport_layer_properties.HOST: self._config.host,
+                    service_properties.VPN_NAME: self._config.vpn,
+                    transport_layer_properties.COMPRESSION_LEVEL: COMPRESSION_LEVEL,
+                }
+            )
+            .with_authentication_strategy(
+                BasicUserNamePassword.of(
+                    self._config.username,
+                    self._config.password.get_secret_value(),
+                )
+            )
+            .with_transport_security_strategy(
+                TLS.create().with_certificate_validation(
+                    False,
+                    True,
+                    self._trust_store_dir(),
+                )
+            )
+            .with_connection_retry_strategy(
+                RetryStrategy.parametrized_retry(1, 1000)
+            )
+            .with_reconnection_retry_strategy(
+                RetryStrategy.parametrized_retry(1, 1000)
+            )
+            .build()
+        )
+        self._messaging_service.connect()
+        self._receiver = self._messaging_service.create_persistent_message_receiver_builder().build(
+            Queue.durable_exclusive_queue(self._config.queue)
+        )
+        self._receiver.start()
+        self._logger.info(
+            f'Listening to SWIFT {self._name} queue {self._config.queue}'
+        )
+
+    def _handle(self, message) -> None:
+        try:
+            payload = message.get_payload_as_string()
+            if payload is None:
+                payload = message.get_payload_as_bytes()
+            self._consumer.handle_message(
+                payload, message.get_properties() or {}
+            )
+        except Exception:
+            self._logger.exception(
+                f'Unable to process a SWIFT {self._name} message'
+            )
+        finally:
+            self._receiver.ack(message)

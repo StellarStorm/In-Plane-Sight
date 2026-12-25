@@ -95,7 +95,6 @@ class DepartureIndex:
         self._clock = clock
         self._lock = Lock()
         self._departures: dict[str, Departure] = {}
-        self._flight_refs_by_callsign: dict[str, set[str]] = {}
         self._last_cleanup_at = clock()
 
     def __len__(self) -> int:
@@ -116,14 +115,9 @@ class DepartureIndex:
             if known.kind == 'departed' or not update.kind:
                 update = replace(update, time=known.time, kind=known.kind)
             update = replace(update, arrived=known.arrived or update.arrived)
-            if known.callsign != update.callsign:
-                self._forget(flight_ref)
         elif not update.kind:
             return
         self._departures[flight_ref] = update
-        self._flight_refs_by_callsign.setdefault(update.callsign, set()).add(
-            flight_ref
-        )
 
     def expire(self) -> int:
         """Drop flights that are over. Scans at most once a minute, and
@@ -138,7 +132,7 @@ class DepartureIndex:
                 if not _current(departure, now)
             ]
             for flight_ref in over:
-                self._forget(flight_ref)
+                self._departures.pop(flight_ref)
             self._last_cleanup_at = now
         return len(over)
 
@@ -152,26 +146,14 @@ class DepartureIndex:
         now = self._clock()
         with self._lock:
             current = [
-                self._departures[flight_ref]
-                for flight_ref in self._flight_refs_by_callsign.get(
-                    callsign, ()
-                )
-                if _current(self._departures[flight_ref], now)
+                departure
+                for departure in self._departures.values()
+                if departure.callsign == callsign and _current(departure, now)
             ]
         departed = [item for item in current if item.kind == 'departed']
         if departed:
             return max(departed, key=_departure_time)
         return min(current, key=_departure_time, default=None)
-
-    def _forget(self, flight_ref: str) -> None:
-        departure = self._departures.pop(flight_ref, None)
-        if departure is None:
-            return
-        flight_refs = self._flight_refs_by_callsign.get(departure.callsign)
-        if flight_refs is not None:
-            flight_refs.discard(flight_ref)
-            if not flight_refs:
-                del self._flight_refs_by_callsign[departure.callsign]
 
 
 def _departure_time(departure: Departure) -> float:

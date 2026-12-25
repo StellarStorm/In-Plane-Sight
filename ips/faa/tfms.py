@@ -90,9 +90,9 @@ class CallsignIndex[T]:
             for callsign in list(self._values):
                 reports = self._values[callsign]
                 for value in [v for v, at in reports.items() if at <= cutoff]:
-                    del reports[value]
+                    reports.pop(value)
                 if not reports:
-                    del self._values[callsign]
+                    self._values.pop(callsign)
                     dropped += 1
             self._last_cleanup_at = now
         return dropped

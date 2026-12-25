@@ -5,7 +5,7 @@ from pathlib import Path
 # This must happen before `main` is imported, since it loads the config.
 for name in list(os.environ):
     if name.upper().startswith('IPS_'):
-        del os.environ[name]
+        os.environ.pop(name)
 os.environ['IN_PLANE_SIGHT_CONFIG'] = str(
     Path(__file__).resolve().parent / 'no-such-config.toml'
 )
