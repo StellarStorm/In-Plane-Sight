@@ -47,20 +47,25 @@ class FlightData:
             for item, callsign in zip(aircraft, callsigns, strict=True)
         ]
 
-    def enrich_tracked(self, aircraft: Aircraft, callsign: str) -> Aircraft:
-        """Like enrich, but remembers the route for after a restart."""
+    def enrich_tracked(
+        self, aircraft: Aircraft, callsign: str | None
+    ) -> Aircraft:
+        """Like enrich, but saves the route for after a restart, and falls
+        back to the saved one when the FAA has none."""
         [aircraft] = self.enrich([aircraft])
         if aircraft.origin and aircraft.destination:
             self.saved_routes.remember(
                 callsign, aircraft.icao, aircraft.origin, aircraft.destination
             )
-        return self._with_saved_route(aircraft, callsign)
+        if not self.routes_enabled or aircraft.destination:
+            return aircraft
+        saved = self.saved_routes.get(callsign or '', aircraft.icao)
+        return with_route(aircraft, *saved) if saved else aircraft
 
     def destination_position(
         self, aircraft: Aircraft
     ) -> tuple[float, float] | None:
-        [enriched] = self.enrich([aircraft])
-        enriched = self._with_saved_route(enriched, aircraft.callsign)
+        enriched = self.enrich_tracked(aircraft, aircraft.callsign)
         return airport_position(enriched.destination)
 
     def forget_saved_route(
@@ -84,15 +89,6 @@ class FlightData:
             'origin_display': airport_display_code(departure.origin),
             'destination_display': airport_display_code(departure.destination),
         }
-
-    def _with_saved_route(
-        self, aircraft: Aircraft, callsign: str | None
-    ) -> Aircraft:
-        """Fall back to the route saved while tracking when the FAA has none."""
-        if not self.routes_enabled or aircraft.destination:
-            return aircraft
-        saved = self.saved_routes.get(callsign or '', aircraft.icao)
-        return with_route(aircraft, *saved) if saved else aircraft
 
 
 def with_route(

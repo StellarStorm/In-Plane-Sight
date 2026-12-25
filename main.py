@@ -58,7 +58,7 @@ try:
     config = Config.load()
 except ConfigError as error:
     raise SystemExit(f'Configuration error. {error}') from None
-# Every app logger follows this unless it was given its own level.
+# Every app logger follows this.
 logging.getLogger().setLevel(config.log_level)
 source = build_source(config)
 logger = get_logger(__name__)
@@ -176,10 +176,7 @@ def track_view():
 
 @app.get('/config')
 def get_config():
-    return {
-        **config.model_dump(include=PUBLIC_CONFIG_FIELDS),
-        'route_enrichment_enabled': flight_data.routes_enabled,
-    }
+    return config.model_dump(include=PUBLIC_CONFIG_FIELDS)
 
 
 @app.get('/airline-icons')
@@ -200,12 +197,12 @@ def get_aircraft():
     aircraft = flight_data.enrich(
         [item for item in aircraft if not item.on_ground]
     )
-    if 'swift' in feeds:
+    if feeds:
         with_routes = sum(1 for item in aircraft if item.origin)
         with_callsigns = sum(1 for item in aircraft if item.callsign)
         logger.debug(
             f'Routes known for {with_routes} of {with_callsigns} aircraft '
-            f'with callsigns ({len(flight_data.fdps_routes)} stored)'
+            f'with callsigns ({len(flight_data.fdps_routes)} stored from FDPS)'
         )
     return [
         overhead_response(item)

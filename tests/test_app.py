@@ -57,11 +57,8 @@ def test_overhead_aircraft_are_sent_nearest_first(client, monkeypatch):
     assert aircraft[1]['distance_nm'] == pytest.approx(60, abs=0.1)
 
 
-def test_config_only_exposes_public_settings(client, flight_data):
-    flight_data.routes_enabled = False
-    body = client.get('/config').json()
-    assert set(body) == main.PUBLIC_CONFIG_FIELDS | {'route_enrichment_enabled'}
-    assert body['route_enrichment_enabled'] is False
+def test_config_only_exposes_public_settings(client):
+    assert set(client.get('/config').json()) == main.PUBLIC_CONFIG_FIELDS
 
 
 def test_setting_up_a_feed_turns_route_data_on(tmp_path):
@@ -126,6 +123,7 @@ def test_misspelled_environment_variable_is_rejected(tmp_path, monkeypatch):
         'IPS_TRACKING_LOST_MINUTES',
         'IPS_SWIFT_CA_DIR',
         'IPS_SWIFT_PASSWORD',
+        'IPS_TFMS_PASSWORD',
     ],
 )
 def test_known_environment_variables_are_accepted(name):

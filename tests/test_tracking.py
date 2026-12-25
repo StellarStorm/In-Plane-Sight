@@ -475,6 +475,22 @@ def test_saved_route_fills_in_only_when_the_faa_has_none(
     assert tracked_routes.get('UAL1234', 'a1b2c3') == ('KEWR', 'KOAK')
 
 
+def test_route_is_saved_even_with_no_page_open(
+    clock, lookup, flight_data, tracked_routes
+):
+    tracker = FlightTracker(
+        lookup, destination=flight_data.destination_position, clock=clock
+    )
+    lookup.results = [make_aircraft()]
+    tracker.start('UAL1234')
+    flight_data.fdps_routes.apply(
+        FlightRouteUpdate('gufi', 'UAL1234', 'KEWR', 'KSFO', 'ACTIVE')
+    )
+    clock.now += 15
+    tracker.update()
+    assert tracked_routes.get('UAL1234', 'a1b2c3') == ('KEWR', 'KSFO')
+
+
 def test_faa_report_of_a_finished_flight_forgets_its_saved_route(
     monkeypatch, tracked_routes
 ):

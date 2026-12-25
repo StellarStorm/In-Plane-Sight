@@ -9,14 +9,18 @@ from ips.faa import feed_subscriber
 from ips.faa.feed_subscriber import FeedSubscriber
 from tests.helpers import Clock
 
+HEADERS = {'FDPS_Sensitive': 'true'}
+
 
 class FakeConsumer:
     def __init__(self):
         self.payloads = []
+        self.headers = None
         self.expire_count = 0
 
     def handle_message(self, payload, headers):
         self.payloads.append(payload)
+        self.headers = headers
         if payload == 'bad':
             raise ValueError('unreadable message')
 
@@ -32,7 +36,7 @@ class FakeMessage:
         return self.payload
 
     def get_properties(self):
-        return None
+        return HEADERS
 
 
 class FakeReceiver:
@@ -81,6 +85,7 @@ def subscriber(consumer):
 def test_every_message_is_acknowledged_and_stop_interrupts_waiting(
     subscriber, consumer, monkeypatch
 ):
+    monkeypatch.setattr(feed_subscriber, 'EXPIRE_INTERVAL_SECONDS', 0)
     receiver = FakeReceiver('first', 'bad', 'last')
     service = FakeService()
 
@@ -97,6 +102,20 @@ def test_every_message_is_acknowledged_and_stop_interrupts_waiting(
     assert consumer.payloads == ['first', 'bad', 'last']
     assert receiver.acknowledged == ['first', 'bad', 'last']
     assert not service.connected
+    # Once before connecting, then after each message.
+    assert consumer.expire_count == 4
+
+
+def test_every_consumer_gets_the_message_and_its_headers():
+    consumers = [FakeConsumer(), FakeConsumer()]
+    subscriber = FeedSubscriber(
+        SwiftConfig(queue='q', username='u', password='p'), consumers, 'TFMS'
+    )
+    subscriber._receiver = FakeReceiver()
+    subscriber._handle(FakeMessage('message'))
+    for consumer in consumers:
+        assert consumer.payloads == ['message']
+        assert consumer.headers == HEADERS
 
 
 def test_a_connection_made_while_stopping_is_closed(subscriber, monkeypatch):

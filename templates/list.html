@@ -350,6 +350,7 @@
         setInterval(refresh, config.refresh_seconds * 1000);
       })
       .catch(function (error) {
+        document.getElementById('updated').textContent = 'CONFIG FAILED';
         console.error(error);
       });
   </script>
