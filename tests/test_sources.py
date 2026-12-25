@@ -7,7 +7,7 @@ import pytest
 
 from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
 from ips.cache import CachedSource
-from ips.fallback import FallbackSource
+from ips.fallback import Cooldown, FallbackSource
 from ips.internet import (
     ADSB_FI_CALLSIGN_URL,
     ADSB_LOL_CALLSIGN_URL,
@@ -16,6 +16,7 @@ from ips.internet import (
     lookup_callsign,
 )
 from ips.local import LocalSource
+from tests.helpers import Clock
 
 REAL_CLIENT = httpx2.Client
 FI_URL = 'https://opendata.adsb.fi/api/v3/lat/1/lon/2/dist/3'
@@ -60,6 +61,7 @@ def upstream(monkeypatch):
         'ips.internet.httpx2.Client',
         client_factory(json_responder(payloads, requested_urls)),
     )
+    monkeypatch.setattr('ips.internet.primary_cooldown', Cooldown())
     return payloads, requested_urls
 
 
@@ -281,9 +283,51 @@ def test_fallback_is_used_when_primary_sends_garbage(upstream):
 
 
 def test_fallback_raises_when_both_fail():
-    source = FallbackSource(FailingSource(), FailingSource())
+    source = FallbackSource(FailingSource(), FailingSource(), Cooldown())
     with pytest.raises(SourceError):
         source.fetch()
+
+
+def test_failed_primary_is_left_alone_until_the_cooldown_ends():
+    clock = Clock()
+    primary = FailingSource()
+    fallback = SequenceSource([[Aircraft('one')], [Aircraft('two')], []])
+    source = FallbackSource(primary, fallback, Cooldown(5, clock))
+
+    assert source.fetch() == [Aircraft('one')]
+    clock.now += 5 * 60 - 1
+    assert source.fetch() == [Aircraft('two')]
+    assert primary.fetch_count == 1
+
+    clock.now += 1
+    source.fetch()
+    assert primary.fetch_count == 2
+
+
+def test_recovered_primary_is_used_again():
+    clock = Clock()
+    cooldown = Cooldown(5, clock)
+    cooldown.start()
+    primary = SequenceSource([[Aircraft('primary')]])
+    fallback = SequenceSource([[Aircraft('fallback')]])
+    source = FallbackSource(primary, fallback, cooldown)
+
+    assert source.fetch() == [Aircraft('fallback')]
+    clock.now += 5 * 60
+    assert source.fetch() == [Aircraft('primary')]
+
+
+def test_area_and_callsign_lookups_share_the_cooldown(upstream):
+    payloads, requested_urls = upstream
+    _, lol_callsign = callsign_urls('UAL1')
+    payloads[FI_URL] = 429
+    payloads[LOL_URL] = AIRBORNE
+    payloads[lol_callsign] = AIRBORNE
+
+    area_source(1, 2, 3).fetch()
+    lookup_callsign('UAL1')
+
+    assert requested_urls == [FI_URL, LOL_URL, lol_callsign]
 
 
 def callsign_urls(callsign: str) -> tuple[str, str]:

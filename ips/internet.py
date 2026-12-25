@@ -3,7 +3,7 @@ from urllib.parse import quote
 import httpx2
 
 from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
-from ips.fallback import FallbackSource
+from ips.fallback import Cooldown, FallbackSource
 
 _HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
@@ -17,6 +17,9 @@ ADSB_LOL_AREA_URL = (
 )
 ADSB_LOL_CALLSIGN_URL = 'https://api.adsb.lol/v2/callsign/{callsign}'
 ADSB_FI_CALLSIGN_URL = 'https://opendata.adsb.fi/api/v2/callsign/{callsign}'
+
+# Shared by both kinds of lookup, as they use the same primary service.
+primary_cooldown = Cooldown()
 
 
 def parse_payload(payload: object, key: str) -> list[Aircraft]:
@@ -75,6 +78,7 @@ def area_source(lat: float, lon: float, radius_nm: int) -> AircraftSource:
         InternetSource(
             ADSB_LOL_AREA_URL.format(lat=lat, lon=lon, radius_nm=radius_nm)
         ),
+        primary_cooldown,
     )
 
 
@@ -84,4 +88,5 @@ def lookup_callsign(callsign: str) -> list[Aircraft]:
     return FallbackSource(
         InternetSource(ADSB_FI_CALLSIGN_URL.format(callsign=callsign)),
         InternetSource(ADSB_LOL_CALLSIGN_URL.format(callsign=callsign)),
+        primary_cooldown,
     ).fetch()

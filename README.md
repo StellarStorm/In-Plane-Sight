@@ -20,7 +20,7 @@ live map, and a page for tracking one flight.
 
 It also looks great on a phone!
 
-By default, aircraft positions come from adsb.fi, with adsb.lol as a fallback. No account or API key is needed. Aircraft on the ground are not shown.
+By default, aircraft positions come from adsb.fi, with adsb.lol as a fallback for five minutes whenever adsb.fi fails. No account or API key is needed. Aircraft on the ground are not shown.
 
 ## Getting Started
 
