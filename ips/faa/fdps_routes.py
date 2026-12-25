@@ -51,7 +51,9 @@ def parse_fixm_message(
             if identification is not None
             else None
         )
-        callsign = xml_callsign or _header(fallback, 'FDPS_FlightId')
+        callsign = normalize_callsign(
+            xml_callsign or _header(fallback, 'FDPS_FlightId')
+        )
         status_element = _child(flight, 'flightStatus')
         status = (
             status_element.get('fdpsFlightStatus', '')
@@ -79,7 +81,7 @@ def parse_fixm_message(
         updates.append(
             FlightRouteUpdate(
                 flight_id=flight_id,
-                callsign=normalize_callsign(callsign),
+                callsign=callsign,
                 origin=origin.strip().upper() if origin else None,
                 destination=destination.strip().upper()
                 if destination

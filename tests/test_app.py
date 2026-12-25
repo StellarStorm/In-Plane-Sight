@@ -1,4 +1,8 @@
 import logging
+import os
+import subprocess
+import sys
+from threading import Event
 
 import pytest
 from fastapi.testclient import TestClient
@@ -65,6 +69,41 @@ def test_config_only_exposes_public_settings(client, flight_data):
     body = client.get('/config').json()
     assert set(body) == main.PUBLIC_CONFIG_FIELDS | {'route_enrichment_enabled'}
     assert body['route_enrichment_enabled'] is False
+
+
+def test_setting_up_a_feed_turns_route_data_on(tmp_path):
+    pytest.importorskip('solace')
+    config_file = tmp_path / 'config.toml'
+    config_file.write_text(
+        '[tfms]\nqueue = "q"\nusername = "u"\npassword = "p"\n'
+    )
+    # A new process, as main.py sets up the feeds when it is imported. It only
+    # connects to them when the server starts.
+    result = subprocess.run(
+        [
+            sys.executable,
+            '-c',
+            'import main; print(main.feeds, main.flight_data.routes_enabled)',
+        ],
+        cwd=main.BASE_DIR,
+        env=os.environ | {'IN_PLANE_SIGHT_CONFIG': str(config_file)},
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    assert result.stdout.strip() == "{'tfms'} True"
+
+
+def test_server_keeps_the_tracked_flight_updated(monkeypatch):
+    updated = Event()
+
+    class FakeTracker:
+        def update(self):
+            updated.set()
+
+    monkeypatch.setattr(main, 'tracker', FakeTracker())
+    with TestClient(main.app):
+        assert updated.wait(5)
 
 
 def test_static_files_do_not_depend_on_the_working_directory(

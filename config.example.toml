@@ -48,6 +48,7 @@ max_hours = 24       # never track longer than this
 # username = ""
 # password = ""
 # route_ttl_hours = 20  # hours a route is kept after the FAA last updated it
+# ca_dir = ""  # folder of root certificates, if your network inspects TLS
 
 # Optional FAA TFMS Flight Data feed, for the airline a regional flight flies
 # for (e.g. Republic Airways flying as American Eagle). Uncomment to enable;
@@ -58,3 +59,4 @@ max_hours = 24       # never track longer than this
 # queue = ""
 # username = ""
 # password = ""
+# ca_dir = ""  # as for [swift]

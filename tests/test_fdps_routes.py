@@ -138,6 +138,12 @@ def test_parse_fixm_prefers_the_xml_and_falls_back_to_headers():
     assert parse_fixm_message(bare) == []  # no callsign at all
 
 
+def test_blank_callsign_gives_no_route_to_aircraft_without_one():
+    route_index = RouteIndex()
+    route_index.handle_message(ACTIVE_FIXM.replace('SWA42', ' '), {})
+    assert route_index.lookup_many([None, ' ']) == {}
+
+
 def test_parse_fixm_ignores_wrong_data_type_and_sensitive_messages():
     assert parse_fixm_message(ACTIVE_FIXM, {'FDPS_DataType': 'Other'}) == []
     assert parse_fixm_message(ACTIVE_FIXM, {'FDPS_Sensitive': 'true'}) == []
