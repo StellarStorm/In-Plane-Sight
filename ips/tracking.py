@@ -10,10 +10,12 @@ never gets stuck showing an old flight:
   never appeared).
 """
 
+import json
 import re
 import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
+from pathlib import Path
 from threading import Lock
 
 from ips.airport_codes import airports_near
@@ -25,25 +27,13 @@ from ips.logging_config import get_logger
 
 logger = get_logger(__name__)
 
+STATIC_DIR = Path(__file__).resolve().parent.parent / 'static'
+
 # Airline codes printed on tickets (IATA) and the codes aircraft broadcast in
 # their callsigns (ICAO). Anything not listed here can be typed as the full
 # callsign instead, e.g. "ENY3456".
-IATA_TO_ICAO = {
-    '5X': 'UPS', '9E': 'EDV', 'AA': 'AAL', 'AC': 'ACA', 'AF': 'AFR',
-    'AI': 'AIC', 'AM': 'AMX', 'AS': 'ASA', 'AV': 'AVA', 'AY': 'FIN',
-    'AZ': 'ITY', 'B6': 'JBU', 'BA': 'BAW', 'C5': 'UCA', 'CA': 'CCA',
-    'CM': 'CMP', 'CX': 'CPA', 'CZ': 'CSN', 'DL': 'DAL', 'EI': 'EIN',
-    'EK': 'UAE', 'ET': 'ETH', 'EY': 'ETD', 'F9': 'FFT', 'FR': 'RYR',
-    'FX': 'FDX', 'G4': 'AAY', 'G7': 'GJS', 'HA': 'HAL', 'IB': 'IBE',
-    'JL': 'JAL', 'KE': 'KAL', 'KL': 'KLM', 'LA': 'LAN', 'LH': 'DLH',
-    'LX': 'SWR', 'LY': 'ELY', 'MQ': 'ENY', 'MU': 'CES', 'MX': 'MXY',
-    'NH': 'ANA', 'NK': 'NKS', 'NZ': 'ANZ', 'OH': 'JIA', 'OO': 'SKW',
-    'OS': 'AUA', 'OZ': 'AAR', 'PT': 'PDT', 'QF': 'QFA', 'QR': 'QTR',
-    'QX': 'QXE', 'SK': 'SAS', 'SQ': 'SIA', 'SY': 'SCX', 'TK': 'THY',
-    'TP': 'TAP', 'U2': 'EZY', 'UA': 'UAL', 'VS': 'VIR', 'W6': 'WZZ',
-    'WN': 'SWA', 'WS': 'WJA', 'XP': 'VXP', 'YV': 'ASH', 'YX': 'RPA',
-    'ZW': 'AWI',
-}  # fmt: skip
+with open(STATIC_DIR / 'iata_to_icao.json') as f:
+    iata_to_icao = json.load(f)
 
 _VALID = re.compile(r'^[A-Z0-9]{2,8}$')
 # Three letters then a digit: already an ICAO callsign, e.g. UAL1234.
@@ -74,9 +64,9 @@ def to_callsign(flight: str) -> str | None:
     if _ICAO_CALLSIGN.match(text):
         return text
     match = _IATA_FLIGHT.match(text)
-    if match and match.group(1) in IATA_TO_ICAO:
+    if match and match.group(1) in iata_to_icao:
         number = match.group(2).lstrip('0') or '0'
-        return IATA_TO_ICAO[match.group(1)] + number
+        return iata_to_icao[match.group(1)] + number
     return text
 
 
