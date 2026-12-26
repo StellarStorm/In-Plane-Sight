@@ -1,4 +1,8 @@
+import time
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import dataclass
+from threading import Lock
 from typing import TYPE_CHECKING
 from urllib.parse import quote
 
@@ -16,6 +20,9 @@ logger = get_logger(__name__)
 _HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
 }
+
+# adsb.fi refuses more than one request a second.
+REQUEST_GAP_SECONDS = 1
 
 
 @dataclass(frozen=True)
@@ -74,24 +81,51 @@ def get_json(client: httpx2.Client, url: str) -> object:
         raise SourceError(f'{url} failed: response is not JSON') from error
 
 
-class InternetSource(AircraftSource):
-    """Fetches live aircraft data from a free ADS-B service."""
+class RequestGap:
+    """Sends a service one request at a time, with a gap between them."""
 
-    def __init__(self, url: str, api_key: str = ''):
+    def __init__(self):
+        self._lock = Lock()
+        self._ended_at = 0.0
+
+    @contextmanager
+    def wait_turn(self) -> Iterator[None]:
+        with self._lock:
+            next_at = self._ended_at + REQUEST_GAP_SECONDS
+            time.sleep(max(0, next_at - time.monotonic()))
+            try:
+                yield
+            finally:
+                # Timed from the end, as requests that start a second apart
+                # can still arrive closer together than that.
+                self._ended_at = time.monotonic()
+
+
+class InternetSource(AircraftSource):
+    """Fetches live aircraft data from a free ADS-B service. Sources that use
+    the same service should share a RequestGap."""
+
+    def __init__(
+        self, url: str, api_key: str = '', gap: RequestGap | None = None
+    ):
         self._url = url
+        self._gap = gap or RequestGap()
         self._key_note = (
             f'API key ending in {api_key[-4:]}' if api_key else 'no API key'
         )
         self._headers = _HEADERS | ({'x-api-key': api_key} if api_key else {})
 
     def fetch(self) -> list[Aircraft]:
-        logger.debug(
-            f'Requesting {httpx2.URL(self._url).host} with {self._key_note}'
-        )
         transport = httpx2.HTTPTransport(retries=3)
-        with httpx2.Client(
-            timeout=10, headers=self._headers, transport=transport
-        ) as client:
+        with (
+            self._gap.wait_turn(),
+            httpx2.Client(
+                timeout=10, headers=self._headers, transport=transport
+            ) as client,
+        ):
+            logger.debug(
+                f'Requesting {httpx2.URL(self._url).host} with {self._key_note}'
+            )
             return parse_payload(get_json(client, self._url), 'ac')
 
 
@@ -114,6 +148,7 @@ class InternetServices:
         ]
         # Shared by both kinds of lookup, as they use the same services.
         self._cooldowns = [Cooldown() for _ in names]
+        self._gaps = [RequestGap() for _ in names]
 
     def area_source(
         self, lat: float, lon: float, radius_nm: int
@@ -137,8 +172,8 @@ class InternetServices:
 
     def _in_order(self, urls: list[str]) -> AircraftSource:
         sources = [
-            InternetSource(url, key)
-            for url, key in zip(urls, self._keys, strict=True)
+            InternetSource(url, key, gap)
+            for url, key, gap in zip(urls, self._keys, self._gaps, strict=True)
         ]
         steps = list(zip(sources, self._cooldowns, strict=True))
         source, _ = steps.pop()

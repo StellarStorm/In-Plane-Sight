@@ -61,6 +61,7 @@ def upstream(monkeypatch):
         'ips.internet.httpx2.Client',
         client_factory(json_responder(payloads, requested_urls)),
     )
+    monkeypatch.setattr('ips.internet.REQUEST_GAP_SECONDS', 0)
     return payloads, requested_urls
 
 
@@ -405,6 +406,29 @@ def test_log_shows_the_service_order_and_only_the_end_of_a_key(
     assert 'opendata.adsb.fi with no API key' in caplog.text
     assert 'api.adsb.lol with API key ending in 1234' in caplog.text
     assert 'sk-secret' not in caplog.text
+
+
+def test_requests_to_a_service_are_a_second_apart(upstream, monkeypatch):
+    clock = Clock()
+    waits = []
+
+    def sleep(seconds):
+        waits.append(seconds)
+        clock.now += seconds
+
+    monkeypatch.setattr('ips.internet.REQUEST_GAP_SECONDS', 1)
+    monkeypatch.setattr('ips.internet.time.monotonic', clock)
+    monkeypatch.setattr('ips.internet.time.sleep', sleep)
+    payloads, _ = upstream
+    fi, lol = callsign_urls('UAL1')
+    payloads.update({FI_URL: AIRBORNE, fi: 503, lol: AIRBORNE})
+    services = internet()
+
+    services.area_source(1, 2, 3).fetch()
+    clock.now += 0.25
+    # adsb.fi was just used, but adsb.lol was not.
+    services.lookup_callsign('UAL1')
+    assert waits == [0, 0.75, 0]
 
 
 def test_a_single_service_has_no_fallback(upstream):
