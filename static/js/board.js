@@ -276,7 +276,7 @@
       brightnessVariation: LedText.BRIGHTNESS_VARIATION
     });
     rotateLogo();
-    airlineLogo.style.visibility = 'visible';
+    airlineLogo.style.visibility = '';
     airlineLogo.setAttribute('aria-label', logoIcon.label);
   }
 
