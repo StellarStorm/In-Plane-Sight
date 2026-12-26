@@ -20,13 +20,15 @@ live map, and a page for tracking one flight.
 
 It also looks great on a phone!
 
-By default, aircraft positions come from adsb.fi, with adsb.lol as a fallback for five minutes whenever adsb.fi fails. No account or API key is needed. Aircraft on the ground are not shown.
+By default, aircraft positions come from [adsb.fi](https://adsb.fi), with [adsb.lol](https://www.adsb.lol) as a fallback. No account or API key is needed. Aircraft on the ground are not shown.
 
 ## Getting Started
 
 ### Requirements
 
-- [uv](https://docs.astral.sh/uv/)
+- 64-bit Windows, macOS, or Linux. On a Raspberry Pi, use the 64-bit version of Raspberry Pi OS (Pi 3, Zero 2 W or newer)
+- [Git](https://git-scm.com/), to download the app
+- [uv](https://docs.astral.sh/uv/), which also installs Python if needed
 
 ### Install
 
@@ -38,19 +40,47 @@ uv sync
 
 ### Configure
 
-Copy the example configuration and edit it:
+Copy the example configuration:
 
 ```sh
 cp config.example.toml config.toml
 ```
 
-At minimum, set your location and search radius:
+Open `config.toml` in a text editor and set your location and search radius (in nautical miles):
 
 ```toml
 lat = 40.7128
 lon = -74.0060
 radius_nm = 20
 ```
+
+The example location is New York City. To find your own, right-click the spot on most online maps to see its coordinates.
+
+### Run
+
+```sh
+source .venv/bin/activate
+python main.py
+```
+
+On Windows, run `.venv\Scripts\activate` instead of the first line.
+
+Leave it running and open `http://localhost:8000/` in a browser. To use a phone or another device on the same network, open `http://<IP address of this computer>:8000/` on it. If no aircraft appear, there may be none nearby, so try a larger `radius_nm`.
+
+Press Ctrl+C to stop the app. Restart it after changing `config.toml`.
+
+That's all you need. To also show where flights in US airspace are coming from and going to, see [Route Data](#route-data-optional).
+
+### Update
+
+```sh
+git pull origin main
+uv sync
+```
+
+Then restart the app.
+
+### More Settings
 
 Every setting is optional. [`config.example.toml`](config.example.toml) describes each one and shows its default.
 
@@ -73,15 +103,6 @@ To read the configuration from somewhere other than `config.toml` next to `main.
 #### Using a receiver of your own
 
 With `source = "local"`, aircraft come from a dump1090-fa or readsb receiver's `aircraft.json` at `local_url`. The receiver reports everything it hears, so `radius_nm` does not limit it, and the aircraft type is shown only if the receiver is set up with an aircraft database.
-
-### Run
-
-```sh
-source .venv/bin/activate
-python main.py
-```
-
-Open `http://localhost:8000/` in a browser.
 
 ## Tracking a Flight
 
@@ -113,7 +134,7 @@ Tracked flights are always looked up on adsb.fi (falling back to adsb.lol), even
 
 Route data is not required for the flight pages to be displayed. All information except the origin and destination airports will be visible.
 
-However, route info is really cool! Getting access takes a few minutes, but is mostly painless. Each aircraft's origin and destination come from the FAA SWIM Flight Data Publication Service (FDPS) Flight FIXM feed, via the SWIM Cloud Distribution Service (SCDS). The routes are added to the `/aircraft` response and appear in the LED, list, and map views. This is something you will have to sign up for yourself, but it's free and takes only a few minutes to get approval.
+However, route info is really cool! Each aircraft's origin and destination come from the FAA SWIM Flight Data Publication Service (FDPS) Flight FIXM feed, via the SWIM Cloud Distribution Service (SCDS). The routes are added to the `/aircraft` response and appear in the LED, list, and map views. This is something you will have to sign up for yourself, but it's free and takes only a few minutes to get approval.
 
 ### Signing Up for the Feed
 
@@ -140,13 +161,7 @@ A flight that took off before the app started has no route until it lands (unles
 
 ### Enabling Route Data
 
-Install the optional dependency:
-
-```sh
-uv sync --extra swift
-```
-
-Add a `[swift]` section with the subscription details at the end of `config.toml`:
+Uncomment the `[swift]` section in `config.toml` (remove the `#` at the start of each line, from `[swift]` down) and fill in the subscription details:
 
 ```toml
 [swift]
@@ -158,7 +173,7 @@ password = "your-subscription-password"
 # route_ttl_hours = 20
 ```
 
-Route data is enabled whenever the `[swift]` section is present and the `swift` extra is installed; if the extra is missing, the app logs an error and runs without route data. `queue`, `username` and `password` are required. If any are missing or empty, the app still starts, but with route data turned off, and it logs a warning listing what to fill in. `host` and `vpn` default to the values shown.
+Route data is enabled whenever the `[swift]` section is present. `queue`, `username` and `password` are required. If any are missing or empty, the app still starts, but with route data turned off, and it logs a warning listing what to fill in. `host` and `vpn` default to the values shown.
 
 You can leave `password` out of the file and set it with the `IPS_SWIFT_PASSWORD` environment variable instead.
 
@@ -179,7 +194,7 @@ The broker's certificate is checked against the Mozilla root certificates instal
 Regional airlines fly under their own callsigns. Some, such as Envoy (`ENY`), fly for only one airline and always show that airline's logo. Others, such as Republic Airways (`RPA`) and SkyWest (`SKW`), fly for United, Delta and American, so the callsign alone cannot tell which logo to show. The FAA's TFMS Flight Data feed reports the airline each flight flies for, and the app uses it to show the right logo.
 
 1. On the SWIFT Portal (see [Signing Up for the Feed](#signing-up-for-the-feed)), create another SCDS subscription and choose TFMS, then the R14 Flight Data service.
-2. When it is active, copy its queue name, username and password, and add them in a `[tfms]` section in `config.toml`:
+2. When it is active, copy its queue name, username and password, then uncomment the `[tfms]` section in `config.toml` and fill them in:
 
 ```toml
 [tfms]
@@ -190,7 +205,7 @@ username = "your-subscription-username"
 password = "your-subscription-password"
 ```
 
-It needs the same `swift` extra as route data, and works like the `[swift]` section: `queue`, `username` and `password` are required, `host` and `vpn` default to the values shown, `ca_dir` is supported, and the password can be set with `IPS_TFMS_PASSWORD` instead.
+It works like the `[swift]` section: `queue`, `username` and `password` are required, `host` and `vpn` default to the values shown, `ca_dir` is supported, and the password can be set with `IPS_TFMS_PASSWORD` instead.
 
 - When the feed says a flight flies for another airline, the flight shows that airline's logo, never the operator's own, even for operators with a logo of their own (a Wheels Up flight flown for Delta shows Delta's). The FAA also reports codes that are not airlines, such as `XAA` or `XXX` for private flights, so a code with no icon keeps the operator's own logo (or the generic one). A flight the feed has not reported in the last hour, or reports under two different airlines at once, keeps its usual logo (or the generic one), so a wrong logo is never guessed.
 - Airborne flights the route feed has no route for get theirs from TFMS instead, usually within a minute or two of the app starting. When both feeds have a route and they disagree, the route feed's is shown. A TFMS route is dropped after 10 minutes without an update, so a flight that lands or diverts does not keep it for long. Without a `[swift]` section, TFMS alone provides routes.
@@ -199,6 +214,11 @@ It needs the same `swift` extra as route data, and works like the `[swift]` sect
 - Do not run another consumer on the same queue at the same time.
 
 ## Data Use
+
+Aircraft positions come from two community networks, made possible by the volunteers who run and feed them. Thank you!
+
+- [adsb.fi](https://adsb.fi): for personal, non-commercial use only ([terms](https://github.com/adsbfi/opendata))
+- [adsb.lol](https://www.adsb.lol): made available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
 
 The FAA states that SCDS data is for informational use only. It must not be used for operational or aviation safety decisions. Access is governed by the FAA Service Access Agreement, and you are responsible for keeping to its terms.
 

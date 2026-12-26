@@ -13,10 +13,7 @@ from config import FEED_PURPOSES, Config, ConfigError
 from ips.airport_codes import airport_position
 from ips.base import Aircraft, AircraftSource, SourceError
 from ips.cache import CachedSource
-from ips.faa.feed_subscriber import (
-    FeedSubscriber,
-    solace_available,
-)
+from ips.faa.feed_subscriber import FeedSubscriber
 from ips.flight_data import FlightData, route_progress
 from ips.geo import distance_nm
 from ips.internet import area_source, lookup_callsign
@@ -63,22 +60,10 @@ logging.getLogger().setLevel(config.log_level)
 source = build_source(config)
 logger = get_logger(__name__)
 
-
-def feed_available(section: str) -> bool:
-    if getattr(config, section) is None:
-        return False
-    if not solace_available():
-        logger.error(
-            f'{FEED_PURPOSES[section]} is turned off: the [{section}] section '
-            'is set but the solace package is not installed. Run '
-            '`uv sync --extra swift`.'
-        )
-        return False
-    return True
-
-
 # The optional FAA feeds that are set up.
-feeds = {section for section in FEED_PURPOSES if feed_available(section)}
+feeds = {
+    section for section in FEED_PURPOSES if getattr(config, section) is not None
+}
 route_ttl_seconds = round(
     (config.swift.route_ttl_hours if config.swift else 20) * 60 * 60
 )

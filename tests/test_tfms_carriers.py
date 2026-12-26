@@ -1,6 +1,3 @@
-import pytest
-
-import config as config_module
 import main
 from config import Config
 from ips.base import Aircraft
@@ -102,14 +99,3 @@ def test_aircraft_endpoint_adds_major_carrier(monkeypatch, flight_data):
 
     flight_data.carriers.handle_message(TFMS_MESSAGE, {})
     assert main.get_aircraft()[0]['major_carrier'] == 'AAL'
-
-
-@pytest.mark.parametrize('section', ['swift', 'tfms'])
-def test_feed_is_off_without_the_solace_package(monkeypatch, section):
-    def unavailable() -> bool:
-        return False
-
-    feed = config_module.TfmsConfig(queue='q', username='u', password='p')
-    monkeypatch.setattr(main.config, section, feed)
-    monkeypatch.setattr(main, 'solace_available', unavailable)
-    assert main.feed_available(section) is False

@@ -62,7 +62,6 @@ def test_config_only_exposes_public_settings(client):
 
 
 def test_setting_up_a_feed_turns_route_data_on(tmp_path):
-    pytest.importorskip('solace')
     config_file = tmp_path / 'config.toml'
     config_file.write_text(
         '[tfms]\nqueue = "q"\nusername = "u"\npassword = "p"\n'

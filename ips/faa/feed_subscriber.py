@@ -1,4 +1,3 @@
-import importlib.util
 import shutil
 import tempfile
 import time
@@ -6,6 +5,19 @@ from collections.abc import Mapping
 from pathlib import Path
 from threading import Event, Thread
 from typing import TYPE_CHECKING, Protocol
+
+import certifi
+from solace.messaging.config.authentication_strategy import (
+    BasicUserNamePassword,
+)
+from solace.messaging.config.retry_strategy import RetryStrategy
+from solace.messaging.config.solace_properties import (
+    service_properties,
+    transport_layer_properties,
+)
+from solace.messaging.config.transport_security_strategy import TLS
+from solace.messaging.messaging_service import MessagingService
+from solace.messaging.resources.queue import Queue
 
 from ips.logging_config import get_logger
 
@@ -26,11 +38,6 @@ class FeedConsumer(Protocol):
     ) -> None: ...
 
     def expire(self) -> None: ...
-
-
-def solace_available() -> bool:
-    """Whether the solace package (the optional swift extra) is installed."""
-    return importlib.util.find_spec('solace') is not None
 
 
 class FeedSubscriber:
@@ -100,8 +107,6 @@ class FeedSubscriber:
             return str(self._config.ca_dir)
         store = self._default_trust_store
         if store is None or not (Path(store.name) / 'cacert.pem').is_file():
-            import certifi
-
             if store is not None:
                 logger.info('Re-creating the deleted SWIFT trust store')
                 store.cleanup()
@@ -161,20 +166,6 @@ class FeedSubscriber:
             consumer.expire()
 
     def _connect(self) -> None:
-        from solace.messaging.config.authentication_strategy import (
-            BasicUserNamePassword,
-        )
-        from solace.messaging.config.retry_strategy import RetryStrategy
-        from solace.messaging.config.solace_properties import (
-            service_properties,
-            transport_layer_properties,
-        )
-        from solace.messaging.config.transport_security_strategy import (
-            TLS,
-        )
-        from solace.messaging.messaging_service import MessagingService
-        from solace.messaging.resources.queue import Queue
-
         self._messaging_service = (
             MessagingService.builder()
             .from_properties(

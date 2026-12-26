@@ -2,6 +2,7 @@ import shutil
 from pathlib import Path
 from threading import Event
 
+import certifi
 import pytest
 
 from config import SwiftConfig
@@ -158,7 +159,6 @@ def test_consumers_drop_old_data_once_a_minute(monkeypatch):
 
 
 def test_swift_default_trust_store_holds_certifi_bundle():
-    certifi = pytest.importorskip('certifi')
     subscriber = FeedSubscriber(
         SwiftConfig(queue='q', username='u', password='p'), [], 'FDPS'
     )
@@ -173,7 +173,6 @@ def test_swift_default_trust_store_holds_certifi_bundle():
 
 
 def test_swift_default_trust_store_is_recreated_after_temp_cleanup():
-    pytest.importorskip('certifi')
     subscriber = FeedSubscriber(
         SwiftConfig(queue='q', username='u', password='p'), [], 'FDPS'
     )
