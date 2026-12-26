@@ -203,3 +203,11 @@ It needs the same `swift` extra as route data, and works like the `[swift]` sect
 The FAA states that SCDS data is for informational use only. It must not be used for operational or aviation safety decisions. Access is governed by the FAA Service Access Agreement, and you are responsible for keeping to its terms.
 
 Aircraft type names come from the [Mictronics aircraft database](https://github.com/Mictronics/aircraft-database), made available under the [Open Data Commons Attribution License](https://opendatacommons.org/licenses/by/1-0/). To update them, run `uv run scripts/update_aircraft_types.py` and restart the app.
+
+## License
+
+The code is available under the [MIT License](LICENSE), except for:
+
+- `static/aircraft_types.json`: ODC-By 1.0 ([notice](static/aircraft_types-LICENSE.txt))
+- `static/js/led-glyphs.js`: SIL Open Font License 1.1 ([license](static/js/led-glyphs-OFL.txt))
+- Airline logos in `static/airline-icons/`: trademarks of their owners, included only to identify airlines and not covered by any license here

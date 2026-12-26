@@ -3,6 +3,7 @@ name = "in-plane-sight"
 version = "0.1.0"
 description = "Display an LED-like information board of flights currently overhead"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.13"
 dependencies = [
     "airportsdata>=20261207",
