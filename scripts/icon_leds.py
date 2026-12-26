@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PIL import Image, ImageColor, ImageDraw
 
-ICON_DIR = Path(__file__).resolve().parent / 'static' / 'airline-icons'
+ICON_DIR = Path(__file__).resolve().parent.parent / 'static' / 'airline-icons'
 MATRIX_SIZE = 32
 # Source pixels sampled per LED along each axis.
 SUPERSAMPLE = 8
