@@ -3,7 +3,7 @@ from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from pathlib import Path
 
-from ips.military import military_branch
+from ips.military import US_AIR_FORCE_747S, military_branch
 
 STATIC_DIR = Path(__file__).resolve().parent.parent / 'static'
 
@@ -46,8 +46,9 @@ def parse_aircraft(raw: dict) -> Aircraft:
     if not isinstance(vr, (int, float)):
         # Many light aircraft only report the GPS-derived rate.
         vr = raw.get('geom_rate')
+    icao = raw.get('hex', '')
     return Aircraft(
-        icao=raw.get('hex', ''),
+        icao=icao,
         callsign=callsign,
         lat=raw.get('lat'),
         lon=raw.get('lon'),
@@ -57,11 +58,12 @@ def parse_aircraft(raw: dict) -> Aircraft:
         aircraft_type=raw.get('t'),
         # Not the feed's own 'desc', which adsb.lol leaves out and which can
         # differ between aircraft of one type.
-        description=aircraft_type_names.get(raw.get('t')),
+        description=US_AIR_FORCE_747S.get(icao.lower())
+        or aircraft_type_names.get(raw.get('t')),
         vertical_rate_fpm=int(vr) if isinstance(vr, (int, float)) else None,
         category=raw.get('category'),
         on_ground=alt == 'ground',
-        military_branch=military_branch(raw.get('hex', ''), callsign),
+        military_branch=military_branch(icao, callsign),
     )
 
 

@@ -215,13 +215,15 @@
     });
   }
 
-  // Includes the airline codes and helicopter flag, as a callsign, major
-  // carrier or category can arrive after the aircraft is first seen.
+  // Includes the airline codes, military branch and helicopter flag, as a
+  // callsign, major carrier or category can arrive after the aircraft is
+  // first seen.
   function logoKeyFor(aircraft) {
     return [
       aircraft.icao,
       InPlaneSightAirlines.getCode(aircraft.callsign) || '',
       aircraft.major_carrier || '',
+      aircraft.military_branch || '',
       InPlaneSightAirlines.isHelicopter(aircraft.category)
     ].join(':');
   }

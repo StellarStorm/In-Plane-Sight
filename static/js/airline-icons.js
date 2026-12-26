@@ -83,6 +83,10 @@
     if (isHelicopter(aircraft.category)) {
       return { icon: await load('HELI'), rotates: false };
     }
+    // Many Air Force flights send no callsign, or one that is not RCH or SAM.
+    if (aircraft.military_branch === 'US Air Force') {
+      return { icon: await load('RCH'), rotates: false };
+    }
     var icon = await getIcon(aircraft.callsign, aircraft.major_carrier);
     if (icon) {
       return { icon: icon, rotates: false };

@@ -22,6 +22,17 @@ from ips.callsigns import normalize_callsign
 STATIC_DIR = Path(__file__).resolve().parent.parent / 'static'
 US_MILITARY_ADDRESSES = range(0xADF7C8, 0xB00000)
 
+# Type code B742 covers the VC-25A and E-4B as well as the 747-200, so only
+# the address tells them apart.
+US_AIR_FORCE_747S = {
+    'adfdf8': 'BOEING VC-25A',
+    'adfdf9': 'BOEING VC-25A',
+    'adfeb3': 'BOEING E-4B Nightwatch',
+    'adfeb4': 'BOEING E-4B Nightwatch',
+    'adfeb5': 'BOEING E-4B Nightwatch',
+    'adfeb6': 'BOEING E-4B Nightwatch',
+}
+
 # Branch of service prefixes, FAA JO 7110.65 TBL 2-3-6. Navy and Marine
 # Corps fleet aircraft follow the prefix with letters as well as digits.
 US_SERVICE_PREFIXES = [
@@ -42,8 +53,8 @@ DESIGNATOR_CALLSIGN = re.compile(r'([A-Z]{3})\d')
 
 def military_branch(icao: str, callsign: str | None) -> str | None:
     """The service flying an aircraft, such as "US Air Force", "US
-    Military" when it is US military but the callsign does not say which
-    service, or None when nothing marks it as military."""
+    Military" when it is US military but nothing says which service, or
+    None when nothing marks it as military."""
     callsign = normalize_callsign(callsign)
     designator = DESIGNATOR_CALLSIGN.match(callsign)
     if designator and designator.group(1) in military_designators:
@@ -54,6 +65,8 @@ def military_branch(icao: str, callsign: str | None) -> str | None:
         return None
     if address not in US_MILITARY_ADDRESSES:
         return None
+    if icao.lower() in US_AIR_FORCE_747S:
+        return 'US Air Force'
     for pattern, branch in US_SERVICE_PREFIXES:
         if pattern.fullmatch(callsign):
             return branch

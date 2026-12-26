@@ -46,6 +46,11 @@ def test_us_military_address_without_a_service_callsign(callsign):
     assert military_branch(US_MILITARY, callsign) == 'US Military'
 
 
+@pytest.mark.parametrize('icao', ['adfeb3', 'ADFDF8'])
+def test_air_force_747_needs_no_service_callsign(icao):
+    assert military_branch(icao, None) == 'US Air Force'
+
+
 @pytest.mark.parametrize(
     ('icao', 'callsign'),
     [
