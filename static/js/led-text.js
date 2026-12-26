@@ -6,6 +6,9 @@
   const GLYPH_COLUMNS = 5;
   const CAP_ROWS = 7;
   const MIN_PITCH_PX = 3;
+  // Letters fold above this row, as a hinge across the middle one would cut
+  // its LEDs in half.
+  const HINGE_ROW = 4;
 
   // Each glyph is [rows above the cap height, ...rows top to bottom];
   // rows past the seventh hang below the baseline. Accented capitals and
@@ -170,14 +173,16 @@
       lastCapTop + (CAP_ROWS + rowsBelow) * pitch + 2
     ) - canvasTop;
     canvas.style.display = 'block';
-    canvas.style.left = box.left + 'px';
-    canvas.style.top = box.top + canvasTop + 'px';
-    canvas.style.width = box.width + 'px';
-    canvas.style.height = height + 'px';
+    // Whole pixels, as browsers resize a canvas that starts or ends between
+    // two.
+    canvas.style.left = Math.round(box.left) + 'px';
+    canvas.style.top = Math.round(box.top + canvasTop) + 'px';
+    canvas.style.width = Math.ceil(box.width) + 'px';
+    canvas.style.height = Math.ceil(height) + 'px';
 
     const ratio = window.devicePixelRatio || 1;
-    canvas.width = Math.max(1, Math.ceil(box.width * ratio));
-    canvas.height = Math.max(1, Math.ceil(height * ratio));
+    canvas.width = Math.max(1, Math.ceil(Math.ceil(box.width) * ratio));
+    canvas.height = Math.max(1, Math.ceil(Math.ceil(height) * ratio));
     const context = canvas.getContext('2d');
     context.scale(ratio, ratio);
     context.fillStyle = 'rgb(' + style.color + ')';
@@ -190,6 +195,7 @@
       Math.min(1.25, pitch * 0.36),
       pitch * style.radius * (bold ? 1.75 : 1)
     );
+    InPlaneSightAirlines.startLeds(canvas, pitch);
     cells.forEach(function (cell) {
       const [above, ...rows] = glyphFor(text[cell.index]);
       const top = capTop - canvasTop + cell.line * lineHeight;
@@ -203,15 +209,14 @@
             y,
             BRIGHTNESS_VARIATION
           );
-          context.beginPath();
-          context.arc(
+          InPlaneSightAirlines.drawLed(
+            context,
             cell.x + x * pitch + pitch / 2,
             top + y * pitch + pitch / 2,
             radius,
-            0,
-            Math.PI * 2
+            cell.x,
+            top + HINGE_ROW * pitch
           );
-          context.fill();
         }
       });
     });
@@ -219,7 +224,9 @@
 
   window.LedText = {
     BRIGHTNESS_VARIATION: BRIGHTNESS_VARIATION,
+    HINGE_ROW: HINGE_ROW,
     add: add,
+    glyphFor: glyphFor,
     scheduleRender: scheduleRender,
     setBold: setBold
   };

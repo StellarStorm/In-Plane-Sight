@@ -153,6 +153,7 @@ class Config(BaseSettings):
     aircraft_type_format: Literal['code', 'description'] = 'code'
     flicker_enabled: bool = True
     flicker_strength: float = Field(0.1, ge=0, le=0.4)
+    animate: Literal['none', 'swarm', 'roll', 'flip'] = 'none'
 
     # Server
     host: str = '0.0.0.0'

@@ -34,6 +34,7 @@ PUBLIC_CONFIG_FIELDS = {
     'aircraft_type_format',
     'flicker_enabled',
     'flicker_strength',
+    'animate',
 }
 # Files are found next to this one, so the app can start from any folder.
 BASE_DIR = Path(__file__).resolve().parent

@@ -100,6 +100,39 @@ Environment variables take precedence over `config.toml`. A misspelled `IPS_` va
 
 To read the configuration from somewhere other than `config.toml` next to `main.py`, set `IN_PLANE_SIGHT_CONFIG` to the file's path.
 
+#### Animating flight changes
+
+By default, the board switches straight from one flight to the next. To animate the change, set `animate` to `"swarm"`, `"roll"` or `"flip"`:
+
+```toml
+animate = "flip"
+```
+
+Devices set to reduce motion do not show the animation.
+
+Click one to see it:
+
+<details open>
+<summary><code>"flip"</code>: each letter folds over a hinge, passing others on the way</summary>
+
+![The flip animation](imgs/animate-flip.gif)
+
+</details>
+
+<details>
+<summary><code>"roll"</code>: each letter rolls up to the next</summary>
+
+![The roll animation](imgs/animate-roll.gif)
+
+</details>
+
+<details>
+<summary><code>"swarm"</code>: the LEDs fly apart and settle into the next flight</summary>
+
+![The swarm animation](imgs/animate-swarm.gif)
+
+</details>
+
 #### Choosing where aircraft data comes from
 
 `internet_services` lists the services to use, in order. Each is used only while the ones before it are failing, and a service that fails is tried again after five minutes. To use adsb.lol first, for example:

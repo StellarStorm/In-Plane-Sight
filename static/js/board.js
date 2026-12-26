@@ -178,6 +178,7 @@
     progressBar.height = Math.ceil(height * ratio);
     const context = progressBar.getContext('2d');
     context.scale(ratio, ratio);
+    InPlaneSightAirlines.startLeds(progressBar, pitch);
 
     function drawDot(x, y, color, alpha, radius, glow) {
       context.globalAlpha = alpha * InPlaneSightAirlines.ledBrightness(
@@ -186,15 +187,14 @@
       context.fillStyle = 'rgb(' + color + ')';
       context.shadowColor = 'rgba(' + color + ',.45)';
       context.shadowBlur = glow;
-      context.beginPath();
-      context.arc(
+      InPlaneSightAirlines.drawLed(
+        context,
         x * pitch + pitch / 2,
         y * pitch + pitch / 2,
         Math.max(1, pitch * radius),
-        0,
-        Math.PI * 2
+        Math.floor(x / 6) * 6 * pitch,
+        LedText.HINGE_ROW * pitch
       );
-      context.fill();
     }
 
     for (let x = 0; x < columns; x++) {
@@ -245,6 +245,7 @@
       } else {
         showPlaneFallback(result.rotates ? heading : 0);
       }
+      LedTransition.play();
     });
   }
 
@@ -314,6 +315,13 @@
   }
 
   function showFlight(aircraft, status, key) {
+    const name = aircraft.callsign || aircraft.icao.toUpperCase();
+    // Only from one flight to another, not from an empty board or when the
+    // same flight is updated. loadLogo plays it once the new logo is drawn.
+    if (logoKey && key !== logoKey && name !== callsign.textContent) {
+      LedTransition.hold();
+    }
+
     heading = aircraft.heading;
     routeProgress = aircraft.progress;
 
@@ -323,7 +331,7 @@
     });
     emptyMessage.style.display = 'none';
 
-    callsign.textContent = aircraft.callsign || aircraft.icao.toUpperCase();
+    callsign.textContent = name;
     aircraftType.textContent = InPlaneSight.aircraftType(aircraft) ||
       (aircraft.icao ? 'UNKNOWN' : '----');
     // A tracked flight's status and the service flying a military aircraft,
@@ -348,6 +356,7 @@
     logoRotates = false;
     logoKey = null;
     logoRequestId += 1;
+    LedTransition.cancel();
 
     mainDisplay.style.visibility = 'hidden';
     metrics.forEach(function (metric) {
@@ -443,6 +452,11 @@
           LedText.add(element, style);
         });
       });
+      LedTransition.enable(config.animate, [
+        airlineLogo,
+        progressBar,
+        ...document.querySelectorAll('.led-text-canvas')
+      ]);
       LedText.scheduleRender();
       await startTrackingFromUrl();
       refresh();
@@ -456,6 +470,7 @@
   // Not the window's resize event: iOS can apply the safe-area insets, which
   // shrink the board, after the page is drawn and without that event.
   new ResizeObserver(function () {
+    LedTransition.cancel();
     fitSummary();
     LedText.scheduleRender();
     redrawLogo();

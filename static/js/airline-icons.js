@@ -118,6 +118,37 @@
     return 1 - amount * (h / 4294967296);
   }
 
+  // Call before drawing LEDs, pitch px apart, on a cleared canvas.
+  function startLeds(canvas, pitch) {
+    if (canvas.leds) {
+      canvas.leds = [];
+      canvas.ledPitch = pitch;
+    }
+  }
+
+  // Draws one LED in the context's colors. If the canvas has a list of leds,
+  // which LedTransition gives it, the LED is added to that too. LEDs with the
+  // same column, such as those of one letter, roll together, or fold over the
+  // hinge, if they have one.
+  function drawLed(context, x, y, radius, column, hinge) {
+    context.beginPath();
+    context.arc(x, y, radius, 0, Math.PI * 2);
+    context.fill();
+    if (context.canvas.leds) {
+      context.canvas.leds.push({
+        x: x,
+        y: y,
+        radius: radius,
+        column: column,
+        hinge: hinge,
+        color: context.fillStyle,
+        alpha: context.globalAlpha,
+        glowColor: context.shadowColor,
+        glow: context.shadowBlur
+      });
+    }
+  }
+
   function render(canvas, icon, options) {
     var settings = Object.assign({
       dotScale: 0.68,
@@ -150,6 +181,7 @@
     var left = (width - gridWidth) / 2;
     var top = (height - gridHeight) / 2;
     var radius = cell * settings.dotScale / 2;
+    startLeds(canvas, cell);
 
     icon.rows.forEach(function (row, rowIndex) {
       for (
@@ -168,8 +200,6 @@
         var y = top + (rowIndex + 0.5) * cell;
 
         context.save();
-        context.beginPath();
-        context.arc(x, y, radius, 0, Math.PI * 2);
         context.fillStyle = color || settings.offColor;
 
         if (color && settings.brightnessVariation) {
@@ -186,18 +216,20 @@
           context.shadowBlur = cell * 0.65;
         }
 
-        context.fill();
+        drawLed(context, x, y, radius, 0);
         context.restore();
       }
     });
   }
 
   window.InPlaneSightAirlines = {
+    drawLed: drawLed,
     getCode: getCode,
     iconFor: iconFor,
     isHelicopter: isHelicopter,
     ledBrightness: ledBrightness,
     load: load,
-    render: render
+    render: render,
+    startLeds: startLeds
   };
 }());

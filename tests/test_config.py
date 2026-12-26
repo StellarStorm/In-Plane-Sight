@@ -94,6 +94,7 @@ def test_env_supplies_swift_password(config_file, monkeypatch, tmp_path):
         'source = "locl"',
         'flicker_strength = 5',
         'log_level = "LOUD"',
+        'animate = "spin"',
     ],
 )
 def test_invalid_config_is_rejected(config_file, toml):

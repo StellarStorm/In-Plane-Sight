@@ -74,6 +74,11 @@
         display: none;
         width: 88%;
         height: 88%;
+        /* Whole pixels, or the browser resizes the LEDs. Browsers without
+           round() keep the sizes above. */
+        width: round(88%, 1px);
+        height: round(88%, 1px);
+        position: relative;
         transform-origin: center;
       }
       #plane-fallback {
@@ -97,6 +102,24 @@
         z-index: 10;
         pointer-events: none;
         image-rendering: pixelated;
+      }
+      #led-transition {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        width: 100vw;
+        height: 100vh;
+        pointer-events: none;
+      }
+      .led-transition-active #led-transition {
+        display: block;
+      }
+      /* Hidden but still laid out, so the next flight can be drawn. */
+      .led-transition-active #logo-frame,
+      .led-transition-active #progress-bar,
+      .led-transition-active .led-text-canvas {
+        opacity: 0 !important;
       }
       #flight-summary {
         min-width: 0;
@@ -134,6 +157,9 @@
         display: none;
         width: 100%;
         height: clamp(28px, 5vw, 70px);
+        width: round(down, 100%, 1px);
+        height: round(clamp(28px, 5vw, 70px), 1px);
+        position: relative;
       }
       #telemetry {
         min-height: 0;
@@ -453,6 +479,7 @@
         <script src="/static/js/airline-icons.js"></script>
         <script src="/static/js/led-glyphs.js"></script>
         <script src="/static/js/led-text.js"></script>
+        <script src="/static/js/led-transition.js"></script>
         <script src="/static/js/board.js"></script>
     </body>
 </html>
