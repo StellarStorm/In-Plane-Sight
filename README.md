@@ -201,3 +201,5 @@ It needs the same `swift` extra as route data, and works like the `[swift]` sect
 ## Data Use
 
 The FAA states that SCDS data is for informational use only. It must not be used for operational or aviation safety decisions. Access is governed by the FAA Service Access Agreement, and you are responsible for keeping to its terms.
+
+Aircraft type names come from the [Mictronics aircraft database](https://github.com/Mictronics/aircraft-database), made available under the [Open Data Commons Attribution License](https://opendatacommons.org/licenses/by/1-0/). To update them, run `uv run scripts/update_aircraft_types.py` and restart the app.

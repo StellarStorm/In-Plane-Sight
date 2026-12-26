@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 from PIL import Image, ImageDraw
 
-import icon_leds
+from scripts import icon_leds
 
 ICON_DIR = Path(__file__).resolve().parent.parent / 'static' / 'airline-icons'
 ICON_PATHS = sorted(ICON_DIR.glob('*.json'))

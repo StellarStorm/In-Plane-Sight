@@ -1,0 +1,7 @@
+aircraft_types.json contains information from the Mictronics aircraft database
+(https://github.com/Mictronics/aircraft-database), which is made available
+under the Open Data Commons Attribution License (ODC-By) v1.0:
+https://opendatacommons.org/licenses/by/1-0/
+
+It is a derivative of that database, keeping only the type codes and names, and
+is distributed under the same license.

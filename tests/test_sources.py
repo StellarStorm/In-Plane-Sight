@@ -102,7 +102,24 @@ def test_parse_aircraft_normalizes_adsb_fields():
         aircraft_type='B738',
         vertical_rate_fpm=-512,
         category='A3',
+        description='BOEING 737-800',
     )
+
+
+@pytest.mark.parametrize(
+    ('raw', 'expected'),
+    [
+        ({'t': 'C30J'}, 'LOCKHEED MARTIN C-130J Super Hercules'),
+        (
+            {'t': 'C30J', 'desc': 'Lockheed Martin HC-130J Hercules'},
+            'LOCKHEED MARTIN C-130J Super Hercules',
+        ),
+        ({'t': '????'}, None),
+        ({}, None),
+    ],
+)
+def test_description_comes_from_the_type_code(raw, expected):
+    assert parse_aircraft(raw).description == expected
 
 
 @pytest.mark.parametrize(
@@ -170,6 +187,7 @@ def test_internet_source_parses_aircraft_and_filters_missing_positions(
             heading=90,
             aircraft_type='A320',
             vertical_rate_fpm=0,
+            description='AIRBUS A-320',
         )
     ]
 
