@@ -5,15 +5,15 @@ from dataclasses import asdict
 import httpx2
 import pytest
 
+from config import ApiKeysConfig
 from ips.base import Aircraft, AircraftSource, SourceError, parse_aircraft
 from ips.cache import CachedSource
 from ips.fallback import Cooldown, FallbackSource
 from ips.internet import (
-    ADSB_FI_CALLSIGN_URL,
-    ADSB_LOL_CALLSIGN_URL,
+    SERVICES,
+    InternetServices,
     InternetSource,
-    area_source,
-    lookup_callsign,
+    Service,
 )
 from ips.local import LocalSource
 from tests.helpers import Clock
@@ -61,8 +61,13 @@ def upstream(monkeypatch):
         'ips.internet.httpx2.Client',
         client_factory(json_responder(payloads, requested_urls)),
     )
-    monkeypatch.setattr('ips.internet.primary_cooldown', Cooldown())
     return payloads, requested_urls
+
+
+def internet(*names: str, **api_keys: str) -> InternetServices:
+    return InternetServices(
+        list(names or ('adsb.fi', 'adsb.lol')), ApiKeysConfig(**api_keys)
+    )
 
 
 class SequenceSource(AircraftSource):
@@ -292,7 +297,7 @@ def test_fallback_is_used_when_primary_sends_garbage(upstream):
     payloads[FI_URL] = '<html>busy</html>'
     payloads[LOL_URL] = {'ac': [{'hex': 'abc123', 'lat': 1, 'lon': 2}]}
 
-    aircraft = area_source(1, 2, 3).fetch()
+    aircraft = internet().area_source(1, 2, 3).fetch()
 
     assert [item.icao for item in aircraft] == ['abc123']
     assert requested_urls == [FI_URL, LOL_URL]
@@ -340,17 +345,18 @@ def test_area_and_callsign_lookups_share_the_cooldown(upstream):
     payloads[LOL_URL] = AIRBORNE
     payloads[lol_callsign] = AIRBORNE
 
-    area_source(1, 2, 3).fetch()
-    lookup_callsign('UAL1')
+    services = internet()
+    services.area_source(1, 2, 3).fetch()
+    services.lookup_callsign('UAL1')
 
     assert requested_urls == [FI_URL, LOL_URL, lol_callsign]
 
 
-def callsign_urls(callsign: str) -> tuple[str, str]:
-    return (
-        ADSB_FI_CALLSIGN_URL.format(callsign=callsign),
-        ADSB_LOL_CALLSIGN_URL.format(callsign=callsign),
-    )
+def callsign_urls(callsign: str) -> list[str]:
+    return [
+        SERVICES[name].callsign_url.format(callsign=callsign)
+        for name in ('adsb.fi', 'adsb.lol')
+    ]
 
 
 AIRBORNE = {'ac': [{'hex': 'abc123', 'flight': 'UAL1', 'lat': 1, 'lon': 2}]}
@@ -362,8 +368,71 @@ def test_lookup_callsign_uses_adsb_lol_when_adsb_fi_fails(upstream):
     payloads[fi] = '<html>busy</html>'
     payloads[lol] = AIRBORNE
 
-    assert [item.icao for item in lookup_callsign('UAL1')] == ['abc123']
+    aircraft = internet().lookup_callsign('UAL1')
+    assert [item.icao for item in aircraft] == ['abc123']
     assert requested_urls == [fi, lol]
+
+
+def test_services_are_tried_in_the_configured_order(upstream, monkeypatch):
+    payloads, requested_urls = upstream
+    third = 'https://third.example/UAL1'
+    monkeypatch.setitem(
+        SERVICES, 'third', Service('', 'https://third.example/{callsign}')
+    )
+    fi, lol = callsign_urls('UAL1')
+    payloads.update({fi: AIRBORNE, lol: 503, third: 503})
+
+    services = internet('adsb.lol', 'third', 'adsb.fi')
+    services.lookup_callsign('UAL1')
+    assert requested_urls == [lol, third, fi]
+
+    # The ones that failed are left alone for a while.
+    services.lookup_callsign('UAL1')
+    assert requested_urls == [lol, third, fi, fi]
+
+
+def test_log_shows_the_service_order_and_only_the_end_of_a_key(
+    upstream, caplog
+):
+    payloads, _ = upstream
+    fi, lol = callsign_urls('UAL1')
+    payloads.update({fi: 503, lol: AIRBORNE})
+
+    with caplog.at_level('DEBUG', logger='ips.internet'):
+        internet(adsb_lol='sk-secret-1234').lookup_callsign('UAL1')
+
+    assert 'primary adsb.fi, fallback adsb.lol' in caplog.text
+    assert 'opendata.adsb.fi with no API key' in caplog.text
+    assert 'api.adsb.lol with API key ending in 1234' in caplog.text
+    assert 'sk-secret' not in caplog.text
+
+
+def test_a_single_service_has_no_fallback(upstream):
+    payloads, requested_urls = upstream
+    _, lol = callsign_urls('UAL1')
+    payloads[lol] = 503
+    with pytest.raises(SourceError):
+        internet('adsb.lol').lookup_callsign('UAL1')
+    assert requested_urls == [lol]
+
+
+def test_api_key_is_sent_to_adsb_lol_only(monkeypatch):
+    sent_keys = {}
+
+    def respond(request: httpx2.Request) -> httpx2.Response:
+        sent_keys[request.url.host] = request.headers.get('x-api-key')
+        return httpx2.Response(503)
+
+    def make_client(*args, headers, **kwargs) -> httpx2.Client:
+        return REAL_CLIENT(
+            transport=httpx2.MockTransport(respond), headers=headers
+        )
+
+    monkeypatch.setattr('ips.internet.httpx2.Client', make_client)
+    with pytest.raises(SourceError) as error:
+        internet(adsb_lol='secret').area_source(1, 2, 3).fetch()
+    assert sent_keys == {'opendata.adsb.fi': None, 'api.adsb.lol': 'secret'}
+    assert 'secret' not in str(error.value)
 
 
 def test_lookup_callsign_fails_when_both_fail(upstream):
@@ -372,7 +441,7 @@ def test_lookup_callsign_fails_when_both_fail(upstream):
     payloads[fi] = 503
     payloads[lol] = '<html>busy</html>'
     with pytest.raises(SourceError):
-        lookup_callsign('UAL1')
+        internet().lookup_callsign('UAL1')
 
 
 def test_parse_aircraft_tolerates_null_callsign():

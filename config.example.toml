@@ -11,11 +11,14 @@ lon = -74.0060
 radius_nm = 20
 
 # --- Aircraft data source ---
-# "internet" uses adsb.fi, with adsb.lol as a fallback.
+# "internet" uses the services in internet_services.
 # "local" uses the aircraft.json of a running dump1090-fa or readsb receiver
 # (RTL-SDR), found at local_url. It shows everything the receiver hears,
 # whatever radius_nm is.
 source = "internet"
+# Tried in this order: each is used only while the ones before it are failing.
+# Tracked flights use these even when source = "local".
+internet_services = ["adsb.fi", "adsb.lol"]
 local_url = "http://localhost:8080/data/aircraft.json"  # only used when source = "local"
 refresh_seconds = 15      # how often aircraft data is refreshed
 
@@ -31,6 +34,11 @@ flicker_strength = 0.1    # 0 to 0.4
 host = "0.0.0.0"
 port = 8000
 log_level = "INFO"        # for the whole app: DEBUG, INFO, WARNING, ERROR or CRITICAL
+
+# --- API keys (all optional) ---
+# Leave any you don't have empty.
+[api_keys]
+adsb_lol = "" # adsb.lol: your own daily request limit
 
 # --- Tracking one flight (from /track) ---
 # Tracking ends on its own after the flight lands, loses ADS-B, or runs too long.

@@ -13,7 +13,7 @@ Settings are read from ``config.toml`` (all optional; see
 import os
 import tomllib
 from pathlib import Path
-from typing import Literal, get_args
+from typing import Annotated, Literal, get_args
 
 from pydantic import (
     BaseModel,
@@ -28,10 +28,12 @@ from pydantic import (
 )
 from pydantic_settings import (
     BaseSettings,
+    NoDecode,
     PydanticBaseSettingsSource,
     SettingsConfigDict,
 )
 
+from ips.internet import SERVICES
 from ips.logging_config import get_logger
 
 ENV_PREFIX = 'IPS_'
@@ -105,6 +107,14 @@ class TfmsConfig(FeedConfig):
     vpn: str = 'TFMS'
 
 
+class ApiKeysConfig(BaseModel):
+    """Optional keys for the services the app uses."""
+
+    model_config = ConfigDict(extra='forbid')
+
+    adsb_lol: SecretStr = SecretStr('')
+
+
 class TrackingConfig(BaseModel):
     """When tracking a single flight ends on its own."""
 
@@ -130,6 +140,10 @@ class Config(BaseSettings):
 
     # Aircraft data source
     source: Literal['internet', 'local'] = 'internet'
+    # NoDecode lets the environment variable be a plain list, not JSON.
+    internet_services: Annotated[list[Literal[*SERVICES]], NoDecode] = Field(
+        ['adsb.fi', 'adsb.lol'], min_length=1
+    )
     local_url: str = 'http://localhost:8080/data/aircraft.json'
     refresh_seconds: int = Field(15, gt=0)
 
@@ -144,6 +158,8 @@ class Config(BaseSettings):
     host: str = '0.0.0.0'
     port: int = 8000
     log_level: Literal['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'] = 'INFO'
+
+    api_keys: ApiKeysConfig = Field(default_factory=ApiKeysConfig)
 
     # Single-flight tracking
     tracking: TrackingConfig = Field(default_factory=TrackingConfig)
@@ -172,6 +188,13 @@ class Config(BaseSettings):
                 'section to hide this warning.'
             )
             return None
+
+    @field_validator('internet_services', mode='before')
+    @classmethod
+    def _split_commas(cls, value):
+        if isinstance(value, str):
+            return [name.strip() for name in value.split(',')]
+        return value
 
     @field_validator('time_format', mode='before')
     @classmethod

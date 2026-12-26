@@ -80,7 +80,8 @@ def test_setting_up_a_feed_turns_route_data_on(tmp_path):
         capture_output=True,
         text=True,
     )
-    assert result.stdout.strip() == "{'tfms'} True"
+    # Log messages come first.
+    assert result.stdout.splitlines()[-1] == "{'tfms'} True"
 
 
 def test_server_keeps_the_tracked_flight_updated(monkeypatch):

@@ -94,11 +94,19 @@ Any setting can be overridden at run time with an environment variable. Use the 
 IPS_RADIUS_NM=30 IPS_TIME_FORMAT=12 IPS_PORT=9000 python main.py
 ```
 
-This also works for the `[swift]` and `[tfms]` settings, for example `IPS_SWIFT_PASSWORD`, `IPS_SWIFT_CA_DIR` or `IPS_TFMS_PASSWORD`.
+This also works for settings inside a section, for example `IPS_API_KEYS_ADSB_LOL`, `IPS_SWIFT_PASSWORD`, `IPS_SWIFT_CA_DIR` or `IPS_TFMS_PASSWORD`.
 
 Environment variables take precedence over `config.toml`. A misspelled `IPS_` variable stops the app with an error, just like a misspelled setting in the file.
 
 To read the configuration from somewhere other than `config.toml` next to `main.py`, set `IN_PLANE_SIGHT_CONFIG` to the file's path.
+
+#### Choosing where aircraft data comes from
+
+`internet_services` lists the services to use, in order. Each is used only while the ones before it are failing, and a service that fails is tried again after five minutes. To use adsb.lol first, for example:
+
+```toml
+internet_services = ["adsb.lol", "adsb.fi"]
+```
 
 #### Using a receiver of your own
 
@@ -128,7 +136,7 @@ max_hours = 24       # never track longer than this
 
 Losing the signal while descending within 5 nm of an airport, and less than 1,500 ft above it, counts as a landing, because ADS-B coverage is often poor near the ground. Losing it anywhere else counts as signal lost, so a low flight that flies out of coverage is not mistaken for a landing.
 
-Tracked flights are always looked up on adsb.fi (falling back to adsb.lol), even when `source = "local"`, because a local receiver only sees nearby aircraft.
+Tracked flights are always looked up on the `internet_services`, even when `source = "local"`, because a local receiver only sees nearby aircraft.
 
 ## Route Data (Optional)
 

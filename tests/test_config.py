@@ -45,6 +45,34 @@ def test_env_overrides_toml(config_file, monkeypatch):
     assert config.port == 8080
 
 
+def test_internet_services_can_be_reordered(config_file, monkeypatch):
+    config_file.write_text('internet_services = ["adsb.lol", "adsb.fi"]\n')
+    config = Config.load(config_file)
+    assert config.internet_services == ['adsb.lol', 'adsb.fi']
+
+    monkeypatch.setenv('IPS_INTERNET_SERVICES', 'adsb.fi, adsb.lol')
+    config = Config.load(config_file)
+    assert config.internet_services == ['adsb.fi', 'adsb.lol']
+
+
+@pytest.mark.parametrize('services', ['[]', '["adsb.example"]'])
+def test_internet_services_must_be_known(config_file, services):
+    config_file.write_text(f'internet_services = {services}\n')
+    with pytest.raises(ConfigError, match='internet_services'):
+        Config.load(config_file)
+
+
+def test_api_key_is_read_and_env_overrides_it(config_file, monkeypatch):
+    config_file.write_text('[api_keys]\nadsb_lol = "from-file"\n')
+    config = Config.load(config_file)
+    assert config.api_keys.adsb_lol.get_secret_value() == 'from-file'
+    assert 'from-file' not in repr(config)
+
+    monkeypatch.setenv('IPS_API_KEYS_ADSB_LOL', 'from-env')
+    config = Config.load(config_file)
+    assert config.api_keys.adsb_lol.get_secret_value() == 'from-env'
+
+
 def test_env_supplies_swift_password(config_file, monkeypatch, tmp_path):
     config_file.write_text(
         '[swift]\nqueue = "q"\nusername = "u"\nca_dir = "/missing"\n'

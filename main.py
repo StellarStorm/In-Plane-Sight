@@ -16,14 +16,14 @@ from ips.cache import CachedSource
 from ips.faa.feed_subscriber import FeedSubscriber
 from ips.flight_data import FlightData, route_progress
 from ips.geo import distance_nm
-from ips.internet import area_source, lookup_callsign
+from ips.internet import InternetServices
 from ips.local import LocalSource
 from ips.logging_config import get_logger
 from ips.tracked_routes import TrackedRoutes
 from ips.tracking import FlightTracker
 
-# Settings the browser pages may see. Never include anything from `swift` or
-# `tfms`.
+# Settings the browser pages may see. Never include anything from `api_keys`,
+# `swift` or `tfms`.
 PUBLIC_CONFIG_FIELDS = {
     'lat',
     'lon',
@@ -43,11 +43,11 @@ AIRLINE_ICON_DIR = STATIC_DIR / 'airline-icons'
 DATA_DIR = BASE_DIR / '.in-plane-sight'
 
 
-def build_source(config: Config) -> AircraftSource:
+def build_source(config: Config, services: InternetServices) -> AircraftSource:
     if config.source == 'local':
         base = LocalSource(config.local_url)
     else:
-        base = area_source(config.lat, config.lon, config.radius_nm)
+        base = services.area_source(config.lat, config.lon, config.radius_nm)
     return CachedSource(base, ttl_seconds=config.refresh_seconds)
 
 
@@ -57,7 +57,8 @@ except ConfigError as error:
     raise SystemExit(f'Configuration error. {error}') from None
 # Every app logger follows this.
 logging.getLogger().setLevel(config.log_level)
-source = build_source(config)
+services = InternetServices(config.internet_services, config.api_keys)
+source = build_source(config, services)
 logger = get_logger(__name__)
 
 # The optional FAA feeds that are set up.
@@ -73,10 +74,10 @@ flight_data = FlightData(
     routes_enabled=bool(feeds),
 )
 
-# Tracked flights are looked up on adsb.fi/adsb.lol even with a local
-# receiver, which only sees nearby aircraft.
+# Tracked flights are looked up on the internet even with a local receiver,
+# which only sees nearby aircraft.
 tracker = FlightTracker(
-    lookup_callsign,
+    services.lookup_callsign,
     refresh_seconds=config.refresh_seconds,
     lost_seconds=config.tracking.lost_minutes * 60,
     arrived_seconds=config.tracking.arrived_minutes * 60,
