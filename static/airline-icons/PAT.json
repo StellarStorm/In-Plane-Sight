@@ -1,0 +1,37 @@
+{
+  "code": "PAT",
+  "label": "US Army",
+  "palette": {
+    "Y": "#ffcc01"
+  },
+  "rows": [
+    "              Y              ",
+    "              Y              ",
+    "             YYY             ",
+    "             YYY             ",
+    "             YYY             ",
+    "            YYYYY            ",
+    "            YYYYY            ",
+    "            YYYYY            ",
+    "           YYYYYYY           ",
+    "           YYY YYY           ",
+    "YYYYYYYYYYYYYY YYYYYYYYYYYYYY",
+    " YYYYYYYYYYYY   YYYYYYYYYYYY ",
+    "  YYYYYYYYYYY   YYYYYYYYYYY  ",
+    "   YYYYY             YYYYY   ",
+    "     YYYY           YYYY     ",
+    "      YYYYY       YYYYY      ",
+    "       YYYYY     YYYYY       ",
+    "        YYY       YYY        ",
+    "        YYY       YYY        ",
+    "        YYY  YYY  YYY        ",
+    "       YYYY YYYYY YYYY       ",
+    "       YYYYYYYYYYYYYYY       ",
+    "       YYYYYYY YYYYYYY       ",
+    "       YYYYY     YYYYY       ",
+    "      YYYYY       YYYYY      ",
+    "      YYY           YYY      ",
+    "      YY             YY      ",
+    "     YY               YY     "
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "code": "VC25A",
+  "label": "Air Force One",
+  "palette": {
+    "B": "#4a90e0",
+    "W": "#f4f4f4",
+    "N": "#2038a0",
+    "R": "#d82030"
+  },
+  "rows": [
+    "                         WWWWWWW",
+    "                      BWWWWWWWW ",
+    "                     BWWWWWWWWW ",
+    "                    BWWWWWWWWWW ",
+    "                   BWWWWWWWWWW  ",
+    "                  BWWWWWWWWWWW  ",
+    "                 BBWWWWWWWWWW   ",
+    "                BBWWWWWWWWWWW   ",
+    "               BBWWWWWWWWWWWW   ",
+    "              BBWWWWWWWWWWWW    ",
+    "             BBWWWWWWWWWWWWW    ",
+    "            BBBWNNNNRRRRRWW     ",
+    "           BBBWWNNNNWWWWWWW     ",
+    "          BBBWWWNNNNRRRRRWW     ",
+    "         BBBWWWWWWWWWWWWWW      ",
+    "        BBBWWWWWRRRRRRRRRW      ",
+    "       BBBBWWWWWWWWWWWWWW       ",
+    "      BBBBWWWWWWWWWWWWWWW       ",
+    "     BBBBWWWWWWWWWWWWWWWW       ",
+    "    BBBBWWWWWWWWWWWWWWWW        ",
+    "   BBBBBWWWWWWWWWWWWWWWW        ",
+    "  BBBBBWWWWWWWWWWWWWWWW         ",
+    " BBBBBBBWWWWWWWWWWWWWWW         ",
+    "BBBBBBBBBBBWWWWWWWWWWW          ",
+    "BBBBBBBBBBBBBBBBB               "
+  ]
+}

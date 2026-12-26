@@ -3,6 +3,16 @@
 
   var requests = new Map();
 
+  // Icons for the services in military_branch. Going by the callsign would
+  // miss most of these flights, which send none or one without a designator.
+  var BRANCH_ICONS = {
+    'US Air Force': 'RCH',
+    'US Army': 'PAT',
+    'US Coast Guard': 'USCG',
+    'US Marine Corps': 'USMC',
+    'US Navy': 'CNV'
+  };
+
   function getCode(callsign) {
     if (!callsign || callsign.length < 3) {
       return null;
@@ -80,12 +90,14 @@
   // The icon to show for an aircraft (null if it could not be loaded), and
   // whether it should turn to the aircraft's heading.
   async function iconFor(aircraft) {
+    var militaryIcon = aircraft.description === 'BOEING VC-25A'
+      ? 'VC25A'
+      : BRANCH_ICONS[aircraft.military_branch];
+    if (militaryIcon) {
+      return { icon: await load(militaryIcon), rotates: false };
+    }
     if (isHelicopter(aircraft.category)) {
       return { icon: await load('HELI'), rotates: false };
-    }
-    // Many Air Force flights send no callsign, or one that is not RCH or SAM.
-    if (aircraft.military_branch === 'US Air Force') {
-      return { icon: await load('RCH'), rotates: false };
     }
     var icon = await getIcon(aircraft.callsign, aircraft.major_carrier);
     if (icon) {

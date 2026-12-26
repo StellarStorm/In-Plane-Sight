@@ -1,0 +1,42 @@
+{
+  "code": "USMC",
+  "label": "US Marine Corps",
+  "palette": {
+    "G": "#ffd500",
+    "R": "#cc101f"
+  },
+  "rows": [
+    "              GGGG             ",
+    "            GGG GGG            ",
+    "       GGG  G GGGGG  GGG       ",
+    "     GGGGGG   GGGG  GGGGGG     ",
+    "   GGGGGGGGG GGGGG GGGGGGGGG   ",
+    " GGGGGGGGGGGGGGGGGGGGGGGGGGGGG ",
+    "GGG GGG GGG GGGGGGG GGG GGG GGG",
+    " G  GG  GGG GGGGGGG GGG  GG  G ",
+    "            GGGGGGG            ",
+    "            GGGGGGG  GGG   GG  ",
+    "           GG GGG GG  GGG G  G ",
+    "            RRRRRR    GGG G  G ",
+    "     GGGG GGGGGGGRRR   GGG GG  ",
+    "   GGGGG RGGGGGGRRRRR   GGG    ",
+    "  GGGGG RRRGGGGRRRRRRR   GGG   ",
+    " GGGGGG RRRRGGGRRRRRRRR  GGG   ",
+    "  GGG  RRRRRRRGRRRRRRRR   GGG  ",
+    " GGG   RRRRRRRRRRRRRRRR        ",
+    " GGG  RRRRRRRRRGGGGRRRRR       ",
+    " GGG  RRRRRRRRRGGGGGGRRR       ",
+    " GGG  RRRRRRRRRGGGGGGRRR       ",
+    " GGG   RRRRRRRRRGGGGGRR        ",
+    " GGG   RRRRRRRRRGGGGRRR        ",
+    " GGGG  RRRRRRRRRRGGRRRR        ",
+    "  GGG   RRRRRRRRRGRRRR         ",
+    "  GGGG   RRRRRRRRRRRR          ",
+    "   GGGG   RRRRRRRRRR           ",
+    "    GGGGG                      ",
+    "     GGGGGG  GGGGGG            ",
+    "       GGGGGGGGGGG             ",
+    "         GGGGGGG               ",
+    "            GG                 "
+  ]
+}

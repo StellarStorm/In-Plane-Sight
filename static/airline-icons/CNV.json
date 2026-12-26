@@ -1,0 +1,42 @@
+{
+  "code": "CNV",
+  "label": "US Navy",
+  "palette": {
+    "B": "#004399",
+    "N": "#994c27",
+    "W": "#f4f4f4",
+    "Y": "#ffb81c",
+    "R": "#af272f"
+  },
+  "rows": [
+    "N                             N",
+    "NNN                         NNN",
+    "NNNNN                     NNNNN",
+    "  NNNNN                 NNNNN  ",
+    "WW  NNNNN     WWWW    NNNNN  WW",
+    " WWW NNNNN  YYW WWW  NNNNN WWW ",
+    "W  WW NNNN  YYWWWWW  NNNN WW  W",
+    "WWW   NNNN  Y WWWWW  NNNN   WWW",
+    " WWWWW NNN    WWWWW  NNN WWWWW ",
+    "       NNN   WWWWWW  NNN       ",
+    " WWWWW NN   NWNWNWN   NN WWWWW ",
+    "       NN   NNNNNNN   NN       ",
+    "  WWWW NNN  NNNNNNN  NNN WWWW  ",
+    "        NNNBBBBBBBBBNNN        ",
+    "   WWWW  NNBBBBBBBBBNN  WWWW   ",
+    "      WWW  WRWRWRWRW  WWW      ",
+    "           WRWRWRWRW           ",
+    "      YYYY WRWRWRWRW           ",
+    "     YYYY  WRWRWRWRW   YY      ",
+    "    YYYY    RWRWRWR    YY      ",
+    "    YY        RWR      YY      ",
+    "   YY       YY   YY    YY      ",
+    "   YYYYYYYYYYYYYYYYYYYYYYYYYY  ",
+    "   YYYYYYYYYYYYYYYYYYYYYYYYYY  ",
+    "   YY       WW W WW    YY      ",
+    "    YY     W W W W W   YY      ",
+    "    YYYY     W W W     YY      ",
+    "     YYYY      W       YY      ",
+    "      YYYY                     "
+  ]
+}

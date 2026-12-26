@@ -19,8 +19,9 @@ def load_icon(path: Path) -> dict[str, object]:
 
 ALIAS_PATHS = [path for path in ICON_PATHS if 'alias' in load_icon(path)]
 ART_PATHS = [path for path in ICON_PATHS if path not in ALIAS_PATHS]
-# Loaded by name rather than by a callsign's three-letter airline code.
 SENTINEL_CODES = {'GENERIC', 'HELI'}
+# Loaded by name rather than by a callsign's three-letter airline code.
+NAMED_CODES = SENTINEL_CODES | {'USCG', 'USMC', 'VC25A'}
 
 
 def icon_id(path: Path) -> str:
@@ -42,7 +43,7 @@ def test_icon_directory_is_not_empty():
 @pytest.mark.parametrize('path', ART_PATHS, ids=icon_id)
 def test_committed_icon_is_valid(path):
     icon = load_icon(path)
-    if icon['code'] in SENTINEL_CODES:
+    if icon['code'] in NAMED_CODES:
         icon['code'] = 'TST'  # validate_icon expects an airline code
     icon_leds.validate_icon(icon)
 

@@ -210,4 +210,4 @@ The code is available under the [MIT License](LICENSE), except for:
 
 - `static/aircraft_types.json`: ODC-By 1.0 ([notice](static/aircraft_types-LICENSE.txt))
 - `static/js/led-glyphs.js`: SIL Open Font License 1.1 ([license](static/js/led-glyphs-OFL.txt))
-- Airline logos in `static/airline-icons/`: trademarks of their owners, included only to identify airlines and not covered by any license here
+- Airline logos and military emblems in `static/airline-icons/`: marks of their owners, included only to identify who flies an aircraft and not covered by any license here
