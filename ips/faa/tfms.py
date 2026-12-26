@@ -2,7 +2,8 @@
 
 import re
 import time
-from collections.abc import Callable, Iterator, Mapping
+from collections.abc import Callable, Mapping
+from functools import lru_cache
 from threading import Lock
 from typing import NamedTuple
 
@@ -23,12 +24,15 @@ class TfmsFlight(NamedTuple):
     body: str
 
 
-def parse_flights(payload: str | bytes) -> Iterator[TfmsFlight]:
+# Each consumer of the feed parses the same message in turn.
+@lru_cache(maxsize=1)
+def parse_flights(payload: str | bytes) -> list[TfmsFlight]:
     """Each flight in a TFMS Flight Data message that has a callsign."""
     if isinstance(payload, bytes):
         payload = payload.decode('utf-8', 'replace')
     tags = list(FLIGHT_TAG.finditer(payload))
     ends = [tag.start() for tag in tags[1:]] + [len(payload)]
+    flights = []
     for tag, end in zip(tags, ends, strict=True):
         attributes = dict(ATTRIBUTE.findall(tag.group(1)))
         # Like the route feed, leave out flights the FAA marks sensitive.
@@ -37,7 +41,10 @@ def parse_flights(payload: str | bytes) -> Iterator[TfmsFlight]:
             continue
         callsign = normalize_callsign(attributes.get('acid'))
         if callsign:
-            yield TfmsFlight(callsign, attributes, payload[tag.end() : end])
+            flights.append(
+                TfmsFlight(callsign, attributes, payload[tag.end() : end])
+            )
+    return flights
 
 
 class CallsignIndex[T]:

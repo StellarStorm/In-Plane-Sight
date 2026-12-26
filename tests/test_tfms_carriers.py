@@ -1,6 +1,7 @@
 import main
 from config import Config
 from ips.base import Aircraft
+from ips.faa.tfms import parse_flights
 from ips.faa.tfms_carriers import MajorCarrierIndex, parse_major_carriers
 from tests.helpers import Clock, FixedSource
 
@@ -31,6 +32,10 @@ def test_parse_reads_callsign_and_major_from_each_flight_tag():
     expected = [('RPA4436', 'AAL'), ('SWA117', 'SWA')]
     assert parse_major_carriers(TFMS_MESSAGE) == expected
     assert parse_major_carriers(TFMS_MESSAGE.encode()) == expected
+
+
+def test_consumers_of_a_message_share_one_parse():
+    assert parse_flights(TFMS_MESSAGE) is parse_flights(TFMS_MESSAGE)
 
 
 def test_index_looks_up_carriers_by_normalized_callsign():

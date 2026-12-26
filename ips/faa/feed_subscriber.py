@@ -210,8 +210,9 @@ class FeedSubscriber:
             payload = message.get_payload_as_string()
             if payload is None:
                 payload = message.get_payload_as_bytes()
+            headers = message.get_properties() or {}
             for consumer in self._consumers:
-                consumer.handle_message(payload, message.get_properties() or {})
+                consumer.handle_message(payload, headers)
         except Exception:
             logger.exception(f'Unable to process a SWIFT {self._name} message')
         finally:
