@@ -451,11 +451,13 @@
     }
   }
 
-  window.addEventListener('resize', function () {
+  // Not the window's resize event: iOS can apply the safe-area insets, which
+  // shrink the board, after the page is drawn and without that event.
+  new ResizeObserver(function () {
     fitSummary();
     LedText.scheduleRender();
     redrawLogo();
     drawProgress();
-  });
+  }).observe(document.getElementById('board'));
   start();
 }());

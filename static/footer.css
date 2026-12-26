@@ -4,6 +4,8 @@ body {
   flex-direction: column;
   min-height: 100vh;
   min-height: 100dvh;
+  /* Clear of a phone's camera when it is held sideways. */
+  padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
 }
 footer {
   position: sticky;
