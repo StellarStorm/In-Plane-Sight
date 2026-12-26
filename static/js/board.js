@@ -377,7 +377,7 @@
       : TRACK_STATUSES[tracked.status] || '';
     showFlight(
       aircraft,
-      'TRACKING - ' + status,
+      status,
       'track:' + logoKeyFor(aircraft)
     );
     aircraftCount.textContent = 'TRACKING ' + tracked.callsign;
