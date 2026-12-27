@@ -1,0 +1,23 @@
+{
+  "code": "CBN",
+  "label": "Southern Illinois University",
+  "palette": {
+    "R": "#d03020",
+    "r": "#57140d"
+  },
+  "rows": [
+    "  RRRRRRRr RRRRR  RRRRRR   RRRRR",
+    " RRRr rRRR  RRR    RRRR     rRRr",
+    "rRR     RR  RRRr   RRR       Rr ",
+    "RRR     RR  RRRr   RRR       Rr ",
+    "RRRR        RRRr   RRR       Rr ",
+    "rRRRRRRr    RRRr   RRR       Rr ",
+    " RRRRRRRR   RRRr   RRR       Rr ",
+    "  rRRRRRRR  RRRr   RRR       Rr ",
+    "      RRRR  RRRr   RRR       Rr ",
+    "RR     RRR  RRRr   RRRr      Rr ",
+    "RR     RRR  RRRr   RRRR     RR  ",
+    "RRr    RRr  RRR    rRRRr   rRR  ",
+    "RRRRRRRRr  RRRRR    rRRRRRRRR   "
+  ]
+}

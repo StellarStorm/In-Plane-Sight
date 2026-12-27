@@ -1,0 +1,35 @@
+{
+  "code": "DLX",
+  "label": "Dreamline Aviation",
+  "palette": {
+    "B": "#2d74de",
+    "C": "#5b9bf0",
+    "D": "#a5cffb",
+    "E": "#f0f7ff",
+    "K": "#303038",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "     BBBBBBB                    ",
+    "   BBBBBBBBBBB                  ",
+    "  BBBBBCCCBBBBB WWWWW           ",
+    "  BBBCCCCCCCBBB    WWW          ",
+    " BBBCCCDDDCCCBBB    WWWWWWWWWWW ",
+    " BBBCCDDDDDCCBBB WWWWWWWWWWWWWWW",
+    " BBCCDDEEEDDCCWWWWW   WWWWW     ",
+    " BBCCDDEEEDWWWKK     WWW        ",
+    " BBCCDDEEWWKKKKK                ",
+    " BBBCCDWWKKKKKKK                ",
+    " BBBCCWKKKKKKKKK                ",
+    " BBBBWKKKKKKKKKK                ",
+    " BBBWKKKKKKKKKKK                ",
+    " BBWKKKKKKKKKKKK                ",
+    " BWKKKKKKKKKKKKK                ",
+    " WKKKKKKKKKKKKKK                ",
+    " WKKKKKKKKKKKKKK                ",
+    "W KKKKKKKKKKKKK                 ",
+    "W KKKKKKKKKKKKK                 ",
+    "W  KKKKKKKKKKK                  ",
+    "     KKKKKKK                    "
+  ]
+}

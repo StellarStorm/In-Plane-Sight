@@ -1,0 +1,30 @@
+{
+  "code": "CPT",
+  "label": "Corporate Air",
+  "palette": {
+    "B": "#3890e0",
+    "W": "#ffffff",
+    "w": "#e8e8e8"
+  },
+  "rows": [
+    "                 w              ",
+    "                 ww   ww        ",
+    "                 wwwwwwwwww     ",
+    "     BWBWBWB        www         ",
+    "   BBWBBWBBWBB                  ",
+    "  BBWBBBWBBBWBB     w           ",
+    " WWWWWWWWWWWWWWW    ww   ww     ",
+    "BBBBWBBBWBBBWBBBB   wwwwwwwwww  ",
+    "BBBBWBBBWBBBWBBBB      www      ",
+    "WWWWWWWWWWWWWWWWW               ",
+    "BBBBWBBBWBBBWBBBB     w         ",
+    "BBBBWBBBWBBBWBBBB     ww   ww   ",
+    " WWWWWWWWWWWWWWW      wwwwwwwwww",
+    "  BBWBBBWBBBWBB          www    ",
+    "   BBWBBWBBWBB                  ",
+    "     BWBWBWB      w             ",
+    "                  ww   ww       ",
+    "                  wwwwwwwwww    ",
+    "                     www        "
+  ]
+}

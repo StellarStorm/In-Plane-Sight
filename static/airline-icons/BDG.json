@@ -1,0 +1,35 @@
+{
+  "code": "BDG",
+  "label": "Mississippi State University",
+  "palette": {
+    "M": "#981c3c",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "    MMMMMMMM       MMMMMMMM    ",
+    "    MMMMMMMMM     MMMMMMMMM    ",
+    "    MMMMMMMMM     MMMMMMMMM    ",
+    "     MMMMMMMMM   MMMMMMMMM     ",
+    "     MMMMMMMMMM MMMMMMMMMM     ",
+    "     MMMMMMMWWWWWWWMMMMMMM     ",
+    "    MMMMWWWWWWMMMWWWWWWMMMM    ",
+    "  MMWWWWWMMMWWMWMWWMMMWWWWWMM  ",
+    "WWMWMMMWWWMWWWMWMWWWMWWWMMMWMWW",
+    "WWMWMWWWWWMWWWMMMWWWMWWWMWWWMWW",
+    " WMWMWWWWWMWWWMWMWWWMWWWMWWWMW ",
+    " WMWMMMWWWMWWWMWMWWWMWWWMMWWMW ",
+    " WMWWWMWWWMWWWMWMWWWMWWWMWWWMW ",
+    " WMWWWMWWWMWWWWWWWWWMWWWMWWWMW ",
+    "WWMWMMMWWWWWMMMMMMMWWWWWMMMWMWW",
+    "WWMWWWWWMMMMMMMMMMMMMMMWWWWWMWW",
+    "  MWMMMMMMMM MMMMM MMMMMMMMWM  ",
+    "  MM MMMMMMM MMMMM MMMMMMM MM  ",
+    "     MMMMMMM  MMM  MMMMMMM     ",
+    "     MMMMMMM  MMM  MMMMMMM     ",
+    "     MMMMMMM   M   MMMMMMM     ",
+    "    MMMMMMMM       MMMMMMMM    ",
+    "    MMMMMMMM       MMMMMMMM    ",
+    "    MMMMMMMM       MMMMMMMM    ",
+    "    MMMMMMMM       MMMMMMMM    "
+  ]
+}

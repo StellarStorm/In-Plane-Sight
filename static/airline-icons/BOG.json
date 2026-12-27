@@ -1,0 +1,41 @@
+{
+  "code": "BOG",
+  "label": "Live Oak Bank",
+  "palette": {
+    "G": "#20d880"
+  },
+  "rows": [
+    "            GG    GG            ",
+    "           GGGG  GGGG           ",
+    "           GGGG  GGGG           ",
+    "      GG    GG    GG     GG     ",
+    "     GGGG     G  G      GGGG    ",
+    "     GGGG      GG       GGGG    ",
+    "      GG      GGGG  GG G GG     ",
+    "          GG  GGGG GGGG         ",
+    "  GG     GGGG  GG  GGGG     GG  ",
+    " GGGG    GGGG   G   GG     GGGG ",
+    " GGGGGGGG GG    G   G      GGGG ",
+    "  GG        G   G GG   GG G GG  ",
+    "             GG GGGGG GGGG      ",
+    "       GG   GGGGGGGGG GGGG   GG ",
+    " GG   GGGG  GGGGG GG   GG   GGGG",
+    "GGGG  GGGG   GG G G   GG    GGGG",
+    "GGGG   GG     G G G   G GG G GG ",
+    " GG GGGGGGG   G GG   G GGGGG    ",
+    "          GG   GGG   GGGGGG     ",
+    "            GG GGG  GG  GG      ",
+    "             GGGGGGG            ",
+    "              GGGGG             ",
+    "              GGGG              ",
+    "              GGGG              ",
+    "              GGGG              ",
+    "              GGGG              ",
+    "              GGGG              ",
+    "              GGGG              ",
+    "              GGGGG             ",
+    "             GGGGGG             ",
+    "             GGGGGGG            ",
+    "            GGGGGGGG            "
+  ]
+}

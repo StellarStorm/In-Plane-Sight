@@ -1,0 +1,35 @@
+{
+  "code": "ELT",
+  "label": "Elliott Aviation",
+  "palette": {
+    "R": "#f03030"
+  },
+  "rows": [
+    "                 RRRR           ",
+    "             RRRRRRR        RRRR",
+    "          RRRRRRRRRR  RRRRRRRRR ",
+    "         RRRRRRRRRRRRRRRRRRRRRR ",
+    "        RRRRRRRRRRRRRRRRRRRRRRR ",
+    "        RRRRRRRRRRRRRRRRRRRRRR  ",
+    "       RRRRRR     RRRRRRRRRRRR  ",
+    "       RRR        RRRRRR        ",
+    "                                ",
+    "             RRRR               ",
+    "         RRRRRRRR               ",
+    "      RRRRRRRRRRR RRRRRR        ",
+    "     RRRRRRRRRRRRRRRRRR         ",
+    "     RRRRRRRRRRRRRRRRRR         ",
+    "    RRRRRRRRRRRRRRRRRR          ",
+    "    RRRRRR     RRRRRRR          ",
+    "    RR         RRRRR            ",
+    "                                ",
+    "          RRRR                  ",
+    "      RRRRRRR        RRRR       ",
+    "   RRRRRRRRRR  RRRRRRRRR        ",
+    "  RRRRRRRRRRRRRRRRRRRRRR        ",
+    " RRRRRRRRRRRRRRRRRRRRRRR        ",
+    " RRRRRRRRRRRRRRRRRRRRRR         ",
+    "RRRRRR     RRRRRRRRRRRR         ",
+    "RRR        RRRRRR               "
+  ]
+}

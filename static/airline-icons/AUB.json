@@ -1,0 +1,41 @@
+{
+  "code": "AUB",
+  "label": "Auburn University",
+  "palette": {
+    "B": "#1659b2",
+    "W": "#ffffff",
+    "S": "#6b6b6b",
+    "b": "#09254b"
+  },
+  "rows": [
+    "             WWWWWW             ",
+    "            WWBBBBBW            ",
+    "            WBBBBBBW            ",
+    "           WBBBBBBBBW           ",
+    "WWWWWWWWWW WBBBBBBBBW WWWWWWWWWW",
+    "WBBBBBBBBWWBBBBBBBBBBWWBBBBBBBBW",
+    "WBBBBBBBBWWBBBBWWBBBBWWBBBBBBBBW",
+    "WBBBBBBBBWBBBBBWWBBBBBWBBBBBBBBW",
+    "S WBBBBWWBBBBBWS WBBBBBWWBBBBWWS",
+    "  WBBBBWWBBBBBW  WBBBBBWWBBBBW  ",
+    "  WBBBBWBBBBBW    WBBBBBWBBBBW  ",
+    "  WBBBBWBBBBBWWWWWWBBBBBWBBBBW  ",
+    "  WBBBWBBBBBBBBBBBBBBBBBBWBBBW  ",
+    "  WBBBWBBBBBBBBBBBBBBBBBBWBBBW  ",
+    "  WBBWBBBBBWWWWWWWWWWBBBBBWBBW  ",
+    "  WBBWBBBBWWSSSSSSSS WBBBBWBBW  ",
+    "  WBWBBBBBW          WBBBBBWBW  ",
+    "SWWWBBBBBWWSS      S WWBBBBBWWWS",
+    "WBBBBBBBBBBBW      WBBBBBBBBBBBW",
+    "WBBBBBBBBBBBW      WBBBBBBBBBBBW",
+    "WBBBBBBBBBBBW      WBBBBBBBBBBBW",
+    "WWWWWWWWWWWWW      WWWWWWWWWWWWW",
+    "  WBBBBBWW            WWBBBBBW  ",
+    "  SWBBBBBBWWWWWS WWWWWBBBBBBWS  ",
+    "   WBBBBBBBBBBBBBBBBBBBBBBBBW b ",
+    "    WWBBBBBBBBBBBBBBBBBBBBWW  b ",
+    "     SWWBBBBBBBBBBBBBBBBWWS     ",
+    "       SWWWWBBBBBBBBWWWWS       ",
+    "           SSS WWSSSS           "
+  ]
+}

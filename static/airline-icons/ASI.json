@@ -1,0 +1,42 @@
+{
+  "code": "ASI",
+  "label": "AeroGuard",
+  "palette": {
+    "O": "#f89820",
+    "o": "#68400d"
+  },
+  "rows": [
+    "           O",
+    "          OO",
+    "          OO",
+    "         OOo",
+    "         OOo",
+    "         OOo",
+    "         OO ",
+    "     O   OO ",
+    "    OO  oOO ",
+    "    OOo  OO ",
+    "    oOO  OO ",
+    "     OO  OO ",
+    "  o  OO  OO ",
+    " oO   Oo OO ",
+    " oOO  OO OO ",
+    "  OOo oO oO ",
+    "   OO  O  O ",
+    "O   OO oo o ",
+    "OOo  Oo o   ",
+    " OOO  O     ",
+    "  oOO  o    ",
+    "    oOo     ",
+    " oOo        ",
+    "  OOOO      ",
+    "     o      ",
+    "   oo       ",
+    "   OOOO     ",
+    "            ",
+    "     OOO    ",
+    "            ",
+    "        Oo  ",
+    "          o "
+  ]
+}

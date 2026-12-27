@@ -1,0 +1,38 @@
+{
+  "code": "CWX",
+  "label": "Crow Executive Air",
+  "palette": {
+    "W": "#e8e8e8",
+    "S": "#616161"
+  },
+  "rows": [
+    "            SWWWWWS             ",
+    "         SWWWSS S WWWS          ",
+    "        WWS    WS   SWW         ",
+    "      SWS  WWWWW WWW  SWS       ",
+    "     SW  WWWWWW WWWWW   WS      ",
+    "     W  WWWWW  WWWWWW    W      ",
+    "    WWW WWWWWS  WWWWW    SW     ",
+    "   SWWWWWWWWWW  WWWWS     WS    ",
+    "   WWWWWWWWW WS WWWW      WW    ",
+    "  SWWWWWWWWS W  WW        SW    ",
+    "  WWWWWWWW  W   W    WS      SWW",
+    "  W WWWWWWW WW        WWWWS WWWS",
+    "  W WWWWWWWWWWW        SWWWWWWW ",
+    "  W WWWWWWWWWSS          WWWWW  ",
+    "  W WWWWWWWWW            WWWW   ",
+    "  W WWWWWWWS            WWWWWW  ",
+    "  W  WWWWWW            SWW SWW  ",
+    "S WS SW             WWWWW   WW  ",
+    "W SW  WWS S          WWS    SW  ",
+    "W  W   SWW            WS   W W  ",
+    "W  WW    WWWWS    SWW SS  WW W  ",
+    "W   WS    WWWS  SWWS     SW     ",
+    "SW  SW    S   WWWS       WS     ",
+    " WWS       WWWWS        WS      ",
+    "  SWWWWWWWWWS   S     SWS       ",
+    "     SSS     WWWS    WW         ",
+    "          WWWWW  SWWWS          ",
+    "            WWWWWWW             "
+  ]
+}

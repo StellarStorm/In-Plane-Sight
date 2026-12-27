@@ -1,0 +1,18 @@
+{
+  "code": "BYA",
+  "label": "Berry Aviation",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "  WWWW   WWW                    ",
+    "  WW WW  WWW                    ",
+    "WWWW WW WW WW WWWW              ",
+    "  WW WW WW WW  WWW              ",
+    "  WWWW  WW WW  WWWW             ",
+    "WWWW WW WWWWW W WWWW     WWW    ",
+    "  WW WW WW WW    WWWWWWWWWWWWWW ",
+    "WWWW WW WW WW WW WWWWWWWWWWWWWWW",
+    "  WWWW  WW WW                   "
+  ]
+}

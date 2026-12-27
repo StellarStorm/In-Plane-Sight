@@ -1,0 +1,42 @@
+{
+  "code": "CBC",
+  "label": "SkyShare",
+  "palette": {
+    "W": "#e8e8e8",
+    "S": "#616161"
+  },
+  "rows": [
+    "      W            WWWWWWWWW",
+    "    WW              SWWWWWWW",
+    "   W                  WWWWWW",
+    "  W                    WWWWW",
+    " WS                     WWWW",
+    "SWW                      WWW",
+    "WWWW                      WW",
+    "WWWWW                     SW",
+    "WWWWWWS                    W",
+    "WWWWWWWWW                  S",
+    "SWWWWWWWWWWW                ",
+    " WWWWWWWWWWWWWS             ",
+    " SWWWWWWWWWWWWWWW           ",
+    "  WWWWWWWWWWWWWWWWWS        ",
+    "   WWWWWWWWWWWWWWWWWWS      ",
+    "    SWWWWWWWWWWWWWWWWWW     ",
+    "      WWWWWWWWWWWWWWWWWW    ",
+    "        WWWWWWWWWWWWWWWWW   ",
+    "          WWWWWWWWWWWWWWWW  ",
+    "            WWWWWWWWWWWWWWW ",
+    "              SWWWWWWWWWWWW ",
+    "                 SWWWWWWWWWW",
+    "W                   WWWWWWWW",
+    "W                     WWWWWW",
+    "WW                      WWWW",
+    "WWS                      WWW",
+    "WWW                      SWW",
+    "WWWW                      W ",
+    "WWWWW                    WW ",
+    "WWWWWWS                 WW  ",
+    "WWWWWWWW               WW   ",
+    "WWWWWWWWW            WW     "
+  ]
+}

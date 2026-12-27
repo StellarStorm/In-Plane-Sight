@@ -1,0 +1,39 @@
+{
+  "code": "AER",
+  "label": "Alaska Central Express",
+  "palette": {
+    "B": "#2878d0",
+    "O": "#f07828",
+    "Y": "#ffd030",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "          BB   BBBB BBBB       ",
+    "         BBB  BB    BB         ",
+    "        BB B  BB    BBB        ",
+    "        BBBBB BB    BB         ",
+    "       BB  BB  BBBB BBBB       ",
+    "                               ",
+    "                               ",
+    "BBBBBBBBBBBBB     BBBBBBBBBBBBB",
+    "BBBBBBBBBB  OOOOOOO  BBBBBBBBBB",
+    "          OOOYYYYYOOO          ",
+    "  BBBBBB OOYYY   YYYOO BBBBBB  ",
+    "  BBBBB OOYY       YYOO BBBBB  ",
+    "       OOY     W     YOO       ",
+    "    BB OYY     W     YYO BB    ",
+    "    BBOOY     WWW     YOOBB    ",
+    "      OYY WWWWWWWWWWW YYO      ",
+    "      OY   WWWWWWWWW   YO      ",
+    "      OY    WWWWWWW    YO      ",
+    "      OY     WWWWW     YO      ",
+    "      OYY   WWWWWWW   YYO      ",
+    "      OOY   WWW WWW   YOO      ",
+    "       OYY WW     WW YYO       ",
+    "       OOY           YOO       ",
+    "        OOYY       YYOO        ",
+    "         OOYYY   YYYOO         ",
+    "          OOOYYYYYOOO          ",
+    "            OOOOOOO            "
+  ]
+}

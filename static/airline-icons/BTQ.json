@@ -1,0 +1,29 @@
+{
+  "code": "BTQ",
+  "label": "Boutique Air",
+  "palette": {
+    "S": "#b2b2b2",
+    "B": "#68a0d0",
+    "s": "#4b4b4b",
+    "b": "#2c4357"
+  },
+  "rows": [
+    "SSS                             ",
+    "SSS   sSSss           bbb       ",
+    "SSS SSSSSSSSs       bBBBBBBb    ",
+    "SSSSSSSSSSSSSS    bBBBBBBBBBBb  ",
+    "SSSSSSsss SSSSs   BBBBBb BBBBB  ",
+    "SSSSS      sSS   BBBB      BBBB ",
+    "SSSS        ss  sBBB        BBBb",
+    "SSSs           sSBBb        bBBB",
+    "SSS            SSBb          BBB",
+    "SSS           sSSB           BBB",
+    "SSS           SSBb           BBB",
+    "SSSS         sSSB           bBBB",
+    " SSSs       sSSSs   b      bBBBB",
+    " sSSSS    sSSSSs   BBb    bBBBBB",
+    "  SSSSSSSSSSSSs   bBBBBBBBBBBBBB",
+    "   sSSSSSSSSSs     bBBBBBBBBBBBB",
+    "     sSSSSSs         bBBBBb  BBB"
+  ]
+}

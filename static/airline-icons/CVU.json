@@ -1,0 +1,37 @@
+{
+  "code": "CVU",
+  "label": "Grand Canyon Airlines",
+  "palette": {
+    "O": "#d89020",
+    "R": "#f02030",
+    "o": "#f8c868",
+    "B": "#40b8e0",
+    "A": "#e04800"
+  },
+  "rows": [
+    "            OOOOOOOO            ",
+    "          OOOO OO OOOO          ",
+    "        OOOOOOOOOOOOOOOO        ",
+    "       OOOOO OORROO OOOOO       ",
+    "      OOOOOOOORRRROOOOOOOO      ",
+    "     OOOOOO ORRRRRRO OOOOOO     ",
+    "     OOOOOOooRRRRRRooOOOOOO     ",
+    "    OOOOOOo ooRRRRoo oOOOOOO    ",
+    "RRRRRRRRRRooBBBBBBBBooRRRRRRRRRR",
+    "RRRRRRRRRRooBBBBBBBBooRRRRRRRRRR",
+    "   OORRRRRRoBBBBBBBBoRRRRRROO   ",
+    "   OORRRRRRRoBBBBBBoRRRRRRROO   ",
+    "   OOOOORRRRRoBBBBoRRRRROOOOO   ",
+    "   OOOOOoooRRRRRRRRRRoooOOOOO   ",
+    "   OOOOOooooRRRRRRRRooooOOOOO   ",
+    "   OOOOOooooRRRRRRRRooooOOOOO   ",
+    "    OOOOoooooooAAoooooooOOOO    ",
+    "    OOOOOooooooAAooooooOOOOO    ",
+    "     OOOOOooooAAAAooooOOOOO     ",
+    "      OOOOOooAAAAAAooOOOOO      ",
+    "      OOOOOOOA AA AOOOOOOO      ",
+    "        OOOOOAA  AAOOOOO        ",
+    "         OOOOOAAAAOOOOO         ",
+    "           OOOOAAOOOO           "
+  ]
+}

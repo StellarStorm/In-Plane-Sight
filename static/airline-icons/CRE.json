@@ -1,0 +1,42 @@
+{
+  "code": "CRE",
+  "label": "Jet OUT",
+  "palette": {
+    "B": "#0055b2",
+    "b": "#00244b"
+  },
+  "rows": [
+    "               Bb               ",
+    "         bb          B          ",
+    "             b    b             ",
+    "            bBb  bBb            ",
+    "        b    b    b   bb  b     ",
+    "     b  BB     BB     BB  b     ",
+    "           BBBBBBBBBB           ",
+    "          BBBBBBBBBBBb          ",
+    "    bB  BBBBBBBBBBBBBBBB bB     ",
+    " b   B  BBBBBb    bBBBBB  B   b ",
+    " b     BBBBB        BBBBb     b ",
+    "      BBBBB          BBBBB      ",
+    "   b  BBBB            BBBB  b   ",
+    "  bBb BBBb            BBBB BB   ",
+    "   b  BBB             bBBB  b   ",
+    "B    BBBB              BBBB    b",
+    "b    BBBB              BBBB    b",
+    "   b  BBB             bBBB  b   ",
+    "  bBb BBBb            BBBB BB   ",
+    "   b  BBBB            BBBB  b   ",
+    "      BBBBB          BBBBB      ",
+    " B     bBBBB        BBBBb     b ",
+    "    bB  BBBBBBb  bBBBBBB bB     ",
+    "    bB  BBBBBBBBBBBBBBBB bB     ",
+    "          bBBBBBBBBBBb          ",
+    "        b  BBBBBBBBBB b         ",
+    "    bb  BB     BB     BB  B     ",
+    "             B    B             ",
+    "            bBb  bBb            ",
+    "                                ",
+    "         bb          b          ",
+    "               bb               "
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "AIP",
+  "label": "Alpine Air Express",
+  "palette": {
+    "W": "#e8e8e8",
+    "C": "#40b0d0"
+  },
+  "rows": [
+    "      WWW WW  WWW  WW WW  W WWWW",
+    "      WWW WW  WWWW WW WW  W WWWW",
+    "     WWWW WW  WW W WW WWW W WW  ",
+    "    W WW WW  WW W WW WWW W WW   ",
+    "    W WW WW  WW W WW WWWWW WWW  ",
+    " WWWW WW WW  WWWW WW W WWW WWW  ",
+    "W  WWWWW WW  WWW  WW W WWW WW   ",
+    "WCCW WW WW  WW   WW W  WW WW    ",
+    "WCCW WW WWW WW   WW W  WW WWWW  ",
+    " WWW WW WWW WW   WW W  WW WWWW  ",
+    "                                ",
+    "                                ",
+    "                    CCC CC CCCC ",
+    "                    CCC CC CC CC",
+    "                   CCCC CC CC CC",
+    "                  C CC CC CC CC ",
+    "                  C CC CC CCCC  ",
+    "                 CC CC CC CCCC  ",
+    "                 CCCCC CC CC CC ",
+    "                CC CC CC CC CC  ",
+    "                CC CC CC CC CC  ",
+    "                CC CC CC CC CC  ",
+    "                                ",
+    "                                ",
+    "   WWW W W WWW WW  WWW WWW WWW  ",
+    "   W   W W W W W W W   W   W    ",
+    "   WW   W  WWW WW  WW  WWW WWW  ",
+    "   W   W W W   W W W     W   W  ",
+    "   WWW W W W   W W WWW WWW WWW  "
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "code": "CON",
+  "label": "ConocoPhillips",
+  "palette": {
+    "R": "#e00018",
+    "r": "#5e000a"
+  },
+  "rows": [
+    "                              rR",
+    "                            rRR ",
+    "rr                         RRR  ",
+    " RRr                      RRR   ",
+    "  RRRr                  rRRR    ",
+    "   RRRRRr              RRR      ",
+    "    RRRRRRRRr        rRr        ",
+    "    rRRRRRRRRRRRRRRRRR          ",
+    "     RRRRRRRRRRRRRRRr           ",
+    "     rRRRRRRRRRRRRRr            ",
+    "      RRRRRRRRRRRR              ",
+    "      RRRRRRRRRRR               ",
+    "      rRRRRRRRR                 ",
+    "       RRRRRRr                  ",
+    "       RRRRR                    ",
+    "       RRR                      "
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "CSI",
+  "label": "CSI Aviation",
+  "palette": {
+    "B": "#3888d8",
+    "b": "#9ca7b2",
+    "A": "#0064b2",
+    "S": "#42464b",
+    "C": "#002a4b"
+  },
+  "rows": [
+    "           bbbbb  ",
+    "          bbbS    ",
+    "         bbS  AAA ",
+    "        Sbb  AAAA ",
+    "        bb  AA bb ",
+    "       bb  AA bb  ",
+    "      bb  AA bb   ",
+    "     bb  AAAbbS   ",
+    "    bb  CAAbbS    ",
+    "   Sbbb AA bb     ",
+    "   bbb AA bb      ",
+    "  AAAAAA bb       ",
+    " AAAAAA bb        ",
+    "                  ",
+    "                  ",
+    "                  ",
+    " BBBBB   BBBBB  BB",
+    "BB      BB      BB",
+    "BB       BBBB   BB",
+    "BB          BB  BB",
+    "BB          BB  BB",
+    " BBBBB  BBBBB   BB"
+  ]
+}

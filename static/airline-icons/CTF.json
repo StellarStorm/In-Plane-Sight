@@ -1,0 +1,18 @@
+{
+  "code": "CTF",
+  "label": "Cutter Aviation",
+  "palette": {
+    "R": "#f03028"
+  },
+  "rows": [
+    "      RRR R R RRRRRRRRRR RR     ",
+    "      R   R R  R  R  R   R R    ",
+    "R R   R   R R  R  R  R   R R R  ",
+    " R R  R   R R  R  R  R   R R  R ",
+    "  R R R   R R  R  R  RR  RR    R",
+    " R R  R   R R  R  R  R   R R  R ",
+    "R R   R   R R  R  R  R   R R R  ",
+    "      R   R R  R  R  R   R R    ",
+    "      RRR RRR  R  R  RRR R R    "
+  ]
+}

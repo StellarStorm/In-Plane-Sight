@@ -1,0 +1,33 @@
+{
+  "code": "AJI",
+  "label": "Ameristar",
+  "palette": {
+    "B": "#3838f0",
+    "R": "#f01838",
+    "b": "#181865"
+  },
+  "rows": [
+    "                BBBBBBBb RRRRR  ",
+    "               BBBBBBBBB RRRRR  ",
+    "              bBBBBBBBBB RRRRR  ",
+    "              BBBBBBBBBB RRRRRR ",
+    "             BBBBBBBBBBB RRRRRR ",
+    "            BBBBBB BBBBB  RRRRR ",
+    "           BBBBBB  BBBBB  RRRRR ",
+    "          BBBBBB   BBBBB  RRRRR ",
+    "         BBBBBBB   BBBBBb RRRRR ",
+    "        BBBBBBB    BBBBBB RRRRR ",
+    "       bBBBBBB      BBBBB RRRRR ",
+    "       BBBBBB       BBBBB RRRRR ",
+    "      BBBBBBBBBBBBBBBBBBB RRRRR ",
+    "     BBBBBBBBBBBBBBBBBBBB RRRRR ",
+    "    BBBBBBBBBBBBBBBBBBBBB RRRRR ",
+    "   BBBBBBBBBBBBBBBBBBBBBB RRRRRR",
+    "  BBBBBBB          BBBBBBb RRRRR",
+    " BBBBBBB  RRRRRRRR BBBBBBB RRRRR",
+    "bBBBBBB  RRRRRRRRR BBBBBBB RRRRR",
+    "                           RRRRR",
+    "                           RRRRR",
+    "                           RRRRR"
+  ]
+}

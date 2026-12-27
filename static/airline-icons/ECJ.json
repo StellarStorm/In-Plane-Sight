@@ -1,0 +1,41 @@
+{
+  "code": "ECJ",
+  "label": "East Coast Jets",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "                              WW",
+    "                             WWW",
+    "                            WWW ",
+    "                     WWWWWWWWW  ",
+    "                       WWWWWW   ",
+    "                         WWWW   ",
+    "                        WWWWW   ",
+    "                       WWW WW   ",
+    "                      WWW  WW   ",
+    "                       W    W   ",
+    "           WWWWWWWW         W   ",
+    "         WWWW     WWW           ",
+    "        WWW                     ",
+    "       WWW                      ",
+    "      WWW               WW      ",
+    "     WWW                WW      ",
+    "     WW                WW       ",
+    "    WWW                WW       ",
+    "    WW                WW        ",
+    " W  WW               WWW        ",
+    "W W WW              WWW         ",
+    "WWW WW             WWW          ",
+    "W   WWW           WWW           ",
+    " WW  WW          WWW            ",
+    "     WWW        WWW             ",
+    "  W   WWW     WWWW      W       ",
+    "   W   WWW  WWWWW      WW       ",
+    "    WW  WWWWWWW       WW        ",
+    "      WWWWWWW        WW         ",
+    "                   WWW          ",
+    "          WWWWWWWWWWW           ",
+    "             WWWWWW             "
+  ]
+}

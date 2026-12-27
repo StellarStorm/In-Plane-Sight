@@ -1,0 +1,24 @@
+{
+  "code": "CWG",
+  "label": "Wing Aviation",
+  "palette": {
+    "W": "#e8e8e8",
+    "S": "#616161"
+  },
+  "rows": [
+    "WWWWWW                    WWWWWW",
+    " WWWWWS        WW        WWWWWW ",
+    " SWWWWW        WW        WWWWWS ",
+    "  WWWWWW      WWWW      WWWWWW  ",
+    "   WWWWWW     WWWW     WWWWWW   ",
+    "   SWWWWW    SWWWWS    WWWWWS   ",
+    "    WWWWWW   WWWWWW   WWWWWW    ",
+    "     WWWWW  SWWWWWWS  WWWWW     ",
+    "     SWWWW  WWWWWWWW  WWWWS     ",
+    "      WWW   WWWWWWWW   WWW      ",
+    "       WW  WWWWWWWWWW  WW       ",
+    "       SS  WWWS  SWWW  SS       ",
+    "          SWW      WWS          ",
+    "          W          W          "
+  ]
+}

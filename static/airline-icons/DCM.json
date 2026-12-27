@@ -1,0 +1,30 @@
+{
+  "code": "DCM",
+  "label": "FltPlan.com",
+  "palette": {
+    "W": "#e8e8e8",
+    "S": "#c8c8c8"
+  },
+  "rows": [
+    "                           W  ",
+    "                            W ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWW WWWW",
+    "                            W ",
+    " WWWW W W  WWW  W          W  ",
+    " W    W W  W  W W             ",
+    " W    W WW W  W W WWW WWW     ",
+    " WWW  W W  WWW  W   W W W     ",
+    " W    W W  W    W WWW W W     ",
+    " W    W W  W    W W W W W     ",
+    " W    W WW W    W WWW W W     ",
+    "                              ",
+    "                              ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "                              ",
+    "               SSS SSS SSSSS  ",
+    "               S   S S S S S  ",
+    "               S   S S S S S  ",
+    "               S   S S S S S  ",
+    "             W SSS SSS S S S  "
+  ]
+}

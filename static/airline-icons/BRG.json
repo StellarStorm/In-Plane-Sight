@@ -1,0 +1,29 @@
+{
+  "code": "BRG",
+  "label": "Bering Air",
+  "palette": {
+    "O": "#c88870"
+  },
+  "rows": [
+    "OOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "                          ",
+    " OOO         O            ",
+    " O  O                     ",
+    " O  O OOO OO O OOO OOO    ",
+    " OOO  O O O  O O O O O    ",
+    " O  O OOO O  O O O O O    ",
+    " O  O O   O  O O O O O    ",
+    " OOO  OOO O  O O O OOO    ",
+    "                     O    ",
+    "                   OOO    ",
+    "        OO  O             ",
+    "       O  O               ",
+    "       O  O O OO          ",
+    "       OOOO O O           ",
+    "       O  O O O           ",
+    "       O  O O O           ",
+    "       O  O O O           ",
+    "                          ",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOO"
+  ]
+}

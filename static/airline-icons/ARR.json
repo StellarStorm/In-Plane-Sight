@@ -1,0 +1,31 @@
+{
+  "code": "ARR",
+  "label": "Avalair",
+  "palette": {
+    "B": "#5098d0",
+    "b": "#224057"
+  },
+  "rows": [
+    "               bBBBBB           ",
+    "               BBBBBBB          ",
+    "              bBBBBBBB          ",
+    "              BBBBBBBBB         ",
+    "             BBBBB BBBB         ",
+    "             BBBB  bBBBB        ",
+    "            BBBBb   BBBB        ",
+    "            BBBB    bBBBB       ",
+    "           BBBBb     BBBBb      ",
+    "           BBBB      bBBBB      ",
+    "                      BBBBb     ",
+    "                      bBBBB     ",
+    "                       BBBBb    ",
+    "bBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBBBb   ",
+    "   bBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "     b BBBBBbbbbbbbbbbbb BBBBB  ",
+    "      bBBBB              bBBBB  ",
+    "      BBBBb               BBBBB ",
+    "     bBBBB                bBBBB ",
+    "     BBBBb                 BBBBB"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "code": "CSQ",
+  "label": "IBC Airways",
+  "palette": {
+    "B": "#1c50d8",
+    "b": "#0098f0",
+    "A": "#50c8ff",
+    "C": "#b8e6ff"
+  },
+  "rows": [
+    "    B BBB   BBB    BB  B        ",
+    "    B B  B B      B  B          ",
+    "    B B  B B      B  B B BB     ",
+    "    B BBB  B      BBBB B B      ",
+    "    B B  B B      B  B B B      ",
+    "    B B  B B      B  B B B      ",
+    "    B BBB   BBB   B  B B B      ",
+    "                                ",
+    "                                ",
+    " BBBBBBB bbbbbbb AAAAAAA CCCCCCC",
+    " BBBBBB  bbbbbb  AAAAAA  CCCCCC ",
+    "BBBBBBB bbbbbbb AAAAAAA CCCCCCC "
+  ]
+}

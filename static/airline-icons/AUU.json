@@ -1,0 +1,42 @@
+{
+  "code": "AUU",
+  "label": "Aurora Flight Sciences",
+  "palette": {
+    "B": "#2060e0",
+    "b": "#0d285e"
+  },
+  "rows": [
+    "           bBBBBBBBBb           ",
+    "         BBBBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "      BBBBBBBBBBBBBBBBBBBB      ",
+    "            bBBBBBBBBBBBBBB     ",
+    "                BBBBBBBBBBBB    ",
+    "   BBBBBBBBBBBb   BBBBBBBBBBB   ",
+    "  BBBBBBBBBBBBBBB  bBBBBBBBBBB  ",
+    "            bBBBBBb  BBBBBBBBB  ",
+    "   bbbbbb      BBBBB  BBBBBBBBB ",
+    " BBBBBBBBBBBBb   BBBB  BBBBBBBB ",
+    "bBBbbbb BBBBBBBb  bBBB  BBBBBBBb",
+    "           bBBBBB  bBBB bBBBBBBB",
+    "  b BBBBb     BBBBb bBBb BBBBBBB",
+    "BBBBBBBBBBBBb  bBBBb BBB bBBBBBB",
+    "BBBBBBBBBBBBBBb  BBBb BBB BBBBBB",
+    "BBBBBBBBBBBBBBBB  BBB bBB BBBBBB",
+    "BBBBBBBBBBBBBBBBBb BBB BBb BBBBB",
+    "BBBBBBBBBBBBBBBBBBb BBb BB BBBBB",
+    "BBBBBBBBBBBBBBBBBBB BBB BB BBBBB",
+    "bBBBBBBBBBBBBBBBBBBB BB BB BBBBb",
+    " BBBBBBBBBBBBBBBBBBB BB BB BBBB ",
+    " BBBBBBBBBBBBBBBBBBBB BB B BBBB ",
+    "  BBBBBBBBBBBBBBBBBBB BB B BBB  ",
+    "  bBBBBBBBBBBBBBBBBBB BB B BBB  ",
+    "   BBBBBBBBBBBBBBBBBB BB B BB   ",
+    "    BBBBBBBBBBBBBBBBB B BBBB    ",
+    "     BBBBBBBBBBBBBBBB B B B     ",
+    "      BBBBBBBBBBBBBBB B B       ",
+    "       bBBBBBBBBBBBBB Bbb       ",
+    "         BBBBBBBBBBB B          ",
+    "           bBBBBBBBB            "
+  ]
+}

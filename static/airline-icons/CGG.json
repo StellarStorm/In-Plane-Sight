@@ -1,0 +1,42 @@
+{
+  "code": "CGG",
+  "label": "Walmart",
+  "palette": {
+    "O": "#ffc020",
+    "o": "#6b510d"
+  },
+  "rows": [
+    "            oOOo            ",
+    "            OOOO            ",
+    "           oOOOOo           ",
+    "           oOOOOo           ",
+    "           oOOOOo           ",
+    "            OOOO            ",
+    "            OOOO            ",
+    " OOOo       OOOO       oOOO ",
+    "OOOOOO      OOOO      OOOOOO",
+    "OOOOOOO     OOOO     OOOOOOO",
+    "OOOOOOOOo   oOOo   oOOOOOOOO",
+    " OOOOOOOOO   oo   OOOOOOOOo ",
+    "   oOOOOOO       oOOOOOOo   ",
+    "     oOOOO        OOOOo     ",
+    "       oOo        oO        ",
+    "                            ",
+    "                            ",
+    "       oOo        oO        ",
+    "     oOOOO        OOOOo     ",
+    "   oOOOOOO       oOOOOOOo   ",
+    " OOOOOOOOO   oo   OOOOOOOOo ",
+    "OOOOOOOOo   oOOo   oOOOOOOOo",
+    "OOOOOOO     OOOO     OOOOOOO",
+    "OOOOOO      OOOO      OOOOOO",
+    " OOOo       OOOO       oOOO ",
+    "            OOOO            ",
+    "            OOOO            ",
+    "           oOOOOo           ",
+    "           oOOOOo           ",
+    "           oOOOOo           ",
+    "            OOOO            ",
+    "            oOOo            "
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "BHR",
+  "label": "Bighorn Airways",
+  "palette": {
+    "S": "#b2b2b2",
+    "M": "#b20059",
+    "m": "#4b0025",
+    "s": "#4b4b4b"
+  },
+  "rows": [
+    "             mMMMMMMMMMMMMm     ",
+    "             MMMMMMMMMMMMMMMm   ",
+    "            mMMMMMMMMMMMMMMMMM  ",
+    "            MMMMMMMMMMMMMMMMMMm ",
+    "           MMMMm mMMMMMMMMMMMMM ",
+    "           MM       MMMMMMMMMMMm",
+    "          MM         mMMMMMMMMMM",
+    "         mM   mMm     MMMMMMMMMM",
+    "         M   mM mM     MMMMMMMMM",
+    "         M   MMm M     MMMMMMMMm",
+    "         M  mMMM m     MMMMMMMM ",
+    "         M  mMMm       MMMMMMMm ",
+    "         M   MM  M     MMMMMMM  ",
+    "         M       M     MMMMMm   ",
+    "          M     M     sSS       ",
+    "           MMMMM      SSSS      ",
+    "                     SSSSSS     ",
+    "                     SSSSSSs    ",
+    "   SSSSSSSSS        SSSSSSSS    ",
+    "  sSSSSSSSSSS      sSSSSSSSS    ",
+    "  SSSSSSSSSSSs     SSSSSSSSS    ",
+    " SSSSSSSSSSSSS    SSSSSSSSSS    ",
+    " SSSSSSSSSSSSSs   SSSSSSSSSS    ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSs    ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSS     ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSS      ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSS       "
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "code": "ARF",
+  "label": "Animal Rescue Flights",
+  "palette": {
+    "R": "#f02028",
+    "B": "#4858e0",
+    "b": "#8890ff"
+  },
+  "rows": [
+    "BBBBBBBB                BBBBBBBB",
+    "BBBBBBBBBB            BBBBBBBBBB",
+    "         BB          BB         ",
+    " BBBBBBB RRRR      RRRR BBBBBBB ",
+    "       BRRRRRRR  RRRRRRRB       ",
+    "       RRR   RRRRRR   RRR       ",
+    "   BBBBR       RR       RBBBB   ",
+    "       R                R       ",
+    "     BBR     bb  bb     RBB     ",
+    "     BBRR    bb  bb    RRBB     ",
+    "       RR bb bb  bb bb RR       ",
+    "       RR bb        bb RR       ",
+    "       RRR    bbbb    RRR       ",
+    "        RRR  bbbbbb  RRR        ",
+    "         RR  bbbbbb  RR         ",
+    "          RR bb  bb RR          ",
+    "           RR      RR           ",
+    "            RR    RR            ",
+    "            RRR  RRR            ",
+    "             RRRRRR             ",
+    "              RRRR              ",
+    "               RR               "
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "BPX",
+  "label": "Phoenix East Aviation",
+  "palette": {
+    "B": "#4870c8",
+    "R": "#e03038",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "  RRRRRRR  BBBBBBB   BBB      ",
+    "   RR  RR   BB   B   BBB      ",
+    "   RR  RR   BB      B BB      ",
+    "   RR  RR   BB B    B BB      ",
+    "   RRRRR    BBBB   BBBBBB     ",
+    "   RR       BB B   B  BB      ",
+    "   RR       BB    B    BB     ",
+    "   RR       BB   BB    BB     ",
+    "  RRRR     BBBBBBB      BBB   ",
+    "                              ",
+    "                              ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+  ]
+}

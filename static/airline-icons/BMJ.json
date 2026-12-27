@@ -1,0 +1,30 @@
+{
+  "code": "BMJ",
+  "label": "Bemidji Airlines",
+  "palette": {
+    "B": "#3c5cd8",
+    "S": "#a8a8a8"
+  },
+  "rows": [
+    "BBBBBBBB                        ",
+    "  BB  BB                        ",
+    "  BB   BB   SS                 B",
+    "  BB   BB   SS            BB   B",
+    "  BB   BB  S SS  BB     BBBBBBBB",
+    "  BB   BB  S SS  BBB  BBBBBBBBB ",
+    "  BB  BB   S SS   BBBBBBBBBBBB B",
+    "  BBBBBB   S SS   BBBBBBBBBB   B",
+    "  BB  BBB S   SS   BBBBBB       ",
+    "  BB   BBBS   SS   BB           ",
+    "  BB    BBS   SS                ",
+    "  BB    BBS   SSBBB             ",
+    "  BB    BBS  BBBS               ",
+    "  BB    BBBBB  SS               ",
+    "  BB   BBBS    SS               ",
+    "  BB  BBBS     SS               ",
+    "BBBBBBBB S      SS              ",
+    "         S      SS              ",
+    "        SSS     SSS             ",
+    "       SSSSS  SSSSSS            "
+  ]
+}

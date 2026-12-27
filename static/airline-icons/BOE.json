@@ -1,0 +1,41 @@
+{
+  "code": "BOE",
+  "label": "Boeing",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "                      W         ",
+    "                     W          ",
+    "                   W            ",
+    "                  W             ",
+    "                WW              ",
+    "       WWWWWWWWWW               ",
+    "     WWW      WWW               ",
+    "    WW       WW WW              ",
+    "   WW       WW   WW             ",
+    "  WW       WWW    WW            ",
+    " WW       WWW      WW           ",
+    " WW      WWW       WW           ",
+    " W      WWW         W           ",
+    "WW      WW          WW          ",
+    "WW     WWW          WW          ",
+    "WW    WWW           WW          ",
+    "WW    WW            WW          ",
+    "WW   WWW        WW  WW          ",
+    " W   WW          WW W           ",
+    " WW WWW          WWWWW          ",
+    " WWWWW            WWWWWWW       ",
+    "  WWWW            WWWWWWWWWWWWWW",
+    "   WW            WWWWWWWWWWWW   ",
+    "  WWWW          WW              ",
+    "  WWWWWW      WWW               ",
+    " WWW   WWWWWWWW                 ",
+    " WWW                            ",
+    " WWW     W                      ",
+    " WWWWW WW                       ",
+    " WWWWWWW                        ",
+    " WWWWWW                         ",
+    "   WW                           "
+  ]
+}

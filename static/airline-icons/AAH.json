@@ -1,0 +1,42 @@
+{
+  "code": "AAH",
+  "label": "Aloha Air Cargo",
+  "palette": {
+    "O": "#ff9030",
+    "G": "#80c840",
+    "B": "#78b0f0"
+  },
+  "rows": [
+    "              B                 ",
+    "             BB                 ",
+    "            BB                  ",
+    "          BBBB                  ",
+    "   BBBBBBBBBB                   ",
+    "     BBBB BBB                   ",
+    " B       BBB                    ",
+    " BBB   BBBBB                    ",
+    "  BBBBBBBBB                     ",
+    "   BBBBBB                       ",
+    "    BBB                         ",
+    "    B OOO   OO       OO         ",
+    "   BB OOO   OO       OO         ",
+    "   B  OOO   OO       OO         ",
+    "  BB OO OO  OO  OOO  OOOO   OOO ",
+    "  B  OO OO  OO OO OO OO OO    OO",
+    " BB  OO OO  OO OO OO OO OO    OO",
+    " B   OOOOO  OO OO OO OO OO  OOOO",
+    "B   OO   OO OO OO OO OO OO OO OO",
+    "    OO   OO OO OO OO OO OO OO OO",
+    "    OO   OO OO  OOO  OO OO  OOOO",
+    "                                ",
+    "   GG  G      GGG               ",
+    "  G  G       G                  ",
+    "  G  G G GG  G    GGG GG GGG GGG",
+    "  GGGG G G   G      G G  G G G G",
+    "  G  G G G   G    GGG G  G G G G",
+    "  G  G G G   G    G G G  G G G G",
+    "  G  G G G    GGG GGG G  GGG GGG",
+    "                           G    ",
+    "                         GGG    "
+  ]
+}

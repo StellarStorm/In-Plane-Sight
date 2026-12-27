@@ -1,0 +1,43 @@
+{
+  "code": "AVL",
+  "label": "Aviation Adventures",
+  "palette": {
+    "B": "#142e80",
+    "R": "#f82020",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "        RRRRRRRRR              ",
+    "       RRBBBBBBBR              ",
+    "       RBBBBBBBBR              ",
+    "      RRBBBBBBBBRR             ",
+    "      RBBBBBBBBBBR             ",
+    "      RBBBBBBBBBBR             ",
+    "     RRBBBBBBBBBBR             ",
+    "     RBBRRBBBBBBBRR            ",
+    "     RBBRRRBBBRRBBR            ",
+    "    RRBBBRRRRRRRBBR            ",
+    "    RBBBBBRRRRRBBBR            ",
+    "   RRBBBBBBRRRRBBBRRRRRRRR     ",
+    "   RBBBBBBRRRRBBBBBBBBBBBRR    ",
+    "   RBBBBBBRRBRRBBBBBBBBBBBR    ",
+    "  RRBBBBBRRBBBRRRBBBBBBBBBR    ",
+    "  RBBBBBBRRBBBRBBBBBBBBBBBR    ",
+    " RRBBBBBBBBBBBBBBWBBBBBBBBRR   ",
+    " RBBBBBRRRRRRBBBBBWWBBBBBBBR   ",
+    " RBBBBBR    RBBBBBBWWWBBBBBR   ",
+    "RRRRRRRR    RRRBBBBBWWWBBBBR   ",
+    "              RBBBBBWWWBBBBRR  ",
+    "              RBBBBBBWWWBBBBR  ",
+    "             RRBBBBBBWWWBBBBR  ",
+    "             RBBBBBBBBWWWBBBR  ",
+    "            RRBBBBBBBBWWWBBBR  ",
+    "            RBBBBBBBBBWWWBBBRR ",
+    "            RBBBBBBBBBBWWWBBBR ",
+    "           RRBBBBBBBBBBWWWBBBR ",
+    "           RBBBBBRRRRBBWWWBBBR ",
+    "          RRBBBBRR  RBBWWWBBBRR",
+    "          RBBBBBR   RRBWWWWBBBR",
+    "          RRRRRRR    RRRWWRRRRR"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "CSJ",
+  "label": "Castle Aviation",
+  "palette": {
+    "R": "#f03828",
+    "B": "#3888d8"
+  },
+  "rows": [
+    "   BBB  BB   BBB BBBBB B    BBBB",
+    "  B    B  B B      B   B    B   ",
+    "  B    B  B B      B   B    B   ",
+    "  B    BBBB  BB    B   B    BBB ",
+    "  B    B  B    B   B   B    B   ",
+    "  B    B  B    B   B   B    B   ",
+    "   BBB B  B BBB    B   BBBB BBBB",
+    "                                ",
+    "                                ",
+    "       RRRRRR                   ",
+    "    RRRRRRRRRRR                R",
+    "  RRRR       RRR     RRR      RR",
+    "RRR           RR   RRRRRRR  RRR ",
+    "R            RRR  RRR   RRRRRR  ",
+    "            RRRRRRRR      RRR   ",
+    "            RRRRRR              ",
+    "             RR                 "
+  ]
+}
