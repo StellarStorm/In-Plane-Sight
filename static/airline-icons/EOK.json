@@ -1,0 +1,17 @@
+{
+  "code": "EOK",
+  "label": "Aero K",
+  "palette": {
+    "B": "#4870c8",
+    "O": "#ffb050"
+  },
+  "rows": [
+    "  BB                      B  BB",
+    "  BB                      B BB ",
+    " B  B   BB  BBB  BB       BBB  ",
+    " B  B  B  B B   B  B      BB   ",
+    " BBBB  BBBB B   B  B OOOO BBB  ",
+    "B    B B    B   B  B OOOO B BB ",
+    "B    B  BBB B    BB  OOOO B  BB"
+  ]
+}

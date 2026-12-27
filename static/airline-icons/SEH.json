@@ -1,0 +1,29 @@
+{
+  "code": "SEH",
+  "label": "Sky Express",
+  "palette": {
+    "B": "#4868d0"
+  },
+  "rows": [
+    "   BBBBB   BBB   BBB BBB     BBB",
+    " BBBBBBBB  BBB  BBB   BBB   BBB ",
+    "BBB    BB  BBB BBB    BBB   BBB ",
+    "BBB        BBBBBB      BBB BBB  ",
+    "BBBB       BBBBB       BBB BBB  ",
+    " BBBBBBB   BBBBB        BBBBB   ",
+    "   BBBBBB  BBBBBB       BBBBB   ",
+    "      BBBB BBB BBB       BBB    ",
+    "       BBB BBB BBB       BBB    ",
+    "BBB    BBB BBB  BBB      BBB    ",
+    "BBBBBBBBB  BBB   BBB     BBB    ",
+    "  BBBBBB   BBB   BBBB    BBB    ",
+    "                                ",
+    "BBBB B B BBBB BBB BBBB BBBB BBBB",
+    "B  B B B B  B B   B  B B    B   ",
+    "BBBB  B  B  B B   BBBB BBBB BBBB",
+    "B    B B B  B B   B       B    B",
+    "BBBB B B BBBB B   BBBB BBBB BBBB",
+    "         B                      ",
+    "         B                      "
+  ]
+}

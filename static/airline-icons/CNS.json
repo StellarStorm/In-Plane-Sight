@@ -1,0 +1,39 @@
+{
+  "code": "CNS",
+  "label": "PlaneSense",
+  "palette": {
+    "B": "#00a2e8",
+    "b": "#0a70bc"
+  },
+  "rows": [
+    "              BBBBBBB           ",
+    "           BBBBBBBBBBBBB        ",
+    "          BBBBBBBBBBBBBBBB      ",
+    "        BBBBBBBBBBBBBBBBBBB     ",
+    "       BBBBBBBBBBBBBBBBBBBBB    ",
+    "      BBBBBBBBBBBBBBBBBBBBBBB   ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "    BBBBBBBBB          BBBBBBBB ",
+    "   BBBBBBB                   BBB",
+    "   BBBB                      BBB",
+    "   BB       bbbbbbbbb      BBBBB",
+    "   B     bbbbbbbbbbb    BBBBBBBB",
+    "       bbbbbbbbb     BBBBBBBBBBB",
+    "    bbbbbbbbb    BBBBBBBBBBBBBBB",
+    "  bbbbbbb    BBBBBBBBBBBBBBBBBBB",
+    "bbbb     BBBBBBBBBBBBBBBBBBBBBB ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "     BBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "      BBBBBBBBBBBBBBBBBBBBBBB   ",
+    "       BBBBBBBBBBBBBBBBBBBBB    ",
+    "        BBBBBBBBBBBBBBBBBBB     ",
+    "         BBBBBBBBBBBBBBBBB      ",
+    "           BBBBBBBBBBBBB        ",
+    "              BBBBBBB           "
+  ]
+}

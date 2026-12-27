@@ -1,0 +1,22 @@
+{
+  "code": "TTW",
+  "label": "Tigerair Taiwan",
+  "palette": {
+    "S": "#a8a8a4",
+    "O": "#ffa020"
+  },
+  "rows": [
+    "    SS                    OO    ",
+    "S   SS                    OO    ",
+    "S                               ",
+    "SSS SS SSSS SSSS SSS SSSS SS SSS",
+    "S   SS S  S S  S S      S SS S  ",
+    "S   SS S  S SSSS S   SSSS SS S  ",
+    "S   SS S  S S    S   S  S SS S  ",
+    "SSS SS SSSS SSSS S   SSSS SS S  ",
+    "          S                     ",
+    "       O  O                     ",
+    "       OOOO                     ",
+    "        OO                      "
+  ]
+}

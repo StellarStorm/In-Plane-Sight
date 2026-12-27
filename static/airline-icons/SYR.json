@@ -1,0 +1,32 @@
+{
+  "code": "SYR",
+  "label": "Syrian Airlines",
+  "palette": {
+    "G": "#0aa06c"
+  },
+  "rows": [
+    "           GGGGGGG              ",
+    "         GG       GG            ",
+    "GGG    GG           GG          ",
+    " GGG GGG             GG         ",
+    "   GG GG              GG        ",
+    "    GG GG              G        ",
+    "     GG GG              G       ",
+    "    GGGG                G       ",
+    "   G  GGG                G      ",
+    "   G   GGG               G      ",
+    "   G    GGG              G      ",
+    "   G    GGGGG  GGG       G      ",
+    "   G     GGGGGGGGGGGG    G   GGG",
+    "   G      GGGGGGGGG  GGGGGGGG   ",
+    "   G       GGGGGGGGG         GGG",
+    "    G       GGGGGGGGGGGGGGGGGGG ",
+    "    G        GGGGGGGG       G   ",
+    "     G         GGGGGGGGGGGGGG   ",
+    "     GG          GGGGGGGGGG     ",
+    "      GG             GGGGG      ",
+    "       GG           GG          ",
+    "         GG       GG            ",
+    "           GGGGGGG              "
+  ]
+}

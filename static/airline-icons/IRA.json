@@ -1,0 +1,37 @@
+{
+  "code": "IRA",
+  "label": "Iran Air",
+  "palette": {
+    "B": "#4070d0"
+  },
+  "rows": [
+    "BBBBBB                 B B   BBB",
+    "BBBBBBBBB                   BBBB",
+    "      BBBBBB        B BBBB BBB  ",
+    " BBBBB   BBBBB       BBBBB B BBB",
+    "        B   BBB    B BBBBBB BBBB",
+    " BBBBBBB   B  BBB   BBBBBB BB  B",
+    "        BBB  B  B B BBBBB BBB  B",
+    "   BBBBB  BBBBBB B  BBBBB BBBBBB",
+    "   B     B   BBB BB BBBBB BBB   ",
+    "    BBBBB  BBBBB B  BBBBB  BBBBB",
+    "     BBBBBB  BBB BB BBBBBB  BB  ",
+    "          BBBBBB B  BBBBBBB     ",
+    "             BBBBBB BBBBBBBB    ",
+    "               BB   BBBBBBBB    ",
+    "                B    BBBBBB B   ",
+    "                 B          B   ",
+    "                 B BBBBBBBB B   ",
+    "                  B BBBBBBB B   ",
+    "                  B BBBBBBB B   ",
+    "                  B BBBBBBB B   ",
+    "                 B BBBBBBB B    ",
+    "                 B BBBBBBB B    ",
+    "                BB BBBBBB B     ",
+    "               BB BBBBBB BB     ",
+    "              BB BBBBB  BB      ",
+    "            BBB       BBB       ",
+    "          BBBB   BBBBBB         ",
+    "        BBBBBBBBBBB             "
+  ]
+}

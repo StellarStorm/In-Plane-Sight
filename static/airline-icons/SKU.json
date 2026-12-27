@@ -1,0 +1,22 @@
+{
+  "code": "SKU",
+  "label": "Sky Airline",
+  "palette": {
+    "P": "#7030a8",
+    "G": "#60c868"
+  },
+  "rows": [
+    "  PPPPPP GGGG    PPP PPP     PPP",
+    " PPPPPPPP GGGG   PPP  PPP   PPP ",
+    "PPP    PP  GGG   PPP  PPP   PPP ",
+    "PPP         GGG  PPP   PPP PPP  ",
+    "PPPPP       GGGG PPP   PPP PPP  ",
+    " PPPPPPP     GGGGPPP    PPPPP   ",
+    "   PPPPPP    GGGGPPP    PPPPP   ",
+    "      PPP   GGGG PPP     PPP    ",
+    "P     PPP   GGG  PPP     PPP    ",
+    "PPP   PPP  GGG   PPP     PPP    ",
+    "PPPPPPPP  GGGG   PPP     PPP    ",
+    "  PPPPP  GGGG    PPP     PPP    "
+  ]
+}

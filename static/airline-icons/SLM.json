@@ -1,0 +1,27 @@
+{
+  "code": "SLM",
+  "label": "Surinam Airways",
+  "palette": {
+    "R": "#f04838"
+  },
+  "rows": [
+    "RRRR                         RRR",
+    "  RRRRRR                   RRR  ",
+    "    RRRRRRRRR             RRR   ",
+    "      RRRRRRRRRRRRRRRR   RRR    ",
+    "        RRRRRRRRRRRRR   RRR     ",
+    "          RRRRRRRRRR   RRR      ",
+    "            RRRRRRRR  RRRR      ",
+    "              RRRRRRRRRRR       ",
+    "               RRRRRRRRR        ",
+    "                RRRRRRR         ",
+    "                 RRRRR          ",
+    "              RRRRRRRR          ",
+    "                 RRRR           ",
+    "               RRRR             ",
+    "            RRRRRR              ",
+    "          RRRRR                 ",
+    "        RRRR                    ",
+    "      RRR                       "
+  ]
+}

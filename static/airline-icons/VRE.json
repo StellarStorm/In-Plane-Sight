@@ -1,0 +1,27 @@
+{
+  "code": "VRE",
+  "label": "Air Côte d’Ivoire",
+  "palette": {
+    "G": "#189040",
+    "O": "#f88028",
+    "g": "#a0d840"
+  },
+  "rows": [
+    "                 GGGGGG         ",
+    "               GGGGGGGGGG   OOOO",
+    "              GGGGGGGGGGGOOOO   ",
+    "             GGGGGGGGGGGOOO     ",
+    "             GGGGGGGGGOOOGG gggg",
+    "            GGGGGGGGGOOOGGggg   ",
+    "            GGGGGGGGOOOGGggg    ",
+    "            GGGGGGOOOOGGggGG    ",
+    "O           GGGGGOOOGGGggGGG    ",
+    "O           GGGOOOOGGgggGGGG    ",
+    " O          GOOOOGGGgggGGGGG    ",
+    "  OOO     OOOOOOGGgggGGGGGG     ",
+    "   OOOOOOOOOOGGGggggGGGGGGG     ",
+    "      OOOO   gggggGGGGGGGG      ",
+    "               GGGGGGGGGG       ",
+    "                 GGGGGG         "
+  ]
+}

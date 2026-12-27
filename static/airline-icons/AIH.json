@@ -1,0 +1,42 @@
+{
+  "code": "AIH",
+  "label": "AirZeta",
+  "palette": {
+    "B": "#1040b8",
+    "R": "#e83858"
+  },
+  "rows": [
+    "                     RRRRRRRRRR ",
+    "                    RRRRRRRRRRR ",
+    "                  RRRRRRRRRRR   ",
+    "                 RRRRRRRRRRRR   ",
+    "                RRRRRRRRRRRR    ",
+    "               RRRRRRRRRRRR     ",
+    "              RRRRRRRRRRRR      ",
+    "            RRRRRRRRRRRRR       ",
+    "           RRRRRRRRRRRRR        ",
+    "          RRRRRRRRRRRRRR        ",
+    "         RRRRRRRRRRRRRR         ",
+    "       RRRR             BBBBBBBB",
+    "      RRRRR             BBBBBBB ",
+    "     RRRRRR             BBBBBBB ",
+    "    RRRRRRR             BBBBBB  ",
+    "   RRRRRRRR             BBBBB   ",
+    " RRRRRRRRRR             BBBB    ",
+    "RRRRRRRRRRR             BBBB    ",
+    "                        BBB     ",
+    "                        BB      ",
+    "                       BBB      ",
+    "            BBBBBBBBBBBBB       ",
+    "           BBBBBBBBBBBBB        ",
+    "          BBBBBBBBBBBBBB        ",
+    "        BBBBBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBB          ",
+    "      BBBBBBBBBBBBBBBB          ",
+    "     BBBBBBBBBBBBBBBB           ",
+    "    BBBBBBBBBBBBBBBB            ",
+    "   BBBBBBBBBBBBBBBB             ",
+    "  BBBBBBBBBBBBBBBBB             ",
+    " BBBBBBBBBBBBBBBBB              "
+  ]
+}

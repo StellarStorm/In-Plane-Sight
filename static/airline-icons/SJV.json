@@ -1,0 +1,30 @@
+{
+  "code": "SJV",
+  "label": "Super Air Jet",
+  "palette": {
+    "O": "#e0a870"
+  },
+  "rows": [
+    "           OOOOOOOOOOOOOOOOOOOOO",
+    "         OOOOOOOOOOOOOOOOOOOOOOO",
+    "       OOOOOOOOOOOOOOOOOOOOOOOO ",
+    "       OOOOOOOOOOOOOOOOOOOOOOOO ",
+    "      OOOOOOOOOOOOOOOOOOOOOOOO  ",
+    "     OOOOOOOOOOOOOOOOOOOOOOO    ",
+    "     OOOOOOO                    ",
+    "     OOOOOOOO                   ",
+    "    OOOOOOOOOOOOOOOOOOOOOOO     ",
+    "    OOOOOOOOOOOOOOOOOOOOOOOOO   ",
+    "    OOOOOOOOOO  OOOOOOOOOOOOO   ",
+    "     OOOOOOOOO  OOOOOOOOOOOOO   ",
+    "     OOOOOOOOO  OOOOOOOOOOOOO   ",
+    "                     OOOOOOOO   ",
+    "                     OOOOOOO    ",
+    "    OOOOOOOOO  OOOOOOOOOOOOO    ",
+    "  OOOOOOOOOOO  OOOOOOOOOOOOO    ",
+    "  OOOOOOOOOO  OOOOOOOOOOOOO     ",
+    " OOOOOOOOOOOOOOOOOOOOOOOOOO     ",
+    " OOOOOOOOOOOOOOOOOOOOOOOOO      ",
+    "OOOOOOOOOOOOOOOOOOOOOOOOO       "
+  ]
+}

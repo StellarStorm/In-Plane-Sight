@@ -1,0 +1,26 @@
+{
+  "code": "AHK",
+  "label": "Air Hong Kong",
+  "palette": {
+    "R": "#e01c3c"
+  },
+  "rows": [
+    "    R                          ",
+    "                               ",
+    "RRR R RR                       ",
+    "  R R R                        ",
+    "RRR R R                        ",
+    "R R R R                        ",
+    "RRR R R                        ",
+    "                               ",
+    "R R             R              ",
+    "R R             R              ",
+    "R R RRR RRR RRR R R RRR RRR RRR",
+    "RRR R R R R R R R R R R R R R R",
+    "R R R R R R R R RR  R R R R R R",
+    "R R R R R R R R R R R R R R R R",
+    "R R RRR R R RRR R R RRR R R RRR",
+    "              R               R",
+    "            RRR             RRR"
+  ]
+}

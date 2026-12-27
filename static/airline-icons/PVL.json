@@ -1,0 +1,38 @@
+{
+  "code": "PVL",
+  "label": "PAL Airlines",
+  "palette": {
+    "O": "#ffa810"
+  },
+  "rows": [
+    "O                          ",
+    " OO                        ",
+    "  OOO                      ",
+    "   OOOO                    ",
+    "    OOOO                   ",
+    "     OOOOO                 ",
+    "      OOOOOO               ",
+    "       OOOOOOO             ",
+    "        OOOOOOOO        OOO",
+    "         OOOOOOOOOOOOOOOOOO",
+    "          OOOOOOOOOOOOOOOO ",
+    "           OOOOOOOOOOOOOO  ",
+    "           OOOOOOOOOOOOO   ",
+    "            OOOOOOOOOOO    ",
+    "            OOOOOOOOOO     ",
+    "            OOOOOOOOO      ",
+    "            OOOOOOOO       ",
+    "            OOOOOOO        ",
+    "           OOOOOOO         ",
+    "           OOOOOO          ",
+    "          OOOOOO           ",
+    "          OOOOO            ",
+    "         OOOOO             ",
+    "         OOOO              ",
+    "        OOOO               ",
+    "        OOO                ",
+    "       OOO                 ",
+    "       OO                  ",
+    "      OO                   "
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "IAW",
+  "label": "Iraqi Airways",
+  "palette": {
+    "G": "#2a9a20"
+  },
+  "rows": [
+    "         GGGGGGGGGGGGGGG       ",
+    "      GGGGGGGGGGGGGGGGGGGGGGGGG",
+    "     GGGGGGGGGGGGGGGG          ",
+    "     GGGGGGGGGGGGG             ",
+    "      GGGGGGGGGG               ",
+    "        GGGGGGGGGGGGG          ",
+    "   GGGGGGGGGGGGGGGGGGGGGGGGG   ",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGG  ",
+    "          GGGGGGG              ",
+    "          GGGGGG               ",
+    "          GGGGGGGGG            ",
+    "           GGGGGGGGGGGGGG      "
+  ]
+}

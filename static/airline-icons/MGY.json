@@ -1,0 +1,29 @@
+{
+  "code": "MGY",
+  "label": "Air Madagascar",
+  "palette": {
+    "G": "#009953"
+  },
+  "rows": [
+    "            GGGGGGGG            ",
+    "             GGGGGG             ",
+    "       GGGG  GGGGGG  GGGG       ",
+    "      GGGGG   GGGG   GGGGG      ",
+    "       GGGGG  GGGG  GGGGG       ",
+    "        GGGG  GGGG  GGGG        ",
+    "   GGG   GGGG GGGG GGGG   GGG   ",
+    "  GGGGGG  GGG GGGG GGG  GGGGGG  ",
+    " GGGGGGGG  GG  GG  GG  GGGGGGGG ",
+    "    GGGGGG   G GG G   GGGGGG    ",
+    "      GGGGG  G GG G  GGGGG      ",
+    "        GGG   GGGG   GGG        ",
+    " GGGG      GG  GG  GG      GGGG ",
+    "GGGGGGGG     G GG G     GGGGGGGG",
+    "GGGGGGGGGGG   GGGG   GGGGGGGGGGG",
+    "GG         GG GGGG GG         GG",
+    "G             GGGG             G",
+    "             GGGGGG             ",
+    "             GGGGGG             ",
+    "              GGGG              "
+  ]
+}

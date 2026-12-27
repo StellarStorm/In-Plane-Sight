@@ -1,0 +1,35 @@
+{
+  "code": "ALK",
+  "label": "SriLankan Airlines",
+  "palette": {
+    "R": "#e80828",
+    "G": "#009a48",
+    "O": "#ff5010"
+  },
+  "rows": [
+    "                               R",
+    "                             RR ",
+    "                             RR ",
+    "                             RR ",
+    "                            RRR ",
+    "                           RRR  ",
+    "                        RRRRR   ",
+    "                     RRRRRRR    ",
+    "                 GGG RRRRR      ",
+    "                GGG RRRR O      ",
+    "               GGG RRRRR O      ",
+    "               GGG RRRRR O      ",
+    "              GGG RRRRR OO      ",
+    "             GGG RRRRRR OO      ",
+    "             GGG RRRRRR OO      ",
+    "            GGG RRRRRR OOO      ",
+    "           GGGG RRRRRR OOO      ",
+    "         GGGG RRRRRRR OOO       ",
+    "        GGGG RRRRRRR OOOO       ",
+    "     GGGGG RRRRRRRR OOOO        ",
+    "         RRRRRRRR OOOOO         ",
+    "       RRRRRRRR   OOO           ",
+    "    RRRRRRRRR                   ",
+    "RRRRRRRR                        "
+  ]
+}

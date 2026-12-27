@@ -1,0 +1,42 @@
+{
+  "code": "SNJ",
+  "label": "Solaseed Air",
+  "palette": {
+    "L": "#c8e000",
+    "G": "#60b828"
+  },
+  "rows": [
+    "                 LLLL      ",
+    "               LLLLLLLL    ",
+    "               LLLLLLLL    ",
+    "              LLLLLLLLLL   ",
+    "              LLLLLLLLLL   ",
+    "              LLLLLLLLLL   ",
+    "              LLLLLLLLLL   ",
+    "               LLLLLLLL    ",
+    "                LLLLLL     ",
+    "                  LL       ",
+    "  GG                       ",
+    " GGGG                      ",
+    "GGGGGG                     ",
+    "GGGGGG               LLLL  ",
+    "GGGGGG              LLLLLL ",
+    " GGGG              LLLLLLLL",
+    "                   LLLLLLLL",
+    "                  LLLLLLLLL",
+    "                  LLLLLLLLL",
+    "                  LLLLLLLL ",
+    "                 LLLLLLLLL ",
+    "                 LLLLLLLL  ",
+    "GGGG            LLLLLLLLL  ",
+    "GGGGG           LLLLLLLL   ",
+    "GGGGG          LLLLLLLLL   ",
+    "GGGGGG        LLLLLLLLL    ",
+    " GGGGG       LLLLLLLLL     ",
+    " GGGGGG    LLLLLLLLLL      ",
+    "  GGGGGGGLLLLLLLLLLL       ",
+    "   LLLLLLLLLLLLLLL         ",
+    "    LLLLLLLLLLLL           ",
+    "       LLLLLL              "
+  ]
+}

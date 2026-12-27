@@ -1,0 +1,41 @@
+{
+  "code": "LGL",
+  "label": "Luxair",
+  "palette": {
+    "B": "#00a4e8"
+  },
+  "rows": [
+    "            BBBBBBBB            ",
+    "         BBBBBBBBBBBBBB         ",
+    "       BBBBB        BBBBB       ",
+    "      BBBB        BB  BBBB      ",
+    "     BBB         BB     BBB     ",
+    "    BBB         BBB      BBB    ",
+    "   BBB          BBB       BBB   ",
+    "  BBB          BBB         BBB  ",
+    "  BB          BBBB          BB  ",
+    " BBB         BBBBB          BBB ",
+    " BB         BBBBBB           BB ",
+    " BB         BBBBB            BB ",
+    "BB         BBBBBB             BB",
+    "BB        BBBBBBB             BB",
+    "BB       BBBBBBBB             BB",
+    "BB      BBBBBBBBB             BB",
+    "BB      BBBBBBBBB             BB",
+    "BB     BBBBBBBBBB             BB",
+    "BB    BBBBBBBBBBBB            BB",
+    "BB   BBBBBBBBBBBBBBBB         BB",
+    " BB BBBBBBBBBBBBBBBBBBBBB    BB ",
+    " BB BBBBBBBBBBBBBBBBBBBBBBBB BB ",
+    " BBB                        BBB ",
+    "  BB                        BB  ",
+    "  BBB                      BBB  ",
+    "   BBB                    BBB   ",
+    "    BBB                  BBB    ",
+    "     BBB                BBB     ",
+    "      BBBB            BBBB      ",
+    "       BBBBB        BBBBB       ",
+    "         BBBBBBBBBBBBBB         ",
+    "            BBBBBBBB            "
+  ]
+}

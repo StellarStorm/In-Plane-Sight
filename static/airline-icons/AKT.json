@@ -1,0 +1,38 @@
+{
+  "code": "AKT",
+  "label": "Canadian North",
+  "palette": {
+    "S": "#b0bcc6"
+  },
+  "rows": [
+    "                  SSS           ",
+    "              SSSSSSS           ",
+    "              SSSSSSS           ",
+    "              SSSSSSS           ",
+    "              SSSSSS            ",
+    "              SSSSSS            ",
+    "             SSSSSSS            ",
+    "                                ",
+    "                                ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    " SSSSSSSSSSSSSSSSSSSSSSSSSSSSSS ",
+    " SSSSSSSSSSSSSSSSSSS            ",
+    "  SSSSS                         ",
+    "               SSSSS            ",
+    "           SSSSSSSSS            ",
+    "          SSSSSSSSSS            ",
+    "         SSSSSSSSSSS            ",
+    "        SSSSSSSSSSSSS           ",
+    "        SSSSSSSSSSSSS           ",
+    "       SSSSSSSSSSSSSS           ",
+    "       SSSSSSSSSSSSSS           ",
+    "      SSSSSSS SSSSSSS           ",
+    "      SSSSSSS SSSSSSS           ",
+    "     SSSSSSS   SSSSSSS          ",
+    "     SSSSSSS   SSSSSSS          ",
+    "    SSSSSSS    SSSSSSS          ",
+    "   SSSSSSSS    SSSSSSS          ",
+    "   SSSSSSS     SSSSSSS          ",
+    "  SSSSSSSS     SSSSSSS          "
+  ]
+}

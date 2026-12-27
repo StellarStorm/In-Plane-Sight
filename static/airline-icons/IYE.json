@@ -1,0 +1,27 @@
+{
+  "code": "IYE",
+  "label": "Yemenia",
+  "palette": {
+    "B": "#2450b0",
+    "R": "#f02040"
+  },
+  "rows": [
+    "           BBBBBBBBBB           ",
+    "       BBBB          BBBB       ",
+    "     BB                  BB     ",
+    "   BB           RRR        BB   ",
+    "  B           RRR            B  ",
+    " B           RRR              B ",
+    "BB      BBB RRR BB            BB",
+    "B    BBBBBB RRR BBBB BBBBB     B",
+    "B    BBB    RRR BBBBB          B",
+    "B    BBBBBB RRR BBBB BBBB      B",
+    "BB      BBB RRRR B            BB",
+    " B           RRRRR            B ",
+    "  B           RRRRRR      R  B  ",
+    "   BB            RRRRRRRRR BB   ",
+    "     BB                  BB     ",
+    "       BBBB          BBBB       ",
+    "           BBBBBBBBBB           "
+  ]
+}

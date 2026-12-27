@@ -1,0 +1,19 @@
+{
+  "code": "ENT",
+  "label": "Enter Air",
+  "palette": {
+    "B": "#10a4e8",
+    "S": "#a8b0b8"
+  },
+  "rows": [
+    "           B                   ",
+    "           B                   ",
+    " BB  BBB  BBB  BB  B B     S   ",
+    "B  B B  B  B  B  B BB          ",
+    "B  B B  B  B  B  B B   SSS S SS",
+    "BBBB B  B  B  BBBB B     S S S ",
+    "B    B  B  B  B    B   SSS S S ",
+    "B  B B  B  B  B  B B   S S S S ",
+    " BB  B  B  BB  BB  B   SSS S S "
+  ]
+}

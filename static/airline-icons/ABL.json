@@ -1,0 +1,22 @@
+{
+  "code": "ABL",
+  "label": "Air Busan",
+  "palette": {
+    "B": "#2850c8"
+  },
+  "rows": [
+    "        BBBBBB                  ",
+    "          BB BB                 ",
+    "           BB BBB BBBB         B",
+    "B     BBBB  B  BBBB  BBBB     BB",
+    " BBBBBB  BBBB  B       BBBBBBB  ",
+    "            B B          BBB    ",
+    "                                ",
+    "                                ",
+    " B  B BB   BB  B B BBB  B  B  B ",
+    "B B B B B  B B B B B   B B BB B ",
+    "BBB B BB   BB  B B BBB BBB B BB ",
+    "B B B B B  B B B B   B B B B  B ",
+    "B B B B B  BB  BBB BBB B B B  B "
+  ]
+}

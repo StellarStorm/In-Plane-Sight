@@ -1,0 +1,42 @@
+{
+  "code": "CCM",
+  "label": "Air Corsica",
+  "palette": {
+    "B": "#0a84c4",
+    "b": "#0a5a94"
+  },
+  "rows": [
+    "         BBBBBBB  ",
+    "       BBBBBBBBBB ",
+    "     BBBBBBBBBBBBB",
+    "     BBBBBBBBBBBBB",
+    "        BBBBBBBBBB",
+    "          BBBBBBBB",
+    "            BBBBBB",
+    "             BBBBB",
+    "   BBBB       BBB ",
+    "   BBBBBB       B ",
+    "   BBBBBBBB       ",
+    "  B  BBBBBBBB     ",
+    " BBBBBBBBBBBBBB   ",
+    " BBBBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBB  ",
+    "  BBBBBBBBBBBBBB  ",
+    " BBBBBBBBBBBBBB   ",
+    "  BBBBBBBBBBBBB   ",
+    " BBBBBBBBBBBBBB   ",
+    "  BBBBBBBBBBBBB   ",
+    "  BBBBBBBBBBBB    ",
+    "  BBBBBBBBBBBB    ",
+    "   BBBBbbbbbBB    ",
+    "        bBBBB     ",
+    "         BBBB     ",
+    "          BBB     ",
+    "          BBB     ",
+    "           BB     ",
+    "           B      ",
+    "           B      ",
+    "           B      "
+  ]
+}

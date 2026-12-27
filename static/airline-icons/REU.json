@@ -1,0 +1,38 @@
+{
+  "code": "REU",
+  "label": "Air Austral",
+  "palette": {
+    "L": "#30b8e8",
+    "M": "#0a78c4",
+    "D": "#3048a0"
+  },
+  "rows": [
+    "                          LLLLL ",
+    " LL                     LLLLLLLL",
+    "LLLLL                LLLLLLLLLLL",
+    "LLLLLLLL          MMLLLLLLLLLLLL",
+    " LLLLLLLLL     MMMMMLLLLLLLLLLL ",
+    " LLLLLLLLLMM   MMMMMLLLL  LLLLL ",
+    " LLLLLLLLMMMMMM  MMML     LLLL  ",
+    "  LLLLLLMMMMMMMMM        LLLLL  ",
+    "  LLLLL MMMMMMMMMMM     LLLLL   ",
+    "   LLLMM  MMMMMMMMMMMM  LLLL    ",
+    "   LLMMMM   MMMMMMMMMMMM  LL    ",
+    "   LMMMMMM    MMMMMMMMMMMD      ",
+    "    MMMMMM       MMMMMMMDDDDDD  ",
+    "    MMMMMMM        MMMMDDDDDD   ",
+    "     MMMMMMM         MDDDDDD    ",
+    "      MMMMMMM       DDDDDDDD    ",
+    "      MMMMMMM      DDDD         ",
+    "       MMMMMMM     DDD          ",
+    "       MMMMMMMM   DDDD          ",
+    "        MMMMMMMM  DDD           ",
+    "         MMMMMMMD               ",
+    "         MMMMMMDDD              ",
+    "          MMMMDDDDD             ",
+    "           MMDDDDDDDD           ",
+    "            DDDDDDDD            ",
+    "             DDDDDD             ",
+    "              DDDD              "
+  ]
+}

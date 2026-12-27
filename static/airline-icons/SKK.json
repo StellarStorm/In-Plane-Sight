@@ -1,0 +1,29 @@
+{
+  "code": "SKK",
+  "label": "ASKY Airlines",
+  "palette": {
+    "R": "#b86850",
+    "O": "#ffc010"
+  },
+  "rows": [
+    "                RR             ",
+    "             RRRRRRRRR OOOOOO  ",
+    "            RRRRRRRRRRR     OO ",
+    "        OO RRRRRRRRRRRR      OO",
+    "      OO   RRRRRRRRRRRRR      O",
+    "    OO     RRRRRRRRRRRRR      O",
+    "  OO       RRRRRRRRRRRRRR    OO",
+    "OO          RRRRRRRRRRRRRRRR   ",
+    "             RRRRRRRRRRRRRR    ",
+    "                RRRRRRRRRR     ",
+    "                RRRRRRRRR      ",
+    "                 RRRRRRRR      ",
+    "                 RRRRRRRR      ",
+    "                 RRRRRRR       ",
+    "                 RRRRRR   R    ",
+    "                  RRRRR  R     ",
+    "                  RRRR   R     ",
+    "                   RRR         ",
+    "                   RR          "
+  ]
+}

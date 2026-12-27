@@ -1,0 +1,41 @@
+{
+  "code": "LAM",
+  "label": "LAM Mozambique Airlines",
+  "palette": {
+    "R": "#e81038"
+  },
+  "rows": [
+    "             R                 ",
+    "           RRR                 ",
+    "           RRR                 ",
+    "         R  RR                 ",
+    "        RRR RR                 ",
+    "        RRR RRR                ",
+    "      RR RRR RR                ",
+    "      RR RRR RR                ",
+    "     RRR  RR RR                ",
+    "          RRR R                ",
+    "    RRRRRRRRR RR               ",
+    "    RRRRRRRRR  R               ",
+    "    RR         R               ",
+    "       RRRRRRRRR               ",
+    "     RRRRRRRRRRR               ",
+    "    R RRR    RRR               ",
+    "    RR  RR  RRRRR              ",
+    "     RR  RR RRRRR              ",
+    "     RRR  RRRRRRR    RRRR      ",
+    "    RRRR   RRRRRRRRRRRRRRR     ",
+    "        RRRRRRRRRRRRRRRR       ",
+    "RRRRRRRRRRRRRRRRRRRRRRR        ",
+    "RRRRRR   RRRRRRRRRRRR          ",
+    "       RRRR  RRRRRRRRR         ",
+    " RRR  RRRRRRRRRRRRRRRRRR       ",
+    " R  RRRRRRRRRRRRRRRRRRRRR      ",
+    "   R       RRR   R  R RR RR    ",
+    "    RRR  RRR   R RR  RR  RRR   ",
+    "    RR  RR   RRRR RR R  R RRR  ",
+    "      RRR   RRRRR RRRR RRR RRRR",
+    "               RR  RR RR RR R  ",
+    "                RR R RR        "
+  ]
+}

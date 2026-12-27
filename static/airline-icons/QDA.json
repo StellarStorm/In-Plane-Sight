@@ -1,0 +1,36 @@
+{
+  "code": "QDA",
+  "label": "Qingdao Airlines",
+  "palette": {
+    "R": "#e01838",
+    "Y": "#ffd800",
+    "O": "#f07820"
+  },
+  "rows": [
+    "            RRR  RRR            ",
+    "           RRRRRRRRRR           ",
+    "           RRRRRRRRRR           ",
+    "          RRRRRRRRRRRR          ",
+    "          RRRRRRRRRRRR          ",
+    "         RRRRRRRRRRRRRR         ",
+    "    RRRR RRRRRRRRRRRRRR RRRR    ",
+    "   RRRRRR RRRYRYYRYRRR RRRRRR   ",
+    "   RRRRRRR RRRYRRYRRR RRRRRRR   ",
+    "RRRRRRRRRRR YRRYYRRY RRRRRRRRRRR",
+    "RRRRRRRRRRRR OOOOOO RRRRRRRRRRRR",
+    "RRRRRRRRRRRRR OOOO RRRRRRRRRRRRR",
+    "RRRRRRRRRRRRR OOOO RRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRR OO RRRRRRRRRRRRRR",
+    " RRRRRRRRRRR        RRRRRRRRRRR ",
+    " RRRRRRRRRR RRR  RRR RRRRRRRRRR ",
+    "  RRRRRRRR RRRR  RRRR RRRRRRRR  ",
+    "  RRRRRRRR RRRRRRRRRR RRRRRRRR  ",
+    "   RRRRRR RRRRRRRRRRRR RRRRRR   ",
+    "    RRRRR RRRRRRRRRRRR RRRRR    ",
+    "     RRRR RRRRRRRRRRRR RRRR     ",
+    "     RRR RRRRRRRRRRRRRR RRR     ",
+    "       R RRRRRRRRRRRRRR R       ",
+    "         RRRR      RRRR         ",
+    "         RRR        RRR         "
+  ]
+}

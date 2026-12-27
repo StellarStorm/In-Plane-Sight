@@ -1,0 +1,43 @@
+{
+  "code": "WFL",
+  "label": "World2Fly",
+  "palette": {
+    "R": "#e03828",
+    "C": "#10e8e8",
+    "B": "#6ca0ff"
+  },
+  "rows": [
+    "           CCC       ",
+    "           CCCCC     ",
+    "  RRRRRR   CCCCCCC   ",
+    " RRRRRRRR  CCCCCCCC  ",
+    "RRRRRRRRRR CCCCCCCC  ",
+    "RRRRRRRRRR CCCCCCCCC ",
+    "RRRRRRRRRR CCCCCCCCCC",
+    "RRRRRRRRRR CCCCCCCCCC",
+    "RRRRRRRRRR CCCCCCCCCC",
+    " RRRRRRRR  CCCCCCCCCC",
+    "  RRRRRR   CCCCCCCCCC",
+    "           CCCCCCCCCC",
+    "           CCCCCCCCCC",
+    "           CCCCCCCCCC",
+    "           CCCCCCCCCC",
+    "           CCCCCCCCC ",
+    "           CCCCCCCC  ",
+    "           CCCCCCCC  ",
+    "           CCCCCCC   ",
+    "           CCCCC     ",
+    "           CCC       ",
+    "                     ",
+    "       BBBBBBBBBBBBBB",
+    "     BBBBBBBBBBBBBBBB",
+    "   BBBBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBBBBB",
+    " BBBBBBBBBBBBBBBBBBBB",
+    " BBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBBB"
+  ]
+}

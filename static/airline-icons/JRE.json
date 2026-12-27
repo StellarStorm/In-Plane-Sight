@@ -1,0 +1,41 @@
+{
+  "code": "JRE",
+  "label": "flyExclusive",
+  "palette": {
+    "W": "#f0f0f0"
+  },
+  "rows": [
+    "               WWW              ",
+    "              WWW               ",
+    "        WW    WW       W        ",
+    "       WWW   WW      WWWWW      ",
+    "       WWW  WW     WWWWW        ",
+    "       WW  WW    WWWW           ",
+    "   W   WW  W   WW               ",
+    "   W   WW W         WWWWWWWWW   ",
+    "  WWW  WWW             WWWWWWW  ",
+    "   WW  W               W   WWW  ",
+    "   WW  W                W       ",
+    "    WW W                 WW     ",
+    "    WW                    WW    ",
+    "     W                     WW   ",
+    "W    W                      WWW ",
+    "WW    W                  W   WWW",
+    "WWW   W                  W    WW",
+    " WWW                      W    W",
+    "   WW                     W     ",
+    "    WW                    WW    ",
+    "     WW                 W WW    ",
+    "       W                W  WW   ",
+    "  WWW   W               W  WW   ",
+    "  WWWWWWW             WWW  WWW  ",
+    "   WWWWWWWWW         W WW   W   ",
+    "               WW   W  WW   W   ",
+    "           WWWW    WW  WW       ",
+    "        WWWWW     WW  WWW       ",
+    "      WWWWW      WW   WWW       ",
+    "        W       WW    WW        ",
+    "               WWW              ",
+    "              WWW               "
+  ]
+}

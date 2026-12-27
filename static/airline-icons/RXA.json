@@ -1,0 +1,20 @@
+{
+  "code": "RXA",
+  "label": "Rex Airlines",
+  "palette": {
+    "B": "#1068b8",
+    "O": "#f88020"
+  },
+  "rows": [
+    "       BBB     OO               ",
+    "     BBB B BBB  OOO             ",
+    "    BB    B  B    OOO     OO    ",
+    "BB BB    B  BB      OO  OOO     ",
+    " BBB     BBBB         OOO       ",
+    " BB      B           OOOOO      ",
+    "BB       BB      B OOO   OO   OO",
+    "BB        BBBBBBB OO      OO  OO",
+    "B           BBBB           OO   ",
+    "                            O   "
+  ]
+}

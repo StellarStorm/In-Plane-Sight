@@ -1,0 +1,41 @@
+{
+  "code": "ASV",
+  "label": "Air Seoul",
+  "palette": {
+    "S": "#b8b8b0",
+    "C": "#20b898",
+    "c": "#008474"
+  },
+  "rows": [
+    "        CCCCCC                  ",
+    "       CCCCCCC                  ",
+    "       CCCCCCC                  ",
+    "      CCCCCCCCC                 ",
+    "      CCCCCCCCC                 ",
+    "      CCCCCCCCC                 ",
+    "     CCCCC CCCCC                ",
+    "     CCCCC CCCCC                ",
+    "     CCCCC CCCCCC SSSSSS        ",
+    "    CCCCC   CCCccSSSSSSSSSS     ",
+    "    CCCCC   CCcccSSSSSSSSSSS    ",
+    "   CCCCCC   CcccccSSSSSSSSSSS   ",
+    "   CCCCC    ScccccSSSSSSSSSSSS  ",
+    "   CCCCC   SScccccSS  SSSSSSSSS ",
+    "  CCCCCC   SScccccC     SSSSSSS ",
+    "  CCCCC    SSScccCC      SSSSSS ",
+    " CCCCCC   SSSSccCCCC      SSSSSS",
+    " CCCCCC   SSSSccCCCC      SSSSSS",
+    " CCCCC    SSSSSCCCCC       SSSSS",
+    "CCCCCC    SSSSSCCCCCC      SSSSS",
+    "          SSSSSS          SSSSSS",
+    "          SSSSSS          SSSSSS",
+    "           SSSSSS        SSSSSS ",
+    "           SSSSSSS      SSSSSSS ",
+    "           SSSSSSSSS  SSSSSSSSS ",
+    "            SSSSSSSSSSSSSSSSSS  ",
+    "             SSSSSSSSSSSSSSSS   ",
+    "              SSSSSSSSSSSSSS    ",
+    "               SSSSSSSSSSSS     ",
+    "                  SSSSSS        "
+  ]
+}

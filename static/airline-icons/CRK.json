@@ -1,0 +1,39 @@
+{
+  "code": "CRK",
+  "label": "Hong Kong Airlines",
+  "palette": {
+    "R": "#e82030"
+  },
+  "rows": [
+    "               RR               ",
+    "               RR               ",
+    "               RR               ",
+    "               RR               ",
+    "              RRRR              ",
+    "              RRRR              ",
+    "              RRRR              ",
+    "             RRRRRR             ",
+    "             RRRRRR             ",
+    "  RRRR      RRRRRRRR      RRRR  ",
+    "RRRRRRRR  R RRRRRRRR R  RRRRRRRR",
+    "  RRRRRR  R RRRRRRRR R  RRRRRR  ",
+    "  RRRRRRR R RRRRRRRR R RRRRRRR  ",
+    "   RRRRRR R RRR  RRR R RRRRRR   ",
+    "   RRRRRR R RRR  RRR R RRRRRR   ",
+    "   RRRRRRR R  RRRR  R RRRRRRR   ",
+    "    RRRRRR  RR    RR  RRRRRR    ",
+    "     RRRRRRR  RRRR  RRRRRRR     ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "              R  R              ",
+    "         RRRR  RR  RRRR         ",
+    "        RRR RRR  RRR RRR        ",
+    "       RRR R RRRRRR R RRR       ",
+    "      RRRR  RRR  RRR  RRRR      ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "     RRRRRRRR      RRRRRRRR     ",
+    "     RRRRRRRR      RRRRRRRR     ",
+    "   RRRRRRRRR        RRRRRRRRR   ",
+    "    RRRRRR            RRRRRR    "
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "code": "TGZ",
+  "label": "Georgian Airways",
+  "palette": {
+    "R": "#f03848",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "RRRRRRRRRRRRRRRRRRRRR           ",
+    " RRRRRRRRRRRRRRRRRRRRR          ",
+    " RRRRRRRRRRRRRRRRRRRRR          ",
+    "  RRRRRRRRRRRRRWWWWRRRR         ",
+    "  RRRRRRRRRRWWRWWWRRRRRR        ",
+    "   RRRRRRRRWWWRWWRWWWWRR        ",
+    "    RRRRRRRWWWRWRWWWWWRRR       ",
+    "    RRRRRRWRWWRWRWRRRWWRR       ",
+    "     RRRRRWRWWWRRRWWWRWRRR      ",
+    "     RRRRRWWRRRRRRRWWWRRRRR     ",
+    "      RRRRWWWWWWRWWRWWWRRRR     ",
+    "       RRRWWWWWRWRWWRWWRRRRR    ",
+    "       RRRRRRRRWWRWWRWRRRRRR    ",
+    "        RRRWWWWWWRWWRWRRRRRRR   ",
+    "        RRRRWWWRRWWWRRRRRRRRRR  ",
+    "         RRRRRRWWWWRRRRRRRRRRR  ",
+    "          RRRRRRRRRRRRRRRRRRRRR ",
+    "          RRRRRRRRRRRRRRRRRRRRR ",
+    "           RRRRRRRRRRRRRRRRRRRRR"
+  ]
+}

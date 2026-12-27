@@ -1,0 +1,33 @@
+{
+  "code": "SKY",
+  "label": "Skymark Airlines",
+  "palette": {
+    "D": "#d8a010",
+    "Y": "#ffe000",
+    "B": "#3050c0"
+  },
+  "rows": [
+    "            D                ",
+    "            D                ",
+    "           DD                ",
+    "           DD                ",
+    "          DDD                ",
+    "         DDDD                ",
+    "         DDDD                ",
+    "        DDDDD                ",
+    "DDDDDDDDDDDDDDDDDDDDDDBBBBBBB",
+    "DDDDDDDDDDDDDDDDDDYYYBBBBBBBB",
+    "  DDDDDDDDDDDDDYYYYBBBBBBBBB ",
+    "   DDDDDDDDDDYYYYBBBBBBBBBBB ",
+    "    DDDDDDDYYYYYBBBBBBBBBBB  ",
+    "     DDDDYYYYYBBBBBBBBBBBBB  ",
+    "     DDDYYYYYYBBBBBBBBBBBB   ",
+    "    DDDYYYYYYYBBBBBBBBBBBB   ",
+    "    DYYYYYYYYYBBBBBBBBBBB    ",
+    "   DYYYYBBYYYYBBBBBBBBBBB    ",
+    "   YYYBBBBBYYYYBBBBBBBBBB    ",
+    "  YYYBBBBBBBYYYBBBBBBBBB     ",
+    "  YBBBBBBBBBBYYBBBBBBBBB     ",
+    "  BBBBBBBBBBBBYBBBBBBBB      "
+  ]
+}

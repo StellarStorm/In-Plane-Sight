@@ -1,0 +1,34 @@
+{
+  "code": "LYM",
+  "label": "Key Lime Air",
+  "palette": {
+    "G": "#3c9a44",
+    "L": "#a8d830"
+  },
+  "rows": [
+    "G                              ",
+    " GG                            ",
+    "  GG                           ",
+    "   GG L                        ",
+    "   GGG L                       ",
+    "   GGG LL                      ",
+    "    GGG LLL                    ",
+    "    GGGG LLL                   ",
+    "    GGGGG LLLL                 ",
+    "     GGGGG LLLL                ",
+    "     GGGGGG LLLLL              ",
+    "     GGGGGGG LLLLL             ",
+    "      GGGGGGG LLLLLL           ",
+    "      GGGGGGGG LLLLLL          ",
+    "      GGGGGGGGG LLLLLLL        ",
+    "       GGGGGGGGG LLLLLLL       ",
+    "       GGGGGGGGGG LLLLLLLL     ",
+    "        GGGGGGGGGG  LLLLLLL    ",
+    "        GGGGGGGGGGGG  LLLLLLL  ",
+    "         GGGGGGGGGGGGG   LLLLL ",
+    "          GGGGGGGGGGGGGGG   LLL",
+    "           GGGGGGGGGGGGGGGGGGG ",
+    "             GGGGGGGGGGGGGGG   ",
+    "                GGGGGGGG       "
+  ]
+}

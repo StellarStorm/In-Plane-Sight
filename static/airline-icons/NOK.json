@@ -1,0 +1,43 @@
+{
+  "code": "NOK",
+  "label": "Nok Air",
+  "palette": {
+    "W": "#e8e8e8",
+    "Y": "#ffcc10",
+    "R": "#f02028"
+  },
+  "rows": [
+    "            WWWWWWWW            ",
+    "         WWWW      WWWW         ",
+    "       WWW            WWW       ",
+    "      WW                WW      ",
+    "     WW                  WW     ",
+    "    W           YY         W    ",
+    "   WW          YYYY        WW   ",
+    "  WW         YYYYYYY        WW  ",
+    "  W         YYYYYYYY         W  ",
+    " WW        YYYYYY YYY        WW ",
+    " W        YYYYYYYYYYY         W ",
+    " W       YYYYYYYYYYYY         W ",
+    "WW       YYYYYYYYYYYYY        WW",
+    "W        YYYYYYYYYYYYY         W",
+    "W          YY        YY        W",
+    "W          YY  RRRR  YY        W",
+    "W          Y  RRRR YYY         W",
+    "W          Y  RR YYYY          W",
+    "W          YYYYYYYY            W",
+    "WW         YYYYY              WW",
+    " W                  Y         W ",
+    " W                  Y Y       W ",
+    " WW     YYY   YYY   Y Y      WW ",
+    "  W     Y Y   Y Y   YY       W  ",
+    "  WW    Y Y   Y Y   Y Y     WW  ",
+    "   WW   Y Y   YYY   Y  Y   WW   ",
+    "    W                      W    ",
+    "     WW                  WW     ",
+    "      WW                WW      ",
+    "       WWW            WWW       ",
+    "         WWWW      WWWW         ",
+    "            WWWWWWWW            "
+  ]
+}

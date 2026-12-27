@@ -1,0 +1,37 @@
+{
+  "code": "UGD",
+  "label": "Uganda Airlines",
+  "palette": {
+    "Y": "#ffd028",
+    "C": "#707888",
+    "R": "#e83028",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                        CCCCCCCC",
+    "                       CCCCCCCC ",
+    "                      CCCCCYYYY ",
+    "                     CYYYYYYYYY ",
+    "                    YYYYYYYYYY  ",
+    "                   YYYYYYYYYYY  ",
+    "                  YYYYYYYYYYYY  ",
+    "                 YYYYYYYYRRRR   ",
+    "                YYYYYRRRRRRRR   ",
+    "               YYYRRRRRRRRRRR   ",
+    "              YYRWWWWRRRRRRR    ",
+    "             YRRWWYYWWRRRRRR    ",
+    "            YRRWW  WWWWRRCCC    ",
+    "           RRRRWWW WWWWCCCC     ",
+    "          RRRRRWWW   RWCCCC     ",
+    "         RRRRRRWWWW  RWCCCC     ",
+    "        RRRRRCCWWWW WWWCCC      ",
+    "       RRRRRCCCCWWW WWCCYY      ",
+    "      RRRRCCCCCCCWWWWYYYY       ",
+    "     RRRRCCCCCCCYYYYYYYYY       ",
+    "    RRRCCCCCCCYYYYYYYYYYY       ",
+    "   RRRCCCCCYYYYYYYYYYYYY        ",
+    "  RRRCCCCCYYYYYYYYYYYYYR        ",
+    " RRCCCCCYYYYYYYYYYRRRRRR        ",
+    "RRCCCCYYYYYYYYRRRRRRRRRR        "
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "code": "CRL",
+  "label": "Corsair",
+  "palette": {
+    "B": "#0a60c8",
+    "W": "#ffffff",
+    "b": "#b8dcec"
+  },
+  "rows": [
+    "                      BBBBBBBBBB",
+    "                     BBBBBBBBBB ",
+    "                    BBBBBWBBBBB ",
+    "                   BBBBBWBBBBBB ",
+    "                  BBBBBBWBBBBB  ",
+    "                 BBBBBBWBBBBBB  ",
+    "                BBBBBBBWBBBBB   ",
+    "               BBBBBBBWBBBBBB   ",
+    "              BBBBBBBWWBBBBBB   ",
+    "             BBBBBBBBWWBBBBB    ",
+    "            BBBBBBWBWWWBBBBB    ",
+    "           BBBBBWWBWWWBBBBBB    ",
+    "          BBBBBWWBWWWWBBBBB     ",
+    "         BBBBWWWBWWWWWBBBBB     ",
+    "        BBBBWWWBBWWWWWBBBB      ",
+    "       BBBWWWWWBWWWWWWBBBB      ",
+    "      BBBWWWWWBWWWWWWWBBBB      ",
+    "     BBBWWWWWWBWWWWWWWBBB       ",
+    "    BBBWWWWWWBWWWWWWWWBBB       ",
+    "   BBBWWWWWWWBWWWWWWWWWBB       ",
+    "  BBBWWWWWWWWbbWWWWWWWWB        ",
+    "BBBBWWWWWWWWWbbWWWWWWWWB        ",
+    "BBBWWWWWWWWWWbbWWWWWWWW         ",
+    "BBWWWWWWWWWWWbbWWWWWWWW         ",
+    "BWWWWWWWWWWWWbbWWWWWWWW         "
+  ]
+}

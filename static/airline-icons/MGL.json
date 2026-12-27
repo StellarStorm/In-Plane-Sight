@@ -1,0 +1,30 @@
+{
+  "code": "MGL",
+  "label": "MIAT Mongolian Airlines",
+  "palette": {
+    "B": "#2050b0"
+  },
+  "rows": [
+    "       BBB                      ",
+    "       BB                       ",
+    "                                ",
+    "BBBBB BBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "  BBBBBBBB  BBBBBBBBBBBBBBBBBB  ",
+    " B BBBBBBBB                     ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "       BBBBBBBBBBBBBBBBBBBB     ",
+    "       BBBBBB                   ",
+    "        BBBBBBBBBBBBBBBBB       ",
+    "        BBBBBBBBBBBBBBB         ",
+    "        BBBBBBB                 ",
+    "        BBBBBBBBBBBBB           ",
+    "        BBBBBBBBBBBB            ",
+    "        BBBBBBBBB               ",
+    "        BBBBBBBBBB              ",
+    "        BBBBBBBB                ",
+    "        BBBBBBB                 ",
+    "        BBBBBB                  ",
+    "         BBBB                   ",
+    "          BB                    "
+  ]
+}

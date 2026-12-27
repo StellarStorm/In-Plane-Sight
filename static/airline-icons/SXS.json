@@ -1,0 +1,42 @@
+{
+  "code": "SXS",
+  "label": "SunExpress",
+  "palette": {
+    "B": "#2c68d0",
+    "O": "#ff6828"
+  },
+  "rows": [
+    "             BB  BB             ",
+    "         BB  BB  BB  BB         ",
+    "         BB  BB  BB  BB         ",
+    "      BB  BB BB  BB BB  BB      ",
+    "      BB  BB BB  BB BB  BB      ",
+    "       BB  BBBB  BBBB  BB       ",
+    "   BB  BBB  BBB  BBB  BBB  BB   ",
+    "   BBBB BB  BBB  BBB  BB BBBB   ",
+    "     BBB BB  BB  BB  BB BBB     ",
+    " BB    BBBB  BB  BB  BBBB    BB ",
+    " BBBB   BBBB        BBBB   BBBB ",
+    "   BBBB   BB        BB   BBBB   ",
+    "     BBB                BBB     ",
+    "BBBBBBBBBB            BBBBBBBBBB",
+    "BBBBBBBBBB            BBBBBBBBBB",
+    "                                ",
+    "                                ",
+    "OO                        OOOOOO",
+    " OOOOO               OOOOOOOOOOO",
+    "O     OOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO ",
+    " OOOOOOOOOOOOOOOOOOOOOBBBBBBBBB ",
+    " OOOOOOOOOOBBBBBBBBBBBBBBBBBBBB ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "    BBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "     BBBBBBBBBBBBBBBBBBBBBB     ",
+    "      BBBBBBBBBBBBBBBBBBBB      ",
+    "        BBBBBBBBBBBBBBBB        ",
+    "         BBBBBBBBBBBBBB         ",
+    "            BBBBBBBB            "
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "RNA",
+  "label": "Nepal Airlines",
+  "palette": {
+    "B": "#3058c8",
+    "R": "#c81018",
+    "r": "#ff3820",
+    "Y": "#f8d048",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "       B         r         B    ",
+    "       BB      r   r      BB    ",
+    "       BBBBB r  YYY  r BBBBB    ",
+    "         BBBB YYrWrYY BBBB      ",
+    "       BB     YrrrrrY     BB    ",
+    "        BBBBB YWWrWWY BBBBB     ",
+    "              Yr r rY           ",
+    "        BBBBB YrWWWrY BBBBB     ",
+    "              YrWWWrY           ",
+    "          BBB  YrrrY  BBB       ",
+    "                YYY             ",
+    "                                ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    " BBBBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    " BBBBBBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBB     "
+  ]
+}

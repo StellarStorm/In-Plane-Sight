@@ -1,0 +1,17 @@
+{
+  "code": "JAT",
+  "label": "JetSmart",
+  "palette": {
+    "R": "#e02848",
+    "B": "#3078c0"
+  },
+  "rows": [
+    "  R                             ",
+    "  R     R                       ",
+    "  R RRRRRR BBB B   B  B  BB  BBB",
+    "  R R R R  B   BB BB B B B B  B ",
+    "  R RRR R  BBB B B B BBB BB   B ",
+    "R R R   R    B B   B B B B B  B ",
+    " R   RR  R BBB B   B B B B B  B "
+  ]
+}

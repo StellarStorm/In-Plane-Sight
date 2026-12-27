@@ -1,0 +1,24 @@
+{
+  "code": "AXB",
+  "label": "Air India Express",
+  "palette": {
+    "R": "#e82850",
+    "O": "#ff7020"
+  },
+  "rows": [
+    " R  R RR   R R  R RR  R  R      ",
+    "R R R R R  R RR R R R R R R     ",
+    "RRR R RR   R R RR R R R RRR     ",
+    "R R R R R  R R  R R R R R R     ",
+    "R R R R R  R R  R RR  R R R     ",
+    "                                ",
+    "                                ",
+    "OOOO O O OOOO OOO OOOO OOOO OOOO",
+    "O  O O O O  O O   O  O O    O   ",
+    "OOOO  O  O  O O   OOOO OOOO OOOO",
+    "O    O O O  O O   O       O    O",
+    "OOOO O O OOOO O   OOOO OOOO OOOO",
+    "         O                      ",
+    "         O                      "
+  ]
+}

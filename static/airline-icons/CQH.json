@@ -1,0 +1,39 @@
+{
+  "code": "CQH",
+  "label": "Spring Airlines",
+  "palette": {
+    "G": "#16a468"
+  },
+  "rows": [
+    "             GGGGGG             ",
+    "           GGGGGGGGG            ",
+    "          GGGGGGGGGGGG          ",
+    "          GGGGGGGGGGGG          ",
+    "         GGGGGGGGGGGGGG         ",
+    "         GGGGG    GGGGG         ",
+    "        GGGGG      GGGGG        ",
+    "        GGGGG      GGGGG        ",
+    "        GGGGG      GGGGG        ",
+    "        GGGGG      GGGGG        ",
+    "         GGGGG        GG        ",
+    "         GGGGGG                 ",
+    "          GGGGGGG               ",
+    "          GGGGGGGGGG            ",
+    "     GG   GGGGGGGGGGGGGGGG      ",
+    "    GGG    GGGGGGGGGGGGGGGGG    ",
+    "  GGGGG    GGGGGGGGGGGGGGGGGGG  ",
+    "  GGGGG    GGGGGGGGGGGGGGGGGGG  ",
+    " GGGGGG    GGGGGGGGGGGGGGGGGGGG ",
+    " GGGGGG    GGGGGGGGGGG    GGGGGG",
+    "GGGGG      GGGGGGGGG       GGGGG",
+    "GGGGG      GGGGGGGG        GGGGG",
+    "GGGGG      GGGGGGG         GGGGG",
+    "GGGGG      GGGGGG          GGGGG",
+    "GGGGGG    GGGGGG     G    GGGGGG",
+    " GGGGGGGGGGGGGG     GGGGGGGGGGG ",
+    " GGGGGGGGGGGGG     GGGGGGGGGGGG ",
+    "  GGGGGGGGGGGG    GGGGGGGGGGGG  ",
+    "   GGGGGGGGG        GGGGGGGGG   ",
+    "     GGGGGG           GGGGG     "
+  ]
+}

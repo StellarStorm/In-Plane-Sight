@@ -1,0 +1,20 @@
+{
+  "code": "AUR",
+  "label": "Aurigny",
+  "palette": {
+    "B": "#1c70b8",
+    "R": "#ff4838"
+  },
+  "rows": [
+    "              RR               ",
+    "              RR               ",
+    "                               ",
+    "BBBB B  B BBB BB BBBB BBBB B  B",
+    "   B B  B BB  BB B  B B  B B  B",
+    "BBBB B  B B   BB B  B B  B B  B",
+    "B  B B  B B   BB B  B B  B B  B",
+    "BBBB BBBB B   BB BBBB B  B BBBB",
+    "                    B         B",
+    "                  BBB       BBB"
+  ]
+}

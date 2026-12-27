@@ -1,0 +1,32 @@
+{
+  "code": "CSH",
+  "label": "Shanghai Airlines",
+  "palette": {
+    "R": "#e81840",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                      RRRRRRRRR",
+    "                     RRRRRRRRRR",
+    "                    RRRRRRRRRR ",
+    "                   RRRRRRRRRRR ",
+    "                  RRRRRRRRRRRR ",
+    "                 RRRRRRRRRRRR  ",
+    "                 RRRRRRRRRRRR  ",
+    "                RRRRRWWWWWWRR  ",
+    "               RRRRRWWWRWWRR   ",
+    "              RRRRRWWWRWWRRR   ",
+    "             RRRRRWWWRWWRRRR   ",
+    "            RRRRRWWWRWWRRRR    ",
+    "           RRRRRRWWWRWWRRRR    ",
+    "          RRRRRRWWWRWWRRRRR    ",
+    "         RRRRRRWWWRWWRRRRR     ",
+    "        RRWRRRWWWWWWWRRRRR     ",
+    "        RRWWWWWWWWWWWWWWWR     ",
+    "       RRRRRRRRRRRRRRRRRR      ",
+    "     RRRRRRRRRRRRRRRRRRRR      ",
+    "    RRRRRRRRRRRRRRRRRRRRR      ",
+    "   RRRRRRRRRRRRRRRRRRRRR       ",
+    "RRRRRRRRRRRRRRRRRRRRRRRR       "
+  ]
+}

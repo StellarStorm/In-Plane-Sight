@@ -1,0 +1,20 @@
+{
+  "code": "MNB",
+  "label": "MNG Airlines",
+  "palette": {
+    "L": "#60b8f0",
+    "D": "#2878b0"
+  },
+  "rows": [
+    "LLLLLLLLLL   LLLLLLLL    L DD   ",
+    " LLLLLLLL     LLLLLLL  LLL DDDD ",
+    "  LLLLLL   D   LLLLLL  LLL DDDD ",
+    "D LLLLLL D DD   LLLLL LLLL DDDDD",
+    "D  LLLL  D DDD   LLLL LLLL      ",
+    "DD LLLL DD DDDD   LLL LLLLLLLLLL",
+    "DDD LL DDD DDDDDD  LL LLLLLLLLLL",
+    "DDD    DDD DDDDDDD     LLLLLLLL ",
+    "DDDD  DDDD DDDDDDDD    LLLLLLLL ",
+    "DDDD  DDDD DDDDDDDDD     LLLL   "
+  ]
+}

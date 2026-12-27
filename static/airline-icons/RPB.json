@@ -1,0 +1,17 @@
+{
+  "code": "RPB",
+  "label": "Wingo",
+  "palette": {
+    "P": "#8c48c4"
+  },
+  "rows": [
+    "P  P  P P PPPP   PPPP  PPP ",
+    "P  P  P P P   P P   P P   P",
+    "P  P  P P P   P P   P P   P",
+    "P  P  P P P   P P   P P   P",
+    "P  P  P P P   P P   P P   P",
+    " PP PP  P P   P  PPPP  PPP ",
+    "                    P      ",
+    "                 PPP       "
+  ]
+}

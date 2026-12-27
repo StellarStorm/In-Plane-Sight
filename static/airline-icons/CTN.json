@@ -1,0 +1,43 @@
+{
+  "code": "CTN",
+  "label": "Croatia Airlines",
+  "palette": {
+    "R": "#d81028",
+    "N": "#2850b0",
+    "B": "#0a90d8"
+  },
+  "rows": [
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                         RRRRRRR",
+    "                                ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                RRRRRRR         ",
+    "                                ",
+    "                                ",
+    "        NNNNNN           RRRRRRR",
+    "        NNNNNN           RRRRRRR",
+    "        NNNNNN           RRRRRRR",
+    "        NNNNNN           RRRRRRR",
+    "        NNNNNN           RRRRRRR",
+    "        NNNNNN           RRRRRRR",
+    "                         RRRRRRR",
+    "                                ",
+    "                                ",
+    "                 NNNNNN         ",
+    "BBBBB            NNNNNN         ",
+    "BBBBB            NNNNNN         ",
+    "BBBBB            NNNNNN         ",
+    "BBBBB            NNNNNN         ",
+    "BBBBB            NNNNNN         "
+  ]
+}

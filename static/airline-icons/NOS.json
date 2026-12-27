@@ -1,0 +1,22 @@
+{
+  "code": "NOS",
+  "label": "Neos",
+  "palette": {
+    "R": "#e82018"
+  },
+  "rows": [
+    "           RRRRRRRRR            ",
+    "      RRRRRRRRRRRRRRRRR         ",
+    "                RRRRRRRR        ",
+    "RRR RRR RRR RRR  RRRRRRRR       ",
+    "R R R R R R R      RRRRRRR      ",
+    "R R RRR R R RRR      RRRRRRRR   ",
+    "R R R   R R   R      RRRRRRRRRRR",
+    "R R RRR RRR RRR      RRRRRRRRR  ",
+    "                    RRRRRRRRR   ",
+    "                RRRRRRRRRRRR    ",
+    "         RRRRRRRRRRRRRRRRRR     ",
+    "          RRRRRRRRRRRRRRR       ",
+    "     RRRRRRRRRRRRRRR            "
+  ]
+}

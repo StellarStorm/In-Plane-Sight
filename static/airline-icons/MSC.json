@@ -1,0 +1,17 @@
+{
+  "code": "MSC",
+  "label": "Air Cairo",
+  "palette": {
+    "P": "#7a3cb8",
+    "O": "#ff9018"
+  },
+  "rows": [
+    " P  P PP  OOO  P  P PP  OOO",
+    "P P P P P O   P P P P P O O",
+    "P P P P P O   P P P P P O O",
+    "PPP P PP  O   PPP P PP  O O",
+    "P P P P P O   P P P P P O O",
+    "P P P P P O   P P P P P O O",
+    "P P P P P OOO P P P P P OOO"
+  ]
+}

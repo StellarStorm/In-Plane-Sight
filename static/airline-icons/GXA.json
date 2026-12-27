@@ -1,0 +1,41 @@
+{
+  "code": "GXA",
+  "label": "GlobalX",
+  "palette": {
+    "B": "#00a8e8"
+  },
+  "rows": [
+    "     BB                       ",
+    "    BBBB                 BB B ",
+    "    BBBBB              BBBBBB ",
+    "   BBBBBB            BBBBBBBBB",
+    "   BBBBBBB          BBBBBBB B ",
+    "    BBBBBBB        BBBBBBB BB ",
+    "     BBBBBBB      BBBBBBB BB  ",
+    "      BBBBBBB    BBBBBBBBBB   ",
+    "      BBBBBBBB  BBBBBBBBB     ",
+    "       BBBBBBBBBBBBBBBB       ",
+    "        BBBBBBBBBBBBBB        ",
+    "         BBBBBBBBBBBBB        ",
+    "          BBBBBBBBBBB         ",
+    "           BBBBBBBBB          ",
+    "           BBBBBBBBB          ",
+    "          BBBBBBBBBBB         ",
+    "         BBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBB        ",
+    "       BBBBBBB  BBBBBBB       ",
+    "      BBBBBBB   BBBBBBBB      ",
+    "     BBBBBBB     BBBBBBBB     ",
+    "    BBBBBBB       BBBBBBBB    ",
+    "   BBBBBBB         BBBBBBB    ",
+    "  BBBBBBB           BBBBBBB   ",
+    " BBBBBBBB            BBBBB B  ",
+    "BBBBBBB               BBBBB   ",
+    "BBBBBB                 BBBB   ",
+    "BBBBB                   BB    ",
+    "BBBB                          ",
+    "BBB                           ",
+    "BBB                           ",
+    "BB                            "
+  ]
+}

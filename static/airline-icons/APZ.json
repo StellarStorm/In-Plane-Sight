@@ -1,0 +1,26 @@
+{
+  "code": "APZ",
+  "label": "Air Premia",
+  "palette": {
+    "O": "#ff6410",
+    "B": "#6080d8"
+  },
+  "rows": [
+    " OO   BB  B BBB                 ",
+    "OOOO B  B B B  B                ",
+    "OOOO B  B B B  B                ",
+    "OOOO B  B B BBB                 ",
+    "OOOO BBBB B B B                 ",
+    "OOOO B  B B B  B                ",
+    " OO  B  B B B  B                ",
+    "                                ",
+    "                                ",
+    "     BBB  BBB   BBB BBBBB B  BB ",
+    "     B  B B  B B    B B B B B  B",
+    "     B  B B  B B    B B B B B  B",
+    "     BBB  BBB  BBB  B B B B B  B",
+    "     B    B B  B    B B B B BBBB",
+    "     B    B  B B    B B B B B  B",
+    "     B    B  B  BBB B B B B B  B"
+  ]
+}

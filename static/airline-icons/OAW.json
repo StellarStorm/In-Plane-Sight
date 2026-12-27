@@ -1,0 +1,16 @@
+{
+  "code": "OAW",
+  "label": "Helvetic Airways",
+  "palette": {
+    "R": "#e81040"
+  },
+  "rows": [
+    "R         R           R  R     ",
+    "R         R           R        ",
+    "RRRR RRRR R R R RRRR RRR R RRRR",
+    "R  R R  R R R R R  R  R  R R   ",
+    "R  R RRRR R R R RRRR  R  R R   ",
+    "R  R R    R R R R     R  R R   ",
+    "R  R RRRR R  R  RRRR  RR R RRRR"
+  ]
+}

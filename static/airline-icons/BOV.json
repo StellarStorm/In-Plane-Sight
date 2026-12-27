@@ -1,0 +1,43 @@
+{
+  "code": "BOV",
+  "label": "Boliviana de Aviación",
+  "palette": {
+    "R": "#e04818",
+    "O": "#ffa800",
+    "G": "#a8c018"
+  },
+  "rows": [
+    "                   RRRRRR    ",
+    "                 RRRR  RRR   ",
+    "                 RRR     R   ",
+    "                RRR       R  ",
+    "               RRRR       R  ",
+    "               RRR         R ",
+    "              RRRR   OOOO    ",
+    "              RRR  OOOOOOO   ",
+    "             RRRR OOO    OO  ",
+    "             RRR OOO      O  ",
+    "            RRRR OOO       O ",
+    "            RRRROOO        O ",
+    "            RRROOOO         O",
+    "           RRRROOO           ",
+    "           RRRROOO           ",
+    "           RRROOO            ",
+    "          RRRROOO  GGGG      ",
+    "          RRROOO GGG   G     ",
+    "          RRROOO GG    G     ",
+    "         RRRROO GGG     G    ",
+    "         RRROOO GG      G    ",
+    "         RRROOOGGG           ",
+    "        RRROOOGGG            ",
+    "        RRROOOGGG            ",
+    "       RRROOOGGG             ",
+    "       RRROOGGG              ",
+    "      RRROOOGGG              ",
+    "     RRROOOGGG               ",
+    "RR  RRROOOGGG                ",
+    "RRRRRROOOGGGG                ",
+    "  ROOOOOGGGG                 ",
+    "      GGGG                   "
+  ]
+}

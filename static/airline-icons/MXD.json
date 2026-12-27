@@ -1,0 +1,19 @@
+{
+  "code": "MXD",
+  "label": "Batik Air Malaysia",
+  "palette": {
+    "M": "#e03878",
+    "Y": "#ffd810"
+  },
+  "rows": [
+    "   MMMYY      M  M M        M   ",
+    "     YYMM     M    M            ",
+    "    YY MM MMM MM M M M  MMM M MM",
+    "    YMMM    M M  M M M    M M M ",
+    "   Y   MM MMM M  M MM   MMM M M ",
+    "  YY   MM M M M  M M M  M M M M ",
+    " YYMMMMM  MMM MM M M M  MMM M M ",
+    "YY                              ",
+    "Y                               "
+  ]
+}

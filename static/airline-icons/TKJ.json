@@ -1,0 +1,41 @@
+{
+  "code": "TKJ",
+  "label": "AJet",
+  "palette": {
+    "B": "#0078e0"
+  },
+  "rows": [
+    "                         B    ",
+    "                         BB   ",
+    "                      B  BBB  ",
+    "                     BB  BBB  ",
+    "                    BBB  BBBB ",
+    "                   BBBB  BBBB ",
+    "                  BBBBB  BBBBB",
+    "                 BBBBBB  BBBBB",
+    "                BBBBBBB  BBBBB",
+    "               BBBBBBB   BBBBB",
+    "              BBBBBBBB   BBBBB",
+    "             BBBBBBBB    BBBBB",
+    "            BBBBBBBB     BBBBB",
+    "           BBBBBBBB      BBBBB",
+    "          BBBBBBBB       BBBBB",
+    "         BBBBBBBB        BBBBB",
+    "        BBBBBBBB         BBBBB",
+    "       BBBBBBBB          BBBBB",
+    "      BBBBBBBB           BBBBB",
+    "     BBBBBBBB            BBBBB",
+    "    BBBBBBB              BBBBB",
+    "   BBBBBBB               BBBBB",
+    "  BBBBBBB    BBBBBBB     BBBBB",
+    " BBBBBBB      BBBBBBB    BBBBB",
+    " BBBBBB        BBBBBBB    BBBB",
+    "BBBBBB          BBBBBBB   BBBB",
+    "BBBBB            BBBBBBB   BBB",
+    "BBBB              BBBBBBB   BB",
+    "BBB                BBBBBBB   B",
+    "BB                  BBBBBBBB  ",
+    "B                    BBBBBBBB ",
+    "B                      BBBBBBB"
+  ]
+}

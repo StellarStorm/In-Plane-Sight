@@ -1,0 +1,27 @@
+{
+  "code": "SEY",
+  "label": "Air Seychelles",
+  "palette": {
+    "R": "#f04828",
+    "G": "#a0d030",
+    "Y": "#e8f060"
+  },
+  "rows": [
+    "RRRRRRRRRRRRRRRRRRR            ",
+    "  RRRRRRRRRRRRRRRRRRR          ",
+    "  RR    RRRRRRRRRR   G         ",
+    "   RRR    RRRRRR    GGG        ",
+    "   RRRR     RRR    GGGGY       ",
+    "    RRRR          GGGGYY       ",
+    "    RRRR          GGGYYYY      ",
+    "     RRRR         GGGGGGYY     ",
+    "     RRRRRR      GGGGG   G     ",
+    "      RRR          G    GGG    ",
+    "             GGG       GGGG    ",
+    "       GGGGGGGGGG      GGGGY   ",
+    "        GGGGGGGGGG    GGGGYYY  ",
+    "         GGGGGG     GGGGGGGGY  ",
+    "          GGGGGGGGGGGGGGGGGGGY ",
+    "            GGGGGGGGGGGGGGGGGGG"
+  ]
+}

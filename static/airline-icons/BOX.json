@@ -1,0 +1,19 @@
+{
+  "code": "BOX",
+  "label": "AeroLogic",
+  "palette": {
+    "S": "#a4aeb4",
+    "Y": "#ffd010"
+  },
+  "rows": [
+    " S             Y           Y    ",
+    "S S            Y                ",
+    "S S SSS SS SSS Y   YYY YYY Y YYY",
+    "SSS S S S  S S Y   Y Y Y Y Y Y  ",
+    "S S SSS S  S S Y   Y Y Y Y Y Y  ",
+    "S S S   S  S S Y   Y Y Y Y Y Y  ",
+    "S S SSS S  SSS YYY YYY YYY Y YYY",
+    "                         Y      ",
+    "                       YYY      "
+  ]
+}

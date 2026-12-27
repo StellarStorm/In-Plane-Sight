@@ -1,0 +1,31 @@
+{
+  "code": "ATC",
+  "label": "Air Tanzania",
+  "palette": {
+    "B": "#0078c8",
+    "G": "#00b850",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                       GGGGGGG  ",
+    "                   GGGGGG   GGG ",
+    "                             GGG",
+    "            WWWWWWWW          GG",
+    "           BBWBBWBBWB         GG",
+    "           BBBBBBBBBB         GG",
+    "        G BBBBB BBBBB        GG ",
+    "      GG  BBBBB BBBBB        GG ",
+    "     GG  BBBBB  BBBBBB      GG  ",
+    "    GG  BBBBB BBBBBBBBBBB  GG   ",
+    "   GG  BBBBBB    BBBBB    GG    ",
+    "  GG  BBBBBBB    BBBBB   GG     ",
+    " GG  BBBBBBB     BBBBBB G       ",
+    " GG   BBBBB      BBBBBB         ",
+    "GG               BBBBBBB        ",
+    "GG                BBBBBB        ",
+    "GG            GG  BBBBBBB       ",
+    "GGGG       GGG     BBBBBBB      ",
+    " GGGGGGGGGGG        BBBBBBB     ",
+    "   GGGGG              BBBBBBB   "
+  ]
+}

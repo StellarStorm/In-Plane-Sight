@@ -1,0 +1,26 @@
+{
+  "code": "AAW",
+  "label": "Afriqiyah Airways",
+  "palette": {
+    "B": "#4098d8"
+  },
+  "rows": [
+    "             BBBBBBBB           ",
+    "           BBBBBBBBBBBBBB       ",
+    "          BBB  BBBBBBBBBBBB     ",
+    "                   BBBBBBBBBB   ",
+    "        BBBBBBBB     BBBBBBBBBB ",
+    "      BBBBBBBBBBBBBB     BBBBBBB",
+    "     BBBBBBBBBBBBBBBBBB         ",
+    "            BBBBBBBBBBBBB       ",
+    "                BBBBBBBBBBB     ",
+    "   BBBBBBBBBBBB    BBBBBBBBBB   ",
+    " BBBBBBBBBBBBBBBBBB  BBBBBBBBBB ",
+    "BBBBBBBBBBBBBBBBBBBBB    BBBBB  ",
+    "         BBBBBBBBBBBBBB         ",
+    "            BBBBBBBBBBBBB       ",
+    "               BBBBBBBBBBBB     ",
+    "                  BBBBBBBBBB    ",
+    "                      BBBBBBB   "
+  ]
+}

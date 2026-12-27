@@ -1,0 +1,41 @@
+{
+  "code": "CAI",
+  "label": "Corendon Airlines",
+  "palette": {
+    "R": "#f02028"
+  },
+  "rows": [
+    "              RR          RRRR  ",
+    "              RRR        RRRRRR ",
+    "              RRR       RRRRRRRR",
+    "             RRRR       RRRRRRRR",
+    "             RRRR       RRRRRRRR",
+    "             RRRRR       RRRRRR ",
+    "            RRRRRR        RRRR  ",
+    "           RRRRRRR              ",
+    "         RRRRRRRRR              ",
+    "   RRRRRRRRRRRRRRR         RRRRR",
+    "RRRRRRRRRRRRRRRRRRRR   RRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "    RRRRRRRRRRRRRRRRRRRRRR      ",
+    "     RRRRRRRRRRRRRRRRRRR        ",
+    "    RRRRRRRRRRRRRRRRRR          ",
+    "    RRRRRRRRRRRRRRRRR           ",
+    "    RRRRRRRRRRRRRRR             ",
+    "    RRRRRRRRRRRRRR              ",
+    "   RRRRRRRRRRRRRRR              ",
+    "   RRRRRRRRRRRRRRR              ",
+    "   RRRRRRRRRRRRRRR              ",
+    "   RRRR   RRRRRRRRR             ",
+    "  RRRR     RRRRRRRR             ",
+    "  RRRR       RRRRRRR            ",
+    "  RRR         RRRRRRR           ",
+    "  RR           RRRRRRR          ",
+    "  RR            RRRRRRR         ",
+    "  RR              RRRRR         ",
+    "                   RRRRR        ",
+    "                     RRR        "
+  ]
+}

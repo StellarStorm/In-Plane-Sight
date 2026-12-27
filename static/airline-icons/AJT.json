@@ -1,0 +1,43 @@
+{
+  "code": "AJT",
+  "label": "Amerijet International",
+  "palette": {
+    "B": "#2468b0",
+    "W": "#ffffff",
+    "R": "#f02828"
+  },
+  "rows": [
+    "         BBBBBBB            ",
+    "         BBBBBBBB           ",
+    "         BBBRRWWBB          ",
+    "         BBBBRRWWBB         ",
+    "         BBBBBRRWWBB        ",
+    "          BBBBBRRWWBB       ",
+    "          BBBBBBRRWWBB      ",
+    "          BBB BBBRRWWBB     ",
+    "          BBB BBBBRRWWBB    ",
+    "          BBB  BBBBRRWWBB   ",
+    "          BBB   BBBBRRWWBB  ",
+    "          BBB    BBBBRRWWBB ",
+    "          BBB     BBBBRRWWBB",
+    "          BBB      BBBBRRWWB",
+    "                    BBBBRRWW",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBRRW",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBRR",
+    "    BBBB               BBBBR",
+    "      BBBBB        BBBB BBBB",
+    "       BBBBB      BBBBBBBBBB",
+    "         BBBBB    BBBBBBBBBB",
+    "           BBB   BBB     BBB",
+    "            BB   BB         ",
+    "            BB  BBB         ",
+    "            BB BBB          ",
+    "            BBBBB           ",
+    "            BBBBB           ",
+    "            BBBB            ",
+    "             BBB            ",
+    "             BB             ",
+    "             B              ",
+    "             B              "
+  ]
+}

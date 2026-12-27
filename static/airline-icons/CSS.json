@@ -1,0 +1,42 @@
+{
+  "code": "CSS",
+  "label": "SF Airlines",
+  "palette": {
+    "W": "#e8e8e8",
+    "R": "#f02028"
+  },
+  "rows": [
+    "            WWWWWWWW            ",
+    "         WWWWWWWWWWWWWW         ",
+    "       WWWWWWWWWWWWWWWWWW       ",
+    "      WWWWWWWWWWWWWWWWWWWW      ",
+    "      WWWWW          WWWWW      ",
+    "       WW              WW       ",
+    "   WW                      WW   ",
+    "  WWWW                    WWWW  ",
+    "  WWWW                    WWWW  ",
+    " WWWW   WWWWWWW   WWWWWWW  WWWW ",
+    " WWWW  WWWWWWWW  WWWWWWWWW WWWW ",
+    " WWW  WWWW  WWW  WWWW  WWW  WWW ",
+    "WWWW  WWW     W  WWW     W  WWWW",
+    "WWWW  WWWW       WWW        WWWW",
+    "WWWW   WWWW      WWW  RR    WWWW",
+    "WWWW   WWWWWW    WWW RRRR   WWWW",
+    "WWWW    WWWWWW   WWW RRRR   WWWW",
+    "WWWW      WWWWW  WWW  RR    WWWW",
+    "WWWW       WWWW  WWW        WWWW",
+    "WWWW  W     WWW  WWW        WWWW",
+    " WWW  WW    WWW  WWW        WWW ",
+    " WWWW WWW  WWWW  WWW       WWWW ",
+    " WWWW  WWWWWWW   WWW       WWWW ",
+    "  WWWW  WWWWW    WWW      WWWW  ",
+    "  WWWW                    WWWW  ",
+    "   WW                      WW   ",
+    "       WW              WW       ",
+    "      WWWWW          WWWWW      ",
+    "      WWWWWWWWWWWWWWWWWWWW      ",
+    "       WWWWWWWWWWWWWWWWWW       ",
+    "         WWWWWWWWWWWWWW         ",
+    "            WWWWWWWW            "
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "TAR",
+  "label": "Tunisair",
+  "palette": {
+    "R": "#e01010"
+  },
+  "rows": [
+    "       RRRRRRRR                 ",
+    "    RRRRRR                      ",
+    "      RRRRRRRRRRR               ",
+    "       RR                       ",
+    "      RRRRRRRRRRRRR             ",
+    "     RR                         ",
+    "    RRRRRRRRRRRRRRRRR           ",
+    "    RRR                         ",
+    "    RRRRRRRRRRRRRRRRRRR         ",
+    "    RRRRR                       ",
+    "    RRRRRRRRRRRRRRRRRRRRR       ",
+    "RRRR                            ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRR     ",
+    " RR    RRRRRR                   ",
+    "  RR               RRRRRRRRRR   ",
+    "   RR               RRR         ",
+    "    RR                   RRRRRR ",
+    "     R                       RRR"
+  ]
+}

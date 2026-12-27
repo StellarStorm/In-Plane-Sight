@@ -1,0 +1,20 @@
+{
+  "code": "WIF",
+  "label": "Widerøe",
+  "palette": {
+    "G": "#0a9464",
+    "L": "#68c030"
+  },
+  "rows": [
+    "          GGGGGG      LLLLL     ",
+    "              GGGG  LLLL        ",
+    "                GGGLLL          ",
+    "           G     GGGL           ",
+    "           G                    ",
+    "G   G G GGGG GGGG GGG  GGGG GGGG",
+    "G G G G G  G G  G G   G  GG G  G",
+    "G G G G G  G GGGG G   G G G GGGG",
+    "G G G G G  G G    G   GG  G G   ",
+    " G G  G GGGG GGGG G   GGGG  GGGG"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "code": "PIA",
+  "label": "Pakistan International Airlines",
+  "palette": {
+    "Y": "#b89c30"
+  },
+  "rows": [
+    "              Y      YYY        ",
+    "             YY  YY YYYY        ",
+    "             YYYYYY  YY         ",
+    "             YY  YYY YY         ",
+    "                  YY YY YYY     ",
+    "             YY   YY YYYYYY     ",
+    "             YY  YY  YY  YY     ",
+    "      YY     YY  Y   Y   YY     ",
+    "   YYYYY     YY YYYY     YY     ",
+    "  YYYY       YY YYYYYY   Y YY YY",
+    "YY           Y      YYY YY YY YY",
+    "YYYYYYYYYYYYYYYYY    YYYYYY     ",
+    "YYYYYYYYYYYYYYYY     YY  YYY YY ",
+    "  YYYYYYYYYYYYY      YY   YY YY ",
+    "   YY                YY    YY   ",
+    "   YYY              YY     YY   ",
+    "    YYYYYYYYYYYYYYYYY      Y    ",
+    "    YYYYYYYYYYYYYY        YY    ",
+    "      YYYYYYYYY          YY     ",
+    "          YY           YYY      ",
+    "         YYY       YYYYYY       ",
+    "         YYYYYYYYYYYYYY         ",
+    "          YYYYYYYYYY            ",
+    "            YYYYYY              "
+  ]
+}

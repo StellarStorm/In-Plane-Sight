@@ -1,0 +1,22 @@
+{
+  "code": "ASP",
+  "label": "AirSprint",
+  "palette": {
+    "B": "#2c60c0",
+    "C": "#30a8e8"
+  },
+  "rows": [
+    "          CCCCCCCC          ",
+    "       CCC        CCC       ",
+    "                            ",
+    " B  B    BBB        B     B ",
+    "B B      B                B ",
+    "B B B BB B   BBB BB B BBB BB",
+    "BBB B B  BBB B B B  B B B B ",
+    "B B B B    B B B B  B B B B ",
+    "B B B B    B B B B  B B B B ",
+    "B B B B  BBB BBB B  B B B BB",
+    "             B              ",
+    "             B              "
+  ]
+}

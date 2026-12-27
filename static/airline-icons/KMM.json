@@ -1,0 +1,39 @@
+{
+  "code": "KMM",
+  "label": "KM Malta Airlines",
+  "palette": {
+    "R": "#d81030",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                       RRRRRRRRR",
+    "                      RRRRRRRRRR",
+    "                     RRRRRRRRRRR",
+    "                     RRRRRRRRRR ",
+    "                    RRRRRRRRRRR ",
+    "                   RRRRRRRRRRRR ",
+    "                  RRRRRRRRRRRRR ",
+    "                 RRRRRRRRRRRRRR ",
+    "                 RRRRRRRRWRRRR  ",
+    "                RWRRRRRRWRRRRR  ",
+    "               RRRWWRRRWWRRRRR  ",
+    "              RRRRWWWRWWRRRRRR  ",
+    "             RRRRRRWWWWWRRRRRR  ",
+    "            RRRRRRRWWWWWRRRRR   ",
+    "            RRRRRRRRWWWRRRRRR   ",
+    "           RWWRRRRRRWWWRRRRRW   ",
+    "          RRRWWWWRRRRWRRRRWWW   ",
+    "         RRRRRWWWWWRRWRRWWWWW   ",
+    "        RRRRRRRWWWWWWWWWWWWW    ",
+    "        RRRRRRWWWWWRRWRRWWWW    ",
+    "       RRRRRRWWWWRRRRWRRRRWW    ",
+    "      RRRRRRWWRRRRRRWWWRRRRR    ",
+    "     RRRRRRWRRRRRRRRWWWRRRRR    ",
+    "    RRRRRRRRRRRRRRRWWWWWRRR     ",
+    "    RRRRRRRRRRRRRRRWWWWWRRR     ",
+    "   RRRRRRRRRRRRRRRRWWRWWRRR     ",
+    "  RRRRRRRRRRRRRRRRWWRRRWWRR     ",
+    " RRRRRRRRRRRRRRRRRWRRRRRWRR     ",
+    "RRRRRRRRRRRRRRRRRWRRRRRRRW      "
+  ]
+}

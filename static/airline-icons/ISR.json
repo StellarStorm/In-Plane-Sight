@@ -1,0 +1,41 @@
+{
+  "code": "ISR",
+  "label": "Israir",
+  "palette": {
+    "O": "#ff8020"
+  },
+  "rows": [
+    "              O             ",
+    "              O             ",
+    "              O             ",
+    "              OO            ",
+    "              OOOOO         ",
+    "              OO  OO        ",
+    "              OOO  OO       ",
+    "              OOOO OO       ",
+    "OOOOOOOOOOOOOOOOOO  O     OO",
+    "  OOOOOOOOOOOOOOOO OO    OO ",
+    "    OOOOOOOOOOOOO  OO  OOOO ",
+    "      OOOOOOOOOOO OOO OOOO  ",
+    "      OOOOOOOOOO  OOOOOOO   ",
+    "      OOOOOOOOO  OOOOOOOO   ",
+    "     OOOOOOOOO  OOOOOOOO    ",
+    "     OOOOOOOO  OOOOOOOO     ",
+    "    OOOOOOOO  OOOOOOOOO     ",
+    "    OOOOOOO  OOOOOOOOO      ",
+    "   OOOOOOO  OOOOOOOOOO      ",
+    "   OOOOO   OOOOOOOOOO       ",
+    "  OOOOO  OOOOOOOOOOOOO      ",
+    " OOOO   OOOOOOOOOOOOOOOO    ",
+    " OO     OOOOOOOOOOOOOOOOOO  ",
+    "O        OOOOOOOOOOOOOOOOOOO",
+    "         OOOOO              ",
+    "          OOOO              ",
+    "          OOOO              ",
+    "           OOO              ",
+    "            OO              ",
+    "            OO              ",
+    "             O              ",
+    "             O              "
+  ]
+}

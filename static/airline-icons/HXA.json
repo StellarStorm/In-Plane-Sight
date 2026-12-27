@@ -1,0 +1,41 @@
+{
+  "code": "HXA",
+  "label": "China Express Airlines",
+  "palette": {
+    "B": "#0a5ac0"
+  },
+  "rows": [
+    "                             B",
+    "                            BB",
+    "                           BBB",
+    "                          BBB ",
+    "                        BBBBB ",
+    "                     BBBBBBB  ",
+    "                BBBBBBBBBBB   ",
+    "              BBBBBBBBBBBB   B",
+    "             BBBBBBBBBB    BBB",
+    "            BBBBBB       BBBB ",
+    "           BBBB       BBBBBB  ",
+    "           BBB      BBBBBBB   ",
+    "           BB               B ",
+    "           BB             BBB ",
+    "           BB           BBBB  ",
+    "           BB      BBBBBBBB   ",
+    "           BB        BBBBB    ",
+    "  BBBB     BB                 ",
+    " BBBBBBB   BB            BB   ",
+    "B    BBBBBBBB          BBB    ",
+    " BBB   BBBBB     BBBBBBBB     ",
+    "  BBB               BBB       ",
+    "   BBB                        ",
+    "    BBB                       ",
+    "    BBBBB                     ",
+    "   BBBBBBBB                   ",
+    "   BB   BBBBBB                ",
+    "   BB     BBBBBBBBB           ",
+    "   BBB                        ",
+    "    BBB                       ",
+    "     BBBBB         BBBB       ",
+    "       BBBBBBBBBBBBB          "
+  ]
+}

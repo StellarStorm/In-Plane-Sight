@@ -1,0 +1,20 @@
+{
+  "code": "VKG",
+  "label": "Sunclass Airlines",
+  "palette": {
+    "O": "#ffa028"
+  },
+  "rows": [
+    "OOO O O O  O OOO O   O  OOO OOO",
+    "O   O O OO O O   O  O O O   O  ",
+    "OOO O O O OO O   O  OOO OOO OOO",
+    "  O O O O  O O   O  O O   O   O",
+    "OOO OOO O  O OOO OO O O OOO OOO",
+    "                               ",
+    " O  O OO  O   O O  O OOO OOO   ",
+    "O O O O O O   O OO O O   O     ",
+    "OOO O OO  O   O O OO OO  OOO   ",
+    "O O O O O O   O O  O O     O   ",
+    "O O O O O OOO O O  O OOO OOO   "
+  ]
+}

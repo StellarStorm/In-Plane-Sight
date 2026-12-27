@@ -1,0 +1,37 @@
+{
+  "code": "RWD",
+  "label": "RwandAir",
+  "palette": {
+    "B": "#0a5cb4",
+    "Y": "#ffe000",
+    "G": "#80c828",
+    "b": "#00a0e8",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "              bbbbbBBBB         ",
+    "           bbbbBBBBBBBBBB       ",
+    "         bbbbBBYBBYBBYBBBBB     ",
+    "       bbbbBBYBYBBYBBYBYBBBBB   ",
+    "      bbbbBBBYBYYBYBYYBYBBBBB   ",
+    "     bbbbBBYBYYBYYYBYYYBYBBBBB  ",
+    "   bbbbbBBBYYBYYYYYYYYYYBYBBBB  ",
+    "   bbbbBBYBBYYYYYYYYYYYBYYYBBB  ",
+    "  bbbbBBBYYYYYYWWWWWYYYYBBBBBBB ",
+    " bbbbbBBBBBYYYWYYYYYWYYYYYYBBB  ",
+    " bbbbBYYYYYYYWYYYYYYWYYYBBBBBB  ",
+    "bbbbbBBBBYYYWYYYYYYYWYYYYYBBBB  ",
+    "  BBBBYYYYYWYYYYYYYWYYYBBBBGGGGG",
+    "  BBBBBBYYYWYYYYYYWYYYYYYYBGGGG ",
+    "  BBBYYYYYYWYYYYYWYYYBBBBBGGGGG ",
+    "  BBBBBBYYYYWWWWWYYYYYYBBBGGGG  ",
+    "  BBBYYYBYYYYYYYYYYYBBYBBGGGG   ",
+    "  BBBBYBYYYYYYYYYYBYYBBBGGGGG   ",
+    "  BBBBBYBYYYBYYYBYYBYBBGGGG     ",
+    "   BBBBBYBYYBYBYYBYBBBGGGG      ",
+    "   BBBBBYBYBBYBBYBYBBGGGG       ",
+    "     BBBBBYBBYBBYBBGGGG         ",
+    "       BBBBBBBBBBGGGG           ",
+    "         BBBBGGGGG              "
+  ]
+}
