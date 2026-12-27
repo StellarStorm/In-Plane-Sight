@@ -1,0 +1,22 @@
+{
+  "code": "SFR",
+  "label": "FlySafair",
+  "palette": {
+    "M": "#f0209c",
+    "B": "#1098e0"
+  },
+  "rows": [
+    "                            M M ",
+    "                           MMMMM",
+    "                            MMM ",
+    "MMM M     BBB      BB     B  M  ",
+    "M   M     B       B             ",
+    "M   M M M B   BBB BBB BBB B BB  ",
+    "MM  M M M BBB   B B     B B B   ",
+    "M   M M M   B BBB B   BBB B B   ",
+    "M   M M M   B B B B   B B B B   ",
+    "M   M MMM BBB BBB B   BBB B B   ",
+    "        M                       ",
+    "      MMM                       "
+  ]
+}

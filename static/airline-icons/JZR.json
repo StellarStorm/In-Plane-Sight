@@ -1,0 +1,30 @@
+{
+  "code": "JZR",
+  "label": "Jazeera Airways",
+  "palette": {
+    "a": "#00b0f0",
+    "b": "#0088d0",
+    "c": "#2068c0",
+    "d": "#3848e8",
+    "e": "#60c8f0"
+  },
+  "rows": [
+    "         e e        d      c e ",
+    "                           c e ",
+    "                           c e ",
+    "        eeee  b  b  d ccc  c e ",
+    "      b e  e  b  b  d   c  c e ",
+    "     bbbe  e  b  b  d   c  c e ",
+    "      b eeee  bbbb  dccccccc e ",
+    "              b     d          ",
+    "             b  b bd    c      ",
+    "                               ",
+    "  a                            ",
+    "  a                            ",
+    "  a bbb ccc ddd bbb aaa eee    ",
+    "  a   b   c d d b b a     e    ",
+    "  a bbb  c  ddd bbb a   eee  b ",
+    "  a b b c   d   b   a   e e bbb",
+    "aaa bbb ccc ddd bbb a   eee  b "
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "code": "TVS",
+  "label": "Smartwings",
+  "palette": {
+    "B": "#1868c0",
+    "O": "#ff9818"
+  },
+  "rows": [
+    "                   B         OOO",
+    "                   B      OOO  O",
+    "  BBB BBBBB BBB BB BB  OOO   OO ",
+    "  B   B B B   B B  B       OO   ",
+    "  BBB B B B BBB B  B     OO     ",
+    "    B B B B B B B  B   OO       ",
+    "  BBB B B B BBB B  BB O   OOOO  ",
+    "                      OOOO   O  ",
+    "                           OO   ",
+    "B B B B BBB BBB BBB      OO     ",
+    "B B B B B B B B B      OO       ",
+    "B B B B B B B B BBB   OOOOOOO   ",
+    "B B B B B B B B   B       OO    ",
+    "BBBBB B B B BBB BBB     OO      ",
+    "              B       OO        ",
+    "            BBB                 "
+  ]
+}

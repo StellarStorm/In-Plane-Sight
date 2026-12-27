@@ -1,0 +1,28 @@
+{
+  "code": "AMF",
+  "label": "Ameriflight",
+  "palette": {
+    "a": "#70c0f0",
+    "b": "#48a0e0",
+    "c": "#2080d0",
+    "d": "#1868b8"
+  },
+  "rows": [
+    "  a   aa   aa aaaaa aaaa  a",
+    " a a  aa   aa a     a   a a",
+    " b b  b b b b b     b   b b",
+    "b   b b b b b bbbb  bbbb  b",
+    "ccccc c  c  c c     c  c  c",
+    "c   c c     c c     c   c c",
+    "d   d d     d ddddd d   d d",
+    "                           ",
+    "                           ",
+    "aaaa a    a  aa  a  a aaaaa",
+    "a    a    a a  a a  a   a  ",
+    "b    b    b b    b  b   b  ",
+    "bbb  b    b b bb bbbb   b  ",
+    "c    c    c c  c c  c   c  ",
+    "c    c    c c  c c  c   c  ",
+    "d    dddd d  ddd d  d   d  "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "GPD",
+  "label": "Tradewind Aviation",
+  "palette": {
+    "W": "#e8e8f0",
+    "g": "#7078a0"
+  },
+  "rows": [
+    "               W               ",
+    "               W               ",
+    "              WWW              ",
+    "             WWWWW             ",
+    "    W       WW W WW       W    ",
+    "     W         W         W     ",
+    "      WWWW     W     WWWW      ",
+    "      WW      WW       WW      ",
+    "      W W             W W      ",
+    "      W  W          WW  W      ",
+    "         W                     ",
+    "                               ",
+    "    W                     g    ",
+    "   WW                     gg   ",
+    "  WW                   g   gg  ",
+    "WWWWWWWW               gggggggg",
+    "  WW   W                   gg  ",
+    "   WW                     gg   ",
+    "    W                     g    ",
+    "                               ",
+    "                     W         ",
+    "      W  WW          W  W      ",
+    "      W W             W W      ",
+    "      WW       WW      WW      ",
+    "      WWWW     W     WWWW      ",
+    "     W         W         W     ",
+    "    W       WW W WW       W    ",
+    "             WWWWW             ",
+    "              WWW              ",
+    "               W               ",
+    "               W               "
+  ]
+}

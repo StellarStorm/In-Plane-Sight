@@ -1,0 +1,39 @@
+{
+  "code": "VSV",
+  "label": "SCAT Airlines",
+  "palette": {
+    "B": "#1478d0",
+    "T": "#58b8ff"
+  },
+  "rows": [
+    "              BBBB              ",
+    "             BBBBBB             ",
+    "             BB  BB             ",
+    "            BB    BB            ",
+    "            BB    BB            ",
+    "            BB    BB            ",
+    "            BB    BB            ",
+    "          BBBB    BBBB          ",
+    "         BBBBB    BBBBB         ",
+    "        BBB BB    BB BBB        ",
+    "       BB   BB TT BB   BB       ",
+    "      BBB   BB TT BB   BBB      ",
+    "      BB    BBTTTTBB    BB      ",
+    "      BB     BTTTTB     BB      ",
+    "     BB      TT  TT      BB     ",
+    "     BB      TT  TT      BB     ",
+    "     BB  BBBTT    TTBBB  BB     ",
+    "     BBBBBBBTT    TTBBBBBBB     ",
+    "     BBBBB TTTTTTTTTT BBBBB     ",
+    "   BBBBB   TTTTTTTTTT   BBBBB   ",
+    "  BBB         BBBB         BBB  ",
+    " BBB         BB  BB         BBB ",
+    "BBB         BBB  BBB         BBB",
+    "BB         BBB    BBB         BB",
+    "BB       BBBB      BBBB       BB",
+    "BBB   BBBBB          BBBBB   BBB",
+    " BBBBBBBB BBB      BBB BBBBBBBB ",
+    "  BBBBB    BBBBBBBBBB    BBBBB  ",
+    "            BBBBBBBB            "
+  ]
+}

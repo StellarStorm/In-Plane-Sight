@@ -1,0 +1,40 @@
+{
+  "code": "SOL",
+  "label": "Solomon Airlines",
+  "palette": {
+    "N": "#3a39b0",
+    "G": "#00954c",
+    "Y": "#ffc020",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "NNNNN                           ",
+    "NNNNNN                          ",
+    "NNNNNNN                         ",
+    "NNNNNNNN                        ",
+    "NNNNWNNNN                       ",
+    "NNNNWNNNNN                      ",
+    "NWWWWWWWNNN                     ",
+    "NNWWWWWNNNNN                    ",
+    "NNNWWWNNNNNNN                   ",
+    "NNWWNWWNNNNNNN                  ",
+    "NNWNNNWNNNNNNWN                 ",
+    "NNNNNNNNNNNNWWWN                ",
+    "NNNNNNNNNNWNNWNNN               ",
+    "NNNNNNNNNNWNNNNNNN              ",
+    "NNNNWNNNWWWWWNNNNNN             ",
+    "NNNNWNNNNWWWNNNNNNNY            ",
+    "NWWWWWWWNWNWNNNNNNYYY           ",
+    "NNWWWWWNNNNNNWNNNYYGGG          ",
+    "NNNWWWNNNNNNWWWNYYGGGGG         ",
+    "NNWWNWWNNNNNNWNNYYGGGGGG        ",
+    "NNWNNNWNNNNNNNNNYYYGGGGGG       ",
+    "NNNNNNNNNNNNNNNNNYYYGGGGGG      ",
+    "NNNNNNNNNNNNNNNNNNYYYGGGGGG     ",
+    "NNNNNNNNNNNNNNNNNNYYYGGGGGGG    ",
+    "NNNNNNNNNNNNNNNNNYYYGGGGGGGGG   ",
+    "NNNNNNNNNNNNNNNNYYYGGGGGGGGGGG  ",
+    "NNNNNNNNNNNNNNNYYGGGGGGGGGGGGGG ",
+    "NNNNNNNNNNNNNYYGGGGGGGGGGGGGGGGG"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "CBJ",
+  "label": "Beijing Capital Airlines",
+  "palette": {
+    "R": "#f03038"
+  },
+  "rows": [
+    "                         R      ",
+    "               RRRR     RR      ",
+    "              RRRRRRRRRRR     RR",
+    "              R   RRRRRRRRRRRR  ",
+    "         RRRR R RR  RRRRRRR     ",
+    "        RRRRRRRRRRRRRR      RRR ",
+    "        RR RRRRRRRRRR   RRRR    ",
+    "         R RRRRRRRR    RRRR     ",
+    "          RR       RR RRRR      ",
+    "          R RRRRRRRR  RRRR      ",
+    "             RRRRR   RRRR       ",
+    "           R        RRRR     RRR",
+    "           RR   RR RRR    RRRR  ",
+    "            RRRR       RRRRR RR ",
+    "                    RRRRRR RR   ",
+    "                 RRRRRRR RRR    ",
+    "              RRRRRRR RRRR RR   ",
+    "            RRRRRRR RRRR RR     ",
+    "           RRRRRRRRRRRR R  R    ",
+    "         RRRRRRRRRRRRR   RR     ",
+    "        RRRRRRRRRRRR   RRR      ",
+    "       RRRRRRRRRR   RRRRR       ",
+    "      RRRRRRRR   RRRRRR         ",
+    "     RRRRRRR  RRRRRR            ",
+    "    RRRRR   RRRRRR              ",
+    "   RRRRR  RRR      RR           ",
+    "   RRR        RRRRR             ",
+    "  RRR    RRRRRRR                ",
+    " RRR   RRRRR                    ",
+    " RR                             ",
+    "RR                              ",
+    "R                               "
+  ]
+}

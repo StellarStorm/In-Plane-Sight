@@ -1,0 +1,34 @@
+{
+  "code": "AIZ",
+  "label": "Arkia",
+  "palette": {
+    "B": "#1858d8",
+    "O": "#f05020",
+    "P": "#b01888",
+    "G": "#70c030",
+    "M": "#e01890",
+    "C": "#00a8e8",
+    "Y": "#ffb010",
+    "T": "#00a090"
+  },
+  "rows": [
+    "                      BB        ",
+    "                      BB        ",
+    "              BB                ",
+    "              BB                ",
+    " OOOOO  BB BB BB   BB BB  BBBBB ",
+    " PPPPPP BBBBB BB  BB  BB BB   BB",
+    "     PP BB    BBBBB   BB      BB",
+    " GGGGGG BB    BBBB    BB  BBBBBB",
+    "MM   CC BB    BBBBB   BB BB   BB",
+    "YY   CC BB    BB  BB  BB BB   BB",
+    " TTTTTT BB    BB   BB BB  BBBBBB",
+    "                                ",
+    "             B  B B BBB BBB B  B",
+    "             B  B B   B   B BB B",
+    "              B B   B B   B  BB ",
+    "              BBB   B B   B B BB",
+    "             BB     B     B B  B",
+    "                    B           "
+  ]
+}

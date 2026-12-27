@@ -1,0 +1,40 @@
+{
+  "code": "SMR",
+  "label": "Somon Air",
+  "palette": {
+    "Y": "#ffd200"
+  },
+  "rows": [
+    "               Y               ",
+    "               Y               ",
+    "         Y   YYYYY   Y         ",
+    "         Y    YYY    Y         ",
+    "       YYYYY  Y Y  YYYYY       ",
+    "        YYY         YYY        ",
+    "        Y Y         Y Y        ",
+    "    Y                     Y    ",
+    "    Y                     Y    ",
+    "  YYYYY      YYYYY      YYYYY  ",
+    "   YYY      YY   YY      YYY   ",
+    "   Y Y      Y YYY Y      Y Y   ",
+    "            Y  Y  Y            ",
+    "               Y               ",
+    "  Y            Y            Y  ",
+    "  Y            Y            Y  ",
+    "YYYYY          Y          YYYYY",
+    " YYY          YYY          YYY ",
+    " Y Y          YYY          Y Y ",
+    "        Y    YYYYY    Y        ",
+    "       YYY  YYY YYY  YYY       ",
+    "   Y  YYYYYYYY   YYYYYYYY  Y   ",
+    "   YYYYY  YYY     YYY  YYYYY   ",
+    "    YYY        Y        YYY    ",
+    "         Y   Y Y Y   Y         ",
+    "       Y Y Y YYYYY Y Y Y       ",
+    "       YYYYY  YYY  YYYYY       ",
+    "                               ",
+    "           YYYYYYYYY           ",
+    "     YYYYYYYYYYYYYYYYYYYYY     ",
+    "     YYYYYY         YYYYYY     "
+  ]
+}

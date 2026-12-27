@@ -1,0 +1,31 @@
+{
+  "code": "UBG",
+  "label": "US-Bangla Airlines",
+  "palette": {
+    "B": "#2860d0",
+    "b": "#143068",
+    "G": "#18b050",
+    "g": "#0c5828",
+    "R": "#e82028",
+    "r": "#74141a",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "              bBBBBBBBBBBBBBBBBb",
+    "        bBBBBBBBBBBBBBBBBBBBWBB ",
+    "     bBBBBBBBBBBBWBBBWBBBWBBBB  ",
+    "              bBBBBBBBBBBBBBB   ",
+    " b ggGGGGGGGG bBBBBWBBBBBBBb    ",
+    "  ggGGGGGGGGG BBBBBBBBBWBB      ",
+    "     gGGGGGGG BBBBBBBBBBb       ",
+    " RRRR GGGGGG BBBWBBBWBB         ",
+    "RRRRRr GGGG BBBBBBBBB           ",
+    "RRRRRR GGG BBBBBBBBb            ",
+    "rRRRR GGG BBBBBBBB              ",
+    "  rr GGg BBBWBBB                ",
+    "    GG  BBBBBB                  ",
+    "   GG BBBBBB                    ",
+    " gG  BBBBB                      ",
+    "   BBBBB                        "
+  ]
+}

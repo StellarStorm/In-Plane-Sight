@@ -1,0 +1,30 @@
+{
+  "code": "FAD",
+  "label": "flyadeal",
+  "palette": {
+    "P": "#9858c8",
+    "L": "#d0e818"
+  },
+  "rows": [
+    "            PP                  ",
+    "                                ",
+    "   P        P        P      P   ",
+    "   P        P    P   P      P   ",
+    "   P  P PP  P      P P  P P PPP ",
+    "P  P  P   P P  P   P P  P P P  P",
+    "P  P  P   P P  P   P P  P P P  P",
+    "P  PPPPPPP  P  P   P P  PPPPPPPP",
+    "P  P           P   P    P       ",
+    " PP  P P        PPP   PP  P P   ",
+    "                                ",
+    "      PP P           P         P",
+    "     P   P           P         P",
+    "     PPP P P P PPP PPP PPP PPP P",
+    " LLL P   P P P   P P P P P   P P",
+    "LLLL P   P P P PPP P P PPP PPP P",
+    "     P   P P P P P P P P   P P P",
+    "LLLL P   P PPP PPP PPP PPP PPP P",
+    "LLL          P                  ",
+    "           PPP                  "
+  ]
+}

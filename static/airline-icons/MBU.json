@@ -1,0 +1,18 @@
+{
+  "code": "MBU",
+  "label": "Marabu",
+  "palette": {
+    "G": "#8cb0a8"
+  },
+  "rows": [
+    "                       G        ",
+    "                       G        ",
+    "                       G        ",
+    " GG   GG   GGG  G  GGG GGG  G  G",
+    "G  G G  G G  G G  G  G G  G G  G",
+    "G  G G  G G  G G  G  G G  G G  G",
+    "G  G G  G G  G G  G  G G  G G  G",
+    "G  G G  G G  G G  G  G G  G G  G",
+    "G   G   G  GGG G   GGG  GG   GG "
+  ]
+}

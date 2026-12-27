@@ -1,0 +1,33 @@
+{
+  "code": "IWY",
+  "label": "interCaribbean Airways",
+  "palette": {
+    "M": "#f020a8",
+    "m": "#701050",
+    "G": "#90e010",
+    "g": "#42680a",
+    "C": "#1098ff",
+    "c": "#0a4878",
+    "B": "#3838e0",
+    "b": "#1c1c70"
+  },
+  "rows": [
+    "       mMMMMMm                 ",
+    "     MMMMMMMMMMMm              ",
+    "    MMMMMMMMMMMMMMM            ",
+    "   MMm       MMMMMMMMm         ",
+    "  MM           mMMMMMMMm       ",
+    " Mm  gGGGGGGG     MMMMMMMm     ",
+    "mm  GGGGGGGGGGG     MMMMMMMm   ",
+    "   GGg      GGGGG     mMMMMMMMm",
+    "  GG          GGGGG       mm   ",
+    " Gg  cCCCCC    gGGGGG          ",
+    "g   CCCCCCCCCc   gGGGGGGg      ",
+    "   CC      CCCCc     gg        ",
+    "  C          CCCCc             ",
+    "    bBBBBBb    CCCCC           ",
+    "   bBbb bBBBb                  ",
+    "   B      bBBBb                ",
+    "  b         BBBBb              "
+  ]
+}

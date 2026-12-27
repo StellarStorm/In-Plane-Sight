@@ -1,0 +1,17 @@
+{
+  "code": "JJA",
+  "label": "Jeju Air",
+  "palette": {
+    "O": "#ff6410",
+    "B": "#00a8e8"
+  },
+  "rows": [
+    "   O OOOO    O O  O      BB   ",
+    "   O O       O O  O           ",
+    "   O O       O O  O  OO  O OOO",
+    "   O OOO     O O  O    O O O  ",
+    "   O O       O O  O  OOO O O  ",
+    "O  O O    O  O O  O O  O O O  ",
+    " OO  OOOO  OO   OO   OOO O O  "
+  ]
+}

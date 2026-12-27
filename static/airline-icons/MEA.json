@@ -1,0 +1,38 @@
+{
+  "code": "MEA",
+  "label": "Middle East Airlines",
+  "palette": {
+    "G": "#28b078",
+    "g": "#145c40"
+  },
+  "rows": [
+    "            GGg                ",
+    "          ggGGGg               ",
+    "           gGGgggg             ",
+    "          gGGGGggg             ",
+    "        gggGGGGgGGGg           ",
+    "         GGgGggGgGg            ",
+    "      gGgggGGggGgg             ",
+    "       ggGgGGGGGGgGGGG         ",
+    "       gGgggGGgGGGGGg          ",
+    "      gGGGgGGgGGgGGGGGg        ",
+    "    gGGGGGGGGGgGGGGgggg        ",
+    "    gGGgggGGGGgGGGGGGGgggg     ",
+    "     gggGGGGGGgGGGGGGGGGgg     ",
+    "   gGGGGGGGgGGGGGGGGGGGGgg     ",
+    "   GGGGGgggGGGGGGGGGGgGGGg     ",
+    "  ggGGgg  gGGGGGG ggggGg       ",
+    " ggggGgggggGgGGGGgggg          ",
+    "g GGgGGGGGggGGgGGggGGgGGGGg    ",
+    "gGGGGg gggggGGgGGgGGGgggGGggg  ",
+    "  gg g  gGGgGGGGggGGGGgG       ",
+    "     gggggggGGgGgGGGGGGG       ",
+    "  gggGggGGGGGGGGGGggGggGg      ",
+    " gGgggggggGgGGGgGgGgGg         ",
+    "     gggGg  GGGGg gGg          ",
+    "    ggg     GGGG               ",
+    "           gGGGG               ",
+    "          gGGGGGGg             ",
+    " ggggggggGGGGGGGGGGgggggggggggg"
+  ]
+}

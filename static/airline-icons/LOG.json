@@ -1,0 +1,41 @@
+{
+  "code": "LOG",
+  "label": "Loganair",
+  "palette": {
+    "R": "#e82820",
+    "r": "#701410",
+    "S": "#d4d4d4",
+    "s": "#585858"
+  },
+  "rows": [
+    "RRR  RRR  SSSS   sSSSS   sSSSS  ",
+    "RRR  RRR   SSSSs   SSSS    SSSS ",
+    "RRR  RRR    sSSSs   SSSS    SSSS",
+    "RRR  RRR     sSSSS   SSSS    SSS",
+    "RRR  RRR       SSSS   SSSS    SS",
+    "RRR  RRR        SSSS   SSSSs   S",
+    "RRR  RRR         SSSS   sSSSs   ",
+    "RRR  RRR          SSSS   sSSSS  ",
+    "RRR  RRR           SSSSs   SSSS ",
+    "RRR  RRR            sSSSs   SSSS",
+    "RRR  RRR             sSSSS   SSS",
+    "RRR  RRR               SSSS   SS",
+    "RRR  RRR                SSSS   S",
+    "RRR  RRR                 SSSS   ",
+    "RRR  RRR                  SSSS  ",
+    "RRR  RRR                   SSSSs",
+    "RRR  RRR                    sSSS",
+    "RRR  rRRR                    sSS",
+    "rRRr  RRR                      S",
+    " RRR  rRRR                      ",
+    " RRRr  RRRRR                    ",
+    "  RRR   RRRRRRRRRRRRRRRRRRRRRRRR",
+    "  rRRR   rRRRRRRRRRRRRRRRRRRRRRR",
+    "   RRRR    rRRRRRRRRRRRRRRRRRRRR",
+    "    RRRRr                       ",
+    "     RRRRRr                     ",
+    "      rRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "        RRRRRRRRRRRRRRRRRRRRRRRR",
+    "          rRRRRRRRRRRRRRRRRRRRRR"
+  ]
+}

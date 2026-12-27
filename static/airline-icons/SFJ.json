@@ -1,0 +1,38 @@
+{
+  "code": "SFJ",
+  "label": "StarFlyer",
+  "palette": {
+    "W": "#f0f0f0",
+    "w": "#787880"
+  },
+  "rows": [
+    "                    wWWW        ",
+    "                   WW  WW       ",
+    "                  WW    W       ",
+    "                 WW     W       ",
+    "                WW     W        ",
+    "                W     WW        ",
+    "    ww         WW    WW         ",
+    "     www       WWwWWW           ",
+    "       wWWWwwwWWww              ",
+    "              WW                ",
+    "             WW                 ",
+    "  WWWWww     WW       WWWWWWWw  ",
+    " Ww     wWw WW      WWw       ww",
+    "WW         WWW    wWW           ",
+    "WW         WW wwwwWW            ",
+    "WWW       WW      WW            ",
+    " WWWW  WWWW      WW             ",
+    "    WWWW         WW     WW      ",
+    "                 WW  wWW w      ",
+    "                WWWww w         ",
+    "           wWwwwWW    w         ",
+    "         ww     W               ",
+    "        ww     WW               ",
+    "        w     WW                ",
+    "       W      WW                ",
+    "       W     WW                 ",
+    "       Ww  wWW                  ",
+    "        WWWW                    "
+  ]
+}

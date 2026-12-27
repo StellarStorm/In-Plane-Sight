@@ -1,0 +1,43 @@
+{
+  "code": "MMA",
+  "label": "Myanmar Airways International",
+  "palette": {
+    "B": "#1862c0",
+    "b": "#2c88f0",
+    "Y": "#ffe818"
+  },
+  "rows": [
+    "           B                  ",
+    "       B   B YYYYYY          b",
+    "       BB BYYYYYYYYYYY      bb",
+    "        BBBYBBYYYYYYYYY    bbb",
+    "       YYBBYBBBYYYYYYYYYY bbbb",
+    "      YYYYYBBBBBBBYYYYYYYbbbb ",
+    "     YYYYBBBBBBYYYYYYYYbbbbb  ",
+    " BBBBYYYYYBBBBBBBYYbbbbbbbb b ",
+    "BB BBBYYBBBBYYYbbbbbbbbbbbbbb ",
+    "BB  BBBBBBBBYYbbbbbbbbbbbbbbb ",
+    "   YBBBBBBBBYbbbbbbbbbbbbbbb  ",
+    "   YYBBBBBBBYbbbbbbbbbbbbYYYY ",
+    "   YYBBBBBBBBYbbbbbbbbbbYbYbY ",
+    "   YYYBBBBBBBbbbbbbbbbbbYYBBY ",
+    "   YYYBBBBBBBBBBBBYYYBBBYYBBY ",
+    "   YYYYBBBBBBBBBBBBYYBBBBYBBY ",
+    "   YYYYYYBBBBBBBBBBBYYBBBYBBY ",
+    "   YYYYYYYYBBBBBBBBBBYYBBBBY  ",
+    "    YYYYYYYYYBBBBBBBBBYYYBYY  ",
+    "    YYYYYYYYYYBBBBBBBBBBBBYY  ",
+    "     YYYYYYYYYYBBBBBBBBBBYY   ",
+    "     YYYYYYYYYYYBBBBBYYYYY    ",
+    "      YYYYYYYYYYYBBBBYYYYY    ",
+    "       YYYYYYYYYYYBBBYYYY     ",
+    "        YYYYYYYYYYYBBBY       ",
+    "          YYYYYYYYYYBBB       ",
+    "             YYYYYY  BB       ",
+    "                     BBB      ",
+    "                      BBB     ",
+    "                       BBB    ",
+    "                        BBB   ",
+    "                          B   "
+  ]
+}

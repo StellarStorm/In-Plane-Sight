@@ -1,0 +1,27 @@
+{
+  "code": "UTY",
+  "label": "Alliance Airlines",
+  "palette": {
+    "B": "#4078d8",
+    "D": "#2850a0",
+    "Y": "#ffc830"
+  },
+  "rows": [
+    "  B   B B YY                   ",
+    "  B   B B Y                    ",
+    " B B  B B                      ",
+    " B B  B B B  BB  BBB   BB   BB ",
+    " B B  B B B    B B  B B  B B  B",
+    "B   B B B B  BBB B  B B    BBBB",
+    "BBBBB B B B B  B B  B B    B   ",
+    "B   B B B B B  B B  B B  B B  B",
+    "B   B B B B  BBB B  B  BB   BB ",
+    "                               ",
+    "                               ",
+    "    D  D DD  D   D D  D DDD DDD",
+    "   D D D D D D   D DD D D   D  ",
+    "   DDD D DD  D   D D DD DD  DDD",
+    "   D D D D D D   D D  D D     D",
+    "   D D D D D DDD D D  D DDD DDD"
+  ]
+}

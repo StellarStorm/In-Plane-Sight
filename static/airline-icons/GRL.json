@@ -1,0 +1,42 @@
+{
+  "code": "GRL",
+  "label": "Air Greenland",
+  "palette": {
+    "R": "#e01838",
+    "r": "#701028"
+  },
+  "rows": [
+    "                             RR ",
+    "         rRr                RRRR",
+    "         RRR                RRRR",
+    "         rRr                 RR ",
+    "                         RR     ",
+    "         rRr            RRRR    ",
+    "         RRR            RRRR    ",
+    "         rRr             RR     ",
+    "                                ",
+    "          R          rRr        ",
+    "         RRR         RRR        ",
+    "          R          rRr        ",
+    " RR                             ",
+    "RRRR      R       R             ",
+    "RRRR     RRR     RRR            ",
+    " RR       R       R             ",
+    "                                ",
+    "      R                         ",
+    "     RRR  R   R                 ",
+    "      R                         ",
+    " RR                             ",
+    "RRRR  R   R       R   R  rRr rRr",
+    "RRRR RRR RRR  R  RRR RRR RRR RRR",
+    " RR   R   R       R   R  rRr rRr",
+    "                                ",
+    "     rRr  R   R                 ",
+    "     RRR RRR RRR                ",
+    "     rRr  R   R                 ",
+    " RR      RR      RR             ",
+    "RRRR    RRRR    RRRR            ",
+    "RRRR    RRRR    RRRR            ",
+    " RR      RR      RR             "
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "ESR",
+  "label": "Eastar Jet",
+  "palette": {
+    "R": "#e8102c",
+    "r": "#800818"
+  },
+  "rows": [
+    "RRRR  RR   RRR RRR  RR  RRR ",
+    "R    R  R R     R  R  R R  R",
+    "R    R  R R     R  R  R R  R",
+    "RRR  RRRR  RR   R  RRRR RRR ",
+    "R    R  R    R  R  R  R R R ",
+    "R    R  R    R  R  R  R R  R",
+    "RRRR R  R RRR   R  R  R R  R",
+    "                            ",
+    "        R                   ",
+    "        R         R RRRR RRR",
+    "        R         R R     R ",
+    "      rRRRr       R R     R ",
+    "    RRRRRRRRR     R RRR   R ",
+    "      rRRRr       R R     R ",
+    "        R      R  R R     R ",
+    "        R       RR  RRRR  R ",
+    "        R                   "
+  ]
+}

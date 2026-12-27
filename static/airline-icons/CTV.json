@@ -1,0 +1,22 @@
+{
+  "code": "CTV",
+  "label": "Citilink",
+  "palette": {
+    "G": "#10a050",
+    "g": "#78d850",
+    "Y": "#f0f040"
+  },
+  "rows": [
+    " GGG  G G   G G G       ggg     ",
+    "G   G   G     G         ggg     ",
+    "G       G     G         ggG     ",
+    "G     G GGG G G G GGG   ggG  GGG",
+    "G     G G   G G G G  G  gG  GGG ",
+    "G     G G   G G G G  G  gG GGG  ",
+    "G     G G   G G G G  G ggGGGG   ",
+    "G     G G   G G G G  G gGGGYG   ",
+    "G     G G   G G G G  G gGGYGGG  ",
+    "G   G G G   G G G G  G GGY  GGG ",
+    " GGG  G  GG G G G G  G GYY   GGG"
+  ]
+}

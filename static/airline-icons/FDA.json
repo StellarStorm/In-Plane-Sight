@@ -1,0 +1,21 @@
+{
+  "code": "FDA",
+  "label": "Fuji Dream Airlines",
+  "palette": {
+    "Y": "#ffee00",
+    "R": "#f01830"
+  },
+  "rows": [
+    "        YYYY RRRRR RRRR     RR  ",
+    "       YYYRR RRRRR RRRRR    RR  ",
+    "       YYRRR RR    RR RR   RRRR ",
+    "      YYYRRR RR    RR  RR  R  R ",
+    "      YYRRRR RRRR  RR  RR  R  R ",
+    "     YYRRRRR RRRR  RR  RR RR  RR",
+    "    YYYRRRR  RR    RR  RR RR  RR",
+    "   YYYRRRRR  RR    RR  RR RRRRRR",
+    "  YYYRRRRRR  RR    RR RR  RRRRRR",
+    " YYYRRRRRRR  RR    RRRRR  RR  RR",
+    "YYYRRRRRRRR  RR    RRRR   RR  RR"
+  ]
+}

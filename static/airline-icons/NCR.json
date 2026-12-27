@@ -1,0 +1,19 @@
+{
+  "code": "NCR",
+  "label": "National Airlines",
+  "palette": {
+    "B": "#2070d0",
+    "R": "#f02830"
+  },
+  "rows": [
+    "B  B  B  BBB B BBB B  B  B  B  ",
+    "BB B B B  B  B B B BB B B B B  ",
+    "BB B B B  B  B B B BB B B B B  ",
+    "B BB BBB  B  B B B B BB BBB B  ",
+    "B BB B B  B  B B B B BB B B B  ",
+    "B  B B B  B  B B B B  B B B B  ",
+    "B  B B B  B  B BBB B  B B B BBB",
+    "                               ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+  ]
+}

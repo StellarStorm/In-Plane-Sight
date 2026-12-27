@@ -1,0 +1,40 @@
+{
+  "code": "CDC",
+  "label": "Loong Air",
+  "palette": {
+    "R": "#f01828",
+    "r": "#7c0e18"
+  },
+  "rows": [
+    "                           RR   ",
+    "              rRRRRR       rRR  ",
+    "             RRRRRRRr      RRr  ",
+    "   rr    RRRRRR   RRr     RRR   ",
+    "     rRRRRRRr   RRRR   rRRRr    ",
+    "      r     RRRr rr  RRRRr      ",
+    "       rRRRRRRRr RRRRr      rR  ",
+    "     rrr    RRRR RRRr      R RR ",
+    "   rRRRRRRRRRRR  RRR rrRRRRR  RR",
+    "   RR RRRRRRr    RRR     rRR  RR",
+    "  Rr RRRr        RRRr      RRRRr",
+    " rR RRR  rRRRRRR  RRRRRRR   rr  ",
+    " R  RR rRRRRRRRRR  rrrrRRR      ",
+    "r  RR  RRRRRRRRRRR       R      ",
+    "   Rr RRRRRRRRRRRR      rr      ",
+    "  RR RRRRRRRRRRRRR              ",
+    "  Rr RRRRRRRr   rR              ",
+    "  R rRRRRRr      r              ",
+    "  R RRRRRr                      ",
+    "  R RRRRR                       ",
+    "  r RRRRR                       ",
+    "   r RRRR                       ",
+    "     RRRRr                      ",
+    "     RRRRr                      ",
+    "     rRRRR                      ",
+    "      rRRRr                     ",
+    "       rRRRr                    ",
+    "        rRRRRr                  ",
+    "          rRRRRr                ",
+    "             rRRRRRrr           "
+  ]
+}
