@@ -1,0 +1,22 @@
+{
+  "code": "NAC",
+  "label": "Northern Air Cargo",
+  "palette": {
+    "R": "#f81010",
+    "s": "#5e0606"
+  },
+  "rows": [
+    "RRRRR    RRR  RRRR    RRRRRRRRs ",
+    "RRRRRR   RRR  RRRRR  RRRRRRRRRRs",
+    "RRRRRR   RRR RRRRRR RRRRRRRRRRRR",
+    "RRRRRRR  RRR RR  RRRRRR     sRRR",
+    "RRRsRRR  RRRRRR  RRRRRR      sss",
+    "RRR RRRs RRRRR    RRRRR         ",
+    "RRR sRRR RRRRR   RRR            ",
+    "RRR  RRRsRRRRRRRRR   RR      RRR",
+    "RRR  RRRRRRRRRRR    RRR     sRRR",
+    "RRR   RRRRRRRR     RRRRRRRRRRRRR",
+    "RRR   sRRRRRR       RRRRRRRRRRRs",
+    "RRR  sRRRRRR        RRRRRRRRRRs "
+  ]
+}

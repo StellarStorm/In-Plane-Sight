@@ -1,0 +1,34 @@
+{
+  "code": "CJT",
+  "label": "Cargojet",
+  "palette": {
+    "W": "#f0f0f0",
+    "R": "#f02038",
+    "r": "#84121f",
+    "s": "#430910"
+  },
+  "rows": [
+    "                    RRRR        ",
+    "                     RRRRR      ",
+    "                        RRRR RR ",
+    "                          RRRR  ",
+    "                      R     RR  ",
+    "                    RrRrR       ",
+    "                    RRRRR   rs  ",
+    "                    rRRRr    Rs ",
+    "                      R      sR ",
+    "                              Rr",
+    "WWW  W  WW  WWW WWW  W WWW WWW R",
+    "W   W W W W W   W W  W W    W sR",
+    "W   W W W W W   W W  W W    W sR",
+    "W   WWW WW  W W W W  W WW   W sR",
+    "W   W W W W W W W W  W W    W rR",
+    "W   W W W W W W W W  W W    W Rr",
+    "WWW W W W W WWW WWW WW WWW  W R ",
+    "                             Rs ",
+    "           s               rRr  ",
+    "           srs           rRRs   ",
+    "             rRrsssssrrRRRr     ",
+    "               srRRRRRRRs       "
+  ]
+}

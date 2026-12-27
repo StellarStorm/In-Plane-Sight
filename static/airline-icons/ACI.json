@@ -1,0 +1,42 @@
+{
+  "code": "ACI",
+  "label": "Aircalin",
+  "palette": {
+    "R": "#ff4828",
+    "Y": "#ffd020"
+  },
+  "rows": [
+    "                              YY",
+    "                             YY ",
+    "                          YY    ",
+    "                         YY     ",
+    "                         Y      ",
+    "                                ",
+    "                             YY ",
+    "                            YY  ",
+    "                      Y  Y      ",
+    "                     YY YY      ",
+    "                        Y   Y   ",
+    "           RRRR      YY    YY   ",
+    "          RRRRRR    YY YYY      ",
+    "         RRRRRRRR     YYY       ",
+    "         RRRRRRRRRR  Y          ",
+    "         RRRRRRRRR  Y           ",
+    "     R    RRRRRR   YRRRRR       ",
+    "    RRR   RRRRR  YYRRRRRRR      ",
+    "   RRRRR  RRYR  YRRRRRRRRR      ",
+    "  RRRRRRR RRYR YRRRRYYYRRR      ",
+    " RRRRRRRRRRRRYRYRYYYRRRRRRR     ",
+    " RRRRRRRRRRRYYYYYRRRRRRRRRR     ",
+    "RRRRRRRRRRRYYYYYYYRRRRRRRR      ",
+    "RRRRRRRYYYYRRYYRRYYRRRRRRR      ",
+    "RRRRRYYRRRRRRRRYRRR RRRRR       ",
+    "RRRRRRRRRRR RRRYRRRR            ",
+    "RRRRRRRRRR RRRRYRRRRR           ",
+    " RRRRRRRR  RRRRRRRRRR           ",
+    " RRRRRRR   RRRRRRRRRR           ",
+    "   RRRR    RRRRRRRRRR           ",
+    "    RRR    RRRRRR RR            ",
+    "     R     RR                   "
+  ]
+}

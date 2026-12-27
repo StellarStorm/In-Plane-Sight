@@ -1,0 +1,34 @@
+{
+  "code": "VBW",
+  "label": "Air Burkina",
+  "palette": {
+    "W": "#f0f0f0",
+    "S": "#8890a0",
+    "R": "#f03038",
+    "G": "#12b050",
+    "Y": "#ffd000",
+    "g": "#0a5426"
+  },
+  "rows": [
+    "          S          S          ",
+    "          S W      W S          ",
+    "         S WW      WW S         ",
+    "  Y     S WWW      WWW S     Y  ",
+    "  Y    SS WWWW    WWWW SS    Y  ",
+    "RRYY   SS WWWWW  WWWWW SS   YYRR",
+    "RRR   SSSWWWWWW  WWWWWWSSS   RRR",
+    "G RRR  S WWWWWW  WWWWWW S  RRR G",
+    "gGGRR SS WW WWW  WWW WW SS RRGGg",
+    "GgggR SS WW  W    W  WW SS RgggG",
+    "gGGGRR S WWW        WWW S RRGGGg",
+    "GgggRR S  WWW      WWW  S RRgggG",
+    "gGGGGR    WWW      WWW    RGGGGg",
+    " GgggRR  W WW      WW W  RRgggG ",
+    " gGGGGRRR WWWW    WWWW RRRGGGGg ",
+    "  Gggg RRRR WW    WW RRRR gggG  ",
+    "  gGGGRRRRRR W    W RRRRRRGGGg  ",
+    "   GGRRRRRRR WW  WW RRRRRRRGG   ",
+    "     RRRRRRRR W  W RRRRRRRR     ",
+    "       RRRRRR      RRRRRR       "
+  ]
+}

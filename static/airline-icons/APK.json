@@ -1,0 +1,37 @@
+{
+  "code": "APK",
+  "label": "Air Peace",
+  "palette": {
+    "R": "#e83828",
+    "B": "#5868f0",
+    "W": "#f0f0f0"
+  },
+  "rows": [
+    "        RRRRRRRRRR              ",
+    "      RRRR     RRRRR            ",
+    "     RR           RRRR          ",
+    "    RR             RRRR         ",
+    "   R                 RRR     BBB",
+    "  RR                  RR BBBBWWB",
+    "  R                     BWWWWWB ",
+    " R                     BWWWWWB  ",
+    " R                    BWWBBBB   ",
+    "RR                   BWBB       ",
+    "R                   BWB  R      ",
+    "R                   BWB  RR     ",
+    "R        BBBBB     BWB   RR     ",
+    "R    BBBBWWWWWBBBBBWWWB  RR     ",
+    "R  BBWWWWWWWWWWWWWWWWWB  RR     ",
+    " BBBBBBBBBBBWWWWWWWWWBB  R      ",
+    "R           BWWWWWWWB    R      ",
+    " R       BBBWWWWWWWB     R      ",
+    " R      BWWWWWBBBBB     R       ",
+    "         BBBWB          R       ",
+    "            B          R        ",
+    "                      R         ",
+    "                     RR         ",
+    "                   RR           ",
+    "                 RRR            ",
+    "             RRRRR              "
+  ]
+}

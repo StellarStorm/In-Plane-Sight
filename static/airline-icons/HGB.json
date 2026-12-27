@@ -1,0 +1,42 @@
+{
+  "code": "HGB",
+  "label": "Greater Bay Airlines",
+  "palette": {
+    "T": "#24c0bc",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                        TTTTTTTT",
+    "                       TTTTTTTTT",
+    "                      TTTTTTTTTT",
+    "                     TTTTTTTTTTT",
+    "                    TTTTTTTTTTTT",
+    "                    TTTTTTTTTTTT",
+    "                   TTTTTTTTTTTTT",
+    "                  TTTTTTTTTTTTTT",
+    "                 TTTTTTTTTTTTTT ",
+    "                 TTTTTTTTTTTTTT ",
+    "                TTTTTTTWWTTTTTT ",
+    "               TTTTTTTTWWWWWTTT ",
+    "              TTTTTTTTTTWTTWWWT ",
+    "             TTTTTTTTTTTWTWWTWT ",
+    "             TTTTTWWWWTTWWWTTTT ",
+    "            TTTTTWWTTWTTTWTTTTT ",
+    "           TTTTTWWTTTWWWTWWTTTT ",
+    "          TTTTTWWTTTWWTTWTWTTTT ",
+    "          TTTTTTWWTWWTTTWTTTTTT ",
+    "         TTTWWWWTWWWTTTWWTTTTTT ",
+    "        TTTWWTTTTTWWTTTWTTTTTTT ",
+    "       TTTTWTTTTWWTWWTWTTTTTTTT ",
+    "      TTTTTWTTTWWWWTWWTTTTTTTTT ",
+    "      TTTTTWTTTWTTWTTTTTTTTTTTT ",
+    "    TTTTTTTWWTTTTTWTTTTTTTTTTT  ",
+    "   TTTTTTTTTWWTTTWWTTTTTTTTTTT  ",
+    "  TTTTTTTTTTTWWWWWTTTTTTTTTTTT  ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  "
+  ]
+}

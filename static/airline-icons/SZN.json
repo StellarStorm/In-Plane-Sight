@@ -1,0 +1,42 @@
+{
+  "code": "SZN",
+  "label": "Air Senegal",
+  "palette": {
+    "R": "#e01820",
+    "Y": "#ffd800",
+    "G": "#10984c",
+    "S": "#18b058"
+  },
+  "rows": [
+    "                      RRRRRRRRRR",
+    "                     RRRRRRRRRRR",
+    "                    RRRRRRRRRRR ",
+    "                   RRRRRRRRRRRR ",
+    "                  RRRRRRRRRRRRR ",
+    "                 RRRRRRRRRRRRR  ",
+    "                                ",
+    "                                ",
+    "               YYYYYYYYYYYYYYY  ",
+    "               YYYYYYYYYYYYSY   ",
+    "              YYYYYYYYSYYYYSY   ",
+    "              YYYYYYYYYSSYSSY   ",
+    "                  YYYYYYSSSS    ",
+    "           GGGGG   YYYYYYSSS    ",
+    "           GGGGGG  YYYYYSSSS    ",
+    "          GGGGGGGG YYYYSSYS     ",
+    "         GGGGGGGGG  YYSYYYS     ",
+    "        GGGGGGGGGG  YYYYYYY     ",
+    "       GGGGGGGGGGG  YYYYYY      ",
+    "       GGGGGGGGGGG  YYYYYY      ",
+    "      GGGGGGGGGGG  YYYYYYY      ",
+    "     GGGGGGGGGGGG  YYYYYY       ",
+    "    GGGGGGGGGGGG  YYYYYYY       ",
+    "   GGGGGGGGGGGG  YYYYYYY        ",
+    "   GGGGGGGGGG   YYYYYYY         ",
+    "  GGGGGGGG    YYYYYYYYY         ",
+    "           YYYYYYYYYYY          ",
+    "      YYYYYYYYYYYYYY            ",
+    "YYYYYYYYYYYYYYYYYYY             ",
+    "YYYYYYYYYYYYYYYYY               "
+  ]
+}
