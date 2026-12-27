@@ -1,0 +1,28 @@
+{
+  "code": "RYA",
+  "label": "Ryan Air",
+  "palette": {
+    "R": "#f02040",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "                 RRRRRRR      ",
+    "             RRRR  RRRRRR     ",
+    "          RRR    RRRRRRR      ",
+    "        RR    RRRRRRR         ",
+    "      RR    RRRRR             ",
+    "    RR      RRRRRRRRRR        ",
+    "  RR         RRRRRRRRRRRRRR   ",
+    "RR                       RRRR ",
+    "                            RR",
+    "                              ",
+    "                              ",
+    "    WWW   W   W   WW   W   W  ",
+    "    W  W  W   W  W  W  WW  W  ",
+    "    W  W   W W   W  W  WW  W  ",
+    "    WWW     W    WWWW  W W W  ",
+    "    W W     W    W  W  W  WW  ",
+    "    W  W    W    W  W  W  WW  ",
+    "    W  W    W    W  W  W   W  "
+  ]
+}

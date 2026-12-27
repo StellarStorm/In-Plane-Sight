@@ -1,0 +1,40 @@
+{
+  "code": "PFA",
+  "label": "Paris Air",
+  "palette": {
+    "O": "#c8d8e0",
+    "B": "#1870a8",
+    "T": "#10b890",
+    "S": "#58a0c0",
+    "P": "#28b8e8"
+  },
+  "rows": [
+    "      S    BBBBBBBB             ",
+    "     S   BBBOOOOOTTBB           ",
+    "    S  BBTTBOOOOOTTTTBB         ",
+    "   S  BBTTOBOOOOTTTTTTBB        ",
+    "   S  BTTTOBOOOOOOOOOOOB        ",
+    "  S  BTTTOOBOOOOOOOOOOOOB       ",
+    "  S TBTTOOOBOOOOTTTTTTTTB       ",
+    " S  BTTOOOOBOOOOTTTTTTTTT PP    ",
+    " S  BTTOOOBBBBBBTTTTTTTTT PP    ",
+    " S  BTTBBBOBOOOOOTTTTTTT  PP    ",
+    "SS  BTOOOOOOBOOOOOTTTTT  PPPP   ",
+    "SS  BOOOOOOOBOOOOOOOOT  PPPPPP  ",
+    "SS  BOOTTTOOBOOOBBBBB  PPPPPPPP ",
+    "SS  BOOTTTTBBBBBOOOOO PPP PP PPP",
+    "SS  BBBTTTTTTOOOOOOOO P   PP   P",
+    " SS  BOOTTTTTTOOOOOOO    PPPP   ",
+    " SS  BOOOTTTTTBOOOOOOOT PP  PP  ",
+    " SSS  BOOTTTTOBOBBBBBBO         ",
+    "  SS  BBOOTTTBBBOOOOOOBB        ",
+    "  SSS  BBBTTOOOBOOOOOBB   S     ",
+    "   SSS   BBTOOOOOOOBB     S     ",
+    "    SSS    BBBBBBBB     SS      ",
+    "    SSSS               SS       ",
+    "      SSSS           SSS        ",
+    "       SSSSSS     SSSSS         ",
+    "         SSSSSSSSSSSS           ",
+    "            SSSSSS              "
+  ]
+}

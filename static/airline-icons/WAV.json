@@ -1,0 +1,34 @@
+{
+  "code": "WAV",
+  "label": "Warbelow's Air",
+  "palette": {
+    "Z": "#c83040",
+    "B": "#4870d0",
+    "b": "#70b8f0"
+  },
+  "rows": [
+    "        ZZZZZZ                  ",
+    "     ZZZZZZZZZZZZ               ",
+    "   ZZZZZZ    ZZZZZZ             ",
+    "  ZZZ            ZZZ            ",
+    " ZZ                ZZ           ",
+    "ZZ                              ",
+    "Z                               ",
+    "           B       B        B   ",
+    "           B       B        B   ",
+    "           B       B            ",
+    "B B  B  BB BB   B  B  B  B B  BB",
+    "B B   B B  B B B B B B B B B B  ",
+    "BBB  BB B  B B BBB B B B BBB  B ",
+    "BBB B B B  B B B   B B B BBB   B",
+    "B B  BB B  BB   BB B  B  B B BB ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                       b  b bb  ",
+    "                      b b b b b ",
+    "                      bbb b bb  ",
+    "                      b b b b b ",
+    "                      b b b b b "
+  ]
+}

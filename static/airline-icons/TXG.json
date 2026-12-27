@@ -1,0 +1,25 @@
+{
+  "code": "TXG",
+  "label": "7Air Cargo",
+  "palette": {
+    "R": "#f02028",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "    RRRRRRRRRRRRR               ",
+    "   RRRRRRRRRRRRRR               ",
+    "   RRRRRRRRRRRRR                ",
+    "           RRRRR                ",
+    "          RRRRR                 ",
+    "         RRRRR WWWW   WW  WWWWW ",
+    "        RRRRR WWWWWW  WW  WWWWWW",
+    "       RRRRR  WW  WW  WW  WW  WW",
+    "      RRRRR   WW  WW  WW  WW  WW",
+    "     RRRRR    WW  WW  WW  WWWWWW",
+    "    RRRRR     WWWWWW  WW  WWWWW ",
+    "   RRRRR      WWWWWW  WW  WW WW ",
+    "  RRRRR       WW  WW  WW  WW  WW",
+    " RRRRR        WW  WW  WW  WW  WW",
+    "RRRRR         WW  WW  WW  WW  WW"
+  ]
+}

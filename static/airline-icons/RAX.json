@@ -1,0 +1,40 @@
+{
+  "code": "RAX",
+  "label": "Royal Air Freight",
+  "palette": {
+    "Y": "#ffb840"
+  },
+  "rows": [
+    "          YY                    ",
+    "   YYYYYYYY                   Y ",
+    "  Y     YY YYY               Y Y",
+    " Y      YY    Y              Y Y",
+    "Y      YY     Y              Y Y",
+    "Y     YY     Y               Y Y",
+    " Y    YY     Y               YY ",
+    "  YYYYY   YYY     Y  Y Y  YY Y  ",
+    "    YY   Y       Y Y Y Y Y Y Y  ",
+    "    YY  Y        Y Y Y Y Y Y Y  ",
+    "   YY    Y       Y Y Y Y Y Y Y  ",
+    "   YY     Y       Y   YY  YYY YY",
+    "   YY      Y           Y        ",
+    "   YY       YYYYYY     Y        ",
+    "                    Y Y         ",
+    "                     Y          ",
+    "                                ",
+    "   YYYYYY          YY           ",
+    "  Y      YY       YYY           ",
+    " Y         Y     Y YY           ",
+    "Y           YY   YYY            ",
+    "Y             Y Y YY    Y       ",
+    " Y             Y  YY            ",
+    "  Y           Y Y YY            ",
+    "   YYY       Y   YYY    Y  Y YY ",
+    "      YYYY   Y    YY    Y  YY  Y",
+    "            Y     YYY   Y  Y    ",
+    "           Y      YY    Y  Y    ",
+    "          Y       YY    Y  Y    ",
+    "   YYYYYYY        YY    Y  Y    ",
+    "                  YY            "
+  ]
+}

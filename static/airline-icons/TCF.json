@@ -1,0 +1,37 @@
+{
+  "code": "TCF",
+  "label": "Florida Institute of Technology",
+  "palette": {
+    "Y": "#c8a868"
+  },
+  "rows": [
+    "        Y            Y        ",
+    "        YY          YY        ",
+    "         YY        YY         ",
+    "         YY        YY         ",
+    "         YYY      YYY         ",
+    "         YYYY    YYYY         ",
+    "         YYYYY  YYYYY         ",
+    "          YYYYYYYYYY          ",
+    "          YYYYYYYYYY          ",
+    "          YYYYYYYYYY          ",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYYYY ",
+    "   YYYYYYYYYYYYYYYYYYYYYYYY   ",
+    "     YYYYYYYYYYYYYYYYYYYY     ",
+    "       YYYYYYYYYYYYYYYY       ",
+    "        YYYYYYYYYYYYYY        ",
+    "        YYYYYYYYYYYYYY        ",
+    "       YYYYYYYYYYYYYYYY       ",
+    "      YYYYYYYYYYYYYYYYYY      ",
+    "      YYYYYYYYYYYYYYYYYY      ",
+    "     YYYYYY YYYYYY YYYYYY     ",
+    "    YYYY     YYYY     YYYY    ",
+    "    YY       YYYY       YY    ",
+    "   Y         YYYY         Y   ",
+    "             YYYY             ",
+    "              YY              ",
+    "              YY              ",
+    "              YY              "
+  ]
+}

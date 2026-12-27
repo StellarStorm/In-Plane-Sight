@@ -1,0 +1,36 @@
+{
+  "code": "WDY",
+  "label": "Chicago Jet Group",
+  "palette": {
+    "B": "#3858b8"
+  },
+  "rows": [
+    "               BB               ",
+    "               BB               ",
+    "               BB               ",
+    "               BB               ",
+    "               BB               ",
+    "             BBBBBB             ",
+    "          BBBBBBBBBBBB          ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "               BB               ",
+    "   BBBBBB    BBBBBB     BBBBBB  ",
+    "  BBBBBBBB   BBBBBB    BBBBBBBB ",
+    " BBBB  BBBB  BBBBBB   BBBB  BBBB",
+    "BBBB    BBB  BBBBBB  BBBB    BBB",
+    "BBBB         BBBBBB  BBBB       ",
+    "BBBB         BBBBBB  BBBB  BBBBB",
+    "BBBB         BBBBBB  BBBB  BBBBB",
+    "BBBB    BBB  BBBBBB  BBBB   BBBB",
+    " BBBB  BBBB  BBBBBB   BBBB  BBBB",
+    "  BBBBBBBB   BBBBBB    BBBBBBBBB",
+    "   BBBBBB    BBBBBB     BBBBBB  ",
+    "             BBBBBB             ",
+    "            BBBBBBB             ",
+    " B         BBBBBBB              ",
+    " BBBBBBBBBBBBBBBB               ",
+    "  BBBBBBBBBBBBBB                ",
+    "    BBBBBBBBBB                  "
+  ]
+}

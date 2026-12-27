@@ -1,0 +1,41 @@
+{
+  "code": "VNT",
+  "label": "Ventura Air Services",
+  "palette": {
+    "B": "#3068c0"
+  },
+  "rows": [
+    "            BBBBBBBB            ",
+    "         BBBBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "      BBBBB          BBBBB      ",
+    "     BBBB              BBBB     ",
+    "    BBBB                BBBB    ",
+    "   BBBB                  BBBB   ",
+    "  BBBB                    BBBB  ",
+    "  BBB                      BBB  ",
+    " BBB                        BBB ",
+    " BBB                        BBB ",
+    " BB                          BB ",
+    "BBB BBBBBB            BBBBBB BBB",
+    "BBB    BBBBBBB    BBBBBBB    BBB",
+    "BBB       BBBB    BBBB       BBB",
+    "BBB  BBBB              BBBB  BBB",
+    "BBB    BBBBBB      BBBBBB    BBB",
+    "BBB       BBBBB  BBBBB       BBB",
+    "BBB          BBBBBB          BBB",
+    "BBB           BBBB           BBB",
+    " BB           BBBB           BB ",
+    " BBB           BB           BBB ",
+    " BBB           BB           BBB ",
+    "  BBB                      BBB  ",
+    "  BBBB                    BBBB  ",
+    "   BBBB                  BBBB   ",
+    "    BBBB                BBBB    ",
+    "     BBBB              BBBB     ",
+    "      BBBBB          BBBBB      ",
+    "       BBBBBBBBBBBBBBBBBB       ",
+    "         BBBBBBBBBBBBBB         ",
+    "            BBBBBBBB            "
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "VES",
+  "label": "Vieques Air Link",
+  "palette": {
+    "G": "#68d0a0",
+    "O": "#ff6a20",
+    "Y": "#ffbc10",
+    "B": "#3870c0"
+  },
+  "rows": [
+    "            Y   Y               ",
+    "       Y    Y   Y  Y            ",
+    "        Y    Y  Y  Y  Y         ",
+    "         Y   Y  Y  Y Y   Y      ",
+    "          Y             Y       ",
+    "    YY     Y    YYYY   Y        ",
+    "      YY      YY    YY          ",
+    "        YY   YY      OOOOOO     ",
+    "            YY   OOOOOOOOOOOO   ",
+    "            YY             OOO  ",
+    "GG          YYGGGGGGGGG      OO ",
+    " GGGGGGGGGGGYYGG               O",
+    "   GGGGGGGG  YY                 ",
+    "              YY                ",
+    "               YYYYY            ",
+    "                                ",
+    "   B B B BBB  BB  B B BBB BBB   ",
+    "   B B B B   B  B B B B   B     ",
+    "   B B B BB  B  B B B BB  BBB   ",
+    "   B B B B   B B  B B B     B   ",
+    "    B  B BBB  B B BBB BBB BBB   ",
+    "                                ",
+    "                                ",
+    "   BBB B BB    B   B B  B B B   ",
+    "   B B B B B   B   B BB B BB    ",
+    "   BBB B BB    B   B B BB B     ",
+    "   B B B B B   B   B B  B BB    ",
+    "   B B B B B   BBB B B  B B B   "
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "code": "PXG",
+  "label": "Aitheras",
+  "palette": {
+    "W": "#ffffff",
+    "S": "#b4b4b8",
+    "D": "#7c7c84"
+  },
+  "rows": [
+    "      W W                    ",
+    "    W     W                  ",
+    "  W         W                ",
+    "       D                     ",
+    " W   D       W               ",
+    "W                            ",
+    "    S        W               ",
+    "W                            ",
+    "    S        S               ",
+    "W                            ",
+    "     S     S                 ",
+    " W     S S                   ",
+    "                             ",
+    "  S                          ",
+    "    D                        ",
+    "      D                      ",
+    "                             ",
+    "                             ",
+    " W  W WWW W W WWW WW   W  WWW",
+    "W W W  W  W W W   W W W W W  ",
+    "WWW W  W  WWW WW  WW  WWW WWW",
+    "W W W  W  W W W   W W W W   W",
+    "W W W  W  W W WWW W W W W WWW"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "code": "URF",
+  "label": "Surf Air",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    " WWWWW  WW  WW  WWWWW   WWWWWW",
+    "WWWWWW  WW  WW  WWWWWW  WWWWW ",
+    "WW      WW  WW  WW  WW  WW    ",
+    "WWWWW   WW  WW  WW  WW  WW    ",
+    " WWWWW  WW  WW  WWWWWW  WWWWW ",
+    "    WW  WW  WW  WWWWW   WWWW  ",
+    "WWWWWW  WWWWWW  WW WW   WW    ",
+    "WWWWW    WWWW   WW  WW  WW    ",
+    "                              ",
+    "                              ",
+    "                              ",
+    "       W     W  WWWWW         ",
+    "      W W    W  W    W        ",
+    "      W W    W  W    W        ",
+    "     W   W   W  W    W        ",
+    "     W   W   W  WWWWW         ",
+    "     WWWWW   W  W  W          ",
+    "    W     W  W  W   W         ",
+    "    W     W  W  W    W        "
+  ]
+}

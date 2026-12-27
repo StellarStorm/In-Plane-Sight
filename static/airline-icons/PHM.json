@@ -1,0 +1,39 @@
+{
+  "code": "PHM",
+  "label": "PHI Aviation",
+  "palette": {
+    "Y": "#e8c010",
+    "W": "#ffffff",
+    "H": "#a8a8b8",
+    "G": "#909090"
+  },
+  "rows": [
+    "            YYYYYYYY            ",
+    "         YYY        YYY         ",
+    "       YY   YYYYYYYY   YY       ",
+    "     YY  YYY        YYY  YY     ",
+    "    Y  YY   YYYYYYYY   YY  Y    ",
+    "   Y YY  YYY        YYY  YY Y   ",
+    "  Y Y  YY              YY  Y Y  ",
+    " YYY YWWWWWWW            YY YYY ",
+    " YY Y  WW   WWW            Y YY ",
+    "YYYY   WW HHH WW  HHH       YYYY",
+    "Y Y    WW  HH WW  HH  GGGG   Y Y",
+    "YY     WW  HH WW  HH GGGGGG   YY",
+    "YY     WW  HHWWW  HH  GGGG    YY",
+    "Y      WWWWWWWW   HH           Y",
+    "YY     WW  HH     HH  WWW     YY",
+    "YY     WW  HHHHHHHHH   WW     YY",
+    "Y Y    WW  HH     HH   WW    Y Y",
+    "YYYY   WW  HH     HH   WW   YYYY",
+    " YY Y WWWW HHH   HHHH WWWW Y YY ",
+    " YYY YY                  YY YYY ",
+    "  Y Y  YY              YY  Y Y  ",
+    "   Y YY  YYY        YYY  YY Y   ",
+    "    Y  YY   YYYYYYYY   YY  Y    ",
+    "     YY  YYY        YYY  YY     ",
+    "       YY   YYYYYYYY   YY       ",
+    "         YYY        YYY         ",
+    "            YYYYYYYY            "
+  ]
+}

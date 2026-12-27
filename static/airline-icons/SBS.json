@@ -1,0 +1,27 @@
+{
+  "code": "SBS",
+  "label": "Seaborne Airlines",
+  "palette": {
+    "B": "#2888d8"
+  },
+  "rows": [
+    "     BBBBBB BBBBBB    BB        ",
+    "    BBBBBBB BBBBBB    BB        ",
+    "    BB      BB       BBBB       ",
+    "    BBBBBB  BBBBB    BBBB       ",
+    "     BBBBBB BBBBB   BB  BB      ",
+    "         BB BB      BB  BB      ",
+    "    BBBBBBB BBBBBB BB    BB     ",
+    "    BBBBBB  BBBBBB BB    BB     ",
+    "                                ",
+    "                                ",
+    "BBBB   BBBB  BBBBB  BB  BB BBBBB",
+    "BBBBB BBBBBB BBBBBB BBB BB BBBBB",
+    "BB BB BB  BB BB  BB BBB BB BB   ",
+    "BB BB BB  BB BB  BB BBBBBB BBBB ",
+    "BBBB  BB  BB BB BB  BBBBBB BBBB ",
+    "BB BB BB  BB BB BB  BB BBB BB   ",
+    "BBBBB BBBBBB BB  BB BB BBB BBBBB",
+    "BBBB   BBBB  BB  BB BB  BB BBBBB"
+  ]
+}

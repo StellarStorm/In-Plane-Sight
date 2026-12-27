@@ -1,0 +1,41 @@
+{
+  "code": "WAL",
+  "label": "World Atlantic Airlines",
+  "palette": {
+    "B": "#2090f0",
+    "G": "#90d010",
+    "N": "#4060c8"
+  },
+  "rows": [
+    "                     G        ",
+    "                    G         ",
+    "                  GG          ",
+    "                 GG           ",
+    "                GG            ",
+    "               GG             ",
+    "            BBGGGB            ",
+    "           BBBGG BB           ",
+    "          BBBBGGGBB           ",
+    "         BBB   GGBBB          ",
+    "         BB    GGGBB          ",
+    "        BB      GG BB         ",
+    "        B        GG B         ",
+    "       B          GGB         ",
+    "      B            GGB        ",
+    "                              ",
+    "                              ",
+    "                              ",
+    "                              ",
+    "    N   N NNN NN  N   NN      ",
+    "    N   N N N N N N   N N     ",
+    "    N N N N N NN  N   N N     ",
+    "    NN NN N N N N N   N N     ",
+    "    N   N NNN N N NNN NN      ",
+    "                              ",
+    "NNN NNN N   NNN N  N NNN N NNN",
+    "N N  N  N   N N NN N  N  N N  ",
+    "NNN  N  N   NNN N NN  N  N N  ",
+    "N N  N  N   N N N  N  N  N N  ",
+    "N N  N  NNN N N N  N  N  N NNN"
+  ]
+}

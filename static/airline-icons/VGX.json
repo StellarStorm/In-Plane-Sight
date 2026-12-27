@@ -1,0 +1,38 @@
+{
+  "code": "VGX",
+  "label": "Virgin Galactic",
+  "palette": {
+    "V": "#7028ff",
+    "P": "#b818f8",
+    "M": "#ff20e0"
+  },
+  "rows": [
+    "              VV              ",
+    "              VV              ",
+    "             VVVV             ",
+    "             VVVV             ",
+    "             VVVV             ",
+    "            VVVVVV            ",
+    "            VVVVVV            ",
+    "           VVVVVVVV           ",
+    "          VVVVVVVVVV          ",
+    "         PPPPPPPPPPPP         ",
+    "        PPPPPPPPPPPPPP        ",
+    "        PPPPPPPPPPPPPP        ",
+    "        PPPPMMMMMMPPPP        ",
+    "        PPPPMMMMMMPPPP        ",
+    "       PPPPPPMMMMPPPPPP       ",
+    "             MMMM             ",
+    "     PP       MM       PP     ",
+    "    PPP       MM       PPP    ",
+    "   PPPP                PPPP   ",
+    "  PPPPP                PPPPP  ",
+    "                              ",
+    "                              ",
+    "VVVV PPP P   MMM MMM PPP V VVV",
+    "V    P P P   M M M    P  V V  ",
+    "V VV PPP P   MMM M    P  V V  ",
+    "V  V P P P   M M M    P  V V  ",
+    "VVVV P P PPP M M MMM  P  V VVV"
+  ]
+}

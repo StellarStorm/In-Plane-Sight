@@ -1,0 +1,43 @@
+{
+  "code": "PRD",
+  "label": "Presidential Aviation",
+  "palette": {
+    "Y": "#d89820",
+    "W": "#fff0d0",
+    "O": "#8a6420"
+  },
+  "rows": [
+    "               Y                ",
+    "              YYY               ",
+    "        Y      Y      Y         ",
+    "       YYY           YYY        ",
+    "        Y             Y         ",
+    "                                ",
+    "   Y                       Y    ",
+    "  YYY                     YYY   ",
+    "   Y                       Y    ",
+    "                                ",
+    "                                ",
+    "                         WWWW   ",
+    "                       WWWWWOOW ",
+    "                     WWWWWWWWWWW",
+    "   YYYYYYYYYY      WWWWWWWWWWWWW",
+    "          YYY  YYYWWWWWWWWYYYYY ",
+    "          YYYY YYYWWWWWYYYYYY   ",
+    "           YYYYYYYWWWYYYYYY     ",
+    "Y          YYYYYYYYYYYYY    Y   ",
+    "YY     YYYYYYYYYYYYYYYYYYY  YY  ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYYYYY  ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "   Y                       Y    ",
+    "  YYY                     YYY   ",
+    "   Y                       Y    ",
+    "                                ",
+    "        Y             Y         ",
+    "       YYY     Y     YYY        ",
+    "        Y     YYY     Y         ",
+    "               Y                "
+  ]
+}

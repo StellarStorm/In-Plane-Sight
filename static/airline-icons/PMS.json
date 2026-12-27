@@ -1,0 +1,30 @@
+{
+  "code": "PMS",
+  "label": "Planemasters",
+  "palette": {
+    "W": "#ffffff",
+    "M": "#a0a0a8"
+  },
+  "rows": [
+    " WWW                            ",
+    "  WWWWWW             WWWWWWWW   ",
+    "W   WWWWWWWW           WW   WWW ",
+    "WWW    WWWWWWWWWWW     WW    WWW",
+    " WWWWWW    WWWWWWW MMM WW  MMMWW",
+    "  WWWWWWWWW         MM WW  MM WW",
+    "    WWWWWWWWWWWWW   MM WW  MM WW",
+    "  W    WWWWWWWWWW   MM WW M M WW",
+    "   WWWW    WWWWWW   M MWW M M WW",
+    "    WWWWWW          M MWWM  MWWW",
+    "      WWWWWWWWWWW   M MWWM WWWW ",
+    "         WWWWWWWW   M  WW   M   ",
+    "      WW            M  WW   M   ",
+    "       WWWWWWWWWW   M  WW   M   ",
+    "          WWWWWWW  MMM WW  MMM  ",
+    "                       WW       ",
+    "           WWWWWWW     WW       ",
+    "              WWWWW    WW       ",
+    "                     WWWWWW     ",
+    "                 WWWW           "
+  ]
+}

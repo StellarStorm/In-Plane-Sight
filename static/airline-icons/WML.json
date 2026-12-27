@@ -1,0 +1,31 @@
+{
+  "code": "WML",
+  "label": "Chantilly Air",
+  "palette": {
+    "B": "#4890e0"
+  },
+  "rows": [
+    "                    BBBBBB      ",
+    "                BBBBBB          ",
+    "             BBBBB              ",
+    "          BBBBB                 ",
+    "        BBBB                    ",
+    "      BBBB                      ",
+    "     BBBB                       ",
+    "    BBBB                        ",
+    "   BBBB                         ",
+    "  BBBB                          ",
+    " BBBB                           ",
+    " BBBB                           ",
+    "BBBB                          BB",
+    "BBBB                        BBBB",
+    "BBBB                      BBBBB ",
+    "BBBB           BBBBBBBBBBBBBB   ",
+    "BBBB             BBBBBBBBBB     ",
+    " BBBB              BBBBBBB      ",
+    " BBBBB              BBBBBB      ",
+    "  BBBBBB        BBBBBBB BBB     ",
+    "    BBBBBBBBBBBBBBB      BBB    ",
+    "       BBBBBBBB            B    "
+  ]
+}

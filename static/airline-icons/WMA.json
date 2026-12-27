@@ -1,0 +1,40 @@
+{
+  "code": "WMA",
+  "label": "Makers Air",
+  "palette": {
+    "B": "#3860f0"
+  },
+  "rows": [
+    "            BBBBBBB            ",
+    "         BBB       BBB         ",
+    "       BB             BB       ",
+    "      BB               BB      ",
+    "     B                   B     ",
+    "    B                     B    ",
+    "   B                       B   ",
+    "  BB                  B    BB  ",
+    "  B                  BB     B  ",
+    " B  B       B       BBBB     B ",
+    " B  BB     BB      BBBBBB    B ",
+    " B  BBB B BBB     BBB BBBB   B ",
+    "B    BBBBBBB     BBB    BBB   B",
+    "B     BBBBB     BBB      BB   B",
+    "B      BBB     BBB        B   B",
+    "B       B     BBB     B       B",
+    "B   B        BBB     BBB      B",
+    "B   BB      BBB     BBBBB     B",
+    "B   BBB    BBB     BBBBBBB    B",
+    " B   BBBB BBB     BBB B BBB  B ",
+    " B    BBBBBB      BB     BB  B ",
+    " B     BBBB       B       B  B ",
+    "  B     BB                  B  ",
+    "  BB    B                  BB  ",
+    "   B                       B   ",
+    "    B                     B    ",
+    "     B                   B     ",
+    "      BB               BB      ",
+    "       BB             BB       ",
+    "         BBB       BBB         ",
+    "            BBBBBBB            "
+  ]
+}

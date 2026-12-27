@@ -1,0 +1,27 @@
+{
+  "code": "PFT",
+  "label": "Paragon Flight",
+  "palette": {
+    "R": "#a81424",
+    "D": "#580e18",
+    "T": "#f8ecd8",
+    "U": "#b89c7c"
+  },
+  "rows": [
+    "             TTTTTT             ",
+    "           TTRRRRRRTT           ",
+    "          TTRRRTTRRRTT          ",
+    "RRRRRRRR  TRRRUURTRRRT  RRRRRRRR",
+    "RRRRRRRR TRRRUUUURTRRRT RRRRRRRR",
+    " DDDDDDD TRRUUUUURTTRRT DDDDDDD ",
+    " RRRRRR TRRUUUUURTTTTRRT RRRRRR ",
+    "  RRRRR TRUUUUURTTTTTTRT RRRRR  ",
+    "   DDDD TRRUUURTTTTTTRRT DDDD   ",
+    "   RRRRR TRRUURTTTTTRRT RRRRR   ",
+    "    RRRR TRRRURTTTTRRRT RRRR    ",
+    "          TRRRURTTRRRT          ",
+    "          TTRRRTTRRRTT          ",
+    "           TTRRRRRRTT           ",
+    "             TTTTTT             "
+  ]
+}

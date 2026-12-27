@@ -1,0 +1,21 @@
+{
+  "code": "USC",
+  "label": "AirNet",
+  "palette": {
+    "W": "#f0f0f0",
+    "B": "#80b0d8"
+  },
+  "rows": [
+    "          BBBB                  ",
+    "           BBBB                 ",
+    "            BBBB                ",
+    "WWW W WW     BBBB   W  W WWW WWW",
+    "W W W W W     BBBB  WW W W    W ",
+    "WWW W WW       BBBB W WW WW   W ",
+    "W W W W W     BBBB  W  W W    W ",
+    "W W W W W    BBBB   W  W WWW  W ",
+    "            BBBB                ",
+    "           BBBB                 ",
+    "          BBBB                  "
+  ]
+}

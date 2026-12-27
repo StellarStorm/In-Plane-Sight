@@ -1,0 +1,24 @@
+{
+  "code": "WCC",
+  "label": "West Coast Aviation Services",
+  "palette": {
+    "W": "#d8d8d8",
+    "R": "#c02028",
+    "V": "#ffffff"
+  },
+  "rows": [
+    "             RRRRRR             ",
+    "            RRRRRRRR            ",
+    "WWWWWWWWW  RRRRRRRRRR  WWWWWWWWW",
+    " WWWWWWWW RRVVRRVVRRVV WWWWWWWW ",
+    "  WWWWWWW RRVVRRVVRRVV WWWWWWW  ",
+    "   WWWWW  RRRVVRRVVRVV  WWWWW   ",
+    "          RRRVVRRVVRVV          ",
+    "    RRRR  RRRRVVRRVVRR  RRRR    ",
+    "     RRRR RRRRVVRRVVRR RRRR     ",
+    "      RRR RRRRRVVRRVVR RRR      ",
+    "           RRRRVVRRVV           ",
+    "            RRRRRRRR            ",
+    "             RRRRRR             "
+  ]
+}

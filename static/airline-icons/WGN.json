@@ -1,0 +1,28 @@
+{
+  "code": "WGN",
+  "label": "Western Global Airlines",
+  "palette": {
+    "S": "#808088",
+    "W": "#ffffff",
+    "B": "#4068d8"
+  },
+  "rows": [
+    "             SSSSSS             ",
+    "           SS SSSS SS           ",
+    "          S  S SS S  S          ",
+    "         S  S  SS  S  S         ",
+    "BBBBBBB SS S   SS   S SS BBBBBBB",
+    " BBBBBB  W   W  WW   WW  BBBBBB ",
+    "         W   W W  W W  W        ",
+    "  BBBBB  W   W W    W  W BBBBB  ",
+    "   BBBB  W W W W WW WWWW BBBB   ",
+    "         W W W W  W W  W        ",
+    "    BBB  WW WW W  W W  W BBB    ",
+    "     BB  W   W  WW  W  W BB     ",
+    "        SS S   SS   S SS        ",
+    "         S  S  SS  S  S         ",
+    "          S  S SS S  S          ",
+    "           SS SSSS SS           ",
+    "             SSSSSS             "
+  ]
+}

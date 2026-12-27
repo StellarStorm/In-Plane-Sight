@@ -1,0 +1,43 @@
+{
+  "code": "UCM",
+  "label": "University of Central Missouri",
+  "palette": {
+    "R": "#d02030",
+    "W": "#ffffff",
+    "G": "#88888f"
+  },
+  "rows": [
+    "              WW WW WW ",
+    "              WWWWWWWW ",
+    "              WWWWWWWW ",
+    "              WWWWWWWW ",
+    "               WWWWWW  ",
+    "         WWWWW WWWWWW  ",
+    " WWWWWWWW      WWWWWWW ",
+    "W              WWWWWW W",
+    "W   WW WW      WWWWWW W",
+    "W   WWWWW   GG WWWWWW W",
+    "W   WWWWW GGGG WWWWWW W",
+    "W    WWW GGGGG WWWWWW W",
+    "W    WWW G G G WWWWWW W",
+    "W    WWW G G G WWWWWW W",
+    "W    WWW G G G WWWWWW W",
+    "W    WWW GGGGG WWWW   W",
+    "W    WWW GGGGG W   RRRW",
+    "W    WWW G G    RRRRRRW",
+    "W    WWW G   RRRRRRRRRW",
+    "W GG WW   RRRRRRRRRRRRW",
+    "WGGG   RRRRRRRRRRRRRRRW",
+    "W   RRRRRRRRRRRRRRRRRRW",
+    "WRRRRRWRWWWRWWWRWRRRRRW",
+    " WRRRRWRWRWRRRWRWRRRRW ",
+    " WRRRRWRWWWRRRWRWRRRRW ",
+    "  WRRRWRWRWRRRWRWRRRW  ",
+    "   WRRWRWWWRRRWRWRRW   ",
+    "    WRRRRRRRRRRRRRW    ",
+    "     WWRRRRRRRRRWW     ",
+    "       WWRRRRRWW       ",
+    "         WWRWW         ",
+    "           W           "
+  ]
+}

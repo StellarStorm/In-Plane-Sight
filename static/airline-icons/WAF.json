@@ -1,0 +1,26 @@
+{
+  "code": "WAF",
+  "label": "Air Flamenco",
+  "palette": {
+    "B": "#2070d0",
+    "O": "#ff8820"
+  },
+  "rows": [
+    "            OO  O               ",
+    "           O  O                 ",
+    "           O  O O OO            ",
+    "           OOOO O O             ",
+    "           O  O O O             ",
+    "           O  O O O             ",
+    "           O  O O O             ",
+    "                                ",
+    "                                ",
+    "BBBB B                          ",
+    "B    B                          ",
+    "B    B BBB BBBBB BBB BBB BBB BBB",
+    "BBB  B   B B B B B B B B B   B B",
+    "B    B BBB B B B BBB B B B   B B",
+    "B    B B B B B B B   B B B   B B",
+    "B    B BBB B B B BBB B B BBB BBB"
+  ]
+}

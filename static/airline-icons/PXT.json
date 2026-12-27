@@ -1,0 +1,40 @@
+{
+  "code": "PXT",
+  "label": "Pacific Coast Jet",
+  "palette": {
+    "W": "#ffffff",
+    "B": "#5890c0",
+    "S": "#a8a8b0",
+    "G": "#8c8c98"
+  },
+  "rows": [
+    "             WWWW               ",
+    "                WWWWW           ",
+    "               WW               ",
+    "WWW           WW                ",
+    "   WWW  WWWWWWWW                ",
+    "     WWWWWWWWWWGG               ",
+    "      WWWWWWWWWGG               ",
+    "     WWWWWWWWWW                 ",
+    "    WWWW      WWWWWW     W      ",
+    "                    WWWWWW      ",
+    "                                ",
+    "                                ",
+    "BBB BBB BBB B BBB B BBB  S      ",
+    "B B B B B   B B   B B     SS    ",
+    "BBB BBB B   B BB  B B      SS   ",
+    "B   B B B   B B   B B       SS  ",
+    "B   B B BBB B B   B BBB      SS ",
+    "                              SS",
+    "BBB BBB BBB BBB BBB W WWW WWW SS",
+    "B   B B B B B    B  W W    W  SS",
+    "B   B B BBB BBB  B  W WW   W  SS",
+    "B   B B B B   B  B  W W    W  SS",
+    "BBB BBB B B BBB  B WW WWW  W SS ",
+    "                            SS  ",
+    "                           SS   ",
+    "    SS                    SS    ",
+    "      SSS              SSS      ",
+    "         SSSSSSSSSSSSSS         "
+  ]
+}

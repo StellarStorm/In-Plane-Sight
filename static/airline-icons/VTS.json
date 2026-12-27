@@ -1,0 +1,24 @@
+{
+  "code": "VTS",
+  "label": "Everts Air",
+  "palette": {
+    "B": "#3868c0",
+    "Y": "#f8b838"
+  },
+  "rows": [
+    "                       YYY Y YY ",
+    "                       Y Y Y Y Y",
+    "                       YYY Y YY ",
+    "BBBBBBBBBBBBBBBBBBBBB  Y Y Y Y Y",
+    "BBBBBBBBBBBBBBBBBBBBB  Y Y Y Y Y",
+    "BB                              ",
+    "BB                              ",
+    "BB    B   B BBB BBB  BBBBB  BBB ",
+    "BBBBB B   B B   B  B   B   B    ",
+    "BBBBB B   B B   B  B   B   B    ",
+    "BB    B   B BB  BBB    B    BB  ",
+    "BB     B B  B   B B    B      B ",
+    "BBBBB  B B  B   B  B   B      B ",
+    "BBBBB   B   BBB B  B   B   BBB  "
+  ]
+}

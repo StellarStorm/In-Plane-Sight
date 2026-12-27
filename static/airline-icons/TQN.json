@@ -1,0 +1,34 @@
+{
+  "code": "TQN",
+  "label": "Taquan Air",
+  "palette": {
+    "B": "#4070d8"
+  },
+  "rows": [
+    "  BBBBBBBB                     ",
+    "BBBBBBBBBB                     ",
+    "BB  BB                         ",
+    "B  BB  BBB  BBB B  B  BBB B BB ",
+    "   BB B  B B  B B  B B  B BB  B",
+    "  BB  B  B B  B B  B B  B B   B",
+    "  BB B  B B  B B  B B  B B   B ",
+    "  BB B BB B BB B BB B BB B   B ",
+    "  BB  B BB B B  B BB B BB    BB",
+    "  BBB       B                  ",
+    "   BB       B                  ",
+    "            BB                 ",
+    "                               ",
+    "             BBB               ",
+    "            BBBB               ",
+    "           BB BB    BB         ",
+    "           BB BB    BB         ",
+    "          BB  BB               ",
+    "          BB  BB   BB  B BB    ",
+    "      BBBBBBBBBBB  BB  BB BB   ",
+    "         BB   BB   BB  BB      ",
+    "        BB    BB  BB  BB       ",
+    "     BBBB     BB  BB  BB       ",
+    "    BBBB      BBB BBB BB       ",
+    "    BB         BB              "
+  ]
+}

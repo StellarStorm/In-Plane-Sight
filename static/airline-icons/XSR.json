@@ -1,0 +1,34 @@
+{
+  "code": "XSR",
+  "label": "Airshare",
+  "palette": {
+    "W": "#ffffff",
+    "G": "#84848e"
+  },
+  "rows": [
+    "         WWWWWWW                ",
+    "      WWWW      WW              ",
+    "     WW           W             ",
+    "    WW                          ",
+    "   WW                           ",
+    "  WW                            ",
+    " WW                    WWWWWW   ",
+    " WW                WWWWWWWWWWWWW",
+    "WW  WWWWWW      WWWWWWWWWWWWWW  ",
+    "WW   WWWWWW WWWWWWWWWWWWWW      ",
+    "WW    WWWWWWWWWWWWWWWWWW        ",
+    "WW    WWWWWWWWWWWWGGWWW         ",
+    "WW     WWWWWWWWWGGWWWW          ",
+    "WW            GGWWGGWW          ",
+    "WW            WWGGWWW           ",
+    "WW          WWGGWWWW            ",
+    " WW         GGWWWW              ",
+    " WW        WWWWW                ",
+    "  WW       WWW                  ",
+    "   WW     WW         W          ",
+    "    WW              W           ",
+    "     WW           WW            ",
+    "      WWWW      WW              ",
+    "        WWWWWWW                 "
+  ]
+}

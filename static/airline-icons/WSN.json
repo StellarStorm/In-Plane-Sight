@@ -1,0 +1,20 @@
+{
+  "code": "WSN",
+  "label": "Advanced Air",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    "               WW               ",
+    "               WW               ",
+    "              WW                ",
+    "WWWWWWWWWWWW  WW WWWWWWWWWWWWWWW",
+    "             WW                 ",
+    "  WWWWWWWWW  WW  WWWWWWWWWWWWW  ",
+    "            WW                  ",
+    "      WWWW  WWWWWWWWWWWWWW      ",
+    "           WW                   ",
+    "           WW     WW            ",
+    "          WW       WW           "
+  ]
+}

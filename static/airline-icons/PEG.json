@@ -1,0 +1,43 @@
+{
+  "code": "PEG",
+  "label": "Pegasus Elite Aviation",
+  "palette": {
+    "H": "#ffffff",
+    "N": "#a0a0b0",
+    "D": "#4c4c58"
+  },
+  "rows": [
+    "                   N     ",
+    "                  NN     ",
+    "                  NN     ",
+    "                  NN     ",
+    "                N NN     ",
+    "               NN NN     ",
+    "               NN NN     ",
+    "N              NNDNN     ",
+    "NN             NNDNN     ",
+    "NNN          N NNDNN     ",
+    "NNNN         N NNDNN     ",
+    "  DDD       NNDNNNNN     ",
+    "NNNNNN      NNDNNNNN     ",
+    "NNNNNNN     NNDNNNNN     ",
+    "  DDDNNN    NNDNNNNN     ",
+    "NNNNNNNNN   NNNNNNN      ",
+    "NNNNNNNNN   NNNNNNN      ",
+    "  DDDNNNNN NNNNNNNN      ",
+    "NNNNNNNNNN NNNNNNNN      ",
+    " NNNNNNNNNNNNNHHHHH      ",
+    "   DDDNNNNNNHHHHHHHH H   ",
+    " NNNNNNNNNNNHHHHHHHHHH   ",
+    "  NNNNNNNNNHHHHHHHHHHHH  ",
+    "    DDDNNNNHHHHHHHHHHHHHH",
+    "   NNNNNNNHHHHHHHHHHHHHH ",
+    "   NNNNNNNHHHHHH HHHHHH  ",
+    "      DDDNHHHHHH HHHHHH  ",
+    "     NNNNNHHHHHH HHHHH   ",
+    "      NNNNHHHHHH HHHH    ",
+    "       NNNHHHHH  HHH     ",
+    "         NHHHHH          ",
+    "          NHHH           "
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "WXX",
+  "label": "Sling Pilot Academy",
+  "palette": {
+    "K": "#ffffff",
+    "R": "#f02830",
+    "D": "#901820"
+  },
+  "rows": [
+    "       KKKKKK   KK           RRR",
+    "     KKK    KK  KK       RRRRRRR",
+    "    KKK     KK  KK   RRRRRRRRRDD",
+    "    KKK    KK   KK           DDD",
+    "     KKKK       KK K          DD",
+    "       KKKK     KK            DD",
+    "          KKK   KK K KKK  KKK  D",
+    "           KK   KK K K  K K K  D",
+    "KK         KK   KK K K  K K K   ",
+    " KKK     KKK    KK K K  K KKK   ",
+    "   KKKKKKK      KK K K  K   K   ",
+    "                            K   ",
+    "                          KKK   ",
+    "                                ",
+    "                                ",
+    "KKK K K   KKK KKK               ",
+    "K K K K   K K  K                ",
+    "KKK K K   K K  K                ",
+    "K   K K   K K  K                ",
+    "K   K KKK KKK  K                "
+  ]
+}

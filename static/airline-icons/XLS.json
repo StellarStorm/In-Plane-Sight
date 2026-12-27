@@ -1,0 +1,29 @@
+{
+  "code": "XLS",
+  "label": "ExcelAire",
+  "palette": {
+    "Y": "#f0b830"
+  },
+  "rows": [
+    "               YY               ",
+    "   YYYYYYYYYYYYYYYYYYYYYYYYYY   ",
+    "               YY               ",
+    "               YY               ",
+    "               YY               ",
+    "               YY               ",
+    "              YYYY              ",
+    "               YY               ",
+    "               YY               ",
+    "               YY               ",
+    "               YY               ",
+    "       YYY    YYYY    YYY       ",
+    "      Y   Y  Y YY Y  Y   Y      ",
+    "      Y   YYY  YY  YYY   Y      ",
+    "      Y   Y YYYYYYYY Y   Y      ",
+    "       YYY  YY    YY  YYY       ",
+    "            YY    YY            ",
+    "YYYYYYYYYYYYYYY  YYYYYYYYYYYYYYY",
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    "        YYYYYYYYYYYYYYYY        "
+  ]
+}

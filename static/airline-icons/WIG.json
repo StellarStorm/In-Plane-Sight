@@ -1,0 +1,27 @@
+{
+  "code": "WIG",
+  "label": "Wiggins Airways",
+  "palette": {
+    "O": "#f0a028",
+    "G": "#a0a0a0"
+  },
+  "rows": [
+    "              OO              ",
+    "              OO              ",
+    "             OOOO             ",
+    "             OOOO             ",
+    "            OOOOOO            ",
+    " OOOOOOOOOOOOOOOOOOOOOOOOOOOO ",
+    "      OOOOOOOO  OOOOOOOO      ",
+    "          OOO    OOO          ",
+    "                              ",
+    "                              ",
+    "G   G G  GG   GG  G G   G  GGG",
+    "G   G G G  G G  G G GG  G G   ",
+    "G   G G G    G    G GG  G G   ",
+    "G G G G G GG G GG G G G G  GG ",
+    "G G G G G  G G  G G G  GG    G",
+    "GG GG G G  G G  G G G  GG    G",
+    "G   G G  GG   GG  G G   G GGG "
+  ]
+}
