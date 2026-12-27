@@ -1,0 +1,18 @@
+{
+  "code": "OME",
+  "label": "Omega Air Refueling",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "             WWWWWW             ",
+    "            WWW  WWW            ",
+    "WWWWWWWWWWW WW    WW WWWWWWWWWWW",
+    "            WW    WW            ",
+    "   WWWWWWWW WW    WW WWWWWWWW   ",
+    "            WW    WW            ",
+    "     WWWWWW WWW  WWW WWWWWW     ",
+    "             WW  WW             ",
+    "           WWWW  WWWW           "
+  ]
+}

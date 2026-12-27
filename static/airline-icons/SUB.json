@@ -1,0 +1,26 @@
+{
+  "code": "SUB",
+  "label": "Suburban Air Freight",
+  "palette": {
+    "R": "#d01038"
+  },
+  "rows": [
+    "RRR                  RRR        ",
+    "RRRR                 R RR       ",
+    "RRRRR      RRRRR       RR       ",
+    " RRRR       RRRRRRRRR  RR       ",
+    " RRRRR       RRRRRRRRR RR       ",
+    " RRRRRR       RRRRRR            ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRR    ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "      RRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "         RRRRRRRRRRRRRRRRRRR    ",
+    "              RRRRRR            ",
+    "             RRRRRRRRR RR       ",
+    "            RRRRRRRRR  RR       ",
+    "           RRRRR       RR       ",
+    "                     R RR       ",
+    "                     RRR        "
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "code": "FTP",
+  "label": "Keystone Aerial Surveys",
+  "palette": {
+    "W": "#e8e8e8",
+    "B": "#58a0c8",
+    "S": "#383838"
+  },
+  "rows": [
+    "          WWWWWWWWWWWW          ",
+    "               WW               ",
+    "               WW               ",
+    "        WW   WWWWWW   WW        ",
+    "       WSSW WSSSSSSW WSSW       ",
+    " WW    WSSWWWSSSSSSWWWSSW    WW ",
+    "WWWW    WW BBWWWWWWBB WW    WWWW",
+    "BBBB       WBBBWWBBBW       BBBB",
+    " WW WWWWWWWWWWBBBBWWWWWWWWWW WW ",
+    "        WWWWWWWWWWWWWWWW        ",
+    "              WWWW              ",
+    "                                ",
+    "                                ",
+    "B B BBB B B BBB BBB BBB B  B BBB",
+    "BB  B   B B B    B  B B BB B B  ",
+    "B   BB   B  BBB  B  B B B BB BB ",
+    "BB  B    B    B  B  B B B  B B  ",
+    "B B BBB  B  BBB  B  BBB B  B BBB"
+  ]
+}

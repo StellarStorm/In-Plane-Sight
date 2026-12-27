@@ -1,0 +1,25 @@
+{
+  "code": "MZN",
+  "label": "Amazon Prime Air",
+  "palette": {
+    "B": "#18a8e8"
+  },
+  "rows": [
+    "BBB     B          ",
+    "B  B               ",
+    "B  B BB B BBBBB BBB",
+    "BBB  B  B B B B B B",
+    "B    B  B B B B BBB",
+    "B    B  B B B B B  ",
+    "B    B  B B B B BBB",
+    "                   ",
+    "                   ",
+    "      BB  B        ",
+    "     B  B          ",
+    "     B  B B BB     ",
+    "     BBBB B B      ",
+    "     B  B B B      ",
+    "     B  B B B      ",
+    "     B  B B B      "
+  ]
+}

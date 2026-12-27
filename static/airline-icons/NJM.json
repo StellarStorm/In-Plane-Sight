@@ -1,0 +1,27 @@
+{
+  "code": "NJM",
+  "label": "Northern Jet",
+  "palette": {
+    "R": "#d02028",
+    "C": "#95b2b2"
+  },
+  "rows": [
+    " RRRR         RRRRR       CCCCCC",
+    "RRRRRRR      RRRRRR       CCCCCC",
+    "RRRRRRRR     RRRRRR       CCCCCC",
+    "RRRRRRRRR    RRRRRR       CCCCCC",
+    "RRRRRRRRRR   RRRRRR       CCCCCC",
+    "RRRRRRRRRRR  RRRRRR       CCCCCC",
+    "RRRRRRRRRRRR RRRRRR       CCCCCC",
+    "RRRRRRRRRRRRRRRRRRR       CCCCCC",
+    "RRRRRRRRRRRRRRRRRRR       CCCCCC",
+    "RRRRRR RRRRRRRRRRRR       CCCCCC",
+    "RRRRRR  RRRRRRRRRRR       CCCCCC",
+    "RRRRRR   RRRRRRRRRR       CCCCCC",
+    "RRRRRR    RRRRRRRRR CCCCCCCCCCCC",
+    "RRRRRR     RRRRRRRR CCCCCCCCCCC ",
+    "RRRRRR      RRRRRRR CCCCCCCCCCC ",
+    "RRRRRR       RRRRRR CCCCCCCCCC  ",
+    " RRRR        RRRRR  CCCCCCCC    "
+  ]
+}

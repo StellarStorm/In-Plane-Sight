@@ -1,0 +1,26 @@
+{
+  "code": "TFF",
+  "label": "Talon Air",
+  "palette": {
+    "L": "#c8c8cc"
+  },
+  "rows": [
+    "               LLLLLLLLLLL      ",
+    "           LLLLLLLLLLLLLLLLL    ",
+    "        LLLLLL           LLLLL  ",
+    "      LLLLL   LLLLLLL      LLLL ",
+    "     LLLL  LLLLLLLLLLLLL     LLL",
+    "   LLLLLLLLLL        LLLLL    LL",
+    "  LLLLLLLL   LLLLLLL    LLLL  LL",
+    " LLLLLL   LLLLLLLLLLLL    LLL LL",
+    " LLLL   LLLL        LLLL   LL LL",
+    "LLLL                  LLL  LL L ",
+    "LLL                    LL  LLLL ",
+    "LLL                    LL  L L  ",
+    "LL                     LL LL L  ",
+    "LL                    LL  L     ",
+    "LLL                   L  L      ",
+    " LL                  LL         ",
+    "  LL                 L          "
+  ]
+}

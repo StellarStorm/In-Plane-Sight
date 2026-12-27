@@ -1,0 +1,31 @@
+{
+  "code": "JNX",
+  "label": "jetNEXA",
+  "palette": {
+    "W": "#e8e8e8",
+    "S": "#383838"
+  },
+  "rows": [
+    "           WWWWWWWWWW           ",
+    "               WW               ",
+    "               WW               ",
+    "         WWW WWWWWW WWW         ",
+    "W        WSWWSSSSSSWWSW        W",
+    "WWW      WWWWSSSSSSWWWW      WWW",
+    "  WWWW      WWWWWWWW      WWWW  ",
+    "     WWWW   WWWWWWWW   WWWW     ",
+    "        WWWWWWWWWWWWWWWW        ",
+    "             WWWWWW             ",
+    "              WWWW              ",
+    "                                ",
+    "    W     W                     ",
+    "          W                     ",
+    "    W WWW WW W  W WWW W W  W    ",
+    "    W W W W  WW W W   W W W W   ",
+    "    W WWW W  W WW WW   W  WWW   ",
+    "    W W   W  W  W W   W W W W   ",
+    "    W WWW WW W  W WWW W W W W   ",
+    "    W                           ",
+    "   W                            "
+  ]
+}

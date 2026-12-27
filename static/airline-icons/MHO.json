@@ -1,0 +1,42 @@
+{
+  "code": "MHO",
+  "label": "Mokulele Airlines",
+  "palette": {
+    "R": "#f02028",
+    "O": "#ff9020"
+  },
+  "rows": [
+    "                   RR           ",
+    "                 RRRR           ",
+    "                RRRRRR          ",
+    "               RRR RRR          ",
+    "              RRR  RRRR         ",
+    " RRRRRR       RR    RRR         ",
+    " RRRRRRRRR   RR     RRR         ",
+    " RRRRRRRRRR  R     RRR  R       ",
+    " RR     RRRR       RR  RRR      ",
+    " RR       RRR     RRRRRRR       ",
+    "  RR        RRRRRRRRR   R       ",
+    "  RR       RRRRR   RR           ",
+    "   RR    RRRRR    RR  RRRR      ",
+    "    R  RRRRR     RR   RRRRRR    ",
+    "     RRRRR               RRRR   ",
+    "     RRRR    RRR          RRRR  ",
+    "    OOOR    RRRRR          RRRRR",
+    "   OOOO     RRRRR         RRRRR ",
+    "  OOOO      RRRRR        RRRRR  ",
+    "  OOO        RRR   RRRRRRRRRR   ",
+    " OOOO               RRRRRRR     ",
+    " OOO        R      R            ",
+    "OOOO       RR      RR           ",
+    "OOO        RRR      RR          ",
+    "OOO        RRR      RRR         ",
+    "OOOOOOOO    RRR      RR         ",
+    "OOOOOOO     RRRR     RR         ",
+    "             RRRR    RR         ",
+    "              RRRR  RRR         ",
+    "               RRRRRRR          ",
+    "                 RRRRR          ",
+    "                  RRR           "
+  ]
+}

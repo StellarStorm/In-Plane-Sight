@@ -1,0 +1,28 @@
+{
+  "code": "TRF",
+  "label": "Thrust Flight",
+  "palette": {
+    "R": "#f01820",
+    "W": "#ffffff"
+  },
+  "rows": [
+    " RRRR                           ",
+    " R   R                          ",
+    "  R   R                         ",
+    "  R    RR         WWWWWWW       ",
+    "   R     RR  WWWWW       WW     ",
+    "   R    WWWWW              WW   ",
+    "    WWWW           WWWWWWW   WWW",
+    "                                ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "                                ",
+    "                                ",
+    " WWWWW W  W WWW  W  W  WWW WWWWW",
+    "   W   W  W W  W W  W W      W  ",
+    "   W   W  W W  W W  W W      W  ",
+    "   W   WWWW WWW  W  W  WW    W  ",
+    "   W   W  W W W  W  W    W   W  ",
+    "   W   W  W W  W W  W    W   W  ",
+    "   W   W  W W  W  WW  WWW    W  "
+  ]
+}

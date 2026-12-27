@@ -1,0 +1,35 @@
+{
+  "code": "HER",
+  "label": "Hera Flight",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    "  WWWWWWWWWWW      WWWWWWWWWWW  ",
+    "  WWWWWWWWWWW      WWWWWWWWWWW  ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW     WW WW    WW    ",
+    "    WW    WW    WW        WW    ",
+    "   WWWWW  WW   WW    WWWWWWWW   ",
+    "  WWWWWWWWWW WWWWWWWWWWWWWWWWWW ",
+    " WW WW   WWWW  WW         WW WW ",
+    "WW  WW    WWWW  WW  WW    WW  WW",
+    "WW  WW    WWWWW  WW WW    WW  WW",
+    "WW  WW    WW WWW    WW    WW  WW",
+    "WW  WW    WW   WWW  WW    WW  WW",
+    " WW WW    WW     WWWWW    WW WW ",
+    " WWWWW    WW       WWW    WWWWW ",
+    "  WWWW    WW        WW    WWW   ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "    WW    WW        WW    WW    ",
+    "  WWWWWWWWWWW      WWWWWWWWWWW  ",
+    "  WWWWWWWWWWW      WWWWWWWWWWW  "
+  ]
+}

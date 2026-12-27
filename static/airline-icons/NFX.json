@@ -1,0 +1,42 @@
+{
+  "code": "NFX",
+  "label": "Netflix",
+  "palette": {
+    "D": "#a00810",
+    "R": "#f01018"
+  },
+  "rows": [
+    "RRRRRR      DDDDDD",
+    "RRRRRR      DDDDDD",
+    "RRRRRR      DDDDDD",
+    "DRRRRRR     DDDDDD",
+    "DRRRRRR     DDDDDD",
+    "DDRRRRRR    DDDDDD",
+    "DDRRRRRR    DDDDDD",
+    "DDRRRRRR    DDDDDD",
+    "DDDRRRRRR   DDDDDD",
+    "DDDRRRRRR   DDDDDD",
+    "DDDDRRRRRR  DDDDDD",
+    "DDDDRRRRRR  DDDDDD",
+    "DDDDRRRRRR  DDDDDD",
+    "DDDDDRRRRRR DDDDDD",
+    "DDDDDRRRRRR DDDDDD",
+    "DDDDDDRRRRRRDDDDDD",
+    "DDDDDDRRRRRRDDDDDD",
+    "DDDDDDRRRRRRDDDDDD",
+    "DDDDDD RRRRRRDDDDD",
+    "DDDDDD RRRRRRDDDDD",
+    "DDDDDD  RRRRRRDDDD",
+    "DDDDDD  RRRRRRDDDD",
+    "DDDDDD  RRRRRRDDDD",
+    "DDDDDD   RRRRRRDDD",
+    "DDDDDD   RRRRRRDDD",
+    "DDDDDD    RRRRRRDD",
+    "DDDDDD    RRRRRRDD",
+    "DDDDDD    RRRRRRDD",
+    "DDDDDD     RRRRRRD",
+    "DDDDDD     RRRRRRD",
+    "DDDDDD      RRRRRR",
+    "DDDDDD      RRRRRR"
+  ]
+}

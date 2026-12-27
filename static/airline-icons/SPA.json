@@ -1,0 +1,28 @@
+{
+  "code": "SPA",
+  "label": "Sierra Pacific Airlines",
+  "palette": {
+    "S": "#a8b0b8",
+    "B": "#8898c0",
+    "b": "#4068c8",
+    "A": "#5878c8"
+  },
+  "rows": [
+    "  SSS S SSSS SSS  SSS   SS  ",
+    " S    S S    S  S S  S S  S ",
+    " B    B B    B  B B  B B  B ",
+    "  BB  B BBB  BBB  BBB  BBBB ",
+    "    A A A    A A  A A  A  A ",
+    "    b b b    b  b b  b b  b ",
+    " bbb  b bbbb b  b b  b b  b ",
+    "                            ",
+    "                            ",
+    "SSS   SS   SSS S SSSS S  SSS",
+    "S  S S  S S    S S    S S   ",
+    "B  B B  B B    B B    B B   ",
+    "BBB  BBBB B    B BBB  B B   ",
+    "A    A  A A    A A    A A   ",
+    "b    b  b b    b b    b b   ",
+    "b    b  b  bbb b b    b  bbb"
+  ]
+}

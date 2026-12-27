@@ -1,0 +1,26 @@
+{
+  "code": "RLI",
+  "label": "Reliant Air",
+  "palette": {
+    "O": "#c8a860",
+    "B": "#4878c0"
+  },
+  "rows": [
+    "       O O         O ",
+    "       O           O ",
+    "OO OOO O O OOO OOO OO",
+    "O  O O O O   O O O O ",
+    "O  OOO O O OOO O O O ",
+    "O  O   O O O O O O O ",
+    "O  OOO O O OOO O O OO",
+    "                     ",
+    "                     ",
+    "          B          ",
+    "                     ",
+    "      BBB B BB       ",
+    "        B B B        ",
+    "      BBB B B        ",
+    "      B B B B        ",
+    "      BBB B B        "
+  ]
+}

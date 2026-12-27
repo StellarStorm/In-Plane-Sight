@@ -1,0 +1,36 @@
+{
+  "code": "KFS",
+  "label": "Kalitta Charters",
+  "palette": {
+    "B": "#c8d8ff",
+    "R": "#e04848"
+  },
+  "rows": [
+    "                BBBBB           ",
+    "                  BB            ",
+    "                 BBB     BBB    ",
+    "      BB        BBB        BB   ",
+    "     BBBBB    BBBB          BB  ",
+    "        BBBBBBBBBBBBB        BB ",
+    "         BBBBBBBBBBBB         BB",
+    "        BBBB      BBB         BB",
+    "       BBB        BB          BB",
+    "R  R     R R R  R             BB",
+    "R  R     R   R  R             BB",
+    "R R  RRR R R RR RR RRR       BB ",
+    "RR     R R R R  R    R       BB ",
+    "R R  RRR R R R  R  RRR      BBB ",
+    "R  R R R R R R  R  R R      BB  ",
+    "R  R RRR R R RR RR RRR     BB   ",
+    "                          BB    ",
+    "      B                  BBB    ",
+    "     B                  BBB     ",
+    "     B                 BBB      ",
+    "     B               BBBB       ",
+    "     BB            BBBB         ",
+    "      BB         BBBB           ",
+    "       BB     BBBBB             ",
+    "         BBBBBBBB               ",
+    "          BBBB                  "
+  ]
+}

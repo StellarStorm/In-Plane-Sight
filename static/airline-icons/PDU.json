@@ -1,0 +1,26 @@
+{
+  "code": "PDU",
+  "label": "Purdue University",
+  "palette": {
+    "O": "#d8b878"
+  },
+  "rows": [
+    "       OOOOOOOOOOOOOOOOOOOOOO  ",
+    "       OOOOOOOOOOOOOOOOOOOOOOO ",
+    "       OOOOOOOOOOOOOOOOOOOOOOOO",
+    "      OOOOOOOOOOOOOOOOOOOOOOOOO",
+    "          OOOOOOO       OOOOOOO",
+    "          OOOOOOO       OOOOOOO",
+    "         OOOOOOO       OOOOOOO ",
+    "         OOOOOOOOOOOOOOOOOOOOO ",
+    "         OOOOOOOOOOOOOOOOOOOO  ",
+    "        OOOOOOOOOOOOOOOOOOOO   ",
+    "        OOOOOOOOOOOOOOOOOO     ",
+    "        OOOOOOO                ",
+    "       OOOOOOO                 ",
+    " OOOOOOOOOOOOOOOO              ",
+    " OOOOOOOOOOOOOOOO              ",
+    "OOOOOOOOOOOOOOOO               ",
+    "OOOOOOOOOOOOOOOO               "
+  ]
+}

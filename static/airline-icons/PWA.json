@@ -1,0 +1,40 @@
+{
+  "code": "PWA",
+  "label": "Priester Aviation",
+  "palette": {
+    "P": "#9b6bb2"
+  },
+  "rows": [
+    "                              PP",
+    "                             PPP",
+    "                            PPPP",
+    "                           PPPPP",
+    "                          PPPPP ",
+    "                         PPPPP  ",
+    "P                       PPPPP   ",
+    "PP                     PPPPP    ",
+    "PPP                    PPPP     ",
+    "PPPP                  PPPP      ",
+    "PPPPP                PPPP       ",
+    " PPPPP              PPPP        ",
+    "  PPPPP            PPPP     P   ",
+    "   PPPPP          PPPP     PP   ",
+    "    PPPPP        PPPP     PPP   ",
+    "     PPPPP      PPPP     PPPP   ",
+    "      PPPPP    PPPP     PPPPP   ",
+    "       PPP    PPPP     PPPPP    ",
+    "        P    PPPP     PPPPP     ",
+    "            PPPP     PPPPP      ",
+    "           PPPP     PPPPP       ",
+    "          PPPP     PPPPP        ",
+    "         PPPP     PPPPP         ",
+    "        PPPP     PPPPP          ",
+    "       PPPP     PPPPP           ",
+    "      PPPP     PPPPPP           ",
+    "     PPPPP    PPPPPPP           ",
+    "    PPPPP    PPPPPPPPP          ",
+    "   PPPPP                        ",
+    "   PPPP                         ",
+    "    PP                          "
+  ]
+}

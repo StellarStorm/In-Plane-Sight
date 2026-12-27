@@ -1,0 +1,25 @@
+{
+  "code": "RSP",
+  "label": "Superior Air Charter",
+  "palette": {
+    "R": "#f02848",
+    "S": "#a8a8a8"
+  },
+  "rows": [
+    " RRR                R       ",
+    "R                           ",
+    "R    R R RRR RRR RR R RRR RR",
+    " RR  R R R R R R R  R R R R ",
+    "   R R R R R RRR R  R R R R ",
+    "   R R R R R R   R  R R R R ",
+    "RRR  RRR RRR RRR R  R RRR R ",
+    "         R                  ",
+    "         R                  ",
+    "                            ",
+    "          S  S SS           ",
+    "         S S S S S          ",
+    "         SSS S SS           ",
+    "         S S S S S          ",
+    "         S S S S S          "
+  ]
+}

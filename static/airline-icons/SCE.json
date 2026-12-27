@@ -1,0 +1,37 @@
+{
+  "code": "SCE",
+  "label": "Grand Canyon Scenic Airlines",
+  "palette": {
+    "O": "#e8a020",
+    "R": "#f02028",
+    "W": "#ffffff",
+    "T": "#38b0e0"
+  },
+  "rows": [
+    "             OOOOOO             ",
+    "          OOOOO  OOOOO          ",
+    "        OOOO OOOOOO OOOO        ",
+    "       OOOOOOORRRROOOOOOO       ",
+    "      OOOO OORRRRRROO OOOO      ",
+    "     OOOOOOORRRRRRRROOOOOOO     ",
+    "     OOOOO ORRRRRRRRO OOOOO     ",
+    "    OOOOOOOOORRRRRROOOOOOOOO    ",
+    "WWWWWWWWWOOTTTTTTTTTTOOWWWWWWWWW",
+    "WWWWWWWWWOOTTTTTTTTTTOOWWWWWWWWW",
+    "   OOWWWWWWOTTTTTTTTOWWWWWWOO   ",
+    "   OOWWWWWWOOTTTTTTOOWWWWWWOO   ",
+    "   OOOOOOWWWWWTTTTWWWWWOOOOOO   ",
+    "   OOOOOOWWWWWWWWWWWWWWOOOOOO   ",
+    "   OOOOOOOOOWWWWWWWWOOOOOOOOO   ",
+    "   OOOOOOOOOWWWWWWWWOOOOOOOOO   ",
+    "    OOOOOOOOOOOOOOOOOOOOOOOO    ",
+    "    OOOOOOOOOOOTTOOOOOOOOOOO    ",
+    "     OOOOOOOOOTTTTOOOOOOOOO     ",
+    "     OOOOOOOOTTTTTTOOOOOOOO     ",
+    "      OOOOOOOTTTTTTOOOOOOO      ",
+    "       OOOOOOOTTTTOOOOOOO       ",
+    "        OOOOOOOTTOOOOOOO        ",
+    "          OOOOOOOOOOOO          ",
+    "             OOOOOO             "
+  ]
+}

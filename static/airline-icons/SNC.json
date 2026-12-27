@@ -1,0 +1,43 @@
+{
+  "code": "SNC",
+  "label": "Air Cargo Carriers",
+  "palette": {
+    "D": "#1058b0",
+    "B": "#3080d8",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                        WW      ",
+    "                    WWWWWW      ",
+    "             DDDD     WWW  DD   ",
+    "         DDDDDDDDD W WWWW    D  ",
+    "       DDDDDDDDDDD WWW  W     D ",
+    "      DDDDBBBBBBBB  WW  W      D",
+    "     DDDBBBBBBBBBBB W          D",
+    "    DDDBBBBBBBBBBBB   BDDD     D",
+    "   DDDBBBBBBBBBBBBBBBBBBDDD     ",
+    "  DDDBBWWWWBBBBBBBWWWWBBBDDD    ",
+    "  DDBBWWWWWWBBBBBWWWWWWBBBDD    ",
+    " DDDBWWWBBWWWBBBWWWBBWWWBBDDD   ",
+    " DDBBWWBBBBWWBBBWWBBBBBBBBBDD   ",
+    " DDBBWWBBBBWWBBBWWBBBBBBBBBDD   ",
+    " DDBBWWWBBWWWBBBWWWBBWWWBBBDD   ",
+    "DDDBBBWWWWWWWBBBBWWWWWWBBBBDDD  ",
+    "DDDBBBBWWWBWWBBBBBWWWWBBBBBDDD  ",
+    "DDDBBBBBBBBBBBBBBBBBBBBBBBBDDD  ",
+    "DDDBBBBBBBBBBBBBBBBBBBBBBBBDDD  ",
+    " DDBBBBBBBBBBWWWWBBBBBBBBBBDD   ",
+    " DDBBBBBBBBBWWWWWWBBBBBBBBBDD   ",
+    " DDBBBBBBBBWWWBBWWWBBBBBBBBDD   ",
+    " DDDBBBBBBBWWBBBBBBBBBBBBBDDD   ",
+    "  DDBBBBBBBWWBBBBBBBBBBBBBDD    ",
+    "  DDDBBBBBBWWWBBWWWBBBBBBDDD    ",
+    "D  DDDBBBBBBWWWWWWBBBBBBDDD     ",
+    "D   DDDBBBBBBWWWWBBBBBBDDD      ",
+    "D    DDDBBBBBBBBBBBBBBDDD       ",
+    " D    DDDDBBBBBBBBBBDDDD        ",
+    "  DD   DDDDDDDDDDDDDDDD         ",
+    "    DDDD DDDDDDDDDDDD           ",
+    "             DDDD               "
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "code": "SLH",
+  "label": "Silverhawk Aviation",
+  "palette": {
+    "L": "#e0e0e0",
+    "M": "#989898",
+    "D": "#383838"
+  },
+  "rows": [
+    "      LLLLL                     ",
+    "      LLLLLLLLLLL               ",
+    "      LLLLLLLLLLLLLL            ",
+    "     LLLLLLLLLLLLLLLLL          ",
+    "     LLLLLLLLLLLLLLLLLLM        ",
+    "     LLLLLLLLLLLLLLLLLLLMM      ",
+    "    LLLLLLLLLLLLLLLLLLLLLMM     ",
+    "    LLLLLLLLLLLLLLLLLLLLLLMMM   ",
+    "   LLLLLLLLLLLLLLLLLLLLLLLMMMM  ",
+    "   LLLLLLLLLLLLLLLLLLLLLLLMMMMM ",
+    "   LLLLLLLLLDDDDDDDDDDDLLLLMMMMM",
+    "  LLLLLLDDDDDLLLLLLLLLDDDDLMMMMM",
+    "  LLLDDDDLLLLLL      LLLLDDMMMMM",
+    " LLDDDLLLLL            LLLMMMMMM",
+    " LLLLLLL                LLMMMMM ",
+    " LLLL                   LLMMM   ",
+    "LLL                     LMM     ",
+    "                        L       "
+  ]
+}

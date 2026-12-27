@@ -1,0 +1,43 @@
+{
+  "code": "ERU",
+  "label": "Embry-Riddle Aeronautical University",
+  "palette": {
+    "B": "#1060c0",
+    "Y": "#ffc425",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+    " YBBBWWWBWBBBWBWWWBBWWBBWBWBBBY ",
+    " YBBBWBBBWWBWWBWBBWBWBWBWBWBBBY ",
+    " YBBBWWBBWBWBWBWWWBBWWBBBWBBBBY ",
+    " YBBBWBBBWBBBWBWBBWBWBWBBWBBBBY ",
+    " YBBBWWWBWBBBWBWWWBBWBWBBWBBBBY ",
+    " YBBBBBBBBBBBBBBBBBBBBBBBBBBBBY ",
+    " YYYYYYYYYYYBBWWBBBBYYYYYYYYYYY ",
+    " YBBBBBBBBBBWWWWBBBBBBBBBBBBBBY ",
+    " YBBBBBBBBWWWWWWBBBBBBBBBBBBBBY ",
+    " YBBBBBBBWWWBBBBBBBBBBBBBBBBBBY ",
+    "  YYYYYBBWWWWWWBYYBBBBBBBYYYYY  ",
+    "  YBBBBBWWWBBBYYYYBBBBWBBBBBBY  ",
+    "  YBBBBBWWBYBBYYYYBBYBWBBBBBBY  ",
+    "   YYYYBWWWWBYYYYYYBBBWWBYYYY   ",
+    "   YBBBBWWBBYYYYYYYYBBWWBBBBY   ",
+    "    YBBBWWWBYBBYYBBYBBBWBBBY    ",
+    "    YYYBWWWWBYBBBBYBBBWWBYYY    ",
+    "      YBWWWWWBYBBYBBBWWWBY      ",
+    "      YBBWWWWWBYYBBBBWWBBY      ",
+    "      YBBWWWWWWBBBBBWWBBBY      ",
+    "      YYBBWWWWWBBBBBWWBBYY      ",
+    "       YYBBWWWWBBBBWWBBYY       ",
+    "        YYBBWWWBBBWWBBYY        ",
+    "         YYBBWWBBWWBBYY         ",
+    "          YYBBBBBBBBYY          ",
+    "           YYYBBBBYYY           ",
+    "             YYYYYY             ",
+    "               YY               ",
+    "                                ",
+    "        YYYYYYYYYYYYYYYY        ",
+    "          YYYYYYYYYYYY          "
+  ]
+}

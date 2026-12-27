@@ -1,0 +1,19 @@
+{
+  "code": "RJC",
+  "label": "Richmor Aviation",
+  "palette": {
+    "B": "#0880d0"
+  },
+  "rows": [
+    "              B  B              ",
+    "            BBB  BBB            ",
+    "           BBBB  BBBB           ",
+    "         BBBBBB  BBBBBB         ",
+    "        BBBBBBB  BBBBBBB        ",
+    "      BBBBBBBBB  BBBBBBBBB      ",
+    "     BBBBBBBBBB  BBBBBBBBBB     ",
+    "   BBBBBBBBBBBB  BBBBBBBBBBBB   ",
+    "  BBBBBB                BBBBBB  ",
+    "BBBB                        BBBB"
+  ]
+}

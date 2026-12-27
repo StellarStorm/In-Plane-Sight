@@ -1,0 +1,38 @@
+{
+  "code": "FRG",
+  "label": "Freight Runners Express",
+  "palette": {
+    "B": "#3850b8",
+    "W": "#ffffff",
+    "g": "#a0a0a0"
+  },
+  "rows": [
+    "           BBBBBB               ",
+    "        BBBBBBBBBBBB            ",
+    "      BBBBBBBBBBBBBBBB          ",
+    "     BBBBBBBBBBBBBBBBBB         ",
+    "    BBBBBBB      BBBBBBB WW     ",
+    "   BBBBBB          BBBBB  WWW   ",
+    "     BB              BBBB  WWW  ",
+    "WWWW                 BB   g WWW ",
+    " WWWWW                  gggg WWW",
+    "  WWWWWW              gggggg  WW",
+    "   WWWWWWW          gggggggg   W",
+    " B  WWWWWWWW ggg  gggggggggg    ",
+    " BB  WWWWWWWW gggg  ggggggg     ",
+    " BBB  WWWWWWW gggggg gggg       ",
+    " BBB    WWWWWW  ggggg g   B     ",
+    " BBB ggg  WWWWWW  gggg  BBB     ",
+    " BBB  gggg  WWWWWW  g   BBB     ",
+    " BBBB gggggg WWWWWWW WW BBB     ",
+    "  BBB   ggggg WWWWWWWW  BB      ",
+    "  BBBBB   gggg  WWWWW  BBB      ",
+    "   BBBB     g     WWW BBB       ",
+    "   BBBBBB             BBB       ",
+    "    BBBBBBB      BBBBBBB        ",
+    "     BBBBBBBBBBBBBBBBBB         ",
+    "      BBBBBBBBBBBBBBBB          ",
+    "        BBBBBBBBBBBB            ",
+    "           BBBBBB               "
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "FTO",
+  "label": "Tropic Ocean Airways",
+  "palette": {
+    "B": "#5068d8"
+  },
+  "rows": [
+    "               BBBBBB           ",
+    "             BBB    BBB         ",
+    "            BB        BB        ",
+    "           BBBB        BB       ",
+    "      BBBBBBBBB         B       ",
+    "  BBBBBBBBBBBBB         BB      ",
+    "BBBBBB    BBBBB          BBB    ",
+    "          BBBBBBBB BBB BBBBBB   ",
+    "          B BBBBBB BBBBBBBBBB   ",
+    "          B  BBBB     BBBBBBB   ",
+    "          B  BBB  BBBBBBBBBBBB  ",
+    "           BBBBBBBB     B  BBB  ",
+    "           BBB         BB   BBB ",
+    "          BBBB        BB     BB ",
+    "         BB  BBB    BBB       BB",
+    "       BB      BBBBBB          B",
+    "      BB                        ",
+    "     BB                         "
+  ]
+}

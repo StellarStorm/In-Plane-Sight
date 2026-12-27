@@ -1,0 +1,39 @@
+{
+  "code": "PTJ",
+  "label": "Patriots Jet Team",
+  "palette": {
+    "S": "#c0c0c8",
+    "R": "#f02028",
+    "B": "#3050ff"
+  },
+  "rows": [
+    "              SS              ",
+    "              SS              ",
+    "             SSSS             ",
+    "             S  S             ",
+    "             S  S             ",
+    "            SSRRSS            ",
+    "            S RR S            ",
+    "            S RR S            ",
+    "           SSRRRRSS           ",
+    "     SSSSSSS RBBR SSSSSSS     ",
+    "SSSSSSSSSSSS RBBR SSSSSSSSSSSS",
+    " SS   RRRRRRRRBBRRRRRRRR   SS ",
+    "  SSS RRRRRRBBBBBBRRRRRR SSS  ",
+    "    SS RRBBBBBBBBBBBBRR SS    ",
+    "     SS RRBBBBBBBBBBRR SS     ",
+    "      SS RRBBBBBBBBRR SS      ",
+    "       SS RRBBBBBBRR SS       ",
+    "        SSRRBBBBBBRRSS        ",
+    "        S RBBBRRBBBR S        ",
+    "        S RBBRRRRBBR S        ",
+    "       SSRRRRR  RRRRRSS       ",
+    "       S RRR SSSS RRR S       ",
+    "       S RR SS  SS RR S       ",
+    "       S  SSS    SSS  S       ",
+    "      SS SS        SS SS      ",
+    "      SSSS          SSSS      ",
+    "      SS              SS      ",
+    "     SS                SS     "
+  ]
+}

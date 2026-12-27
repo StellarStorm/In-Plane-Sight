@@ -1,0 +1,39 @@
+{
+  "code": "FFL",
+  "label": "ForeFlight",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "              WW              ",
+    "       W      WW      W       ",
+    "       WW     WW     WW       ",
+    "       WWW   WWWW   WWW       ",
+    "       WWWW  WWWW  WWWW       ",
+    "        WWWWWWWWWWWWWW        ",
+    "        WWWW      WWWW        ",
+    " WWWW   WW    WW    WW   WWWW ",
+    "  WWWWWW      WW      WWWWWW  ",
+    "   WWWWW      WW      WWWWW   ",
+    "    WWW       WW       WWW    ",
+    "     WW      WWWW      WW     ",
+    "     W     WWWWWWWW     W     ",
+    "   WWW   WWWWWWWWWWWW   WWW   ",
+    "WWWWWW  WWWWWWWWWWWWWW  WWWWWW",
+    "WWWWWW  WWW   WW   WWW  WWWWWW",
+    "   WWW        WW        WWW   ",
+    "     W        WW        W     ",
+    "     WW      WWWW      WW     ",
+    "    WWW     WWWWWW     WWW    ",
+    "   WWWWW    W WW W    WWWWW   ",
+    "  WWWWWW              WWWWWW  ",
+    " WWWW   WW          WW   WWWW ",
+    "        WWWW      WWWW        ",
+    "        WWWWWWWWWWWWWW        ",
+    "       WWWW  WWWW  WWWW       ",
+    "       WWW   WWWW   WWW       ",
+    "       WW     WW     WW       ",
+    "       W      WW      W       ",
+    "              WW              "
+  ]
+}

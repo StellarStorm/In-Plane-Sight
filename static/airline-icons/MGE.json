@@ -1,0 +1,34 @@
+{
+  "code": "MGE",
+  "label": "Asia Pacific Airlines",
+  "palette": {
+    "G": "#28b048",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                       GGGGGGGGG",
+    "                      GGGGGGGGGG",
+    "                     GGGGGGGGGGG",
+    "                    GGGGGGGGGGGG",
+    "                   GGGGGGGGGGGG ",
+    "                  GGGGGGGGGGGGG ",
+    "                 GGGGGGGGGGGGGG ",
+    "                GGGGGGGGGGGGGGG ",
+    "               WWWWWWWWGGGGGGG  ",
+    "              GGGGGGGGWWWGGGGG  ",
+    "             GGGGGGGGGGGWWGGGG  ",
+    "            GGGGGGGGGGGGGWGGGG  ",
+    "           GGGGGGGGGGGGGGWGGG   ",
+    "          GGGGGGGGGGGGGGWWGGG   ",
+    "         GGWGGGGGGGWGGGWWGGGG   ",
+    "        GGGGWGGGGGWGGWWWGGGGG   ",
+    "       GGGGGGWGGGWGWWWGGGGGG    ",
+    "      GGGGGGGGWWWWWWGGGGGGGG    ",
+    "     GGGGGGGGGWWWGGGGGGGGGGG    ",
+    "    GGGGWWWWWWWWWGGGGGGGGGGG    ",
+    "   WWWWWWGGGGWGGGWGGGGGGGGG     ",
+    "  GGGGGGGGGGWGGGGGWGGGGGGGG     ",
+    " GGGGGGGGGGWGGGGGGGWGGGGGGG     ",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGG     "
+  ]
+}

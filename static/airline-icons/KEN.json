@@ -1,0 +1,33 @@
+{
+  "code": "KEN",
+  "label": "Kenmore Air",
+  "palette": {
+    "W": "#ffffff",
+    "k": "#84848c",
+    "Y": "#ffc020"
+  },
+  "rows": [
+    "WWWWW                           ",
+    "kkkkkWWWWW                      ",
+    "     kkkkkWWWWW                 ",
+    "          kkkkWWWWWWW           ",
+    "        k   WW WYW  WWWWWWW     ",
+    "        k  WW WYY WW WkkkkkWWWWW",
+    "        k W WWYYY WW W k   kkkkk",
+    "        kWWWYYYWYW  WWk         ",
+    "   WWWWWWYYYYWWWWYWWW           ",
+    "        YYkkkkkkkkkk            ",
+    "           k k  k  k            ",
+    "          WWWWWk k  k           ",
+    "      WWWWWWWWkk WWWWWWWW       ",
+    "       kkkkkkk WWWWWWWWWkk      ",
+    "               kkkkkkkkk        ",
+    "                                ",
+    "                                ",
+    " Y Y YYY Y  Y Y   Y YYY YY  YYY ",
+    " YY  Y   YY Y YY YY Y Y Y Y Y   ",
+    " Y   YY  Y YY Y Y Y Y Y YY  YY  ",
+    " YY  Y   Y  Y Y   Y Y Y Y Y Y   ",
+    " Y Y YYY Y  Y Y   Y YYY Y Y YYY "
+  ]
+}

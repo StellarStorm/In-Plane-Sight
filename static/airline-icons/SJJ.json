@@ -1,0 +1,24 @@
+{
+  "code": "SJJ",
+  "label": "Spirit Jets",
+  "palette": {
+    "R": "#f03020"
+  },
+  "rows": [
+    "    RRRRR                    RRR",
+    "  RRRRRRR                    RRR",
+    " RRRR                       RRR ",
+    "RRR                         RRR ",
+    "RRR                        RRR  ",
+    "RRRR                       RRR  ",
+    " RRRRRRRRRRR              RRR   ",
+    "  RRRRRRRRRRRRR           RRR   ",
+    "            RRRR         RRR    ",
+    "             RRR         RRR    ",
+    "             RRR        RRR     ",
+    "             RRR        RRR     ",
+    "            RRRR      RRRR      ",
+    "RRRRRRRRRRRRRRR   RRRRRRR       ",
+    "RRRRRRRRRRRRR     RRRRR         "
+  ]
+}

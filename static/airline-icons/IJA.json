@@ -1,0 +1,35 @@
+{
+  "code": "IJA",
+  "label": "International Jet Aviation",
+  "palette": {
+    "G": "#f0d860",
+    "g": "#80702c",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "    GGGGGGGGGGG G              ",
+    "   GGGGGGGGGGGGG               ",
+    "    GG GGGGGGGGG  GG           ",
+    "        GGGGGGG g GGG          ",
+    "      gg GGGGGG  GGGGG         ",
+    "    gggg GGGGGGGGGGG  g        ",
+    "   gg gg  GGGGGGGGG g gg       ",
+    "  ggggggg GGGGGGGG gggggg      ",
+    " gg  g   g GGG GG    g  gg     ",
+    " g  gg   g  GG  G    gg  g     ",
+    "gg  g   gg   GG  gg   g   g    ",
+    "g   g   g     GG      g WW     ",
+    "gggggggggggggg  GGGG  gg WWW   ",
+    "g   g   g       GGGGGG    WWWWW",
+    "gg  g   gg      GGGGGGGG g     ",
+    " g  gg   g       GGGGGGG g     ",
+    " gg  g   g       GGGGGG gg     ",
+    "  ggggggggggggggg GGGGG g      ",
+    "   gg gg gg     g GGGG g       ",
+    "    ggggg g     g GGG g        ",
+    "      gggggg   gg GG           ",
+    "         gggggggg GG           ",
+    "                  G            ",
+    "                  G            "
+  ]
+}

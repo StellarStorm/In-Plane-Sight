@@ -1,0 +1,42 @@
+{
+  "code": "NEA",
+  "label": "New England Airlines",
+  "palette": {
+    "R": "#b01030",
+    "G": "#e0e0e0",
+    "S": "#909090"
+  },
+  "rows": [
+    "RRRRRRRR                  ",
+    "RRRRRRRRR                 ",
+    "RRRRRRRRR                 ",
+    "RRRRRRRRRR                ",
+    "RRRRRRRRRR                ",
+    "RRRRRRRGRRR               ",
+    "RRRRRRRGGRR               ",
+    "RRRRRRRGGGGR              ",
+    "RRRRRRRGGGGR              ",
+    "RRRRRRRGGGGRR             ",
+    "RRRRRRGGGGGRR             ",
+    "RRRRRRGGGGRRRR            ",
+    "RRRRRGRGGGRRRR            ",
+    "RRRRGGGRGGRRRRR           ",
+    "RRRGGGGGRGRRRRR           ",
+    "RRRGGGGGGGRRRRRR          ",
+    "RRRGGGGGGGGRRRRR  S       ",
+    "RRGGGGGGGGGGRRRRR SSS     ",
+    "RRGGGGGGGGGGRRRRR  SSSSS  ",
+    "RRGGGGGGGGGGRRRRRR SSSSSSS",
+    "RRRGGGGGGGGRRRRRRR  SSSSSS",
+    "RRRRRRRRRRRRRRRRRRR SSSSSS",
+    "RRRRRRRRRRRRRRRRRRR  SSSSS",
+    "RRRRRRRRRRRRRRRRRRRR  SSSS",
+    "RRRRRRRRRRRRRRRRRRRRR  SSS",
+    "RRRRRRRRRRRRRRRRRRRRRRR   ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRR"
+  ]
+}

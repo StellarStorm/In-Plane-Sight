@@ -1,0 +1,40 @@
+{
+  "code": "NSP",
+  "label": "Samaritan's Purse",
+  "palette": {
+    "Y": "#a8a010",
+    "B": "#2878c0"
+  },
+  "rows": [
+    "           YYYYYYYY           ",
+    "         YYYYYYYYYYYY         ",
+    "       YYYYYYYYYYYYYYYY       ",
+    "      YYYYYYYY     YYYYY      ",
+    "     YYYYYY          YYYYY    ",
+    "    YYYYYY             YYYY   ",
+    "   YYYYYY    BBBB        YYY  ",
+    "  YYYYYY     BBBB         YY  ",
+    "  YYYYY      BBBB          YY ",
+    " YYYYYY       BB            Y ",
+    " YYYYY        BB              ",
+    "YYYYYY     BBBBBBBB           ",
+    "YYYY    BBBBBBBBBBBBBB        ",
+    "YY    BBBB    BB    BBBB      ",
+    "     BB       BB       BB     ",
+    "              BB              ",
+    "              BB            YY",
+    "              BB          YYYY",
+    "              BB        YYYYYY",
+    "              BB        YYYYY ",
+    " Y            BB       YYYYYY ",
+    " YY           BB       YYYYY  ",
+    "  YY          BB      YYYYYY  ",
+    "  YYY         BB     YYYYYY   ",
+    "   YYYY             YYYYYY    ",
+    "    YYYYY          YYYYYY     ",
+    "      YYYYY     YYYYYYYY      ",
+    "       YYYYYYYYYYYYYYYY       ",
+    "         YYYYYYYYYYYY         ",
+    "           YYYYYYYY           "
+  ]
+}

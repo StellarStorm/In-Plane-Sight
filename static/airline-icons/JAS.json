@@ -1,0 +1,29 @@
+{
+  "code": "JAS",
+  "label": "Jet Aviation",
+  "palette": {
+    "B": "#0059b2"
+  },
+  "rows": [
+    "BBBBBBBBBBBB                   ",
+    "BBBB    BBBBB                  ",
+    " BBBB    BBBBB                 ",
+    " BBBB     BBBBB                ",
+    "  BBBB     BBBBB               ",
+    "  BBBB      BBBBB              ",
+    "   BBBB      BBBBB             ",
+    "   BBBB       BBBBB            ",
+    "    BBBB       BBBBB           ",
+    "    BBBB        BBBBB          ",
+    "     BBBB        BBBBB         ",
+    "     BBBB         BBBBB        ",
+    "      BBBB         BBBBB       ",
+    "      BBBB          BBBBB      ",
+    "      BBBB           BBBBB     ",
+    "      BBBB            BBBBB    ",
+    "     BBBBB             BBBBB   ",
+    "     BBBBB              BBBBB  ",
+    "   BBBBBB                BBBBB ",
+    " BBBBBBB                  BBBBB"
+  ]
+}

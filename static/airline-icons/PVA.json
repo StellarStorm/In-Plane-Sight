@@ -1,0 +1,26 @@
+{
+  "code": "PVA",
+  "label": "Planet Nine",
+  "palette": {
+    "W": "#e8e8e8",
+    "O": "#c89878"
+  },
+  "rows": [
+    "WWW  W     WW  W   W WWWW WWWWW",
+    "W  W W    W  W WW  W W      W  ",
+    "W  W W    W  W WW  W W      W  ",
+    "WWW  W    WWWW W W W WWW    W  ",
+    "W    W    W  W W  WW W      W  ",
+    "W    W    W  W W  WW W      W  ",
+    "W    WWWW W  W W   W WWWW   W  ",
+    "                               ",
+    "                               ",
+    "               OO              ",
+    "              O  O             ",
+    "              O  O             ",
+    "               OOO             ",
+    "                 O             ",
+    "                 O             ",
+    "              OOO              "
+  ]
+}

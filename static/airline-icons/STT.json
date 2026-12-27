@@ -1,0 +1,35 @@
+{
+  "code": "STT",
+  "label": "Western Aircraft",
+  "palette": {
+    "K": "#ffffff",
+    "G": "#909094"
+  },
+  "rows": [
+    "                   GGGGGG       ",
+    "                KKKKGGGGGGG     ",
+    "          GG   KKKKKKGGGGGGG    ",
+    "        GG    KKKKKKKGGGGGGGG   ",
+    "      GGG    KKKKKKKKKGGGGGGGG  ",
+    "     GG     KKKKKKKKKKGG  GGGG  ",
+    "    GG     KKKKKKKKKKKG   GGGGG ",
+    "    GG     KKKKKKKKKKKG   GGGGG ",
+    "   GG     KKKKKKKKKKKK   GGGGGG ",
+    "   GG     KKKKKKKKKKKK   GGGGGG ",
+    "  GGG     KKKKKKKKKKK   GGGG  GG",
+    "  GGG     KKKKKKKKKKK   GGG   GG",
+    "  GGG     KKKKKKKKKK   GGGG  GGG",
+    "  GGG     KKKKKKKKK   GGGG   GGG",
+    "  GGG      KKKKKKK   GGGGG  GGG ",
+    "G  GGG     KKKKK    GGGGG   GGG ",
+    "G  GGGG            GGGGG   GGGG ",
+    "GG  GGGGG       GGGGGGG   GGGG  ",
+    " GG  GGGGGGGGGGGGGGGGG   GGGGG  ",
+    " GGG   GGGGGGGGGGGGG    GGGGG   ",
+    "  GGG    GGGGGGGG     GGGGGG    ",
+    "   GGGG             GGGGGGG     ",
+    "    GGGGGG       GGGGGGGGG      ",
+    "      GGGGGGGGGGGGGGGGGG        ",
+    "         GGGGGGGGGGGG           "
+  ]
+}
