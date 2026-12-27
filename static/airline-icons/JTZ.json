@@ -1,0 +1,24 @@
+{
+  "code": "JTZ",
+  "label": "Nicholas Air",
+  "palette": {
+    "R": "#e02818"
+  },
+  "rows": [
+    "        RRRR                 RRR",
+    "          RRRRR           RRRRRR",
+    "           R   RRR      RRRRRR  ",
+    "            R     RRRRRRRRRR    ",
+    "             R   RRRRRRRRRR     ",
+    "              RRR    RRRR       ",
+    "    RRR     RR    RRRRRR        ",
+    "     R    RR   RRRRRR R         ",
+    "      R RR  RRRRRR    R         ",
+    "       RRRRRRRR      RR         ",
+    "    RRRRRRR         RR          ",
+    "RRRRRR              R           ",
+    "                   R            ",
+    "                  RR            ",
+    "                  R             "
+  ]
+}

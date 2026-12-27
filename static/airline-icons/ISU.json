@@ -1,0 +1,42 @@
+{
+  "code": "ISU",
+  "label": "Indiana State University",
+  "palette": {
+    "B": "#1868d8",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "  B   BBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBB",
+    "  BBBBWWWWWWWWBBBB",
+    "  BBBBBWWWWWWBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWBBBBBB",
+    "  BBBBBWWWWWWBBBBB",
+    "  BBBBWWWWWWWWBBBB",
+    "  BBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBB    ",
+    " BBBBBBBBBBBB     ",
+    " BBBBBBBBBBBB     ",
+    " BBBBBBBBBBB      ",
+    " BBBBBBBBB        ",
+    "BBBBBB            ",
+    "B                 "
+  ]
+}

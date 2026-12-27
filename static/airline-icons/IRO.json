@@ -1,0 +1,26 @@
+{
+  "code": "IRO",
+  "label": "CSA Air",
+  "palette": {
+    "P": "#9048d0",
+    "Y": "#ffe020",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "            PPPPPP              ",
+    "         PPP      P             ",
+    "       PP          P            ",
+    "     PP            P            ",
+    "   PP            PPPPPPWPPPPPPPP",
+    " PPYYY  YYY  YY  PPPPPPPPPPPPPPP",
+    " PY    Y    Y  Y PPWWWPWPWWPPPPP",
+    "P Y    Y    Y  Y PPPPWPWPWPWPPPP",
+    "P Y     YY  YYYY PPWWWPWPWPPPPPP",
+    "P Y       Y Y  Y PPWPWPWPWPPPPPP",
+    "P Y       Y Y  Y PPWWWPWPWPPPPPP",
+    "P  YYY YYY  Y  Y PPPPPPPPPPPPPPP",
+    "PP               PPPPPPPPPPPPPPP",
+    " PPP       PPPP                 ",
+    "   PPPPPPPP                     "
+  ]
+}

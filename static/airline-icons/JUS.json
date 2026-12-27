@@ -1,0 +1,20 @@
+{
+  "code": "JUS",
+  "label": "USA Jet Airlines",
+  "palette": {
+    "C": "#18b8d0",
+    "B": "#2868c8"
+  },
+  "rows": [
+    "                       CC      ",
+    "             B     B   CC      ",
+    "                   B      CC   ",
+    "C C CCC CCC  B BBB BB     CC   ",
+    "C C C     C  B B B B   BB    CC",
+    "C C CCC CCC  B BBB B   BB    CC",
+    "C C   C C C  B B   B      BB   ",
+    "CCC CCC CCC  B BBB BB     BB   ",
+    "             B         BB      ",
+    "            B          BB      "
+  ]
+}

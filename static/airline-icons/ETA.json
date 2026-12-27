@@ -1,0 +1,28 @@
+{
+  "code": "ETA",
+  "label": "Reynolds Jet",
+  "palette": {
+    "B": "#0e6eb2",
+    "S": "#aab2b2"
+  },
+  "rows": [
+    "                  SSS           ",
+    "        BBBBBB       SSSS       ",
+    "     BBBBBBBBBBBB       SSS     ",
+    "   BBBBB     BBBBB       SSSS   ",
+    "  BBBB        BBBBB       SSSS  ",
+    " BBBB          BBBB        SSSS ",
+    " BBBB          BBBB        SSSS ",
+    "BBBB           BBB          SSSS",
+    "BBBB          BBB           SSSS",
+    "BBBB         BBB            SSSS",
+    "BBBB        BB              SSSS",
+    " BBBB      BBB             SSSS ",
+    " BBBB       BBBBB      B   SSSS ",
+    "  BBBB       BBBBBBBBBB   SSSS  ",
+    "   BBBB        BBBBBBB   SSSS   ",
+    "     BBBB              SSSS     ",
+    "        BBB          SSSS       ",
+    "                SSSSS           "
+  ]
+}

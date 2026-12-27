@@ -1,0 +1,37 @@
+{
+  "code": "FRV",
+  "label": "Revv Aviation",
+  "palette": {
+    "W": "#e8e8e8",
+    "R": "#e02028"
+  },
+  "rows": [
+    "         RRRRR             RRRRR",
+    "         RRRRRR            RRRRR",
+    "          RRRRRR          RRRRR ",
+    "          RRRRRR          RRRRR ",
+    "           RRRRRR        RRRRR  ",
+    "WWWWW      RRRRRR WWWWW  RRRRR  ",
+    "WWWWWW      RRRR WWWWWW RRRRR   ",
+    " WWWWWW     RRR WWWWWW  RRRRR   ",
+    " WWWWWW      RR WWWWWW RRRRR    ",
+    "  WWWWWW     R WWWWWW  RRRRR    ",
+    "  WWWWWW       WWWWWW RRRRR     ",
+    "   WWWWWW     WWWWWW  RRRRR     ",
+    "   WWWWWW     WWWWWW RRRRR      ",
+    "    WWWWWW   WWWWWW  RRRRR      ",
+    "    WWWWWW   WWWWWW RRRRR       ",
+    "     WWWWWW WWWWWW  RRRRR       ",
+    "     WWWWWW WWWWWW RRRRR        ",
+    "      WWWWWWWWWWW  RRRRR        ",
+    "      WWWWWWWWWWW RRRRR         ",
+    "       WWWWWWWWW  RRRRR         ",
+    "       WWWWWWWWW  RRRR          ",
+    "        WWWWWWW    RRR          ",
+    "        WWWWWWW                 ",
+    "         WWWWW                  ",
+    "         WWWWW                  ",
+    "          WWW                   ",
+    "          WWW                   "
+  ]
+}

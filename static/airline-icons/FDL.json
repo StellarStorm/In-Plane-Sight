@@ -1,0 +1,27 @@
+{
+  "code": "FDL",
+  "label": "Farmingdale State College",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    " WWWWWWWWW   WWWWW        WWWWW ",
+    " WWWWWWWWW WWWWWWWW    WWWWWWWWW",
+    " WW        WWW        WWWW     W",
+    " WW        WWW       WWW        ",
+    " WW        WWW       WW         ",
+    "WWW        WWW      WWW         ",
+    "WWWWWWWWW   WWWW    WWW         ",
+    "WWWWWWWWW    WWWW   WWW         ",
+    "WWW            WWW  WWW         ",
+    "WWW             WWW WWW         ",
+    "WWW             WWW WWW         ",
+    "WWW             WWW  WWW        ",
+    "WWW       WW   WWWW   WWWW    WW",
+    "WWW       WWWWWWWW     WWWWWWWWW",
+    "            WWWW         WWWWWW ",
+    "                                ",
+    "                                ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+  ]
+}

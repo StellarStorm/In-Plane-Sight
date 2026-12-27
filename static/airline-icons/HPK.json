@@ -1,0 +1,30 @@
+{
+  "code": "HPK",
+  "label": "Hopscotch Air",
+  "palette": {
+    "O": "#f0a030"
+  },
+  "rows": [
+    "      OO O                     ",
+    "   OO     O       OO O         ",
+    " O          O   O     O        ",
+    "O            O O        O      ",
+    "                               ",
+    "                               ",
+    "   O  O                        ",
+    "   O  O                        ",
+    "   O  O OOO OOO                ",
+    "   OOOO O O O O                ",
+    "   O  O O O O O                ",
+    "   O  O O O O O                ",
+    "   O  O OOO OOO                ",
+    "            O                  ",
+    "            O        O      O  ",
+    "                     O      O  ",
+    "         OOO OOO OOO OO OOO OOO",
+    "         O   O   O O O  O   O O",
+    "         OOO O   O O O  O   O O",
+    "           O O   O O O  O   O O",
+    "         OOO OOO OOO OO OOO O O"
+  ]
+}

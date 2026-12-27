@@ -1,0 +1,26 @@
+{
+  "code": "KSU",
+  "label": "Kansas State University",
+  "palette": {
+    "P": "#8850e0"
+  },
+  "rows": [
+    "P  P  PP  P   P  PPP  PP   PPP",
+    "P  P P  P PP  P P    P  P P   ",
+    "P P  P  P PP  P P    P  P P   ",
+    "PP   PPPP P P P  PP  PPPP  PP ",
+    "P P  P  P P  PP    P P  P    P",
+    "P  P P  P P  PP    P P  P    P",
+    "P  P P  P P   P PPP  P  P PPP ",
+    "                              ",
+    "                              ",
+    "                              ",
+    "   PPP PPPPP  PP  PPPPP PPPP  ",
+    "  P      P   P  P   P   P     ",
+    "  P      P   P  P   P   P     ",
+    "   PP    P   PPPP   P   PPP   ",
+    "     P   P   P  P   P   P     ",
+    "     P   P   P  P   P   P     ",
+    "  PPP    P   P  P   P   PPPP  "
+  ]
+}

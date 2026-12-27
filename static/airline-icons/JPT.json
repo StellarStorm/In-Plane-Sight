@@ -1,0 +1,41 @@
+{
+  "code": "JPT",
+  "label": "Prime Jet",
+  "palette": {
+    "B": "#2088c8"
+  },
+  "rows": [
+    "BB                       ",
+    " BB                      ",
+    " BBB                     ",
+    "  BBB                    ",
+    "   BBB                   ",
+    "   BBBB                  ",
+    "    BBBB                 ",
+    "     BBBB                ",
+    "     BBBBB               ",
+    "      BBBBB              ",
+    "       BBBBB             ",
+    "       BBBBBB            ",
+    "        BBBBBB           ",
+    "         BBBBBB          ",
+    "         BBBBBBB         ",
+    "          BBBBBBB        ",
+    "           BBBBBBB       ",
+    "           BBBBBBBB      ",
+    "            BBBBBBBB     ",
+    "             BBBBBBBB    ",
+    "             BBBBBBBBB   ",
+    "              BBBBBBBBB  ",
+    "               BBBBBBBBB ",
+    "               BBBBBBBBBB",
+    "               BBBBBBBB  ",
+    "              BBBBBBB    ",
+    "             BBBBBB      ",
+    "            BBBBB        ",
+    "           BBBB          ",
+    "          BBB            ",
+    "         BB              ",
+    "        B                "
+  ]
+}

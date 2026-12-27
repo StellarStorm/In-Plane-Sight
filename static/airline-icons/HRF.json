@@ -1,0 +1,41 @@
+{
+  "code": "HRF",
+  "label": "Veterans Airlift Command",
+  "palette": {
+    "R": "#ff0020",
+    "B": "#004db2"
+  },
+  "rows": [
+    "               R               ",
+    "              RRR              ",
+    "              RRR              ",
+    "             RRRRR             ",
+    "  BBBBBBB    RRRRR    BBBBBBB  ",
+    "  BBBBBBB   RRRRRRR   BBBBBBB  ",
+    "  BBBBBBB   RRRRRRR   BBBBBBB  ",
+    "    BBBB   RRRRRRRRR   BBBB    ",
+    "    BBBB   RRRRRRRRR   BBBB    ",
+    "     BBBB RRRRRRRRRRR BBBB     ",
+    "     BBBB RRRRRRRRRRR BBBB     ",
+    "      BBBB RRRR RRRR BBBB      ",
+    "      BBBB  RR   RR  BBBB      ",
+    "       BBBB RR   RR BBBB       ",
+    "       BBBB R     R BBBB       ",
+    "        BBBB       BBBB        ",
+    "        BBBB       BBBB        ",
+    "       R BBBB     BBBB R       ",
+    "       R BBBB RRR BBBB R       ",
+    "      RRR BBBB R BBBB RRR      ",
+    "      RRR BBBB R BBBB RRR      ",
+    "     RRRRR BBBB BBBB RRRRR     ",
+    "     RRRRR BBBB BBBB RRRRR     ",
+    "    RRRRRR  BBBBBBB  RRRRRR    ",
+    "    RRRRR   BBBBBBB   RRRRR    ",
+    "   RRRRRR    BBBBB    RRRRRR   ",
+    "   RRRRR     BBBBB     RRRRR   ",
+    "  RRRRRR      BBB      RRRRRR  ",
+    "RRRRRRRR      BBB      RRRRRRRR",
+    "RRRRRRRR       B       RRRRRRRR",
+    "RRRRRRRR               RRRRRRRR"
+  ]
+}

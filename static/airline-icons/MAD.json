@@ -1,0 +1,34 @@
+{
+  "code": "MAD",
+  "label": "Malone AirCharter",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    " WWWWWWWW              WWWWWWWWW",
+    "  WWWWWWWW            WWWWWWWW  ",
+    "   WWWWWWW            WWWWWWW   ",
+    "    WWWWWWW           WWWWWW    ",
+    "    W WWWWW          W WWWWW    ",
+    "    W WWWWW          W WWWWW    ",
+    "    W WWWWWW        WW WWWWW    ",
+    "    W  WWWWW        W  WWWWW    ",
+    "    W  WWWWW        W  WWWWW    ",
+    "    W  WWWWWW      WW  WWWWW    ",
+    "    W   WWWWW      W   WWWWW    ",
+    "    W   WWWWWW     W   WWWWW    ",
+    "    W    WWWWW    W    WWWWW    ",
+    "    W    WWWWW    W    WWWWW    ",
+    "    W    WWWWWW  WW    WWWWW    ",
+    "    W     WWWWW  W     WWWWW    ",
+    "    W     WWWWW  W     WWWWW    ",
+    "    W      WWWWWWW     WWWWW    ",
+    "    W      WWWWWW      WWWWW    ",
+    "    W      WWWWWW      WWWWW    ",
+    "    W       WWWW       WWWWW    ",
+    "    W       WWWW       WWWWW    ",
+    "   WW        WWW       WWWWW    ",
+    "   WWW       WW       WWWWWWW   ",
+    "WWWWWWWW     WW     WWWWWWWWWWWW"
+  ]
+}

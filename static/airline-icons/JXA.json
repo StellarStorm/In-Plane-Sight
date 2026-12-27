@@ -1,0 +1,34 @@
+{
+  "code": "JXA",
+  "label": "Jet Access",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "                  WW            ",
+    "                  WW            ",
+    "                 WW             ",
+    "                 WW             ",
+    "                WW W            ",
+    "                WW WW           ",
+    "               WW  WW           ",
+    "               WW  WW           ",
+    "              WW   WW   WW      ",
+    "              WW   WW    WWWW   ",
+    "             WW    WW   WWWWWWWW",
+    "             WW    WWWWWWWWW    ",
+    "               WWWWWW           ",
+    "           WWWW    WW           ",
+    "        WWW        WW           ",
+    "      WW           WW           ",
+    "    WW     WW      WW           ",
+    "   W      WW       WW           ",
+    "  W      WW         WW          ",
+    " W      WW          WWWW        ",
+    "W      WW                       ",
+    "W     WW                        ",
+    "     WW                         ",
+    "   WWW                          ",
+    " WWW                            "
+  ]
+}

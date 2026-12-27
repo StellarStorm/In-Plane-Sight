@@ -1,0 +1,42 @@
+{
+  "code": "GRB",
+  "label": "Phoenix Air",
+  "palette": {
+    "W": "#e8e8e8",
+    "R": "#f02020"
+  },
+  "rows": [
+    "            WWWWWWWW            ",
+    "         WWW        WWW         ",
+    "        W              W        ",
+    "      WW                WW      ",
+    "     W                    W     ",
+    "    W                      W    ",
+    "   W                        W   ",
+    "   W                        W   ",
+    "  W                          W  ",
+    "               WWW            W ",
+    " W              WW            W ",
+    " W              WW            W ",
+    "  WW            WW          WW W",
+    "W WWW          WWW        WWW  W",
+    "W  WWWWW      WWW      WWWWWW  W",
+    "W  WWWWWWWW   WWW    WWWWWWWW  W",
+    "W  WWWWWWWWW WWWWW  WWWWWWWWW  W",
+    "W   WWWWWWWW WWWWW  WWWWWWWW   W",
+    "W    WWWWWWWWWWWWW WWWWWWWWW   W",
+    "      WWWWWWWWWWWWWWWWWWWWW    W",
+    " W     WRWWWWWWWWWWWWWWWWW    W ",
+    " W      RRWWWWWWWWWWWWWW      W ",
+    "        WRRWWWWWWWWWWRW       W ",
+    "  W      WRRWWWWWWWWRW       W  ",
+    "   W     WRRRWWWRWWRRW      W   ",
+    "   W      RRRWWRRRRRWR      W   ",
+    "    W     RRRRRRRRRRRR     W    ",
+    "     W  RRRRRRRRRRRRRRR   W     ",
+    "      WW RRRRRRRRRRRRRR WW      ",
+    "        WRRRRRRRRRRRRRRW        ",
+    "         WWWRRRRRRRRWWW         ",
+    "            WWWWWWWW            "
+  ]
+}

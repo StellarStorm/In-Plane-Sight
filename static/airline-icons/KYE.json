@@ -1,0 +1,38 @@
+{
+  "code": "KYE",
+  "label": "Sky Lease Cargo",
+  "palette": {
+    "R": "#b22d2d"
+  },
+  "rows": [
+    "            RR            ",
+    "          RRRRRR          ",
+    "        RRRR  RR          ",
+    "      RRRR        RR      ",
+    "    RRRR        RRRRRR    ",
+    "  RRRR        RRRR  RRRR  ",
+    "RRRR        RRRR      RRRR",
+    "RRRR      RRRR        RRRR",
+    "  RRRR  RRRR        RRRR  ",
+    "RR  RRRRRR        RRRR  RR",
+    "RR    RR        RRRR  RRRR",
+    "RR        RR  RRRR  RRRRRR",
+    "RR        RRRRRR  RRRR  RR",
+    "RR          RR  RRRR    RR",
+    "RR            RRRR        ",
+    "RR            RR          ",
+    "RR            RR          ",
+    "RR            RR          ",
+    "RR            RR          ",
+    "RR            RR        RR",
+    "RR            RR        RR",
+    "RR            RR        RR",
+    "RR            RR        RR",
+    "RRRR      RR  RR      RRRR",
+    "  RRRR    RR  RR    RRRR  ",
+    "    RRRR  RR  RR  RRRR    ",
+    "      RRRRRR  RRRRRR      ",
+    "        RRRR  RRRR        ",
+    "          RR  RR          "
+  ]
+}

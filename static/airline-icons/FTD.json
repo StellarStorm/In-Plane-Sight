@@ -1,0 +1,38 @@
+{
+  "code": "FTD",
+  "label": "AB Jets",
+  "palette": {
+    "R": "#e02830"
+  },
+  "rows": [
+    "                           R    ",
+    "                          RR    ",
+    "                         RR     ",
+    "                RRRRRRR RRR     ",
+    "              RRRRRRRR   R      ",
+    "            RRRRRRRRR    RRR    ",
+    "           RRRRRRRRR    RRRRR   ",
+    "          RRRRRRRRR  R  RRRRRR  ",
+    "          RRRRRRRR  R  RRRRRRR  ",
+    "         RRRRRRRR  RR  RRRRRRRR ",
+    "         RRRRRRR  RR  RRRRRRRRR ",
+    "        RRRRRRR  RRR  RRRRRRRRRR",
+    "        RRRRRR  RRR  RRRRRRRRRRR",
+    "        RRRRR  RRRR  RRRRRRRRRRR",
+    "        RRRR  RRRR  RRRRRRRRRRRR",
+    "        RRR  RR          RRRRRRR",
+    "        RR         RRR     RRRRR",
+    "        R     RRR  RRRRRR   RRRR",
+    "         RRRRRRRR  RRRRRRR  RRRR",
+    "        RRRRRRRRR  RRRRRRR  RRR ",
+    "       RRRRRRRRRR  RRRRRRR  RRR ",
+    "      RR  RRRRRRR  RRRRRRR  RR  ",
+    "     RR   RRRRRRR  RRRRRRR  RR  ",
+    "    RR     RRRRRR   RRRRR  RR   ",
+    "   RR       RRRRRR   RRR   R    ",
+    "  RR          RRRRR             ",
+    " RR             RRRRRRRR        ",
+    "RR                              ",
+    "R                               "
+  ]
+}

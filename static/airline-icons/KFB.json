@@ -1,0 +1,37 @@
+{
+  "code": "KFB",
+  "label": "STAjets",
+  "palette": {
+    "B": "#667fb2"
+  },
+  "rows": [
+    "B   BBB   BBB BBBBB BBBBB BBBBB",
+    "    BBB   BBB BBBBB BBBBB BBBBB",
+    "     B     B   BBB   BBB   BBB ",
+    "               BBB   BBB   BBB ",
+    "                B     B     B  ",
+    "  B    BBB   BBB BBBBB BBBBB   ",
+    "       BBB   BBB BBBBB BBBBB   ",
+    "        B     B   BBB   BBB    ",
+    "                  BBB   BBB    ",
+    "                   B     B     ",
+    "                               ",
+    "     B    BBB   BBB BBBBB      ",
+    "          BBB   BBB BBBBB      ",
+    "           B     B   BBB       ",
+    "                     BBB       ",
+    "                      B        ",
+    "                               ",
+    "        B    BBB  BBB          ",
+    "             BBB  BBB          ",
+    "              B    B           ",
+    "                               ",
+    "                               ",
+    "           B   BBB             ",
+    "               BBB             ",
+    "                B              ",
+    "                               ",
+    "                               ",
+    "              B                "
+  ]
+}

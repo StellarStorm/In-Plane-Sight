@@ -1,0 +1,31 @@
+{
+  "code": "HRD",
+  "label": "Marshall University",
+  "palette": {
+    "G": "#00b241",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "    GGGGGGGG        GGGGGGGG   ",
+    "    GGGGGGGG        GGGGGGGG   ",
+    "      GGGGGGG      GGGGGGG     ",
+    "      GGGGGGGG    GGGGGGGG     ",
+    "      GGGGGGGGG  GGGGGGGGG     ",
+    "      GGGGGGGGGGGGGGGGGGGG     ",
+    "      GGGGGGGGGGGGGGGGGGGG     ",
+    "                               ",
+    "W W  W  WW  WWW W W  W  W   W  ",
+    "WWW W W W W W   W W W W W   W  ",
+    "WWW WWW WW  WWW WWW WWW W   W  ",
+    "W W W W W W   W W W W W W   W  ",
+    "W W W W W W WWW W W W W WWW WWW",
+    "                               ",
+    "      GGGGG GGGGGGGG GGGGG     ",
+    "      GGGGG  GGGGGG  GGGGG     ",
+    "      GGGGG   GGGG   GGGGG     ",
+    "      GGGGG    GG    GGGGG     ",
+    "    GGGGGGGGG  GG  GGGGGGGGG   ",
+    "    GGGGGGGGG      GGGGGGGGG   ",
+    "    GGGGGGGGG      GGGGGGGGG   "
+  ]
+}

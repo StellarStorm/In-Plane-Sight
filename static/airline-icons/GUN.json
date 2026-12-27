@@ -1,0 +1,38 @@
+{
+  "code": "GUN",
+  "label": "Grant Aviation",
+  "palette": {
+    "R": "#e80028"
+  },
+  "rows": [
+    "           RRRRRRR              ",
+    "        RRRR    RRRR            ",
+    "      RRR           RR          ",
+    "     RR              RRR        ",
+    "    RR                 RR       ",
+    "   RR                   RR      ",
+    "  RR                     R      ",
+    "  R                      RR     ",
+    " RR                       R     ",
+    " R                        RR    ",
+    " R                         R    ",
+    "RR                         R    ",
+    "R  RRRRRRRRRRRRRRRRRRRRRRR  R   ",
+    "R   RRRRRRRRRRRRRRRRRRRRRRR R   ",
+    "R    RRRRRRRRRRRRRRRRRRRRRR     ",
+    "R     RRRRRRRRRRRRRRRRRRRRRR    ",
+    "R                        RRR    ",
+    "RR          RRRRRRRRRRR   RRR   ",
+    " R          RRRRRRRRRRRRR  RR   ",
+    " R           RRRRRRRRRRRRR  RR  ",
+    " RR                         RR  ",
+    "  R                RRRRRRR   RR ",
+    "  RR               RRRRRRRRR RR ",
+    "   RR               RRRRRRRR  RR",
+    "    RR                          ",
+    "     RR               RR        ",
+    "      RRR           RR          ",
+    "        RRRR     RRRR           ",
+    "           RRRRRRR              "
+  ]
+}

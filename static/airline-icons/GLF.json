@@ -1,0 +1,26 @@
+{
+  "code": "GLF",
+  "label": "Gulfstream",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "           WWWWWWWWWW           ",
+    "        WWWW        WWWW        ",
+    "      WWWW            WWWW      ",
+    "     WWWW              WWWW     ",
+    "    WWWW                WWWW    ",
+    "    WWW                         ",
+    "   WWWW                         ",
+    "   WWW                          ",
+    "WWWWWW          WWWWWWWWWWWWWWWW",
+    "   WWW                    WWW   ",
+    "   WWWW                  WWWW   ",
+    "    WWW                  WWW    ",
+    "    WWWW                WWWW    ",
+    "     WWWW              WWWW     ",
+    "      WWWW            WWWW      ",
+    "        WWWW        WWWW        ",
+    "           WWWWWWWWWW           "
+  ]
+}

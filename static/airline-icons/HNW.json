@@ -1,0 +1,41 @@
+{
+  "code": "HNW",
+  "label": "Honeywell",
+  "palette": {
+    "R": "#f02020"
+  },
+  "rows": [
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "                              ",
+    "                              ",
+    "                              ",
+    "                              ",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR",
+    "RRRRRRRRRR          RRRRRRRRRR"
+  ]
+}

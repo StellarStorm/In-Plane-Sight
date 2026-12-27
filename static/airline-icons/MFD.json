@@ -1,0 +1,35 @@
+{
+  "code": "MFD",
+  "label": "Monarch Air Group",
+  "palette": {
+    "D": "#a89878",
+    "G": "#d0ccc4",
+    "B": "#3888c8"
+  },
+  "rows": [
+    "                           DDD  ",
+    "                         DDDDD  ",
+    "                       DDDDDD   ",
+    "                     DDDDDD     ",
+    "                   DDDDDD       ",
+    "           DDDDDDDDDDDD         ",
+    "          DDDDDDDDDDD           ",
+    "            DDDDDDD             ",
+    "             DDDD               ",
+    "                                ",
+    "                GGG             ",
+    "              GGG               ",
+    "            GGG                 ",
+    "          GGG                   ",
+    "        GGG                     ",
+    "     GGGG                       ",
+    "  GGGG           BBBBBBBBBB     ",
+    "GG         BBBBBBBBBBBBBBBBBBB  ",
+    "      BBBBBBBBB            BBBB ",
+    "  BBBBBB                     BBB",
+    "BBB                    DD     BB",
+    "                        DDDD  BB",
+    "                          DDD B ",
+    "                           D    "
+  ]
+}

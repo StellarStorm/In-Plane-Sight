@@ -1,0 +1,35 @@
+{
+  "code": "LFG",
+  "label": "Let's Jett",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "WWWWWWW                        ",
+    " WWWWWWW                       ",
+    "  WWWWWWW                      ",
+    "   WWWWWWW                     ",
+    "    WWWWWWW                    ",
+    "WW   WWWWWWW                   ",
+    "WWW   WWWWWWW                  ",
+    "WWW    WWWWWWW                 ",
+    "WWWW    WWWWWWW                ",
+    "WWWWW    WWWWWWW               ",
+    "WWWWW     WWWWWWW              ",
+    "WWWWW      WWWWWWW             ",
+    "WWWWW       WWWWWWW            ",
+    "WWWWW        WWWWWWW           ",
+    "WWWWW   WWWWWWWWWWWWW          ",
+    "WWWWW   WWWWWWWWWWWWWW         ",
+    "WWWWW   WWWWWWWWWWWWWWW        ",
+    "WWWWW   WWWWWWWWWWWWWWWW       ",
+    "WWWWW   WWWWWWWWWWWWWWWW       ",
+    "WWWWW                          ",
+    "WWWWW                          ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWW   ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWW  ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW ",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+  ]
+}

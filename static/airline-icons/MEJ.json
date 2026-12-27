@@ -1,0 +1,39 @@
+{
+  "code": "MEJ",
+  "label": "AirMed International",
+  "palette": {
+    "R": "#b82028",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "          WWWWWWWWWWW          ",
+    "       WWWRRRRRRRRRRRWWW       ",
+    "     WWRRRRRRRRRRRRRRRRRWW     ",
+    "   WWRRRRRRRRRRRRRRRRRRRRRWW   ",
+    "  WRRRRRRRRRRRRRRRRRRRRRRRRRW  ",
+    " WRRRRRRRRRRRRRRRRRRRRRRRRRRRW ",
+    "WRRRRRRRRRRRRWWWWWRRRRRRRRRRRRW",
+    "WRRRRRRRRRRRRWWWWWRRRRRRRRRRRRW",
+    " WRRRRRRRRRRRWWWWWRRRRRRRRRRRW ",
+    " WRRRRRRRRRRRWWWWWRRRRRRRRRRRW ",
+    "  WRRRRRRRRRRWWWWWRRRRRRRRRRW  ",
+    "  WRRRRRWWWWWWWWWWWWWWWRRRRRW  ",
+    "   WRRRRWWWWWWWWWWWWWWWRRRRW   ",
+    "   WRRRRWWWWWWWWWWWWWWWRRRRW   ",
+    "    WRRRWWWWWWWWWWWWWWWRRRW    ",
+    "    WRRRWWWWWWWWWWWWWWWRRRW    ",
+    "     WRRRRRRRWWWWWRRRRRRRW     ",
+    "     WRRRRRRRWWWWWRRRRRRRW     ",
+    "      WRRRRRRWWWWWRRRRRRW      ",
+    "      WRRRRRRWWWWWRRRRRRW      ",
+    "       WRRRRRRRRRRRRRRRW       ",
+    "        WRRRRRRRRRRRRRW        ",
+    "         WRRRRRRRRRRRW         ",
+    "          WRRRRRRRRRW          ",
+    "           WRRRRRRRW           ",
+    "            WRRRRRW            ",
+    "             WRRRW             ",
+    "              WRW              ",
+    "               W               "
+  ]
+}

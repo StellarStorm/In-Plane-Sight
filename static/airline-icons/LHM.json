@@ -1,0 +1,41 @@
+{
+  "code": "LHM",
+  "label": "Lockheed Martin",
+  "palette": {
+    "B": "#1858c0"
+  },
+  "rows": [
+    "                     B          ",
+    "                    BB          ",
+    "                   BBB          ",
+    "                  BBBB          ",
+    "                 BBBB           ",
+    "                BBBBB           ",
+    "               BBBBBB           ",
+    "              BBBBBBB           ",
+    "             BBBBBBB            ",
+    "            BBB BBBB            ",
+    "           BBB  BBBB            ",
+    "          BBB   BBBB            ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "     BBBBBBBBB BBBBBBBBBBBBBBB  ",
+    "               BBBB     BBBB    ",
+    "       BB      BBBB   BBBB      ",
+    "      BB       BBB  BBBB        ",
+    "     B         BBBBBBB          ",
+    "    B          BBBBB            ",
+    "   B           BBB              ",
+    "  B       BBB BBB               ",
+    "        BBBB  BBB               ",
+    "      BBBB    BBB               ",
+    "    BBBB      BBB               ",
+    "  BBBB        BB                ",
+    "BBBB          BB                ",
+    "              BB                ",
+    "              BB                ",
+    "             BB                 ",
+    "             BB                 ",
+    "             B                  ",
+    "             B                  "
+  ]
+}

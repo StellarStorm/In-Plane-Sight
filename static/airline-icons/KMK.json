@@ -1,0 +1,42 @@
+{
+  "code": "KMK",
+  "label": "Kamaka Air",
+  "palette": {
+    "B": "#0078c0",
+    "Y": "#f8f040"
+  },
+  "rows": [
+    "BBBBBBBBBBB  YYYYY  BBBBB",
+    "BBBBBBBBBB  YYYYY  BBBBB ",
+    "BBBBBBBBBB YYYYY  BBBBBB ",
+    "BBBBBBBBB  YYYYY  BBBBB  ",
+    "BBBBBBBB  YYYYY  BBBBB   ",
+    "BBBBBBB  YYYYY  BBBBB    ",
+    "BBBBBBB YYYYYY BBBBBB    ",
+    "BBBBBB  YYYYY  BBBBB     ",
+    "BBBBB  YYYYY  BBBBB      ",
+    "BBBB  YYYYY  BBBBBB      ",
+    "BBBB YYYYYY BBBBBB       ",
+    "BBB  YYYYY  BBBBB        ",
+    "BB  YYYYY  BBBBB         ",
+    "B  YYYYYY BBBBBB         ",
+    "  YYYYYY BBBBBB          ",
+    "  YYYYY  BBBBB           ",
+    "  YYYYY  BBBBB           ",
+    "  YYYYYY BBBBBB          ",
+    "B  YYYYYY BBBBBB         ",
+    "BB  YYYYY  BBBBB         ",
+    "BBB  YYYYY  BBBBB        ",
+    "BBBB YYYYYY BBBBBB       ",
+    "BBBB  YYYYY  BBBBBB      ",
+    "BBBBB  YYYYY  BBBBB      ",
+    "BBBBBB  YYYYY  BBBBB     ",
+    "BBBBBBB YYYYYY BBBBBB    ",
+    "BBBBBBB  YYYYY  BBBBB    ",
+    "BBBBBBBB  YYYYY  BBBBB   ",
+    "BBBBBBBBB  YYYYY  BBBBB  ",
+    "BBBBBBBBBB YYYYY  BBBBBB ",
+    "BBBBBBBBBB  YYYYY  BBBBB ",
+    "BBBBBBBBBBB  YYYYY  BBBBB"
+  ]
+}
