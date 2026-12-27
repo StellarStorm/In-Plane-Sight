@@ -133,7 +133,7 @@
         var branch = a.military_branch
           ? '<div class="popup-type">' + escapeHtml(a.military_branch) + '</div>'
           : '';
-        return '<div class="popup-callsign">' + escapeHtml(a.callsign || a.icao) + '</div>'
+        return '<div class="popup-callsign">' + escapeHtml(a.callsign || a.icao.toUpperCase()) + '</div>'
              + branch
              + '<div class="popup-type">'     + type                   + '</div>'
              + '<div class="popup-detail">'   + detail                 + '</div>'
