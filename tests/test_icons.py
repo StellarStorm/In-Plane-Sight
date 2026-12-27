@@ -131,6 +131,29 @@ def convert(image: Image.Image) -> dict[str, object]:
     return icon_leds.build_icon(matrix_image, 'TST', 'Test', palette)
 
 
+def test_black_artwork_is_drawn_near_white():
+    palette = convert(ring_logo((0, 0, 0, 0)))['palette']
+
+    assert palette['K'] == '#e8e8e8'
+
+
+def test_black_artwork_stays_darker_than_white():
+    image = ring_logo((0, 0, 0, 0))
+    ImageDraw.Draw(image).ellipse((50, 50, 150, 150), fill=(255, 255, 255, 255))
+
+    palette = convert(image)['palette']
+
+    # Grey at MIN_BRIGHTNESS: 0.7 of 255.
+    assert palette == {'K': '#b2b2b2', 'W': '#ffffff'}
+
+
+def test_dark_colour_is_brightened_and_keeps_its_hue():
+    image = Image.new('RGBA', (100, 100), (0, 0, 0, 0))
+    ImageDraw.Draw(image).rectangle((10, 10, 89, 89), fill=(0, 0, 128, 255))
+
+    assert convert(image)['palette'] == {'B': '#0000b2'}
+
+
 def lit_columns(icon: dict[str, object]) -> list[int]:
     rows = icon['rows']
     return [x for x in range(32) if any(row[x] != ' ' for row in rows)]

@@ -17,8 +17,11 @@ MIN_COLOR_SHARE = 0.01
 MAX_SPECK = 4
 # Share of an LED the artwork must cover to light it.
 THRESHOLD = 0.5
-# Darker colours are raised to this HSV value so they show on the board.
-MIN_BRIGHTNESS = 0.6
+# Darker colours are raised to this HSV value so they show on the board: the
+# median of what they were raised to in the icons finished by hand.
+MIN_BRIGHTNESS = 0.7
+# Black can't show on the board, so black artwork is drawn in this instead.
+BLACK_STAND_IN = (232, 232, 232)
 # How far from the background colour a pixel may be and still count as
 # background, and over what further distance edge pixels fade to opaque.
 BACKGROUND_TOLERANCE = 28.0
@@ -559,6 +562,9 @@ def build_icon(
 ) -> dict[str, object]:
     rows = sample_leds(image, palette)
     used = set(''.join(''.join(row) for row in rows))
+    # Next to white, black has to stay a darker grey to be told apart.
+    if brighten and 'K' in used and 'W' not in used:
+        palette = {**palette, 'K': BLACK_STAND_IN}
 
     return {
         'code': code,
