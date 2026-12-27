@@ -1,0 +1,41 @@
+{
+  "code": "IFA",
+  "label": "FAI Rent-a-Jet",
+  "palette": {
+    "G": "#90969c",
+    "M": "#f0108c"
+  },
+  "rows": [
+    "            GGGGGGG            ",
+    "         GGG       GGG         ",
+    "       GG             GG       ",
+    "      GG               GG      ",
+    "     G                 MMG     ",
+    "    G                MMM  G    ",
+    "   G               MMM     G   ",
+    "  GG             MMMM      GG  ",
+    "  G            MMMMMM       G  ",
+    " G           MMMMMMM         G ",
+    " G         MMMMMMMMM         G ",
+    " G       MMMMMMMMMM          G ",
+    "G      MMMMMMMMMMMM           G",
+    "G    MMMMMMMMMMMMMM           G",
+    "G  MMMMMMMMMMMMMMMM           G",
+    "G MMMMMMMMMMMMMMMMM           G",
+    "G  MMMMMMMMMMMMMMMM           G",
+    "G    MMMMMMMMMMMMMM           G",
+    "G      MMMMMMMMMMMM           G",
+    " G       MMMMMMMMMM          G ",
+    " G         MMMMMMMMM         G ",
+    " G           MMMMMMM         G ",
+    "  G            MMMMMM       G  ",
+    "  GG             MMMM      GG  ",
+    "   G               MMM     G   ",
+    "    G                MMM  G    ",
+    "     G                 MMG     ",
+    "      GG               GG      ",
+    "       GG             GG       ",
+    "         GGG       GGG         ",
+    "            GGGGGGG            "
+  ]
+}

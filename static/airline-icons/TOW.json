@@ -1,0 +1,27 @@
+{
+  "code": "TOW",
+  "label": "AirTanker",
+  "palette": {
+    "B": "#90c0f0"
+  },
+  "rows": [
+    "  BBB                           ",
+    "    BBBBB              BB       ",
+    "     BBBBBBBB         BBB       ",
+    "       BBBBBBBBB     BBBB       ",
+    "         BBBBBBBBB  BBBB        ",
+    "          BBBBBBB  BBBB         ",
+    "            BBBB  BBBB          ",
+    "             BB  BBBB B         ",
+    "BB    B         BBBB BBB        ",
+    " BBB B         BBBB BBBBBB      ",
+    "  B B B       BBBB BBBBBBBBB    ",
+    "   B BBB     BBBB     BBBBBBBB  ",
+    "  B    BBB  BBB            BBBBB",
+    " B         BBB    BB   B        ",
+    "          BB       BB B         ",
+    "         BB          B B        ",
+    "                    B  BBB      ",
+    "                   B            "
+  ]
+}

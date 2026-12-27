@@ -1,0 +1,35 @@
+{
+  "code": "DJT",
+  "label": "La Compagnie",
+  "palette": {
+    "N": "#3068b0",
+    "L": "#98c4f0"
+  },
+  "rows": [
+    "         NNNNNNN                ",
+    "       NNNNNNNNNNN              ",
+    "     NNNNNNNNNNNNNNN            ",
+    "    NNNNNNNNNNNNNNNNN           ",
+    "   NNNNNNNNNNNNNNNNNNN          ",
+    "  NNNNNNNN     NNNNNN           ",
+    "  NNNNNN         NNN   LLLLL    ",
+    " NNNNNN           N  LLLLLLLLL  ",
+    " NNNNN              LLLLLLLLLLL ",
+    "NNNNNN              LLLL   LLLL ",
+    "NNNNN              LLLL     LLLL",
+    "NNNNN              LLL       LLL",
+    "NNNNN              LLL       LLL",
+    "NNNNN              LLL       LLL",
+    "NNNNN              LLLL     LLLL",
+    "NNNNNN              LLLL   LLLL ",
+    " NNNNN              LLLLLLLLLLL ",
+    " NNNNNN           N  LLLLLLLLL  ",
+    "  NNNNNN         NNN   LLLLL    ",
+    "  NNNNNNNN     NNNNNN           ",
+    "   NNNNNNNNNNNNNNNNNNN          ",
+    "    NNNNNNNNNNNNNNNNN           ",
+    "     NNNNNNNNNNNNNNN            ",
+    "       NNNNNNNNNNN              ",
+    "         NNNNNNN                "
+  ]
+}

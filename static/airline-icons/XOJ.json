@@ -1,0 +1,28 @@
+{
+  "code": "XOJ",
+  "label": "XO",
+  "palette": {
+    "R": "#f02c38",
+    "G": "#888c98"
+  },
+  "rows": [
+    "RRRR           RR     GGGGGG   ",
+    "  RRR         RR    GGG    GGG ",
+    "   RRR       RR    GG       GGG",
+    "    RRR     RR    GG         GG",
+    "    RRR    RR    GGG         GG",
+    "     RRR  RR     GG          GG",
+    "      RRRRR      GG          GG",
+    "       RRR      GGG          GG",
+    "       RRR      GGG          GG",
+    "      RRRRR     GGG         GGG",
+    "     RR  RRR     GG         GG ",
+    "    RR    RRR    GGG       GG  ",
+    "   RR     RRR     GGG    GGG   ",
+    "  RR       RRR      GGGGGG     ",
+    " RR         RRR                ",
+    "             RRR               ",
+    "              RRRR             ",
+    "                RRR            "
+  ]
+}

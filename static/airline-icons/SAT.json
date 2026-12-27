@@ -1,0 +1,43 @@
+{
+  "code": "SAT",
+  "label": "SATA Air Açores / Azores Airlines",
+  "palette": {
+    "L": "#48c8e8",
+    "D": "#1480cc",
+    "W": "#ffffff"
+  },
+  "rows": [
+    " W                       ",
+    " WWWW                    ",
+    " WWWWLL                  ",
+    "  WWWLLL                 ",
+    "  WWWLLLL                ",
+    "   WWLLLDD               ",
+    "   WWLDDDDD              ",
+    "    LDDDDDDD             ",
+    "    DDDDDDDDD            ",
+    "     DDDDDDDDD           ",
+    "     DDDDDDDDDD          ",
+    "     DDDDDDDDDD          ",
+    "     DDDDDDDDDDL         ",
+    "      DDDDDDDDLL         ",
+    "      DDDDDDDDLLL        ",
+    "      DDDDDDDDLLL        ",
+    "      DDDDDDDLLLL        ",
+    "       DDDDDDLLLLL       ",
+    "       DDDDDDLLLLL       ",
+    "        DDDDDLLLLLL WWWW ",
+    "         DDDLLLLLLDDDDDDD",
+    "          DDLLLDDDDDDDDD ",
+    "           DLDDDDDDDDDD  ",
+    "           WWDDDDDDDDD   ",
+    "          WWWWWWWWDDD    ",
+    "         WWWWWWWWWW      ",
+    "        WWWWWWW          ",
+    "       WWWWW             ",
+    "   LLLWWWW               ",
+    "LLLLLWWW                 ",
+    " LLLWW                   ",
+    "  L                      "
+  ]
+}

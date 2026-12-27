@@ -1,0 +1,41 @@
+{
+  "code": "HRT",
+  "label": "Chartright Air",
+  "palette": {
+    "R": "#f02848",
+    "G": "#a8a8ac"
+  },
+  "rows": [
+    "            RRRRRRR           ",
+    "         RRRRRRRRRRRRR        ",
+    "       RRRRRRRRRRRRRRRRR      ",
+    "      RRRRRR       RRRRRR     ",
+    "     RRRRR           RRRRR    ",
+    "    RRRR               RRRR   ",
+    "   RRRR     GGGGGGG     RRRR  ",
+    "  RRRR    GGGGGGGGGGG    RRRR ",
+    "  RRR    GGGGGGGGGGGGG    RRR ",
+    " RRRR   GGGGGGGGGGGGGGG   RRRR",
+    " RRR   GGGGGGGGGGGGGGGGG   RRR",
+    " RRR   GGGGGGGGGGGGGGGGG   RRR",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    "RRR   GGGGGGGGGGGGGGGGGGG     ",
+    " RRR   GGGGGGGGGGGGGGGGG   RRR",
+    " RRR   GGGGGGGGGGGGGGGGG   RRR",
+    " RRRR   GGGGGGGGGGGGGGG   RRRR",
+    "  RRR    GGGGGGGGGGGGG    RRR ",
+    "  RRRR    GGGGGGGGGGG    RRRR ",
+    "   RRRR     GGGGGGG     RRRR  ",
+    "    RRRR               RRRR   ",
+    "     RRRRR           RRRRR    ",
+    "      RRRRRR       RRRRRR     ",
+    "       RRRRRRRRRRRRRRRRR      ",
+    "         RRRRRRRRRRRRR        ",
+    "            RRRRRRR           "
+  ]
+}

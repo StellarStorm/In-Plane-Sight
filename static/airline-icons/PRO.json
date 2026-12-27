@@ -1,0 +1,37 @@
+{
+  "code": "PRO",
+  "label": "Propair",
+  "palette": {
+    "G": "#b4b4b8",
+    "D": "#707076",
+    "N": "#2868d8"
+  },
+  "rows": [
+    "           GGGGGGGGGGG          ",
+    "           GGGGGGGGGGGGG        ",
+    "           GGGGGGGGGGGGGG       ",
+    "           GD          GGG      ",
+    "           GD  GGGGGG   GGG     ",
+    "          GGD GGGGGGGG  GGG     ",
+    "          GD  GGGGGGGGG  GGG    ",
+    "          GD        GGG  GGG    ",
+    "  NNNNNNN GD         GG  GGGNNNN",
+    "NNNN      GD   NN    GG  GGG    ",
+    " NNN      GD  NN    GGG  GGGN   ",
+    "  NNNN   GGD NNNNGGGGG  GGGNN   ",
+    "     NNNNGGGNGGNNNGGG  GGGNN    ",
+    "        NNNNNGGNNNNG   GGNNN    ",
+    "            NNNNNNNNNNNNNNN     ",
+    "                NNNNNNNNNNNNNN  ",
+    "        NNN DGGGGGNNNNNNNNNNNNNN",
+    "       NNNN DGGGGGGGG NNNNNNNNN ",
+    "            DGGGGGG  NNN        ",
+    "            DG       NN         ",
+    "     NNNNN  DG      NNN         ",
+    "   NNNNNNN  DG      NN          ",
+    "           DDG     NN           ",
+    "           DG                   ",
+    "  NNNNNNN  DG                   ",
+    "NNNNNNNNN  DG                   "
+  ]
+}

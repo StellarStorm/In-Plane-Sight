@@ -1,0 +1,43 @@
+{
+  "code": "NCB",
+  "label": "North Cariboo Air",
+  "palette": {
+    "G": "#d8b860",
+    "W": "#ffffff",
+    "S": "#b0b0b4"
+  },
+  "rows": [
+    "                         GGGGGG ",
+    "                      GGGG      ",
+    "                   GGGG         ",
+    "                 GGG            ",
+    "              GGGG   GGGGGG     ",
+    "            GGG   GGGG          ",
+    "         GGGG  GGGG             ",
+    "      GGGG  GGGG    GGGGG       ",
+    " GGGGGG  GGGG   GGGGG           ",
+    "                                ",
+    "W    W  WWWWW  WWWW  WWWWW W   W",
+    "WW   W W     W W   W   W   W   W",
+    "W WW W W     W WWWW    W   WWWWW",
+    "W   WW W     W W  W    W   W   W",
+    "W    W  WWWWW  W   W   W   W   W",
+    "                                ",
+    "   SSS  S  SS  S SS  SSS SSS    ",
+    "   S   S S S S S S S S S S S    ",
+    "   S   SSS SS  S SS  S S S S    ",
+    "   S   S S S S S S S S S S S    ",
+    "   SSS S S S S S SS  SSS SSS    ",
+    "          G                     ",
+    "        GGGGG                   ",
+    "         GGG                    ",
+    "       G GGG G                  ",
+    "     GGG GGG GGG    S  S SS     ",
+    "      GGGGGGGGG    S S S S S    ",
+    "     GGGGGGGGGGG   SSS S SS     ",
+    "       GGGGGGG     S S S S S    ",
+    "       GG G GG     S S S S S    ",
+    "          G                     ",
+    "          G                     "
+  ]
+}

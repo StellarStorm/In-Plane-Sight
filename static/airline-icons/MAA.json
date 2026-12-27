@@ -1,0 +1,43 @@
+{
+  "code": "MAA",
+  "label": "Mas Air",
+  "palette": {
+    "T": "#78d818",
+    "L": "#18b448",
+    "R": "#0c8870"
+  },
+  "rows": [
+    "             TTTT             ",
+    "           TTTTTTTT           ",
+    "         TT  TTTT  TT         ",
+    "       TTTTTT    TTTTTT       ",
+    "     TT  TTTTTTTTTTTT  TT     ",
+    "   TTTTTT  TTTTTTTT  TTTTTT   ",
+    " TT  TTTTTT  TTTT  TTTTTT  TT ",
+    "TTTTT  TTTTTT    TTTTTT  TTTTT",
+    " TTTTTT  TTTTTTTTTTTT  TTTTTT ",
+    "L  TTTTTT  TTTTTTTT  TTTTTT  R",
+    "LLL  TTTTTT  TTTT  TTTTTT  RRR",
+    "LLLLL  TTTTTT    TTTTTT  RRRRR",
+    " LLLLLL  TTTTTTTTTTTT  RRRRRR ",
+    "L  LLLLLL  TTTTTTTT  RRRRRR  R",
+    "LLL  LLLLLL  TTTT  RRRRRR  RRR",
+    "LLLLL  LLLLLL    RRRRRR  RRRRR",
+    " LLLLLL  LLLLL  RRRRR  RRRRRR ",
+    "L  LLLLLL  LLL  RRR  RRRRRR  R",
+    "LLL  LLLLL LLL  RRR RRRRR  RRR",
+    "LLLLL  LLL LLL  RRR RRR  RRRRR",
+    " LLLLL LLL LLL  RRR RRR RRRRR ",
+    "L  LLL LLL LLL  RRR RRR RRR  R",
+    "LL LLL LLL LLL  RRR RRR RRR RR",
+    "LL LLL LLL LLL  RRR RRR RRR RR",
+    "LL LLL LLL LLL  RRR RRR RRR RR",
+    " L LLL LLL LLL  RRR RRR RRR R ",
+    "   LLL LLL LLL  RRR RRR RRR   ",
+    "     L LLL LLL  RRR RRR R     ",
+    "       LLL LLL  RRR RRR       ",
+    "         L LLL  RRR R         ",
+    "           LLL  RRR           ",
+    "             L  R             "
+  ]
+}

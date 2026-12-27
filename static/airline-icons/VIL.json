@@ -1,0 +1,37 @@
+{
+  "code": "VIL",
+  "label": "VI Airlink",
+  "palette": {
+    "G": "#18a850",
+    "Y": "#fff020"
+  },
+  "rows": [
+    "                   GG       GGG ",
+    "                    GGGG GGGGGG ",
+    "                       GGGGGG   ",
+    "                    G GGGGGG    ",
+    "                  GGGGGG   GGG  ",
+    "GGG             GGGG            ",
+    "GGGGG         GGGG              ",
+    "   GGG       GGG                ",
+    "     GG      GG                 ",
+    "      GG    GG   YY             ",
+    "      GGG  GG   Y Y GGG Y GG    ",
+    "       GG  GG  Y Y  G G Y G G   ",
+    "        GG G   YY   GGG Y GG    ",
+    "        GGGG        G G Y G G   ",
+    "         GGG  YGG   G G Y G G   ",
+    "         GGG GYGGG              ",
+    "         GGGGGY  G G  Y G  G G G",
+    "         GGG GY  G G  Y GG G GG ",
+    "         GGGGY  GG G  Y G GG G  ",
+    "        G GGGY  G  G  Y G  G GG ",
+    "       G  G GY G   GG Y G  G G G",
+    "      GG      G                 ",
+    "     GG      G    YYYYYYYYYYYYYY",
+    "     G     GG    GGGGGGGGGGGGGGG",
+    "     G   GGG                    ",
+    "     GGGGG                      ",
+    "      G                         "
+  ]
+}

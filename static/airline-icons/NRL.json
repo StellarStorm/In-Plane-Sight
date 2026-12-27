@@ -1,0 +1,41 @@
+{
+  "code": "NRL",
+  "label": "Nolinor Aviation",
+  "palette": {
+    "D": "#80602c",
+    "G": "#f0c070"
+  },
+  "rows": [
+    "            D  G  D            ",
+    "         DDD   G   DDD         ",
+    "       DD      G      DD       ",
+    "      D    DD  G  DD    D      ",
+    "     D   DD   GGG   DD   D     ",
+    "    D  DD   D GGG D   DD  D    ",
+    "   D  D   DD  GGG  DD   D  D   ",
+    "  D  D   D    GGG    D   D  D  ",
+    "  D  D  D     GGG     D  D  D  ",
+    " D  D  D      GGG      D  D  D ",
+    " D  D D                 D D  D ",
+    " D D  D  GGGGG   GGGGG  D  D D ",
+    "D  D D     GGG    GG     D D  D",
+    "D  D D     GGGG   GG     D D  D",
+    "D  D D  G  GGGGG  GG  G  D D  D",
+    "D  D DGGG  GG GGG GG  GGGD D  D",
+    "D  D D  G  GG  GGGGG  G  D D  D",
+    "D  D D     GG   GGGG     D D  D",
+    "D  D D     GG    GGG     D D  D",
+    " D D  D  GGGGG   GGGGG  D  D D ",
+    " D  D D                 D D  D ",
+    " D  D  D      GGG      D  D  D ",
+    "  D  D  D     GGG     D  D  D  ",
+    "  D  D   D    GGG    D   D  D  ",
+    "   D  D   DD  GGG  DD   D  D   ",
+    "    D  DD   D GGG D   DD  D    ",
+    "     D   DD   GGG   DD   D     ",
+    "      D    DD  G  DD    D      ",
+    "       DD      G      DD       ",
+    "         DDD   G   DDD         ",
+    "            D  G  D            "
+  ]
+}

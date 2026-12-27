@@ -1,0 +1,38 @@
+{
+  "code": "AWC",
+  "label": "Titan Airways",
+  "palette": {
+    "a": "#ffc050",
+    "b": "#f09820",
+    "c": "#d07000",
+    "e": "#8c4400",
+    "W": "#ffffff",
+    "S": "#b0b0b4"
+  },
+  "rows": [
+    "                            S   ",
+    "                            S   ",
+    "              S          SSSSSSS",
+    "              S           SSSSS ",
+    "           SSSSSSS   S     SSS  ",
+    "       S    SSSSS    S    SS SS ",
+    "       S     SSS   SSSSS  S   S ",
+    "     SSSSS  SS SS   SSS         ",
+    "      SSS   S   S  S   S        ",
+    "     S   S                      ",
+    "                                ",
+    "    ccccc                       ",
+    "  cccccccce                     ",
+    " bbbbbbcccce                    ",
+    " bbbbbbbccce  WWW W WWW  W  W  W",
+    "bbbbbbbbbccce  W  W  W  W W WW W",
+    "baaaaabbbccce  W  W  W  W W WW W",
+    "baaaaaabbbcce  W  W  W  WWW W WW",
+    "aaaaaaabbbccc  W  W  W  W W W WW",
+    "aaaaaaabbbccc  W  W  W  W W W  W",
+    " aaaaaabbbcc   W  W  W  W W W  W",
+    " aaaaabbbccc                    ",
+    "  bbbbbbbcc                     ",
+    "    bbbbc                       "
+  ]
+}

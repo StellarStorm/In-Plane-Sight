@@ -1,0 +1,28 @@
+{
+  "code": "KFA",
+  "label": "KF Cargo",
+  "palette": {
+    "G": "#a0a0a6",
+    "R": "#ff4838"
+  },
+  "rows": [
+    "GGGGG      GGGGGG RRRRRRRRRRRRR",
+    "GGGGG     GGGGGG RRRRRRRRRRRRR ",
+    "GGGGG    GGGGGG RRRRRRRRRRRRR  ",
+    "GGGGG   GGGGGG RRRRRRRRRRRRR   ",
+    "GGGGG  GGGGGG RRRRRR           ",
+    "GGGGG GGGGGG RRRRRRRRRRRR      ",
+    "GGGG GGGGGG RRRRRRRRRRRR       ",
+    "GGG GGGGGG RRRRRRRRRRRR        ",
+    "GG GGGGGG RRRRRR               ",
+    "GG GGGGGG RRRRR                ",
+    "GGG GGGGGG RRR                 ",
+    "GGGG GGGGGG R                  ",
+    "GGGGG GGGGGG                   ",
+    "GGGGG  GGGGGG                  ",
+    "GGGGG   GGGGGG                 ",
+    "GGGGG    GGGGGG                ",
+    "GGGGG     GGGGGG               ",
+    "GGGGG      GGGGGG              "
+  ]
+}

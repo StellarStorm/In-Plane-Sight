@@ -1,0 +1,38 @@
+{
+  "code": "AXY",
+  "label": "AirX Charter",
+  "palette": {
+    "W": "#ffffff",
+    "G": "#787880"
+  },
+  "rows": [
+    "              WWWW         GGGGG",
+    "             WWWWWW        GGGG ",
+    "             WWWWWW       GGGGG ",
+    "            WWWWWWWW      GGGG  ",
+    "            WWWWWWWW     GGGGG  ",
+    "           WWWW  WWWW    GGGG   ",
+    "           WWWW  WWWW   GGGGG   ",
+    "          WWWW    WWWW  GGGG    ",
+    "          WWWW    WWWW GGGGG    ",
+    "         WWWW      WWWWGGGG     ",
+    "         WWWW      WWWWGGGG     ",
+    "        WWWW        WWWWGG      ",
+    "        WWWW        WWWWGG      ",
+    "       WWWW          WWWW       ",
+    "       WWWW         GWWWW       ",
+    "      WWWW          GGWWWW      ",
+    "      WWWW         GGGWWWW      ",
+    "     WWWW          GGGGWWWW     ",
+    "     WWWW         GGGGGWWWW     ",
+    "    WWWW          GGGG  WWWW    ",
+    "    WWWW         GGGGG  WWWW    ",
+    "   WWWW          GGGG    WWWW   ",
+    "   WWWW         GGGGG    WWWW   ",
+    "  WWWW          GGGG      WWWW  ",
+    "  WWWW         GGGGG      WWWW  ",
+    " WWWW          GGGG        WWWW ",
+    " WWWW         GGGGG        WWWW ",
+    "WWWW          GGGG          WWWW"
+  ]
+}

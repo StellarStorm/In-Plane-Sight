@@ -1,0 +1,40 @@
+{
+  "code": "AZQ",
+  "label": "Silk Way Airlines",
+  "palette": {
+    "R": "#f82c34"
+  },
+  "rows": [
+    "      R                        ",
+    "     R  R           RRRRRRR    ",
+    "  RRRRRRR RRRRR   RRR    RRR   ",
+    "     R  R    RRRRRR        RR  ",
+    "      R         RRRR        RR ",
+    "                RR RRR      RR ",
+    "                RR   RR     RR ",
+    "                RR    RR    RR ",
+    "    RRRRR       RR     RR  RR  ",
+    "  RRR   RRR     RR      RRRR   ",
+    " RR       RR    RR             ",
+    "RR         RR    RR            ",
+    "RR         RR     RR           ",
+    "RR   RRR   RRRR    RRR         ",
+    "RR  RR  R RRR RR     RRRRRR    ",
+    "RR  RRR RR RR  RR     RR  RRR  ",
+    " RR  RR RR RR   RR   RR     RR ",
+    "  RR   RR  RR   RR  RR  RR   RR",
+    "   RRRRR  RR     RR RR  RRR  RR",
+    "         RR      RR RR  RRR  RR",
+    "         RRRRR   RR  RR  RR  RR",
+    "        RR   RR   RR  RRRR   RR",
+    "        RR    RR  RR         RR",
+    "       RR     RR   RR       RR ",
+    "       RR    RR     RRR   RRR  ",
+    "       RR RRRR        RRRRRR   ",
+    "       RR RR                   ",
+    "       RR R                    ",
+    "        RRR                    ",
+    "         RRR                   ",
+    "          RRR                  "
+  ]
+}

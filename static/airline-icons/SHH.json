@@ -1,0 +1,40 @@
+{
+  "code": "SHH",
+  "label": "SKYhigh Dominicana",
+  "palette": {
+    "O": "#ff4818",
+    "G": "#98948e"
+  },
+  "rows": [
+    "   OOOO    OOO    OOO OOO   OOO",
+    " OOOOOOOO  OOO   OOOO OOO   OOO",
+    "OOOO  OOOO OOO  OOOO   OOO OOO ",
+    "OOO    OOO OOO OOOO    OOO OOO ",
+    "OOO        OOOOOOO      OOOOO  ",
+    "OOOOOOO    OOOOOO       OOOOO  ",
+    " OOOOOOOO  OOOOOO        OOO   ",
+    "   OOOOOOO OOOOOOO       OOO   ",
+    "       OOO OOO OOOO      OOO   ",
+    "OOO    OOO OOO  OOO      OOO   ",
+    "OOOO  OOOO OOO  OOOO     OOO   ",
+    " OOOOOOOO  OOO   OOO     OOO   ",
+    "   OOOO    OOO   OOOO    OOO   ",
+    "                               ",
+    "GGG      GGG           GGG     ",
+    "GGG      GGG           GGG     ",
+    "GGG                    GGG     ",
+    "GGG GG   GGG   GGG GGG GGG GG  ",
+    "GGGGGGG  GGG  GGGGGGGG GGGGGGG ",
+    "GGGGGGGG GGG GGGG GGGG GGGGGGGG",
+    "GGG  GGG GGG GGG   GGG GGG  GGG",
+    "GGG  GGG GGG GGG   GGG GGG  GGG",
+    "GGG  GGG GGG GGG   GGG GGG  GGG",
+    "GGG  GGG GGG GGGG GGGG GGG  GGG",
+    "GGG  GGG GGG  GGGGGGGG GGG  GGG",
+    "GGG  GGG GGG   GGG GGG GGG  GGG",
+    "GGG  GGG GGG       GGG GGG  GGG",
+    "             GGG  GGGG         ",
+    "              GGGGGGG          ",
+    "               GGGGG           "
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "code": "TJS",
+  "label": "Tyrolean Jet Services",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    "          WWWWWWWWWWWW          ",
+    "       WWW            WWW       ",
+    "     WW                  WW     ",
+    "   WW               WWWWWWWWW   ",
+    "  W               WW      W  W  ",
+    " W               W       W    W ",
+    " W              W       W     W ",
+    "W              W       W       W",
+    "W             W     WWWWWWWW   W",
+    "W            W    WW     W     W",
+    "W           W    W      W      W",
+    "W          W    W      W       W",
+    "W         W    W      W        W",
+    "W        W    W      W         W",
+    " W      W    W      W         W ",
+    " W     W   WW     WW          W ",
+    "  W  WWWWWWWWWWWWW           W  ",
+    "   WW                      WW   ",
+    "     WW                  WW     ",
+    "       WWW            WWW       ",
+    "          WWWWWWWWWWWW          "
+  ]
+}

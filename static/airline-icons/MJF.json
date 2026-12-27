@@ -1,0 +1,40 @@
+{
+  "code": "MJF",
+  "label": "MJet",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    "WWW   WWWW   WWW   WWWWWWWWWWWW",
+    " WWW   WWW   WWW   WWWWWWWWWWW ",
+    " WWW   WWWW   WWW   WWWWWWWWWW ",
+    "  WWW   WWW   WWW         WWW  ",
+    "  WWW   WWWW   WWW       WWWW  ",
+    "   WWW   WWW   WWW       WWW   ",
+    "   WWW   WWWW   WWW     WWWW   ",
+    "    WWW   WWW   WWW     WWW    ",
+    "    WWW   WWWW   WWW   WWWW    ",
+    "     WWW   WWW   WWW   WWW     ",
+    "     WWW   WWWW       WWWW     ",
+    "      WWW   WWW       WWW      ",
+    "      WWW   WWWW     WWWW      ",
+    "       WWW   WWW     WWW       ",
+    "       WWW   WWWW   WWWW       ",
+    "        WWW   WWW   WWW        ",
+    "        WWW   WWW  WWWW        ",
+    "         WWW       WWW         ",
+    "         WWW      WWWW         ",
+    "          WWW     WWW          ",
+    "          WWW    WWWW          ",
+    "           WWW   WWW           ",
+    "           WWW  WWWW           ",
+    "            WW  WWW            ",
+    "               WWWW            ",
+    "               WWW             ",
+    "              WWWW             ",
+    "              WWW              ",
+    "             WWWW              ",
+    "             WWW               ",
+    "             WWW               "
+  ]
+}

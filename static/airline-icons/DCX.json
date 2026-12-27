@@ -1,0 +1,39 @@
+{
+  "code": "DCX",
+  "label": "Pentastar Aviation",
+  "palette": {
+    "W": "#ffffff",
+    "T": "#c0a880"
+  },
+  "rows": [
+    "                    TT   ",
+    "                    TT   ",
+    "          WWWWWWW  TTTT  ",
+    "         WWWWWWWW  TTTT  ",
+    "        WWWWWWWWW TTTTTT ",
+    "        WWWWWWWW  TTTTTT ",
+    "       WWWWWWWWW TTTTTTTT",
+    "       WWWWWWWW  TTTTTTTT",
+    "      WWWWWWWWW TTTTTTTTT",
+    "      WWWWWWWW  TTTTTTTTT",
+    "     WWWWWWWWW TTTTTTTTT ",
+    "     WWWWWWWW  TTTTTTTTT ",
+    "    WWWWWWWWW TTTTTTTTT  ",
+    "    WWWWWWWW  TTTTTTTTT  ",
+    "   WWWWWWWWW TTTTTTTTT   ",
+    "   WWWWWWWW  TTTTTTTTT   ",
+    "  WWWWWWWWW TTTTTTTTT    ",
+    "  WWWWWWWW  TTTTTTTTT    ",
+    " WWWWWWWWW TTTTTTTTT     ",
+    " WWWWWWWW  TTTTTTTTT     ",
+    "WWWWWWWWW                ",
+    "WWWWWWWW                 ",
+    " WWWWWWW                 ",
+    " WWWWWW                  ",
+    "  WWWWW                  ",
+    "  WWWW                   ",
+    "   WWW                   ",
+    "   WW                    ",
+    "    W                    "
+  ]
+}

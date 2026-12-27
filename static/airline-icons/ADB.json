@@ -1,0 +1,43 @@
+{
+  "code": "ADB",
+  "label": "Antonov Airlines",
+  "palette": {
+    "W": "#ffffff",
+    "M": "#2c84b4",
+    "B": "#1c3ca8"
+  },
+  "rows": [
+    "            BMMMMMMM            ",
+    "         MMMM    MMMMBB         ",
+    "        MMMM  WW MMMBBBB        ",
+    "      MMMMMM WWW BBBBBBBBB      ",
+    "     MMMMMMM WWW BBBBBBBBBB     ",
+    "    MMMMMMM  WWW BBBBBBBBBBB    ",
+    "   MMMMMMMM WWWW BBBBBBBBBBBB   ",
+    "   MMMMMMMM WWWW BBBBBBBBBBBB   ",
+    "  MMMMMMMMM WWWW BBBBBBBBBBBBB  ",
+    " MMMMMMMMM  WWWW MMMBBBBBBBBBBB ",
+    " MMMMMMMMM WW WW MMBBBBBBBBBBBB ",
+    " MMMMMMMMM WW WW         BBBBBB ",
+    "MMMMMMMMMB WW WW  WW  WW BBBMBBB",
+    "MMMMMMMMBB WW WW  WW  WW BBMMMMB",
+    "MMMM       WW WW  WW  WW     MMM",
+    "MMMM WWWWWWWWWWWWWWWWWWWWWWW MMM",
+    "BMMM WWWWWWWWWWWWWWWWWWWWWWW MMM",
+    "BMMM WWWWWWWWWWWWWWWWWWWWWWW MMM",
+    "BBMM WWWWWWWWWWWWWWWWWWWWWWW MMM",
+    "BBBB WW   WW  WW  WW WW   WW MMM",
+    " BBB WW   WW  WW  WW WW   WW MM ",
+    " BBB WWW WWW  WW  WW WWW WWW MM ",
+    " BBM  WWWWW           WWWWW  MM ",
+    "  BMM WWWWW MMMMBBBBB WWWWW MM  ",
+    "   MM  WWW  MMMMBBBBB  WWW  M   ",
+    "   MMM WWW MMMMMBBBBBB WWW MM   ",
+    "    MM  W  MMMMMBBBBBM  W  M    ",
+    "     MM   MMMMMMMBBBMMM   M     ",
+    "      MMMMMMMMMMMMBMMMMMMM      ",
+    "        MMMMMMMMMMMMMMMM        ",
+    "         MMMMMMMMMMMMMM         ",
+    "            MMMMMMMM            "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "ASB",
+  "label": "Air Spray",
+  "palette": {
+    "G": "#8c8c92",
+    "Y": "#ffd028"
+  },
+  "rows": [
+    "            GG            ",
+    "            GG            ",
+    "           GGGG           ",
+    "           GGGG           ",
+    "          GGGGGG          ",
+    "          GGGGGG          ",
+    "         GGGGGGGG         ",
+    "         GGGGGGGG         ",
+    "        GGGGGGGGGG        ",
+    "        GGGG  GGGG        ",
+    "       GGGGG  GGGGG       ",
+    "       GGGG    GGGG       ",
+    "      GGGGG    GGGGG      ",
+    "      GGGG      GGGG      ",
+    "     GGGGG      GGGGG     ",
+    "     GGGG        GGGG     ",
+    "    GGGGG        GGGGG    ",
+    "    GGGG          GGGG    ",
+    "   GGGGG    YY    GGGGG   ",
+    "   GGGG     YY     GGGG   ",
+    "  GGGGG    YYYY    GGGGG  ",
+    "  GGGG     YYYY     GGGG  ",
+    " GGGGG    YYYYYY    GGGGG ",
+    " GGGGGG   YYYYYY   GGGGGG ",
+    "GGGGGGG  YYYYYYYY  GGGGGGG",
+    "GGGGGG   YYYYYYYY   GGGGGG",
+    "        YYYYYYYYYY        ",
+    "        YYYYYYYYYY        ",
+    "       YYYYYYYYYYYY       ",
+    "       YYYYYYYYYYYY       ",
+    "      YYYYYYYYYYYYYY      "
+  ]
+}

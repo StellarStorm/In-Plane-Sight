@@ -1,0 +1,22 @@
+{
+  "code": "PVG",
+  "label": "Privilege Style",
+  "palette": {
+    "G": "#b4b8bc"
+  },
+  "rows": [
+    "    GGGGGGGG  GGG   GGGGGGGGGGGG",
+    "    GGGGGGGG  GGG  GGGGGGGGGGGG ",
+    "   GGG   GGG  GG  GGG GGG       ",
+    "   GGG  GGG  GGG GGG GGG        ",
+    "  GGGGGGGGG  GGGGG   GGG GGGG   ",
+    "  GGGGGGGG  GGGGG   GGG  GGGG   ",
+    " GGG        GGGG    GGG   GG    ",
+    " GGG        GGG    GGGGGGGGG    ",
+    "GGG        GGG     GGGGGGGG     ",
+    "                                ",
+    "                                ",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGG   ",
+    "GGGGGGGGGGGGGGGGGGGGGGGGGGGGG   "
+  ]
+}

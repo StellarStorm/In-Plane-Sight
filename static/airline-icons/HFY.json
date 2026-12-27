@@ -1,0 +1,35 @@
+{
+  "code": "HFY",
+  "label": "Hi Fly",
+  "palette": {
+    "N": "#2c60d0",
+    "L": "#40b8f4"
+  },
+  "rows": [
+    " NNNN        NNNN         LLLLL ",
+    "NNNNNN      NNNNNN      LLLLLLLL",
+    "NNNNNN      NNNNNN     LLLLLLLLL",
+    "NNNNNN      NNNNNN    LLLLLLLLLL",
+    "NNNNNN      NNNNNN    LLLLLLLLLL",
+    "NNNNNN      NNNNNN   LLLLLLLLLL ",
+    "NNNNNN      NNNNNN   LLLLLLL    ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLLLLLL ",
+    "NNNNNNNNNNNNNNNNNN   LLLLLLLLLLL",
+    "NNNNNNNNNNNNNNNNNN   LLLLLLLLLLL",
+    "NNNNNNNNNNNNNNNNNN   LLLLLLLLLLL",
+    "NNNNNNNNNNNNNNNNNN   LLLLLLLLLL ",
+    "NNNNNNNNNNNNNNNNNN   LLLLLLLLL  ",
+    "NNNNNNNNNNNNNNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    "NNNNNN      NNNNNN   LLLLLL     ",
+    " NNNN        NNNN     LLLL      "
+  ]
+}

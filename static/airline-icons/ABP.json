@@ -1,0 +1,21 @@
+{
+  "code": "ABP",
+  "label": "ABS Jets",
+  "palette": {
+    "B": "#3a68c8"
+  },
+  "rows": [
+    "                       BBBBBBBBB",
+    "                    BBBBBBBBBBB ",
+    "                  BBBBBBBBBBBB  ",
+    "                                ",
+    "              BBBBBBBBBBBBBBBB  ",
+    "            BBBBBBBBBBBBBBBBB   ",
+    "          BBBBBBBBBBBBBBBBBB    ",
+    "                                ",
+    "      BBBBBBBBBBBBBBBBBBBB      ",
+    "    BBBBBBBBBBBBBBBBBBBBB       ",
+    "  BBBBBBBBBBBBBBBBBBBBBB        ",
+    "BBBBBBBBBBBBBBBBBBBBBB          "
+  ]
+}

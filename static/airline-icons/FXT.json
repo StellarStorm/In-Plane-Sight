@@ -1,0 +1,35 @@
+{
+  "code": "FXT",
+  "label": "FlexFlight",
+  "palette": {
+    "W": "#ffffff",
+    "P": "#e8b848"
+  },
+  "rows": [
+    "                            P   ",
+    "                          P  P  ",
+    "                      WWWWPPPPPP",
+    "                     WW   P  P  ",
+    "                    WW      P   ",
+    "                    WW          ",
+    "  WWWWW WW    WWWWW WW    WW    ",
+    "  WWWWW WW    WWWWW WW   WW     ",
+    " WW    WW    WW      WW WW      ",
+    " WW    WW    WWWWW    WW        ",
+    " WWWWW WW    WWWWW     WW       ",
+    " WW    WW    WW     WW  WW      ",
+    "WW    WWWWW WWWWW  WW    WW     ",
+    "WW    WWWWW WWWWW WW      WW    ",
+    "                            WW  ",
+    "                              WW",
+    "                                ",
+    "                                ",
+    "  WWWW W    W  WWWW  W  WW WWWWW",
+    "  W    W    W WW     W  W  WWWWW",
+    " WW   WW   WW W     WW WW    W  ",
+    " WWW  WW   WWWW WWW WWWWW   WW  ",
+    " W    W    W WW  W  W  W    WW  ",
+    "WW   WWWW WW WW WW WW WW    W   ",
+    "WW   WWWW WW  WWWW WW WW   WW   "
+  ]
+}

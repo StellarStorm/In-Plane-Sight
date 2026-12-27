@@ -1,0 +1,38 @@
+{
+  "code": "CVK",
+  "label": "Cavok Air",
+  "palette": {
+    "N": "#3c70e0",
+    "C": "#20e4f4"
+  },
+  "rows": [
+    "            NNNNNNNN            ",
+    "          NNN      NNN          ",
+    "         NN          NN         ",
+    "        NN   NNNNNN   NN        ",
+    "       NN   NN    NN  N         ",
+    "       N  NN        NN          ",
+    "      N   N                     ",
+    "NNNNNNNNNNNNN      NNNNNNNNNNNNN",
+    "NNCCCCCCCCCCCN    NCCCCCCCCCCCNN",
+    " NNNNNNNNNNNNCN  NCNNNNNNNNNNNN ",
+    "  NNCCCCCCNNNNCNNCNNNNCCCCCCNN  ",
+    "   NNNNNNNNNNNNCCNNNNNNNNNNNN   ",
+    "     NN  N    NNNNN             ",
+    "      N  N   N NN  N            ",
+    "      N   N N       N           ",
+    "       N  NN        NN          ",
+    "       NN   NN    NN  N         ",
+    "        NN   NNNNNN   NN        ",
+    "         NN          NN         ",
+    "          NNN      NNN          ",
+    "            NNNNNNNN            ",
+    "                                ",
+    "                                ",
+    " NNN  N  N N NNN N  N  C  C CC  ",
+    " N   N N N N N N N N  C C C C C ",
+    " N   NNN N N N N NN   CCC C CC  ",
+    " N   N N N N N N N N  C C C C C ",
+    " NNN N N  N  NNN N  N C C C C C "
+  ]
+}

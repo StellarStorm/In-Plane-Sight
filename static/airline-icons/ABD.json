@@ -1,0 +1,39 @@
+{
+  "code": "ABD",
+  "label": "Air Atlanta Icelandic",
+  "palette": {
+    "T": "#d0bc90",
+    "B": "#1c70d0"
+  },
+  "rows": [
+    "               TTTTTTT        ",
+    "            TTTTTTTTTTTT      ",
+    "          TTTTTTTTTTTTTTTT    ",
+    "        TTTTTTTTTTTTTTTTTTT   ",
+    "       TTTTTTTTTTTTTTTTTTTTT  ",
+    "      TTTTTTTTTTTTTTT      TT ",
+    "     TTTTTTTTTTTTTT        TTT",
+    "    TTTTTTTTTTTTTT  TTTT    TT",
+    "   TTTTTTTTTTTTT  TTTTT     TT",
+    "   TTTTTTTTTTTT  TTTTTT     TT",
+    "  TTTTTTTTTTTT TTTTTTT      TT",
+    " TTTTTTTTTTT  TTTTTTTT     TTT",
+    " TTTTTTTTTT  TTTTTTTT      TTT",
+    " TTTTTTTTT  TTTTTTTT      TTT ",
+    " TTTTTTTT  TTTTTTTT       TT  ",
+    "   TTTTT  TTTTTTTTT         B ",
+    "B         TTTTT           BBB ",
+    "BBB                     BBBB  ",
+    "BBBBB                  BBBBB  ",
+    "BBBBB  BBBBBBBB       BBBBB   ",
+    "BBBB  BBBBBBBB       BBBBB    ",
+    " BB  BBBBBBBB        BBBBB    ",
+    " BBBBBBBBBB        BBBBBB     ",
+    "  BBBBBBBB        BBBBBB      ",
+    "  BBBBBBB        BBBBBB       ",
+    "   BBBB        BBBBBB         ",
+    "    BBBBB   BBBBBBBB          ",
+    "      BBBBBBBBBBB             ",
+    "         BBBBB                "
+  ]
+}

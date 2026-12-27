@@ -1,0 +1,31 @@
+{
+  "code": "MAL",
+  "label": "Morningstar Air Express",
+  "palette": {
+    "R": "#ff3050",
+    "B": "#7090ff",
+    "M": "#4468e0"
+  },
+  "rows": [
+    "            R                 ",
+    "            R                 ",
+    "         RRRRRRR              ",
+    "          RRRRR               ",
+    "           RRR  MMMM      MMMM",
+    "          RR RR  MMM     MMMM ",
+    "          R   R MMMM     MMMM ",
+    "                MMMM    MMMMM ",
+    "  B R   RRBBRR  MMMM    MMMM  ",
+    "R B R  RRBBRR   MMMM   MMMMM  ",
+    "R B R RRBBRR    MMMM   M MMM  ",
+    " R B RRBBRR    M  MM  MM MMM  ",
+    "   RRRBBRR     M  MM  M MMMM  ",
+    "    BBBRR      M  MM MM MMM   ",
+    "     RRR       M  MMMM  MMM   ",
+    "              MM  MMMM  MMM   ",
+    "              M   MMM  MMMM   ",
+    "              M   MMM  MMM    ",
+    "              M   MM   MMM    ",
+    "             MM   MM  MMMMM   "
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "code": "WST",
+  "label": "Western Air",
+  "palette": {
+    "R": "#ff1c1c"
+  },
+  "rows": [
+    "   RRR                    RRR   ",
+    " RRRRRR                  RRRRRR ",
+    "RRRRRRRR                RRRRRRRR",
+    "RRR  RRR                RRR  RRR",
+    " R   RRRR     RRRR     RRRR   R ",
+    "      RRR     RRRR     RRR      ",
+    "      RRR     RRRR     RRR      ",
+    "      RRR     RRRR     RRR      ",
+    "       RRR   RRRRRR   RRR       ",
+    "       RRR   RRRRRR   RRR       ",
+    "       RRR   RRRRRR   RRR       ",
+    "       RRR   RR  RR   RRR       ",
+    "       RRR   RR  RR   RRR       ",
+    "        RRR  RR  RR  RRR        ",
+    "        RRR  RR  RR  RRR        ",
+    "        RRR  RR  RR  RRR        ",
+    "        RRR  RR  RR  RRR        ",
+    "        RRR  RR  RR  RRR        ",
+    "         RRR RR  RR RRR         ",
+    "         RRR RRRRRR RRR         ",
+    "         RRR RRRRRR RRR         ",
+    "         RRR RRRRRR RRR         ",
+    "          RRRR    RRRR          ",
+    "          RRRR    RRRR          ",
+    "          RRRR    RRRR          ",
+    "          RRRR    RRRR          ",
+    "          RRRR    RRRR          ",
+    "          RRRR    RRRR          "
+  ]
+}

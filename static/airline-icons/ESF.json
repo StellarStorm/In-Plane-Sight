@@ -1,0 +1,32 @@
+{
+  "code": "ESF",
+  "label": "Estafeta",
+  "palette": {
+    "R": "#f02828"
+  },
+  "rows": [
+    "                   RRR          ",
+    "                   RRR          ",
+    "                   RRR          ",
+    "  RRRRR    RRRRR  RRRRR  RRRRRR ",
+    " RRRRRRR  RRRRRR  RRRRR  RRRRRRR",
+    " RR  RRR  RRR     RRR        RRR",
+    " RRRRRRR   RRRR   RRR     RRRRRR",
+    "RRRRRRR     RRRR RRR     RRRRRRR",
+    "RRR          RR  RRR    RRR RRR ",
+    "RRRRRRR  RRRRRR  RRRRR  RRRRRRR ",
+    "RRRRRR   RRRRR    RRRR   RRRRRR ",
+    "                                ",
+    "    RRRRR          RRR          ",
+    "   RRRRR           RRR          ",
+    "   RRR             RRR          ",
+    " RRRRRRR  RRRRR   RRRRR  RRRRRR ",
+    " RRRRRR  RRRRRRR  RRRRR  RRRRRRR",
+    "  RRR    RR  RRR  RRR        RRR",
+    "  RRR    RRRRRRR  RRR     RRRRRR",
+    "  RRR   RRRRRRR  RRR     RRRRRRR",
+    " RRR    RRR      RRR    RRR RRR ",
+    " RRR    RRRRRRR  RRRRR  RRRRRRR ",
+    "RRR     RRRRRR    RRRR   RRRRRR "
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "NDL",
+  "label": "Chrono Aviation",
+  "palette": {
+    "W": "#ffffff",
+    "R": "#f02020",
+    "w": "#a4a4ac",
+    "k": "#64646e"
+  },
+  "rows": [
+    "               W               ",
+    "               W               ",
+    "           wwwwWwwww           ",
+    "              WWW              ",
+    "             WWWWW             ",
+    " wwwwwwwwwwwwWWWWWwwwwwwwwwwww ",
+    "       wwwwwwWWWWWwwwwww       ",
+    "             WWWWW             ",
+    "              WWW              ",
+    "                               ",
+    " WWW WW W WWW   WW  W   W  WWW ",
+    "WW W WW W WW W WW W WW  W WW WW",
+    "WW   WW W WW W WW W WWW W WW WW",
+    "WW   WWWW WWW  WW W WWWWW WW WW",
+    "WW   WW W WW W WW W W WWW WW WW",
+    "WW W WW W WW W WW W W  WW WW WW",
+    " WWW WW W WW W  WW  W   W  WWW ",
+    "                               ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " WWWWWWWWWWWWWWWWWWWWWWWWWWWWW ",
+    " kkkkkkkkkkkkkkkkkkkkkkkkkkkkk ",
+    "  kkkkkkkkkkkkkkkkkkkkkkkkkkk  ",
+    "  WWWWWWWWWWWWWWWWWWWWWWWWWWW  ",
+    "  kkkkkkkkkkkkkkkkkkkkkkkkkkk  "
+  ]
+}

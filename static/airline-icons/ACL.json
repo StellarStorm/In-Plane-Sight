@@ -1,0 +1,41 @@
+{
+  "code": "ACL",
+  "label": "AerCaribe",
+  "palette": {
+    "M": "#a01c50",
+    "Y": "#f0d030"
+  },
+  "rows": [
+    "               M               ",
+    "               M               ",
+    "              MMM              ",
+    "              MMM              ",
+    "             MMMMM             ",
+    "             MMMMM             ",
+    "            MMMMMMM            ",
+    "            MMMMMMM            ",
+    "           MMMMMMMMM           ",
+    "           MMMMMMMMM           ",
+    "          MMMMMMMMMMM          ",
+    "          MMMMM MMMMM   YYY    ",
+    "         MMMMM   MMMYYYYYY     ",
+    "         MMMMM   MYYYYYYY      ",
+    "        MMMMM   YYYYYYYY       ",
+    "        MMMMM  YYYYMMYY        ",
+    "       MMMMM  YYYY MYYMM       ",
+    "       MMMMM YYYY  YYYMM       ",
+    "      MMMMM YYYY  YYYMMMM      ",
+    "      MMMMYYYYY  YYYMMMMM      ",
+    "     MMMYYYYY    YYY MMMMM     ",
+    "     YYYYYY    YYYY  MMMMM     ",
+    "    MMMMM     YYYY    MMMMM    ",
+    "    MMMMM  YYYYY      MMMMM    ",
+    "   MMMMM               MMMMM   ",
+    "   MMMMM               MMMMM   ",
+    "  MMMMM                 MMMMM  ",
+    "  MMMMM                 MMMMM  ",
+    " MMMMM                   MMMMM ",
+    " MMMMM                   MMMMM ",
+    "MMMMM                     MMMMM"
+  ]
+}

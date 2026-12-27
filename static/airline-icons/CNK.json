@@ -1,0 +1,41 @@
+{
+  "code": "CNK",
+  "label": "Sunwest Aviation",
+  "palette": {
+    "B": "#2c68c0",
+    "M": "#b82850"
+  },
+  "rows": [
+    "            BBBBBBB            ",
+    "         BBBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBBBB       ",
+    "      BBBBBBBBBBBBBBBBBBB      ",
+    "      BBBBBBBBBBBBBBBBBBBB     ",
+    "        BBBBBBBBBBB BBBBBBB    ",
+    "          BBBBBBBB BBBBBBBBB   ",
+    "           BBBBBB  BBBBBBBBBB  ",
+    "            BBBB   BBBBBBBBBB  ",
+    "             BBB   BBBBBBBBBBB ",
+    "             BB    BBBBBBBBBBB ",
+    "              B    BBBBBBBBBBB ",
+    "MMMMM         B    BBBBBBBBBBBB",
+    "MMMMMMM             BBBBBBBBBBB",
+    "MMMMMMMMM           BBBBBBBBBBB",
+    "MMMMMMMMMM           BBBBBBBBBB",
+    "MMMMMMMMMMM           BBBBBBBBB",
+    "MMMMMMMMMMM             BBBBBBB",
+    "MMMMMMMMMMMM    M         BBBBB",
+    " MMMMMMMMMMM    M              ",
+    " MMMMMMMMMMM    MM             ",
+    " MMMMMMMMMMM   MMM             ",
+    "  MMMMMMMMMM   MMMM            ",
+    "  MMMMMMMMMM  MMMMMM           ",
+    "   MMMMMMMMM MMMMMMMM          ",
+    "    MMMMMMM MMMMMMMMMMM        ",
+    "     MMMMMMMMMMMMMMMMMMMM      ",
+    "      MMMMMMMMMMMMMMMMMMM      ",
+    "       MMMMMMMMMMMMMMMMM       ",
+    "         MMMMMMMMMMMMM         ",
+    "            MMMMMMM            "
+  ]
+}

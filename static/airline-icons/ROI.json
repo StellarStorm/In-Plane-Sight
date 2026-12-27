@@ -1,0 +1,29 @@
+{
+  "code": "ROI",
+  "label": "Avior Airlines",
+  "palette": {
+    "R": "#e02030",
+    "G": "#a0a0a6"
+  },
+  "rows": [
+    "    RRRR         RR             ",
+    "   RRRRR         RR             ",
+    "   RR RRR                       ",
+    "  RRR RRR RRR RR RR  RRRR  RR RR",
+    "  RR  RRR RRR RR RR RRRRRR RRRRR",
+    "  RR  RRR RRR R RRR RR  RR RRR  ",
+    " RRRRRRRR  RR R RR  RR  RR RR   ",
+    " RRRRRRRR  RRRR RR  RR  RR RR   ",
+    "RRR   RRR  RRR RRR RRRRRR RRR   ",
+    "RRR   RRR  RR  RRR  RRRR  RRR   ",
+    "                                ",
+    "                                ",
+    " GG  G     G G                  ",
+    "G  G       G               RR   ",
+    "G  G G G G G G GG  GGG GGG  RRR ",
+    "GGGG G GG  G G G G G G G     RRR",
+    "G  G G G   G G G G GGG GGG  RRR ",
+    "G  G G G   G G G G G     G RR   ",
+    "G  G G G   G G G G GGG GGG      "
+  ]
+}

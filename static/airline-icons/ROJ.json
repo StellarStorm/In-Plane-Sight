@@ -1,0 +1,35 @@
+{
+  "code": "ROJ",
+  "label": "RoyalJet",
+  "palette": {
+    "W": "#ffffff"
+  },
+  "rows": [
+    "WWWWWWW                      WWW",
+    " WWW WW                       WW",
+    " WWW WWW                      WW",
+    " WWW WW   WWWW  WWW WW  WWW   WW",
+    " WWWWW   WW  WW WWW  W WW WW  WW",
+    " WWWWW   WW  WW  WWW W    WW  WW",
+    " WWW WW  WW  WW  WWWW   WWWW  WW",
+    " WWW WWW WW  WW   WWW  WW WW  WW",
+    " WWW  WW WW  WW   WWW  WW WW  WW",
+    "WWWWW WW  WWWW    WW    WWWW WWW",
+    "                  WW            ",
+    "                WWW             ",
+    "                                ",
+    "             WWWWW              ",
+    "              WWW           WW  ",
+    "              WWW          WWW  ",
+    "              WWW   WWWW  WWWWWW",
+    "              WWW  WW  WW  WWW  ",
+    "              WWW  WWWWWW  WWW  ",
+    "              WWW  WWW     WWW  ",
+    "              WWW  WWW     WWW  ",
+    "              WWW  WWW WW  WWW W",
+    "              WWW   WWWW    WWW ",
+    "              WWW               ",
+    "              WWW               ",
+    "             WWW                "
+  ]
+}

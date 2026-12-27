@@ -1,0 +1,30 @@
+{
+  "code": "VTM",
+  "label": "Aeronaves TSM",
+  "palette": {
+    "O": "#ff6418",
+    "P": "#ffb478",
+    "B": "#3c5ce0"
+  },
+  "rows": [
+    "                OOOOO  OOO O   O",
+    "                  O   O    OO OO",
+    "        OOOOO     O    OO  O O O",
+    "      OOOOOOOOO   O      O O   O",
+    "    OOOOOOOOOOOO  O   OOO  O   O",
+    "  B OOOOOOOOOOOOO               ",
+    " B OOOOOOOOOOOOOOO              ",
+    "B                        B      ",
+    "B  BBBBBBBBBBBBBBBBB      B     ",
+    "B                    B    BB    ",
+    "B BBBBBBBBBBBBBBBBBB BBBBBBBBBBB",
+    " B                   B    BB    ",
+    "  BBBBBBBBBBBBBBBBBB      B     ",
+    "                         B      ",
+    "   PPPPPPPPPPPPPPP              ",
+    "    PPPPPPPPPPPPP               ",
+    "    PPPPPPPPPPPPP               ",
+    "      PPPPPPPPP                 ",
+    "        PPPPP                   "
+  ]
+}

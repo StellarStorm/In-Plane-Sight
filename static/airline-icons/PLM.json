@@ -1,0 +1,42 @@
+{
+  "code": "PLM",
+  "label": "Wamos Air",
+  "palette": {
+    "P": "#a448b0",
+    "G": "#8cd030"
+  },
+  "rows": [
+    " PP      PGG      GG     GG     ",
+    "PPP      GGG      GGG   GGG     ",
+    "PPPP    PGGGG    GGGG   GGGG    ",
+    " PPP    PPGGG    GGG   GGGGG    ",
+    " PPP    PPGGG    GGG   GGGGGG   ",
+    "  PPP  PPP GGG  GGG    GGGGGG   ",
+    "  PPP  PPP GGG  GGG   GGG GGG   ",
+    "  PPPPPPPP GGGGGGGG   GGG  GGG  ",
+    "   PPPPPP   GGGGGG   GGGG  GGG  ",
+    "   PPPPPP   GGGGGG   GGG   GGGG ",
+    "    PPPP     GGGG    GGG    GGG ",
+    "    PPPP     GGGG   GGG     GGG ",
+    "    PPPP     GGGG   GGG      GGG",
+    "     PP       GG    GG       GG ",
+    "                                ",
+    "   PP    PP      PPPPP     PPPP ",
+    "   PP    PP     PPPPPPP   PPPPPP",
+    "  PPPP  PPPP   PPPP PPPP PPP  PP",
+    "  PPPP  PPPP  PPP     PPPPP     ",
+    "  PPPPPPPPPP  PPP     PPPPPPPP  ",
+    " PPPPPPPPPPPP PP       PP PPPPP ",
+    " PPPPPPPPPPPP PPP     PPP  PPPPP",
+    " PP  PPPP  PP PPP     PPP     PP",
+    "PPP  PPPP  PPP PPPP PPPP PP  PPP",
+    "PPP   PP   PPP  PPPPPPP  PPPPPP ",
+    " P    PP    P    PPPPP    PPPP  ",
+    "                                ",
+    "       G  G GG                  ",
+    "      G G G G G                 ",
+    "      GGG G GG                  ",
+    "      G G G G G                 ",
+    "      G G G G G                 "
+  ]
+}

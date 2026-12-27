@@ -1,0 +1,36 @@
+{
+  "code": "SYB",
+  "label": "Skyservice",
+  "palette": {
+    "O": "#ff4818"
+  },
+  "rows": [
+    "                       O",
+    "                     OOO",
+    "   OOOOOOOOOOOOOOOOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "OOOOOOOOOOOOOOOOOOOOO  O",
+    "OOO                  OOO",
+    "O  OOOOOOOOOOOOOOOOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "OOOOOOOOOOOOOOOOOOOOO   ",
+    "OOO                     ",
+    "OOOOOOOOOOOOOOOOOOOOO   ",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "O  OOOOOOOOOOOOOOOOOOOOO",
+    "OOO                  OOO",
+    "OOOOOOOOOOOOOOOOOOOOO  O",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "   OOOOOOOOOOOOOOOOOOOOO",
+    "                     OOO",
+    "   OOOOOOOOOOOOOOOOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "OOOOOOOOOOOOOOOOOOOOO  O",
+    "OOO                  OOO",
+    "O  OOOOOOOOOOOOOOOOOOOOO",
+    " OOOOOOOOOOOOOOOOOOOOOO ",
+    "OOOOOOOOOOOOOOOOOOOOO   ",
+    "OOO                     ",
+    "O                       "
+  ]
+}

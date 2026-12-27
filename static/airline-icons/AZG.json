@@ -1,0 +1,39 @@
+{
+  "code": "AZG",
+  "label": "Silk Way West Airlines",
+  "palette": {
+    "B": "#1c74dc",
+    "L": "#40c0ff"
+  },
+  "rows": [
+    "         BBB BBB BBB            ",
+    "         BBB BBB BBB            ",
+    "             BBB BBB            ",
+    "  BBBB       BBB BBB            ",
+    " BBBBBBB BBB BBB BBB  BBB       ",
+    "BBB  BBB BBB BBB BBB BBB        ",
+    "BBB      BBB BBB BBBBBB         ",
+    "BBBBBBB  BBB BBB BBBBB          ",
+    " BBBBBBB BBB BBB BBBBBB         ",
+    "     BBB BBB BBB BBB BBB        ",
+    "BBB  BBB BBB BBB BBB BBB        ",
+    "BBBBBBB  BBB BBB BBB  BBB       ",
+    "  BBBB   BBB BBB BBB  BBB       ",
+    "                                ",
+    "BB   BBB   BB  BBBBBB  BBB   BBB",
+    "BBB  BBB  BBB BBB  BBB BBB   BBB",
+    " BB  BBB  BB       BBB  BB   BB ",
+    " BB BB BB BB     BBBBB  BBB BBB ",
+    " BBBBB BBBBB   BBBBBBB   BB BB  ",
+    "  BBBB BBBB   BBB  BBB   BBBBB  ",
+    "  BBB   BBB   BBB  BBB    BBB   ",
+    "  BBB   BBB   BBBBBBBB    BBB   ",
+    "   BB   BB     BBBB BB    BB    ",
+    "                   L     BBB    ",
+    "L  L  L  LL   LLL LLL  BBBB     ",
+    "L  L  L L  L L     L   BBB      ",
+    "L L L L LLLL  LL   L            ",
+    " LL LL  L       L  L            ",
+    " L   L   LLL LLL   LL           "
+  ]
+}

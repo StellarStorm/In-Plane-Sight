@@ -1,0 +1,29 @@
+{
+  "code": "SBU",
+  "label": "St Barth Commuter",
+  "palette": {
+    "G": "#e0b428"
+  },
+  "rows": [
+    "GGGGGG                          ",
+    "    GGGG                        ",
+    "      GGGG                      ",
+    "       GGGG  GGGGGGGGGGGGGGG    ",
+    "        GGGG  GGGGGGGGGGGGGGG   ",
+    "         GGGG              GGG  ",
+    "          GGGG             GGG  ",
+    "           GGGG           GGGG  ",
+    "            GGGG  GGGGGGGGGGGG  ",
+    "             GGGG  GGGGGGGGGGGG ",
+    "              GGGG         GGGG ",
+    "               GGGG          GGG",
+    "                GGGG         GGG",
+    "                 GGGG       GGG ",
+    "                  GGGG  GGGGGGG ",
+    "                   GGGG  GGGGG  ",
+    "                    GGGG  GGG   ",
+    "                     GGGG       ",
+    "                      GGGGG     ",
+    "                        GGGGGG  "
+  ]
+}

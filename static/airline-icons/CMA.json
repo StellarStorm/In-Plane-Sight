@@ -1,0 +1,36 @@
+{
+  "code": "CMA",
+  "label": "CMA CGM Air Cargo",
+  "palette": {
+    "R": "#ff1818",
+    "N": "#5078f0"
+  },
+  "rows": [
+    "              RRRRR             ",
+    "           RRRRRRRR             ",
+    "          RRRRRRRR              ",
+    "        RRR                     ",
+    "        R                       ",
+    "       R                        ",
+    "      R                         ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "NNNN N   N  NN   NNNN NNNN N   N",
+    "N  N NN NN N  N  N  N N    NN NN",
+    "N    N N N N  N  N    N NN N N N",
+    "N    N N N NNNN  N    N  N N N N",
+    "N  N N   N N  N  N  N N  N N   N",
+    "NNNN N   N N  N  NNNN NNNN N   N",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                         R      ",
+    "                        R       ",
+    "                       R        ",
+    "                     RRR        ",
+    "              RRRRRRRR          ",
+    "             RRRRRRRR           ",
+    "             RRRRR              "
+  ]
+}

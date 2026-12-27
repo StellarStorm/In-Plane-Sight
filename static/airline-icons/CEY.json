@@ -1,0 +1,36 @@
+{
+  "code": "CEY",
+  "label": "Air Century",
+  "palette": {
+    "B": "#4058c8",
+    "R": "#e82830"
+  },
+  "rows": [
+    "                     BB RRRRRRRR",
+    "                  BBBBB RRRRRRR ",
+    "                 BBBBB RRRRRRRR ",
+    "                 BBBBB RRRRRRRR ",
+    "                BBBBB RRRRRRRR  ",
+    "               BBBBBB RRRRRRR   ",
+    "               BBBBB RRRRRRRR   ",
+    "              BBBBBB RRRRRRR    ",
+    "              BBBBB RRRRRRRR    ",
+    "             BBBBBB RRRRRRR     ",
+    "             BBBBB RRRRRRRR     ",
+    "            BBBBBB RRRRRRR      ",
+    "            BBBBB RRRRRRRR      ",
+    "           BBBBBB RRRRRRR       ",
+    "           BBBBB RRRRRRRR       ",
+    "          BBBBBB RRRRRRR        ",
+    "          BBBBB RRRRRRRR        ",
+    "         BBBBBB RRRRRRR         ",
+    "         BBBBB RRRRRRRR         ",
+    "        BBBBBB RRRRRRR          ",
+    "        BBBBB RRRRRRRR          ",
+    "      BBBBBBB RRRRRRR           ",
+    "    BBBBBBBB RRRRRRRR           ",
+    " BBBBBBBBBBB RRRRRRR            ",
+    "BBBBBBBBBBB RRRRRRRR            ",
+    "BBBBBBBBBBB RRRRRRR             "
+  ]
+}

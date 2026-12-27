@@ -1,0 +1,41 @@
+{
+  "code": "ANT",
+  "label": "Air North",
+  "palette": {
+    "O": "#ff7a10",
+    "B": "#1478e0"
+  },
+  "rows": [
+    "                    OO",
+    "                  OOOO",
+    "                OOOOOO",
+    "              OOOOOOOO",
+    "            OOOOOOOOOO",
+    "          OOOOOOOOOOOO",
+    "        OOOOOOOOOOOOOO",
+    "      OOOOOOOOOOOOOOOO",
+    "    OOOOOOOOOOOOOOOOOO",
+    "  OOOOOOOOOOOOOOOOOO  ",
+    "OOOOOOOOOOOOOOOOOO    ",
+    "OOOOOOOOOOOOOOOO    BB",
+    "OOOOOOOOOOOOOO    BBBB",
+    "OOOOOOOOOOOO    BBBBBB",
+    "OOOOOOOOOO    BBBBBBBB",
+    "OOOOOOOO    BBBBBBBBBB",
+    "OOOOOO    BBBBBBBBBBBB",
+    "OOOO    BBBBBBBBBBBBBB",
+    "OO    BBBBBBBBBBBBBBBB",
+    "    BBBBBBBBBBBBBBBBBB",
+    "  BBBBBBBBBBBBBBBBBBBB",
+    "BBBBBBBBBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBBBB    ",
+    "BBBBBBBBBBBBBBBB      ",
+    "BBBBBBBBBBBBBB        ",
+    "BBBBBBBBBBBB          ",
+    "BBBBBBBBBB            ",
+    "BBBBBBBB              ",
+    "BBBBBB                ",
+    "BBBB                  ",
+    "BB                    "
+  ]
+}
