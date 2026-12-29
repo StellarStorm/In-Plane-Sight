@@ -1,0 +1,28 @@
+{
+  "code": "GER",
+  "label": "German Airways",
+  "palette": {
+    "K": "#7c7c88",
+    "R": "#dc2850",
+    "Y": "#ffcd08"
+  },
+  "rows": [
+    "                              R",
+    "KKK                          RR",
+    " KKK                        RRR",
+    "  KKKK                     RRRR",
+    "   KKKK                   RRRR ",
+    "   KKKKK                RRRRRR ",
+    "    KKKKK             RRRRRRRR ",
+    "    KKKKKKK        RRRRRRRRRR  ",
+    "     KKK        RRRRRRRRRRRR   ",
+    "     KKK     RRRRRRRRRRRRRR    ",
+    "      K YYYYRRRRRRRRRRRRRR     ",
+    "       YYYRRRRRRRRRRR          ",
+    "      YYYYYYYYYYYYYYY          ",
+    "     YYYYYYYYYYYYYYYYYY        ",
+    "              YYYYYYYYYYYYY    ",
+    "                YYYYYYYY       ",
+    "                   YY          "
+  ]
+}

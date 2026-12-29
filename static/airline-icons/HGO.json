@@ -1,0 +1,28 @@
+{
+  "code": "HGO",
+  "label": "One Air",
+  "palette": {
+    "Y": "#ffd80c",
+    "B": "#3a5cc0"
+  },
+  "rows": [
+    "                   YYYYYYYY",
+    "                YYYYYYYYYY ",
+    "               YYYYYYYYYYY ",
+    "              YYYYYY  YYY  ",
+    "             YYYYYY  YYYY  ",
+    "             YYYYY  YYYY   ",
+    "                    YYYY   ",
+    "          BBB      YYYY    ",
+    "         BBBBB     YYY     ",
+    "        BBBBBB     YYY     ",
+    "       BBBBBB      YY      ",
+    "      BBBBBB   BB   Y      ",
+    "     BBBBB    BBBB         ",
+    "    BBBBB    BBBBB         ",
+    "   BBBBB    BBBBBBB        ",
+    "  BBBB    BBBBBBBB         ",
+    " BBB     BBBBBBBBB         ",
+    "BBB     BBBBBBBB           "
+  ]
+}

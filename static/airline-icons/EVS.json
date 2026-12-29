@@ -1,0 +1,34 @@
+{
+  "code": "EVS",
+  "label": "EVAS Air",
+  "palette": {
+    "W": "#ffffff",
+    "D": "#108440",
+    "S": "#7cd0f4",
+    "G": "#34c050",
+    "P": "#f490c0"
+  },
+  "rows": [
+    "WWWWWWWWWW DDDDDDDDDD SSSSSSSSSS",
+    "WWWWWWWWWW DDDDDDDDDD SSSSSSSSSS",
+    "WWWWWWWWWW DDDDDDDDDD SSSSSSSSSS",
+    "                                ",
+    "                                ",
+    "WWWWWWW WW   WW   WWW    WWWWWW ",
+    "WWWWWWW WW   WW   WWW   WWWWWWW ",
+    "WW      WW   WW  WWWWW  WW      ",
+    "WW      WW   WW  WW WW  WW      ",
+    "WWWWWW  WW   WW  WW WW  WWWWWW  ",
+    "WWWWWW   WW WW   WW WW   WWWWWW ",
+    "WW       WW WW  WW   WW      WW ",
+    "WW       WW WW  WWWWWWW      WW ",
+    "WW       WWWWW  WWWWWWW      WW ",
+    "WWWWWWW   WWW   WW   WW WWWWWWW ",
+    "WWWWWWW   WWW   WW   WW WWWWWW  ",
+    "                                ",
+    "                                ",
+    "GGGGGGGGGG WWWWWWWWWW PPPPPPPPPP",
+    "GGGGGGGGGG WWWWWWWWWW PPPPPPPPPP",
+    "GGGGGGGGGG WWWWWWWWWW PPPPPPPPPP"
+  ]
+}

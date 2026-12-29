@@ -1,0 +1,31 @@
+{
+  "code": "EZR",
+  "label": "Z Air",
+  "palette": {
+    "R": "#f02020",
+    "B": "#2c78f0",
+    "S": "#7cb8ff"
+  },
+  "rows": [
+    "                               S",
+    "                              S ",
+    "                          SSSS  ",
+    "                            SS  ",
+    "                           S S  ",
+    "                         SS  S  ",
+    "                         SS     ",
+    "                        S       ",
+    "RRRRRRRRRR    BBBB     SS       ",
+    "RRRRRRRRRR    BBBB   SSBB       ",
+    "      RRR    BBBBBBSS  BB       ",
+    "     RRR     BB  SS             ",
+    "    RRR      BBSSBB    BB BB BB ",
+    "   RRR      BSS  BBB   BB BBBBB ",
+    "  RRR      SSB    BB   BB BBB   ",
+    " RRR     SS BB    BB   BB BB    ",
+    "RRR    SS  BBB    BBB  BB BB    ",
+    "RRRRRSSRRR BB      BB  BB BB    ",
+    "RRRSSRRRRR BB      BB  BB BB    ",
+    " SS                             "
+  ]
+}

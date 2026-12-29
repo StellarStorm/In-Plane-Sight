@@ -1,0 +1,28 @@
+{
+  "code": "ARU",
+  "label": "Aruba Airlines",
+  "palette": {
+    "B": "#189ce8",
+    "R": "#f02828",
+    "Y": "#ffdc20"
+  },
+  "rows": [
+    "       B             B          ",
+    "      BB             B          ",
+    "     B B             B          ",
+    "    B  B  B BB B   B BBBB   BB B",
+    "   B   B  BB   B   B B   B B  BB",
+    "  BBBBBB  B    B   B B   B B   B",
+    " B     B  B    B  BB B   B B  BB",
+    "B      B  B     BB B BBBB   BB B",
+    "                                ",
+    "                                ",
+    "   R                            ",
+    "   R                            ",
+    "  RRR    YYYYYYYYYYYYYYYYYYYYYYY",
+    "RRRRRRR                         ",
+    "  RRR    YYYYYYYYYYYYYYYYYYYYYYY",
+    "   R                            ",
+    "   R                            "
+  ]
+}

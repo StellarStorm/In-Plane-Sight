@@ -1,0 +1,41 @@
+{
+  "code": "PST",
+  "label": "Air Panama",
+  "palette": {
+    "W": "#f4f6fc"
+  },
+  "rows": [
+    "            WWWWWWWW            ",
+    "         WWWWWWWWWWWWWW         ",
+    "       WWWWWWWWWWWWWWWWWW       ",
+    "      WWWWWWWWWWWWWWWWWWWW      ",
+    "     WWWWWWWWWWWWWW WWWWWWW     ",
+    "    WWWWWWWWWWWWWW  WWWWWWWW    ",
+    "   WWWWWWWWWWWWWWW  WWWWWWWWW   ",
+    "  WWWWWWWWWWWWWWW   WWWWWWWWWW  ",
+    "  WWWWWWWWWWWWWWW   WWWWWW WWW  ",
+    " WWWWWWWWWWWWWWW    WWW   WWWWW ",
+    " WWWWWWWWWWWWWWW         WWWWWW ",
+    " WWWWWWWWWWWWWW         WWWWWWW ",
+    "WWWWWWWWWWWWWW         WWWWWWWWW",
+    "WWWWWWWWWWW           WWWWWWWWWW",
+    "WWWWWWWW             WWWWWWWWWWW",
+    "WWWWW               WWWWWWWWWWWW",
+    "WW                  WWWWWWWWWWWW",
+    "       WWWWW        WWWWWWWWWWWW",
+    "    WWWWWWWW         WWWWWWWWWWW",
+    "WWWWWWWWW WW         WWWWWWWWWWW",
+    " WWWWW    W    WW    WWWWWWWWWW ",
+    " WW      WW   WWWWW  WWWWWWWWWW ",
+    "      WWWW   WWWWWWWWWWWWWWWWWW ",
+    "   WWWWWWW  WWWWWWWWWWWWWWWWWW  ",
+    "  WWWWWWW   WWWWWWWWWWWWWWWWWW  ",
+    "   WWW WW   WWWWWWWWWWWWWWWWW   ",
+    "       W WWWWWWWWWWWWWWWWWWW    ",
+    "       WWWWWWWWWWWWWWWWWWWW     ",
+    "      WWWWWWWWWWWWWWWWWWWW      ",
+    "       WWWWWWWWWWWWWWWWWW       ",
+    "         WWWWWWWWWWWWWW         ",
+    "            WWWWWWWW            "
+  ]
+}

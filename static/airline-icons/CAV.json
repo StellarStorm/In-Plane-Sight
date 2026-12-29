@@ -1,0 +1,28 @@
+{
+  "code": "CAV",
+  "label": "Calm Air",
+  "palette": {
+    "Y": "#e8b020"
+  },
+  "rows": [
+    "                   YYY          ",
+    "     YYYYYYY     YY   YY        ",
+    "   YY           Y  YYY  Y       ",
+    "  Y  YYYYYY     Y       Y       ",
+    " Y  Y          Y  Y Y Y  Y      ",
+    " Y Y  YYYY     Y Y Y Y Y Y      ",
+    "Y  Y Y        Y Y  Y Y Y  Y     ",
+    "Y Y Y        Y  Y Y   Y Y Y     ",
+    "Y Y Y        Y Y Y    Y Y  Y    ",
+    "Y Y Y       Y Y  Y     Y Y Y    ",
+    "Y Y Y       Y Y Y   Y  Y Y  Y   ",
+    "Y  Y Y     Y Y  Y YYYYY Y Y Y   ",
+    " Y Y  YYYYY  Y Y   YYY  Y Y  Y  ",
+    " Y  Y         Y  Y YYY Y Y Y Y  ",
+    "  Y  YYYYYYY  Y  YYYYYYY Y Y  Y ",
+    "   YY       YY  YYYYYYYYY Y Y Y ",
+    "     YYYYYYY      YYYYY   Y Y  Y",
+    "                    Y      Y Y Y",
+    "                    Y           "
+  ]
+}

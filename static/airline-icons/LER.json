@@ -1,0 +1,21 @@
+{
+  "code": "LER",
+  "label": "LASER Airlines",
+  "palette": {
+    "G": "#0cb84a",
+    "Y": "#ffde00"
+  },
+  "rows": [
+    "    YYYYYYYYYYY                 ",
+    "       YYYYYYYYY                ",
+    "GGGGGGGGGYYYYYYYYGGGGG          ",
+    "   GGGGGGGYYYYYYYYGGGGG         ",
+    "     GGGGGGYYYYYYYYGGGGG        ",
+    "      GGGGGGYYYYYYYYGGGGG       ",
+    "       GGGGGGYYYYYYYYGGGGG      ",
+    "        GGGGGGYYYYYYYYYGGGG     ",
+    "         GGGGGGGYYYYYYYYYYGG    ",
+    "          GGGGGGGG  GGGGGGGGG   ",
+    "            GGGGGGGGG  GGGGGGGGG"
+  ]
+}

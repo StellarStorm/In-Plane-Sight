@@ -1,0 +1,41 @@
+{
+  "code": "NTA",
+  "label": "Northern Thunderbird Air",
+  "palette": {
+    "Y": "#ffb830",
+    "T": "#1090b8",
+    "L": "#a8b4bc"
+  },
+  "rows": [
+    " YYYYYYYYYYYYYYYYYYYYYYYYYYYYYY ",
+    " YYYYYYYYYYYYYYYYYYYYYYYYYYYYYY ",
+    "  YYY                      YYY  ",
+    "  YYY          TTT         YYY  ",
+    "   YYY         TTTTT      YYY   ",
+    "   YYY        TTTTTTT     YYY   ",
+    "    YYY       TTTTT      YYY    ",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    " TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT ",
+    "  TTTTTTTTTTTTTTTTTTTTTTTTTTTT  ",
+    " LLLLLLLLLLLTTTTTTTTLLLLLLLLLLL ",
+    " TTTTTTTTTTLTTTTTTTTLTTTTTTTTTT ",
+    "  TTTTTTTTLTTTTTTTTTTLTTTTTTTT  ",
+    "   TTTTTTTLTTTTTTTTTTLTTTTTTT   ",
+    "  LLLLLLLLLTTTTTTTTTTLLLLLLLLL  ",
+    "  TTTTTTTLTTTTTTTTTTTTLTTTTTTT  ",
+    "   TTTTTTLTTTTTTTTTTTTLTTTTTT   ",
+    "    TTTTTLTTTTTTTTTTTTLTTTTT    ",
+    "         TTTTTTTTTTTTTT         ",
+    "         TTLTTLTTLTTLTT         ",
+    "         TTLTTLTTLTTLTT         ",
+    "        TTLTTLTTTTLTTLTT        ",
+    "        TTLTTLTTTTLTTLTT        ",
+    "        TTLTTLTTTTLTTLTT        ",
+    "       TTLTTLTTTTTTLTTLTT       ",
+    "       TTLTTLTTTTTTLTTLTT       ",
+    "       TTLTTLTTTTTTLTTLTT       ",
+    "         TTLTTTTTTTTLTT         ",
+    "            TTTTTTTT            "
+  ]
+}

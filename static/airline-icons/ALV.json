@@ -1,0 +1,27 @@
+{
+  "code": "ALV",
+  "label": "Aeropostal",
+  "palette": {
+    "Y": "#ffbc14",
+    "K": "#7a4c00"
+  },
+  "rows": [
+    "              Y                 ",
+    "              Y                 ",
+    "              YY                ",
+    "               YY               ",
+    "               KYY              ",
+    "               YKYYY            ",
+    "               YYYKYYY          ",
+    "               KYYYKYYY         ",
+    "               YKYYYKYYY        ",
+    "               YYYKYYKYY        ",
+    "YY              YYKYYKYYY       ",
+    " YYYY            YYKYYKYY       ",
+    "   YYYYYYYYYYYYYYKYKYYKYYKYYY   ",
+    "     YYKKKKKKKKYYKYKYYKYYKYYYYY ",
+    "       YYYYYYYYYKYYYYKYYYKYYYYYY",
+    "          YYKKKKYYYYYYYY        ",
+    "              YYYYYYYY          "
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "TLK",
+  "label": "Starlink Aviation",
+  "palette": {
+    "B": "#3a34d0",
+    "L": "#8c96f0"
+  },
+  "rows": [
+    "         L          ",
+    "        LL          ",
+    "       LLB          ",
+    "      LLBB          ",
+    "     LLBBB          ",
+    "    LLBBBB          ",
+    "    LBBBBB          ",
+    "   LBBBBBB          ",
+    "  LLBBBBB           ",
+    "  LBBBB     LL      ",
+    " LBBBB       LL     ",
+    " LBBB        BLL    ",
+    "BBBBB         BBL   ",
+    "BBBB           BBL  ",
+    "BBBB           BBBL ",
+    "BBBB            BBL ",
+    "BBBBB           BBBL",
+    " BBBB           BBBB",
+    " BBBBB          BBBB",
+    "  BBBB         BBBBB",
+    "   BBBB        BBBB ",
+    "     BBB      BBBBB ",
+    "      BBB    LBBBB  ",
+    "        B  LLBBBBB  ",
+    "          LLLBBBB   ",
+    "          LBBBBB    ",
+    "          BBBBB     ",
+    "          BBBBB     ",
+    "          BBBB      ",
+    "          BBB       ",
+    "          BB        ",
+    "          B         "
+  ]
+}

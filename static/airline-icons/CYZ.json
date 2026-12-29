@@ -1,0 +1,36 @@
+{
+  "code": "CYZ",
+  "label": "China Postal Airlines",
+  "palette": {
+    "G": "#0ca46c"
+  },
+  "rows": [
+    "                GGGGGGGGGGGG",
+    "                GGGGGGGGGGGG",
+    "                GGGGGGGGGGGG",
+    "                GG          ",
+    "         GGGGGGGG GGGGGGGGG ",
+    "         GGGGGGGG GGGGGGGGG ",
+    "         GGGGGGGG GGGGGGGGG ",
+    "         GG       GG        ",
+    "        GGGGGGGGGGG         ",
+    "        GGGGGGGGGGG         ",
+    "        GGGGGGGGGGG         ",
+    "        GG                  ",
+    " GGGGGGGGGGGGGG GGGGGGGGG   ",
+    " GGGGGGGGGGGGGG GGGGGGGGG   ",
+    " GGGGGGGGGGGGGG GGGGGGGGG   ",
+    " GG    GG    GG GG          ",
+    "GGGGGGGGGGGGGG GG GGGGGG    ",
+    "GGGGGGGGGGGGGG GG GGGGGG    ",
+    "GGGGGGGGGGGGGG GG GGGGGG    ",
+    "      GG       GG GG        ",
+    "     GGGGGGGGGGG GG         ",
+    "     GGGGGGGGGGG GG         ",
+    "     GGGGGGGGGGG GG         ",
+    "     GG          GG         ",
+    "    GGGGGGGGGGGGGG          ",
+    "    GGGGGGGGGGGGGG          ",
+    "    GGGGGGGGGGGGGG          "
+  ]
+}

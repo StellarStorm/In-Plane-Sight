@@ -1,0 +1,39 @@
+{
+  "code": "VAL",
+  "label": "Voyageur Airways",
+  "palette": {
+    "W": "#f4f4f8"
+  },
+  "rows": [
+    "             W             ",
+    "             W             ",
+    "            WWW            ",
+    "            WWW            ",
+    "           WWWWW           ",
+    "           WWWWW           ",
+    "          WWWWWWW          ",
+    "          WWWWWWW          ",
+    "         WWWWWWWWW         ",
+    "         WWWWWWWWW         ",
+    "        WWWWWWWWWWW        ",
+    "        WWWWWWWWWWW        ",
+    "       WWWWWWWWWWWWW       ",
+    "       WWWWWWWWWWWWW       ",
+    "      WWWWWWWWWWWWWWW      ",
+    "      WWWWWWWWWWWWWWW      ",
+    "       WWWWWWWWWWWWW       ",
+    "       WWWWWWWWWWWWW       ",
+    "        WWWWWWWWWWW        ",
+    "        WWWWWWWWWWW        ",
+    "   W     WWWWWWWWW     W   ",
+    "   W     WWWWWWWWW     W   ",
+    "  WWW     WWWWWWW     WWW  ",
+    "  WWW     WWWWWWW     WWW  ",
+    " WWWWW     WWWWW     WWWWW ",
+    " WWWWW     WWWWW     WWWWW ",
+    "WWWWWWW     WWW     WWWWWWW",
+    "WWWWWWW     WWW     WWWWWWW",
+    "             W             ",
+    "             W             "
+  ]
+}

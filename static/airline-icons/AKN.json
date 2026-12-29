@@ -1,0 +1,31 @@
+{
+  "code": "AKN",
+  "label": "Alkan Air",
+  "palette": {
+    "G": "#b8baba",
+    "B": "#3a62c4"
+  },
+  "rows": [
+    "  GGGG  BBBB                    ",
+    "G  GGGG  BBBB                   ",
+    "GG  GGGG  BBBB                  ",
+    "GGG  GGGG  BBBB                 ",
+    " GGG  GGGG  BBBB                ",
+    " GGGG  GGGG  BBBB               ",
+    " GGGGG  GGGG  BBBB              ",
+    "  GGGGG  GGGG  BBBB             ",
+    "  GGGGGG  GGGG  BBBB            ",
+    "  GGGGGGG  GGGG  BBBB           ",
+    "   GGGGGGG  GGGG  BBBB          ",
+    "   GGGGGGGG  GGGG  BBBB         ",
+    "   GGGGGGGGG  GGGG  BBBB        ",
+    "               GGGG  BBBB       ",
+    "    GGGGGGGGGG  GGGG  BBBB      ",
+    "    GGGGGGGGGGG  GGGG  BBBB     ",
+    "     GGGGGGGGGGG  GGGG  BBBB    ",
+    "     GGGGGGGGGGGG  GGGG  BBBB   ",
+    "     GGGGGGGGGGGGG  GGGG  BBBB  ",
+    "      GGGGGGGGGGGGG  GGGG  BBBB ",
+    "      GGGGGGGGGGGGGG  GGGG  BBBB"
+  ]
+}

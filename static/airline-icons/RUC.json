@@ -1,0 +1,30 @@
+{
+  "code": "RUC",
+  "label": "RUTACA Airlines",
+  "palette": {
+    "W": "#f4f4f4",
+    "Y": "#ffcd28"
+  },
+  "rows": [
+    "WWWWWWWWWWW                    ",
+    "WWWWWWWWWWWWW                  ",
+    "WWWWWWWWWWWWWW                 ",
+    "WWWWWWWWWWWWWWW                ",
+    "           WWWWW               ",
+    "           WWWWW               ",
+    " YYYYYYYYY   WWWW              ",
+    " YYYYYYYYYY  WWWW              ",
+    "  YYYYYYYYYY  WWWW      WWWW   ",
+    "   YYYYYYYYY  WWWW     WWWWWW  ",
+    "         YYYY  WWWW  WWWWWWWWW ",
+    "         YYYY  WWWW  WWWW    WW",
+    "   WWWWW  YYYY  WWWW  WW       ",
+    "    WWWWW YYYY  WWWW           ",
+    "     WWWW  YYYY   WW           ",
+    "       WWW YYYY                ",
+    "       WWW   YY                ",
+    "        WWW                    ",
+    "        WWW                    ",
+    "         WW                    "
+  ]
+}

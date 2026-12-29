@@ -1,0 +1,35 @@
+{
+  "code": "SPM",
+  "label": "Air Saint-Pierre",
+  "palette": {
+    "B": "#2e66d0"
+  },
+  "rows": [
+    "                     BBBBBB     ",
+    "                 BBBBBBBB       ",
+    "                                ",
+    "               BBBBBBBB         ",
+    "             BBBBBBBBB          ",
+    "            BBBBBBBBBB          ",
+    "                                ",
+    "           BBBBBBBBBB           ",
+    "          BBBBBBBBBB            ",
+    "                                ",
+    "         BBBBBBBBBBB            ",
+    "         BBBBBBBBBB             ",
+    "                                ",
+    "        BBBBBBBBBBB             ",
+    "        BBBBBBBBBBB             ",
+    "                                ",
+    "        BBBBBBBBBBB             ",
+    "                                ",
+    "        BBBBBBBBBBB             ",
+    "                                ",
+    "        BBBBBBBBBBBB            ",
+    "                                ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "     BBBBBBBBBBBBBBBBBBBBBBBB   ",
+    "            BBBBBBBBBBBBBBB     ",
+    "                    BBBBBB      "
+  ]
+}

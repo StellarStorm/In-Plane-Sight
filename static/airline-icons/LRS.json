@@ -1,0 +1,34 @@
+{
+  "code": "LRS",
+  "label": "SANSA",
+  "palette": {
+    "R": "#ff1c48",
+    "B": "#2c78cc"
+  },
+  "rows": [
+    "RRRR                      ",
+    "RRRRRR  BBBBB             ",
+    "RRRRRRR BBBBBBB           ",
+    " RRRRRRR BBBBBBB          ",
+    "  RRRRRRR BBBBBBB         ",
+    "  RRRRRRR BBBBBBB         ",
+    "   RRRRRRR BBBBBBB        ",
+    "   RRRRRRR BBBBBBB        ",
+    "    RRRRRRR BBBBBBB       ",
+    "    RRRRRRR BBBBBBB       ",
+    "     RRRRRRR BBBBBBB      ",
+    "     RRRRRRR BBBBBBB      ",
+    "      RRRRRRR BBBBBBB     ",
+    "       RRRRRRR BBBBBB     ",
+    "        RRRRRRR BBBBBB    ",
+    "         RRRRRRRR BBBBB   ",
+    "           RRRRRRRRRR     ",
+    "       BBBB   RRRRRR      ",
+    "        BBBBB       BBBB  ",
+    "         BBBBBBBBBBBBBBBB ",
+    "          BBBBBBBBBBBBBBB ",
+    "           BBBBBBBBBBBBBBB",
+    "             BBBBBBBBBBBBB",
+    "               BBBBBBBBBBB"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "code": "RFD",
+  "label": "Aerus",
+  "palette": {
+    "L": "#a8f81c"
+  },
+  "rows": [
+    "  LLLLLLLLLL                  ",
+    "   LLLLLLLLLL                 ",
+    "   LLLLLLLLLLL                ",
+    "    LLLLLLLLLLLL              ",
+    "     LLLLLLLLLLLL             ",
+    "      LLLLLLLLLLLL            ",
+    "       LLLLLLLLLLLLL          ",
+    "        LLLLLLLLLLLLL         ",
+    "        LLLLLLLLLLLLLL        ",
+    "       LLLLLLLLLLLLLLLL       ",
+    "      LL  LLLLLLLLLLLLLLL     ",
+    "     LLL   LLLLLLLLLLLLLLL    ",
+    "    LLLL    LLLLLLLLLLLLLLL   ",
+    "   LLLLL     LLLLLLLLLLLLLLL  ",
+    "  LLLLL        LLLLLLLLLLLLLLL",
+    " LLLLL                        ",
+    "LLLLL                         ",
+    "LLLL                          ",
+    "LLL                           ",
+    "LL                            ",
+    "L                             "
+  ]
+}

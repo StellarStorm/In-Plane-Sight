@@ -1,0 +1,23 @@
+{
+  "code": "JDL",
+  "label": "JD Airlines",
+  "palette": {
+    "R": "#f02a22"
+  },
+  "rows": [
+    "       RRR RRRRRRRR    RRR      ",
+    "       RRR RRRRRRRRRR  RRR      ",
+    "       RRR RRRRRRRRRRRRRRR      ",
+    "                  RRRRRRRR      ",
+    "       RRR RRR     RRRRRRR      ",
+    "       RRR RRR      RRRRRR      ",
+    "       RRR RRR      RRRRRR      ",
+    "       RRR RRR      RRRRRR      ",
+    "       RRR RRR      RRRRRR      ",
+    "  R    RRR RRR     RRRRRRR      ",
+    " RRR  RRRR RRR    RRRRRRRR      ",
+    "RRRRRRRRR  RRRRRRRRRRRRRRRRRRRRR",
+    " RRRRRRRR  RRRRRRRRRR  RRRRRRRRR",
+    "   RRRR    RRRRRRRR    RRRRRRRRR"
+  ]
+}

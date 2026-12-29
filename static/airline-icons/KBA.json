@@ -1,0 +1,41 @@
+{
+  "code": "KBA",
+  "label": "Kenn Borek Air",
+  "palette": {
+    "R": "#f04432",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "            RRRRRRR            ",
+    "         RR RRR RRR RR         ",
+    "       RRR RRRR RRRR RRR       ",
+    "      RRR RRRRR RRRRR RRR      ",
+    "     R   RRRRRR RRRRRR   R     ",
+    "    RRR                 RRR    ",
+    "   RRR RRRRRRRR RRRRRRRR RRR   ",
+    "  RRRR RRRRRRRRRRRRRRRRR RRRR  ",
+    "  RRR RRRRRRRRRRRRRRRRRRR RRR  ",
+    " RRRR RRRRRRRRRRRRRRRRRRR RRRR ",
+    " RRR RRRRRRRRRRRRRRRRRRRRR RRR ",
+    " RRR RRRRRRRRRRRRRRRRRRRRR RRR ",
+    "RRRR RRRRRRRRRRRRRRRRRRRRR RRRR",
+    "WWWWWWWWWWWWWWWWWWWWRRRRRRRRRRR",
+    "                  WRRRRRRRRRRRR",
+    "                 WWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWW                  ",
+    "WWWWWWWWWWWW                   ",
+    "WWWW WWWWWWWWWWWWWWWWWWWWW WWWW",
+    " WWW WWWWWWWWWWWWWWWWWWWWW WWW ",
+    " WWW WWWWWWWWWWWWWWWWWWWWW WWW ",
+    " WWWW WWWWWWWWWWWWWWWWWWW WWWW ",
+    "  WWW WWWWWWWWWWWWWWWWWWW WWW  ",
+    "  WWWW WWWWWWWWWWWWWWWWW WWWW  ",
+    "   WWW WWWWWWWW WWWWWWWW WWW   ",
+    "    WWW                 WWW    ",
+    "     W   WWWWWW WWWWWW   W     ",
+    "      WWW WWWWW WWWWW WWW      ",
+    "       WWW WWWW WWWW WWW       ",
+    "         WW WWW WWW WW         ",
+    "            WWWWWWW            "
+  ]
+}

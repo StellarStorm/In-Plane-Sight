@@ -1,0 +1,27 @@
+{
+  "code": "PSC",
+  "label": "Pascan Aviation",
+  "palette": {
+    "W": "#ffffff",
+    "C": "#30b4e0"
+  },
+  "rows": [
+    "                        CCC     ",
+    "                        CCC     ",
+    "                        CCC     ",
+    "                         C      ",
+    "                        C       ",
+    "WWW    W    WWW  WWW   CCW  W  W",
+    "W  W  W W  W    W     CC W  WW W",
+    "W  W  W W  W    W     CC W  WW W",
+    "WWW  W   W  WW  W    CC   W W WW",
+    "W    WWWWW    W W    CC WWW W WW",
+    "W    W   W    W W   CC    W W  W",
+    "W    W   W WWW   WWWCC    W W  W",
+    "                    C           ",
+    "                   C            ",
+    "                  CCC           ",
+    "                  CCC           ",
+    "                  CCC           "
+  ]
+}

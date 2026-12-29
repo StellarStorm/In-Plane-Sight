@@ -1,0 +1,37 @@
+{
+  "code": "FWI",
+  "label": "Air Caraïbes",
+  "palette": {
+    "G": "#6cc42c",
+    "B": "#10a4ea",
+    "O": "#fcb000"
+  },
+  "rows": [
+    "               G               ",
+    "               G               ",
+    "       G      GGG      G       ",
+    "       G      GGG      G       ",
+    "       GG     GGG     GG       ",
+    "       GG    GGGGG    GG       ",
+    "       GG    GGGGG    GG       ",
+    "G      GGG   GGGGG   GGG      G",
+    "GG     GGG  GGGGGGG  GGG     GG",
+    " GG    GGG  GGGGGGG  GGG    GG ",
+    " GGG    GGG GGGGGGG GGG    GGG ",
+    "  GGG   GGG GGGGGGG GGG   GGG  ",
+    "  GGGG   GGG GGGGG GGG   GGGG  ",
+    "   GGGG  GGG GGGGG GGG  GGGG   ",
+    "    GGGG  GGG GGG GGG  GGGG    ",
+    "     GGGG GGG GGG GGG GGGG     ",
+    "      GGGG GG  G  GG GGGG      ",
+    "        GGG GG G GG GGG        ",
+    "          GG G G G GG          ",
+    "                               ",
+    "   BBBBBBB           OOOOOOO   ",
+    "       BBBBB       OOOOO       ",
+    "          BBBB   OOOO          ",
+    "            BBBOOOO            ",
+    "              BBB              ",
+    "               B               "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "EDR",
+  "label": "Fly All Ways",
+  "palette": {
+    "O": "#ff7440"
+  },
+  "rows": [
+    "    OOOOO O             O   O  O",
+    "   O     O             OO  O  O ",
+    "   O     O            O O  O  O ",
+    "  O     O O  O       O  O O  O  ",
+    "  OOOO  O O  O      O  O  O  O  ",
+    " O     O O  O      O   O O  O   ",
+    " O     O O  O     OOOOO  O  O   ",
+    "O     O O  O     O    O O  O    ",
+    "O     O  OOO    O    O  O  O    ",
+    "          O                     ",
+    "          O                     ",
+    "      OO O                      ",
+    "     O   O                      ",
+    "    O   O                       ",
+    "   O   O                        ",
+    "   O  O   O   O   O             ",
+    "    OO    O  OO  O              ",
+    "         O  OO  O               ",
+    "         O O O O  OOO O  O  OOO ",
+    "        O O O O  O  O O  O O    ",
+    "        OO  OO  O  O O  O  OO   ",
+    "       OO  OO   O  O O  O    O  ",
+    "       O   O   O OO O  O    O   ",
+    "      O   O     O O  OOO OOO    ",
+    "                      O         ",
+    "                      O         ",
+    "                  OO O          ",
+    "                 O   O          ",
+    "                O   O           ",
+    "               O   O            ",
+    "               O  O             ",
+    "                OO              "
+  ]
+}

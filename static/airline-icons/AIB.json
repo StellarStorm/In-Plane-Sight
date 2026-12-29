@@ -1,0 +1,16 @@
+{
+  "code": "AIB",
+  "label": "Airbus",
+  "palette": {
+    "B": "#3c68e0"
+  },
+  "rows": [
+    " BBB  BB BBBB  BBBB  BB BB  BBBB",
+    "BB BB BB BB BB BB BB BB BB BB   ",
+    "BB BB BB BB BB BB BB BB BB BB   ",
+    "BB BB BB BBBB  BBBB  BB BB  BBB ",
+    "BBBBB BB BB BB BB BB BB BB    BB",
+    "BB BB BB BB BB BB BB BB BB    BB",
+    "BB BB BB BB BB BBBB   BBB  BBBB "
+  ]
+}

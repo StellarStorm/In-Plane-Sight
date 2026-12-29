@@ -1,0 +1,41 @@
+{
+  "code": "GAO",
+  "label": "Liat Air",
+  "palette": {
+    "R": "#e2242c",
+    "Y": "#f6d434",
+    "B": "#1a78c4"
+  },
+  "rows": [
+    "             RRRR               ",
+    "            RRRRRR              ",
+    "           RRRRRRRR             ",
+    "           RRRRRRRR             ",
+    "          RRRRRRRRRR            ",
+    "          RRRRRRRRRR            ",
+    "         RRRRRRRRRRRR           ",
+    "         RRRRRRRRRRYY           ",
+    "        RRRRRRRRRRYYYY          ",
+    "        RRRRRRRRRYYYYY          ",
+    "       RRRRRRRRRRYYYYYY         ",
+    "       RRRRRRRRRYYYYYYY         ",
+    "      RRRRRRRRRRYYYYYYYY        ",
+    "      RRRRRRRRR YYYYYYYY        ",
+    "     RRRRRRRRRR YYYYYYYYY       ",
+    "     RRRRRRRRRR                 ",
+    "    RRRRRRRRRR      BBBBB       ",
+    "    RRRRRRRRRR   BBBBBBBBBB     ",
+    "  BRRRRRRRRRR  BBBBBBBBBBBBB    ",
+    "  BBRRRRRRRRBBBBBBBBBBBBBBBBB   ",
+    " BBBBBRRRRBBBBBBBBBBBBBBBBBBBB  ",
+    " BBBBBBBBBBBBBBBBBBBBBBBBBBBBB  ",
+    "BBBBBBBBBBBBBBBBBBBB      BBBBB ",
+    "BBBBBBBBBBBBBBBBBB          BBB ",
+    "BBBBBBBBBBBBBBBB             BBB",
+    "BBBBBBBBBBBBBB                BB",
+    "BBBBBBBBBBBB                  BB",
+    " BBBBBBBBB                     B",
+    "  BBBBBB                        ",
+    "   BBB                          "
+  ]
+}

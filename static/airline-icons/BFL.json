@@ -1,0 +1,41 @@
+{
+  "code": "BFL",
+  "label": "Buffalo Airways",
+  "palette": {
+    "G": "#10b088"
+  },
+  "rows": [
+    "            GGGGGGGG            ",
+    "         GGGGGGGGGGGGGG         ",
+    "       GGGG          GGGG       ",
+    "      GGG              GGG      ",
+    "     GG                  GG     ",
+    "    GG                    GG    ",
+    "   GG                      GG   ",
+    "  GG     GGGGGGGG           GG  ",
+    "  GG    GGGGGGGGG GGG       GG  ",
+    " GG    GGGGGGGGG GGGGG       GG ",
+    " GG    GGGGGGGGG GGGGGGG     GG ",
+    " G    GGGGGGGGG GGGGGGGGG     G ",
+    "GG    GGGGGGGGG GGGGGGGGGG    GG",
+    "GG   GGGGGGGGG GGGGGGGGGGGG   GG",
+    "GG  GGGGGGGGGG GGGGGGGGGGGG   GG",
+    "GG GGGGGGGGGGGG GGGGGGGGGGGG  GG",
+    "GG GGGGGGGGGGGG GGGGGGGGGGG G GG",
+    "GG GGGGGGGGGGGG GGGGGGGGGGG G GG",
+    "GG  GGGGGGGGGGG     GGGGGGG G GG",
+    "GG   GGGGGGGGG      GGGGGG G  GG",
+    " G    GGG GGGG     GGG GGG G  G ",
+    " GG        GGG    GGG  GGG GGGG ",
+    " GG        GGGG  GG   GGG    GG ",
+    "  GG       GGG   G   GGG    GG  ",
+    "  GG        GG      GGG     GG  ",
+    "   GG       GG     GGG     GG   ",
+    "    GG                    GG    ",
+    "     GG                  GG     ",
+    "      GGG              GGG      ",
+    "       GGGG          GGGG       ",
+    "         GGGGGGGGGGGGGG         ",
+    "            GGGGGGGG            "
+  ]
+}

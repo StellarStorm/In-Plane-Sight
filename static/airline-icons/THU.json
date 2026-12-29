@@ -1,0 +1,41 @@
+{
+  "code": "THU",
+  "label": "Thunder Airlines",
+  "palette": {
+    "B": "#4462e0",
+    "G": "#a4a4aa"
+  },
+  "rows": [
+    "BBBB                      ",
+    "BBBB                      ",
+    "BBBB                      ",
+    "BBBBBBBBBBB GGGGG         ",
+    "BBBBBBBBBBB GGGGGGG       ",
+    "BBBBBBBBBBB GGGGGGGGG     ",
+    "BBBBBBBBBBB  GGGGGGGGG    ",
+    "BBBB            GGGGGGG   ",
+    "BBBB              GGGGG   ",
+    "BBBB               GGGGG  ",
+    "BBBB                GGGGG ",
+    "BBBB                 GGGG ",
+    "BBBB                 GGGG ",
+    "BBBB                GGGGGG",
+    "BBBB              GGGGGGGG",
+    "BBBB            GGGGGGGGGG",
+    "BBBB           GGGGGGGGG  ",
+    "BBBB          GGGGGGG     ",
+    "BBBB         GGGGGG       ",
+    "BBBB        GGGGGG        ",
+    "BBBBB       GGGGG         ",
+    " BBBB      GGGGG          ",
+    " BBBBB     GGGG           ",
+    " BBBBB    GGGGG           ",
+    "  BBBBB   GGGG            ",
+    "  BBBBBB  GGGG            ",
+    "   BBBBBB GGGG            ",
+    "    BBBBBBBBB             ",
+    "     BBBBBBBBB            ",
+    "      BBBBBBBB            ",
+    "        BBBBBB            "
+  ]
+}

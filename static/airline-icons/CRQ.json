@@ -1,0 +1,27 @@
+{
+  "code": "CRQ",
+  "label": "Air Creebec",
+  "palette": {
+    "O": "#ff8830"
+  },
+  "rows": [
+    "               O                ",
+    "                                ",
+    "           OO  O O OO           ",
+    "             O O OO             ",
+    "           OOO O O              ",
+    "          O  O O O              ",
+    "          O  O O O              ",
+    "           OOO O O              ",
+    "                                ",
+    " OOO               O            ",
+    "O  O               O            ",
+    "O                  O            ",
+    "O    O O  OO   OO  OOO   OO   OO",
+    "O    OO  O  O O  O O  O O  O O  ",
+    "O    O   OOOO OOOO O  O OOOO O  ",
+    "O    O   O    O    O  O O    O  ",
+    "O  O O   O  O O  O O  O O  O O  ",
+    " OOO O    OO   OO  OOO   OO   OO"
+  ]
+}

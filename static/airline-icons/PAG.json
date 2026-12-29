@@ -1,0 +1,34 @@
+{
+  "code": "PAG",
+  "label": "Perimeter Aviation",
+  "palette": {
+    "G": "#969aa6",
+    "O": "#ff7420"
+  },
+  "rows": [
+    "           GGGGGGGGGGGG         ",
+    "          GGGGGGGGGGGGGGG       ",
+    "          GGGGGGGGGGGGGGGG      ",
+    "          GGGGGG    GGGGGGOO    ",
+    "          GGGGGGOOOOGGGGGGGOOOO ",
+    "          GGGGGGOO  GGGGGGG   O ",
+    "         GGGGGGG    GGGGGGG   OO",
+    "         GGGGGG     GGGGGG    OO",
+    "        OGGGGGG     GGGGGG    O ",
+    "      OOOGGGGGG    GGGGGG    OO ",
+    "     OO  GGGGGG   GGGGGGG   OO  ",
+    "    OO  GGGGGGGGGGGGGGGG   OOO  ",
+    "   OO   GGGGGGGGGGGGGGG   OOO   ",
+    "  OO    GGGGGGGGGGGG     OOO    ",
+    " OO     GGGGGG         OOO      ",
+    " O      GGGGGG       OOO        ",
+    "OO     GGGGGGG     OOOO         ",
+    "OO     GGGGGG   OOOOO           ",
+    "OO     GGGGGGOOOOOO             ",
+    " OOOOO GGGGGGOOO                ",
+    "     OGGGGGGG                   ",
+    "      GGGGGGG                   ",
+    "      GGGGGG                    ",
+    "      GGGGGG                    "
+  ]
+}

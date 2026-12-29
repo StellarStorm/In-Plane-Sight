@@ -1,0 +1,34 @@
+{
+  "code": "TIN",
+  "label": "Air Tindi",
+  "palette": {
+    "R": "#cc2c30"
+  },
+  "rows": [
+    "                      RRRRRRRRRR",
+    "                     RRRRRRRRRRR",
+    "                    RRRRRRRRRRRR",
+    "                    RRRRRRRRRRRR",
+    "                   RRRRRRRRRRRRR",
+    "                   RRRRRRRRRRRRR",
+    "                  RRRRRRRRRRRRRR",
+    "                  RRRRRR RRRRRRR",
+    "                 RRRRRRR RRRRRRR",
+    "                 RRRRRR  RRRRRRR",
+    "                RRRRRRR RRRRRRRR",
+    "                RRRRRRR RRRRRRRR",
+    "               RRRRRRR  RRRRRRRR",
+    "               RRR              ",
+    "              RRRRRRRR RRRRRRRRR",
+    "             RRRRRRRR  RRRRRRRRR",
+    "             RRRRRRRR RRRRRRRRRR",
+    "            RRRRRRRR  RRRRRRRRRR",
+    "           RRRRRRRRR RRRRRRRRRRR",
+    "           RRRRRRRR  RRRRRRRRRRR",
+    "          RRRRRRRRR  RRRRRRRRRRR",
+    "         RRRRRRRRR  RRRRRRRRRRRR",
+    "        RRRRRRRRRR  RRRRRRRRRRRR",
+    "   RRRRRRRRRRRRRR    RRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRR     RRRRRRRRRRR"
+  ]
+}

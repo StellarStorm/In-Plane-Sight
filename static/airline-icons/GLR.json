@@ -1,0 +1,27 @@
+{
+  "code": "GLR",
+  "label": "Central Mountain Air",
+  "palette": {
+    "Y": "#d4a030",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                 Y              ",
+    "                Y Y             ",
+    "               Y   Y            ",
+    "              Y     Y           ",
+    "             Y       Y          ",
+    "            Y         Y     Y   ",
+    "           Y           Y   Y Y  ",
+    "        YYY             Y Y   Y ",
+    "       Y                 Y     Y",
+    "      Y                         ",
+    "     Y                          ",
+    "    Y      WWWW WWWWWWW  WWWWW  ",
+    "   Y      WW  W WW WW WW     WW ",
+    "  Y       WW    WW WW WW  WWWWW ",
+    " Y        WW    WW WW WW WW  WW ",
+    "Y         WW  W WW WW WW WW  WW ",
+    "           WWWW WW WW WW  WWWWW "
+  ]
+}

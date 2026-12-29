@@ -1,0 +1,40 @@
+{
+  "code": "BLS",
+  "label": "Bearskin Airlines",
+  "palette": {
+    "M": "#a81c4c",
+    "O": "#f07c3c"
+  },
+  "rows": [
+    "OOOOOOO                         ",
+    "OOOOOOOOO                       ",
+    "       OOOO                     ",
+    " MMMM    OOO                    ",
+    " MMMMMM   OOO                   ",
+    " MMMMMMMM  OOO                  ",
+    "  MMMMMMMM  OO                  ",
+    "  MMMMMMMMM    O    O           ",
+    "  MMMMMMMMMM                    ",
+    "   MMMMMMMM     O   O           ",
+    "   MMMMMMMM O  OOO OOO  O       ",
+    "   MMMMMMMM    OOO OOO          ",
+    "   MMMMMMMM  OOOOO OOO OO       ",
+    "    MMMMMMM OOO O   O  OOO      ",
+    "    MMMM    OOO        OOO      ",
+    "    MMMM O  OO   OOO    OO      ",
+    "    MMMM        OOOOOO          ",
+    "     MMM  OO   OOOOOOOO         ",
+    "     MMM OOO  OOOOOOOOOO        ",
+    "     MMM OOO  OOOOOOOOOO        ",
+    "      MM OO  OOOOOOOOOOO        ",
+    "      MM     OOOOOOOOOOOOO      ",
+    "      MMMMMM OOOOOOOOO  OOO     ",
+    "      MMMMMM  OOOOOO   M OO     ",
+    "       MMMMMM  OOOO  MMM  OO    ",
+    "       MMMMMMM      MMMMM OOO   ",
+    "       MMMMMMMMMMMMMMMMMMM OO   ",
+    "       MMMMMMMMMMMMMMMMMMM  OO  ",
+    "        MMMMMMMMMMMMMMMMMMM  OO ",
+    "        MMMMMMMMMMMMMMMMMMMM OOO"
+  ]
+}

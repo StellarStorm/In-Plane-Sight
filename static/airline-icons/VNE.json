@@ -1,0 +1,27 @@
+{
+  "code": "VNE",
+  "label": "Venezolana",
+  "palette": {
+    "G": "#10b04c",
+    "N": "#7470f0",
+    "S": "#68b0e8"
+  },
+  "rows": [
+    "                 NN             ",
+    "            NNN NN              ",
+    "           NN NN     GG       GG",
+    "           N   N   GGG   GGG GG ",
+    "                GGGGG   GG GG   ",
+    "              GGGGG     G   G   ",
+    "             GGGG               ",
+    "     GGGGGG  GG                 ",
+    "    GGGGGGGG GG                 ",
+    "   GGGGGGGGGGGG                 ",
+    "  GGGGG  GGGGGG     SSS   SSS   ",
+    "  GGG      GGGG   SSSSSS SSSSSS ",
+    " GGG         GG  SS     S     SS",
+    "GGG           G                 ",
+    "GG                              ",
+    "G                               "
+  ]
+}
