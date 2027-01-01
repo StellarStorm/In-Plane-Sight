@@ -1,0 +1,41 @@
+{
+  "code": "CSW",
+  "label": "Chair Airlines",
+  "palette": {
+    "R": "#ff1c1c",
+    "B": "#14a8f0"
+  },
+  "rows": [
+    "                   RRR    ",
+    "                 RRRRRRR  ",
+    "                 RRRRRRR  ",
+    "                RRRRRRRRR ",
+    "                RRRRRRRRR ",
+    "                RRRRRRRRR ",
+    "                 RRRRRRR  ",
+    "                 RRRRRRR  ",
+    "          BBBBB    RRR    ",
+    "         BBBBBBB          ",
+    "        BBBBBBBBB         ",
+    "        BBBBBBBBB         ",
+    "       BBBBBBBBBB         ",
+    "      BBBBBBBBBBB         ",
+    "     BBBBBBBBBBB          ",
+    "    BBBBBBBBBBBB          ",
+    "   BBBBBBBBBBBB           ",
+    "  BBBBBBBBBBBB            ",
+    "                          ",
+    "                          ",
+    "                          ",
+    "      RR                  ",
+    "      RR           RR     ",
+    "      RR           RR     ",
+    "      RRRR                ",
+    " RRRR RR RR   BBBB BB BB B",
+    "RR  R RR RR  BB BB BB BBBB",
+    "RR    RR RR  BB BB BB BB  ",
+    "RR    RR RR  BB BB BB BB  ",
+    "RR  R RR RR  BB BB BB BB  ",
+    " RRRR RR RR   BBBB BB BB  "
+  ]
+}

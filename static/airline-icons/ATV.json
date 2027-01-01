@@ -1,0 +1,31 @@
+{
+  "code": "ATV",
+  "label": "Avanti Air",
+  "palette": {
+    "G": "#a0cc28",
+    "T": "#00a8a4",
+    "B": "#00a0ec",
+    "N": "#3c68c0",
+    "L": "#90d8fc"
+  },
+  "rows": [
+    "                        BBBBBBN",
+    "                     BBBBBBNNN ",
+    "                   BBBBBB NNNN ",
+    "                  BBBBB  NNNN  ",
+    "                BBBBB    NNNN  ",
+    "               BBBB     NNNN   ",
+    "             BBBBB      NNNN   ",
+    "   GGGGGGGLLLBBBB      NNNN    ",
+    " GGGGGGGGGLLLLL        NNNN    ",
+    "GGGGGGGGGGLLLLLLL     NNNN     ",
+    "        T  LLLLLLL    NNNN     ",
+    "       TTTTT  LLLLLL NNNN      ",
+    "     TTTTTT    LLLLL NNNN      ",
+    "    TTTTT       LLLLLNNN       ",
+    "   TTTTT         LLLLNNN       ",
+    "  TTTTT           LLLLN        ",
+    "TTTTTT            LLLLN        ",
+    "TTTT              LLLL         "
+  ]
+}

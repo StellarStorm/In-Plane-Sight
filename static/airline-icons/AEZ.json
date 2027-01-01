@@ -1,0 +1,36 @@
+{
+  "code": "AEZ",
+  "label": "Aeroitalia",
+  "palette": {
+    "G": "#208c44",
+    "R": "#e82c34",
+    "L": "#5cc44c"
+  },
+  "rows": [
+    "             GGGGGG           ",
+    "             GGGGGRR          ",
+    "            GGGGGGRR          ",
+    "            GGGGGRRR          ",
+    "           GGGGGGRRRR         ",
+    "           GGGGGRRRRR         ",
+    "          GGGGGGRRRRRR        ",
+    "          GGGGG RRRRRR      LL",
+    "         GGGGGG  RRRRR  LLLL  ",
+    "         GGGGG   RRRRLLLLL    ",
+    "        GGGGGG    RLLLLL      ",
+    "        GGGGG   LLLLLLR       ",
+    "       GGGGGGLLLLLLRRRRR      ",
+    "       GGGGLLLLLLL RRRRR      ",
+    "      GGGLLLLLLL   RRRRR      ",
+    "     GGGLLLLLLL    RRRRRR     ",
+    "     GLLLLLLL       RRRRR     ",
+    "    LLLLLLLL        RRRRRR    ",
+    "    LLLLLLL         RRRRRR    ",
+    "   LLLLLLL           RRRRR    ",
+    "   LLLLLL            RRRRRR   ",
+    "  LLLLLL              RRRRR   ",
+    " LLLLLLL              RRRRR   ",
+    " LLLLLL               RRRRRR  ",
+    "LLLLLL                 RRRRR  "
+  ]
+}

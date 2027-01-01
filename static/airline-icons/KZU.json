@@ -1,0 +1,34 @@
+{
+  "code": "KZU",
+  "label": "ULS Airlines Cargo",
+  "palette": {
+    "O": "#ff7410",
+    "G": "#a0a0a0",
+    "N": "#3c38c8"
+  },
+  "rows": [
+    "                    GGG         ",
+    "                   GOOOG        ",
+    "                   GOOOG        ",
+    "                   GOOOG        ",
+    "                    GGG         ",
+    "             GGGGOOOOOOOGG      ",
+    "          GGOOOOOOOOOOOOOOGG    ",
+    "        GGGGGGGGGGOOOOOOOOOOG   ",
+    "     GGG  NNNNNNN  GOOOOOOGGGG  ",
+    "           NNNNNNGG OOOOOO    G ",
+    "           NNNGGGGG GOOOOG     G",
+    "          NNGGGGGNN GOOOO       ",
+    "        NNGGGGNNNN  OOOOG       ",
+    "       NGGGNNNNNNN GOOOG        ",
+    "    NNGGGNNNNNNNN GOOOG         ",
+    "  NGGGNN      NNNGOOOG          ",
+    "NNNNN         NNGOOG            ",
+    "             NNGOOG             ",
+    "             GGOGG              ",
+    "            GOGG                ",
+    "          GGGG                  ",
+    "         GGG                    ",
+    "       GG                       "
+  ]
+}

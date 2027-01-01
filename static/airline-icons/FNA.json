@@ -1,0 +1,41 @@
+{
+  "code": "FNA",
+  "label": "Norlandair",
+  "palette": {
+    "R": "#e41a1a"
+  },
+  "rows": [
+    "            RRRRRRRR            ",
+    "         RRRRRRRRRRRRRR         ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRR   RRRRRRRRRR ",
+    " RRRRRRRRRRR   RRRRRR     RRRRR ",
+    "RRRRR      RRR      RRRR      RR",
+    "RRRRRRRR      RRR      RRR      ",
+    "RRRRRRRRRRR      RRR      RRR   ",
+    "RRRRRRRRRRRRR       RR       RRR",
+    "RRRRRRRRRRRRRRRR      RRR       ",
+    "RRRRRRRRRRRRRRRRRR      RRR     ",
+    "RRRRRRRRRRRRRRRRRRRR      RRR   ",
+    "RRRRRRRRRRRRRRRRRRRRRR       RR ",
+    " RRRRRRRRRRRRRRRRRRRRRRR        ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRR      ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "    RRRRRRRRRRRRRRRRRRRRRRRR    ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "      RRRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRR       ",
+    "         RRRRRRRRRRRRRR         ",
+    "            RRRRRRRR            "
+  ]
+}

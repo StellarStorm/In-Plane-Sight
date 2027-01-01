@@ -1,0 +1,31 @@
+{
+  "code": "ANR",
+  "label": "YanAir",
+  "palette": {
+    "O": "#ffa818",
+    "P": "#a44cc8"
+  },
+  "rows": [
+    "P         O     OO     OOO     O",
+    "PPP     OOO    OOO      OOO    O",
+    "PPPP   OOOO    O OO     O OO   O",
+    " PPPP OOOO    O  OO     O  OO  O",
+    "  PPP OOO     O   OO    O   OO O",
+    "   PP OO     OOOOOOO    O    OOO",
+    "   PP OO     O     OO   O     OO",
+    "    P O     O      OO   O     OO",
+    "    P O     O       OO  O      O",
+    "    P O     O       OO  O      O",
+    "                                ",
+    "       PP      PP PPPPPPP       ",
+    "      PPP      PP  PP   PP      ",
+    "      P PP     PP  PP   PP      ",
+    "     P  PP     PP  PP   PP      ",
+    "     P   PP    PP  PP  PP       ",
+    "    PPPPPPP    PP  PPPPP        ",
+    "    P     PP   PP  PP PP        ",
+    "   P      PP   PP  PP  PP       ",
+    "   P       PP  PP  PP  PP       ",
+    "   P       PP  PP  PP   PPP     "
+  ]
+}

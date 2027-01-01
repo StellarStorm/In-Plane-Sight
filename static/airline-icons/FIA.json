@@ -1,0 +1,36 @@
+{
+  "code": "FIA",
+  "label": "FlyOne",
+  "palette": {
+    "N": "#3c58d0",
+    "C": "#10a8f8"
+  },
+  "rows": [
+    "                               N",
+    "                             NNN",
+    "                           NNNNN",
+    "                          NNNNNN",
+    "                        NNNNNNNN",
+    "                      NNNNNNNNNN",
+    "                     NNNNNNNNNNN",
+    "                      NNNNNNNNNN",
+    "                        NNNNNNNN",
+    "  CCCCCC CC  CC    CC   NNNNNNNN",
+    "  CCCCCC CC   CC  CC    NNNNNNN ",
+    "  CC     CC    CCCC     NNNNNNN ",
+    "  CCCCC  CC     CC      NNNNNNN ",
+    "  CCCCC  CC     CC      NNNNNNN ",
+    "  CC     CC     CC      NNNNNN  ",
+    "  CC     CCCCCC CC     NNNNNNN  ",
+    "  CC     CCCCCC CC     NNNNNNN  ",
+    "                       NNNNNN   ",
+    "                      NNNNNN    ",
+    "C                    NNNNNNN    ",
+    " C                   NNNNNN     ",
+    "  CC                NNNNNN      ",
+    "   CCC          CC NNNNNN       ",
+    "     CCCCC  CCCCC NNNNNN        ",
+    "       CCCCCCCCC NNNNN          ",
+    "         CCCCC NNNNN            "
+  ]
+}

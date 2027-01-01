@@ -1,0 +1,41 @@
+{
+  "code": "KLJ",
+  "label": "KlasJet",
+  "palette": {
+    "G": "#d4b080"
+  },
+  "rows": [
+    "GGGGG            GGG   GGG   ",
+    "  GGGG           GGG   GGG   ",
+    "    GGGG         GGG   GGG   ",
+    "     GGGG        GGG   GGG   ",
+    "      GGG        GGG   GGG   ",
+    "       GGG       GGG   GGG   ",
+    "        GGG      GGG   GGG   ",
+    "        GGG      GGG   GGG   ",
+    "         GGG     GGG   GGG   ",
+    "         GGG     GGG   GGG   ",
+    "          GGG   GGGG   GGG   ",
+    "           GGG  GGGG   GGG   ",
+    "           GGGGGGGGG   GGG   ",
+    "            GGGG GGG   GGG   ",
+    "            GGGG GGG   GGG   ",
+    "             GG  GGG   GGG   ",
+    "             G   GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                 GGG   GGG   ",
+    "                       GGGG  ",
+    "                       GGGG  ",
+    "                        GGG  ",
+    "                        GGG  ",
+    "                         GGG ",
+    "                          GGG",
+    "                           GG"
+  ]
+}

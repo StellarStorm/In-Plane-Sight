@@ -1,0 +1,40 @@
+{
+  "code": "DMS",
+  "label": "Diamond Sky",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "WWWWWWWWWWWWW                  ",
+    "  WWWWWWWWWWWWWW               ",
+    "   WWW     WWWWWW              ",
+    "   WWW        WWWW             ",
+    "   WWW         WWWW            ",
+    "   WWW          WWW            ",
+    "   WWW           WWW           ",
+    "   WWW           WWW           ",
+    "   WWW           WWW           ",
+    "   WWW           WWW           ",
+    "   WWW           WWW   WWWWWW  ",
+    "   WWW           WWW WWWWWWWWW ",
+    "   WWW           WWWWWW    WWW ",
+    "   WWW           WWWWW      WW ",
+    "   WWW          WWWWWW       W ",
+    "   WWW         WWWWWWW         ",
+    "   WWW        WWWW WWWW        ",
+    "   WWW       WWWW  WWWWW       ",
+    "   WWWWWWWWWWWW     WWWWW      ",
+    "WWWWWWWWWWWWW        WWWWWWW   ",
+    "                      WWWWWWW  ",
+    "                        WWWWWW ",
+    "                          WWWWW",
+    "                           WWWW",
+    "                            WWW",
+    "                  WW        WWW",
+    "                   W        WWW",
+    "                   WW       WW ",
+    "                   WWW     WWW ",
+    "                   WWWWWWWWWW  ",
+    "                     WWWWWW    "
+  ]
+}

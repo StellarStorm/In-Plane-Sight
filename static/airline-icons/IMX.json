@@ -1,0 +1,28 @@
+{
+  "code": "IMX",
+  "label": "Zimex Aviation",
+  "palette": {
+    "N": "#5470dc"
+  },
+  "rows": [
+    "              NNNNN             ",
+    "            NN     NN           ",
+    "          NN         NN         ",
+    "         N             N        ",
+    "         N             N    NNNN",
+    "        N               N   N NN",
+    "        N               N  N  N ",
+    "                          NN NN ",
+    "    NNNNNNNNNNNNNNNNNNNNNNN     ",
+    "  NN                            ",
+    " N                              ",
+    "NNNNNNNNNN               N      ",
+    "                        N       ",
+    "                        N       ",
+    "         N             N        ",
+    "         N             N        ",
+    "          NN         NN         ",
+    "            NN     NN           ",
+    "              NNNNN             "
+  ]
+}

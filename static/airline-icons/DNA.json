@@ -1,0 +1,34 @@
+{
+  "code": "DNA",
+  "label": "Dan Air",
+  "palette": {
+    "T": "#3068e8",
+    "N": "#1c44b0",
+    "Y": "#ffcc08",
+    "B": "#2078ff",
+    "P": "#ff2c60",
+    "O": "#ffa018",
+    "R": "#e01828"
+  },
+  "rows": [
+    "TTTT   TTT  T   T   TTT  T TTTT ",
+    "TT TT TT TT TT  T  TT TT T TT TT",
+    "TT  T TT TT TTT T  TT TT T TT TT",
+    "TT  T TTTTT T TTT  TTTTT T TTTT ",
+    "TT TT TT TT T  TT  TT TT T TT TT",
+    "TTTT  TT TT T   T  TT TT T TT TT",
+    "                                ",
+    "                                ",
+    "                           B    ",
+    "                         BBBB   ",
+    "                     YYYBBBBBB  ",
+    "                   YYYYBBBBBBBB ",
+    "                 YYYYYBBBBBBBBBB",
+    "               PYYYYYNNNNNNNBB B",
+    "             PPYYYYYONNNNNNNB   ",
+    " RP        PPPYYYYOONNNN    BBB ",
+    "  RRPPPPPPPPPYYYOOO             ",
+    "   RRRPPPPPPOOOOO               ",
+    "     RRRRROOOOO                 "
+  ]
+}

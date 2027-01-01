@@ -1,0 +1,38 @@
+{
+  "code": "AWG",
+  "label": "Animawings",
+  "palette": {
+    "R": "#f02850"
+  },
+  "rows": [
+    "        RRRRR      RRRRR        ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "      RRRRRRRRR  RRRRRRRRR      ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "     RRRRRRRRRRRRRRRRRRRRRR     ",
+    "     RRR    RRRRRRRR    RRR     ",
+    " R   RR       RRRR       RR   R ",
+    " R   R         RR         R   R ",
+    "RR                            RR",
+    "RR                            RR",
+    "RRR                          RRR",
+    "RRR                          RRR",
+    "RRRR                        RRRR",
+    "RRRRR                      RRRRR",
+    " RRRR                      RRRR ",
+    " RRRRR                    RRRRR ",
+    "  RRRRR                  RRRRR  ",
+    "  RRRRRR                RRRRRR  ",
+    "   RRRRRR              RRRRRR   ",
+    "    RRRRRR            RRRRRR    ",
+    "    RRRRRRR          RRRRRRR    ",
+    "     RRRRRRRR      RRRRRRRR     ",
+    "      RRRRRRRR    RRRRRRRR      ",
+    "        RRRRRRRRRRRRRRRR        ",
+    "         RRRRRRRRRRRRRR         ",
+    "          RRRRRRRRRRRR          ",
+    "            RRRRRRRR            ",
+    "             RRRRRR             ",
+    "               RR               "
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "TWI",
+  "label": "Tailwind Airlines",
+  "palette": {
+    "C": "#08b4dc",
+    "G": "#8c8c8c"
+  },
+  "rows": [
+    "                         G",
+    "                        GG",
+    "                        G ",
+    "                       GG ",
+    "                      GG  ",
+    "                     GGG  ",
+    "                    GGG   ",
+    "                   GGG    ",
+    "                  GGGG    ",
+    "                GGGGG     ",
+    "               GGGGG      ",
+    "              GGGGG       ",
+    "             GGGGGG       ",
+    "          CCC  GGG        ",
+    "       CCCCCCCC GG        ",
+    "      CCCCCCCCCCC         ",
+    "     CCCCCCCCCCCC         ",
+    "    CCCCCCCCCCCCCC        ",
+    "   CCCCCCCCCCCCCCCC       ",
+    "  CCCCCC     CCCCCC       ",
+    " CCCC      GG  CCCCC      ",
+    " CC        GGGG  CCC      ",
+    "CC          GGGG  CCC     ",
+    "             GGGG  CC     ",
+    "              GGGG CCC    ",
+    "               GGGG CCC   ",
+    "                 GGG CC   ",
+    "                  GGG CC  ",
+    "                    GG CC ",
+    "                        CC"
+  ]
+}

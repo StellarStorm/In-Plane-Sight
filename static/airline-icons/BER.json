@@ -1,0 +1,25 @@
+{
+  "code": "BER",
+  "label": "Fly Air41 Airways",
+  "palette": {
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "WWW  W    W   W                ",
+    "W    W    W   W                ",
+    "WW   W     W W                 ",
+    "W    W      W                  ",
+    "W    WWW    W                  ",
+    "                               ",
+    "                               ",
+    "    W      W  WWWWW   W    W  W",
+    "    W      W       W  W    W  W",
+    "   W W     W       W  W    W  W",
+    "   W W     W       W  W    W  W",
+    "  W   W    W  WWWWW   WWWWWW  W",
+    "  W   W    W  W            W  W",
+    " W     W   W   WW          W  W",
+    " W     W   W     WW        W  W",
+    "W       W  W       W       W  W"
+  ]
+}

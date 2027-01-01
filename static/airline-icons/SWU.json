@@ -1,0 +1,41 @@
+{
+  "code": "SWU",
+  "label": "Sky Alps",
+  "palette": {
+    "G": "#2c8c50"
+  },
+  "rows": [
+    "            GGGGGGGG            ",
+    "         GGGGGGGGGGGGGG         ",
+    "       GGGGGGGGGGGGGGGGGG       ",
+    "      GGGGGG        GGGGGG      ",
+    "     GGGGG            GGGGG     ",
+    "    GGGG                        ",
+    "   GGGG                         ",
+    "  GGGG                          ",
+    "  GGG                           ",
+    " GGGG     GGG        GGGGGGGGGG ",
+    " GGG     GGGG GGG    GGGGGGGGGG ",
+    " GGG     GGGG GGG    GG     GGG ",
+    "GGG     GG  GGGGGG   GG      GGG",
+    "GGG    GGG  GGGGGG   GG      GGG",
+    "GGG    GG   GGG  GG  G       GGG",
+    "GGG   GGG    G   GG  G       GGG",
+    "GGG   GG     G    GGGG       GGG",
+    "GGG   GG          GGGG       GGG",
+    "GGG  GGG           GGG       GGG",
+    "GGG  GG             GG       GGG",
+    " GGG GG             GG      GGG ",
+    " GGGGGG              G      GGG ",
+    " GGGGGG                    GGGG ",
+    "                           GGG  ",
+    "                          GGGG  ",
+    "                         GGGG   ",
+    "                        GGGG    ",
+    "     GGGGG            GGGGG     ",
+    "      GGGGGG        GGGGGG      ",
+    "       GGGGGGGGGGGGGGGGGG       ",
+    "         GGGGGGGGGGGGGG         ",
+    "            GGGGGGGG            "
+  ]
+}

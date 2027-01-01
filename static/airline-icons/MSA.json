@@ -1,0 +1,30 @@
+{
+  "code": "MSA",
+  "label": "Poste Air Cargo",
+  "palette": {
+    "Y": "#f0dc00",
+    "B": "#2c60dc"
+  },
+  "rows": [
+    "YY                              ",
+    " YYYYYY                         ",
+    "    YYYYYYYYYY    YYYYY         ",
+    "               YYYYYYYYYY       ",
+    "     YY     YYYYYYYY            ",
+    "      YYYYYYYYYYY       YYYYYY  ",
+    "        YYYYY       YYYYYYYYYYYY",
+    "                  YYYYYYYY      ",
+    "         YY    YYYYYYY          ",
+    "          YYYYYYYYY             ",
+    "            YYYY                ",
+    "                                ",
+    "BBBBBB                BB        ",
+    "BB  BBB               BB        ",
+    "BB   BB  BBBB   BBBB BBBB  BBBB ",
+    "BB  BBB BB  BB BB     BB  BB  BB",
+    "BBBBBB  BB  BB BBBB   BB  BBBBBB",
+    "BB      BB  BB  BBBB  BB  BB    ",
+    "BB      BB  BB    BB  BB  BB  BB",
+    "BB       BBBB  BBBB    BB  BBBB "
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "WRC",
+  "label": "Windrose Airlines",
+  "palette": {
+    "B": "#1ca8d4",
+    "R": "#f43018"
+  },
+  "rows": [
+    "               RR               ",
+    "              RRR       BBB     ",
+    "              RRRR    BBBB      ",
+    "             RRRRR   BBBBB      ",
+    "             RRRR  BBBBBB       ",
+    "             RRR  BBBBBBB       ",
+    "      BBBBB        BBBBB        ",
+    "      BBBBBBB     BBBBBB        ",
+    "      BBBBBBBBBB  BBBBB         ",
+    "      BBBBBBBBBBBBBBBB  RRRRRRR ",
+    "      BBBBBBBBBBBBBBBB  RRRRRRRR",
+    "          BBBBBBBBBBB  RRRRRRRR ",
+    "          BBBBBBBBBB   RRRRRRR  ",
+    "    R    BBBBBBBBBB     RRRR    ",
+    "  RRRR  BBBBBBBBBBB     RR      ",
+    " RRRRR  BBBBBBBBBB              ",
+    "RRRRR  BBBBBBBBBBB   BB         ",
+    "RRRRR BBBBBBBBBBBBBBBBBB        ",
+    "      BBBBBBBBBBBBBBBBBB        ",
+    "     BBBBB  BBBBBBBBBBBBB       ",
+    "    BBBBB    BBBBBBBBBBBB       ",
+    "    BBBBB      BBBBBBBBBBB      ",
+    "   BBBBBB       BBBBBBBBBB      ",
+    "  BBBBBBB   R     BBBBBBBB      ",
+    "  BBBBB   RRRRR     BBBBBB      ",
+    " BBBBB   RRRRRR        BB       ",
+    " BBB     RRRRRR                 ",
+    "         RRRRR                  ",
+    "         RRRRR                  ",
+    "         RRRR                   ",
+    "         RRRR                   ",
+    "          RR                    "
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "code": "RLX",
+  "label": "Go2Sky",
+  "palette": {
+    "P": "#f00c78",
+    "N": "#2c6cb0",
+    "L": "#38a8f0"
+  },
+  "rows": [
+    "           PPPP                 ",
+    "         PPPPPPP   NNN NN       ",
+    " LLLL    PPPPPPPP NN   NN       ",
+    "LL        P  PPPP NN   NN N N NN",
+    "LL     LL    PPPP  NN  NNN  N NN",
+    "LL LL L  L   PPPP   NN NNN  N NN",
+    "LL  L L  L  PPPP    NN NN N NNNN",
+    " LLLL  LL  PPPP   NNN  NN N  NN ",
+    "          PPPP               NN ",
+    "         PPPPPPPPPPPPPPPPP  NN  ",
+    "         PPPPPPPPPPPPPPPP       ",
+    "          PPPPPPPPPPP           ",
+    "          PPPPP                 "
+  ]
+}

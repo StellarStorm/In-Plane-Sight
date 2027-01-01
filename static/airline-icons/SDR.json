@@ -1,0 +1,39 @@
+{
+  "code": "SDR",
+  "label": "Sundair",
+  "palette": {
+    "Y": "#ffbc08"
+  },
+  "rows": [
+    "                  YY            ",
+    "        YY        YY            ",
+    "        YY        YY            ",
+    "        YYY      YYY            ",
+    "         YY      YY             ",
+    "         YYY     YY             ",
+    "          YY     YY         Y   ",
+    " YYY      YYYYYYYYY       YYYY  ",
+    " YYYYYY    YYYYYYY       YYYY   ",
+    "   YYYYYYYYYYYYYYY     YYYY     ",
+    "      YYYYYYYYYYY     YYY       ",
+    "         YYYYYYYY   YYYY        ",
+    "         YYYYYYYY  YYYY         ",
+    "         YYYYYYY  YYYYYY        ",
+    "   YYYYYYYYYYYY  YYYYYYY        ",
+    "YYYYYYYYYYYYYY  YYYYYYYYYYY     ",
+    "YYYY     YYYYY  YYYYYYYYYYYYYYYY",
+    "         YYYY  YYYYYYYY   YYYYYY",
+    "        YYY    YYYYYYYY         ",
+    "       YYY    YYYYYYYYYY        ",
+    "     YYYY     YYYYYYY YYY       ",
+    "    YYYY      YY YYYY  YYY      ",
+    "   YYY        YY  YYY   YYY     ",
+    "   YY        YY    YY    YYY    ",
+    "             YY    YY    YYY    ",
+    "             YY    YY     YYY   ",
+    "             YY    YY      YY   ",
+    "            YYY    YYY          ",
+    "            YY      YY          ",
+    "            YY      YY          "
+  ]
+}

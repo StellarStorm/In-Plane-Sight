@@ -1,0 +1,28 @@
+{
+  "code": "WHT",
+  "label": "White Airways",
+  "palette": {
+    "W": "#c8c8cc",
+    "R": "#f01c24",
+    "G": "#70c040",
+    "L": "#68b0e8",
+    "N": "#3054c8",
+    "O": "#f08020",
+    "M": "#f0089c"
+  },
+  "rows": [
+    "                 RGLNOMLR NG MOL",
+    "                 RGLNOMLR NG MOL",
+    "                                ",
+    "           WW     WW            ",
+    "           WW     WW  WW        ",
+    "           WW         WW        ",
+    "WW  WW  WW WWWWW  WW WWWW  WWWW ",
+    "WW  WW  WW WW  WW WW  WW  WW  WW",
+    "WW  WW  WW WW  WW WW  WW  WW  WW",
+    " WWWWWWWW  WW  WW WW  WW  WWWWWW",
+    " WWW  WWW  WW  WW WW  WW  WW    ",
+    " WWW  WWW  WW  WW WW  WWW WW  WW",
+    "  WW  WW   WW  WW WW   WW  WWWW "
+  ]
+}

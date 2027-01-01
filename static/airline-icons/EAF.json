@@ -1,0 +1,42 @@
+{
+  "code": "EAF",
+  "label": "Electra Airways",
+  "palette": {
+    "R": "#f0184c",
+    "D": "#961034"
+  },
+  "rows": [
+    "       R               ",
+    "      RRD              ",
+    "     RRRRD             ",
+    "    RRRRRDD            ",
+    "   RRRRRRRDD           ",
+    "  RRRRRRRRDDD          ",
+    " RRRRRRRRRRDDD         ",
+    "RRRRRRRRRRRDDDD        ",
+    " RRRRR  RRRRDDDD       ",
+    "  RRRR  RRRRDDDDD      ",
+    "   RRRR  RRRRDDDDD     ",
+    "    RRR   RRRDDDDDD    ",
+    "     RR   RRRRDDDDDD   ",
+    "      RR   RRRDDDDDDD  ",
+    "            RRRDDDDDDD ",
+    "                 DDDDDD",
+    "                 DDDDDD",
+    "            RRRDDDDDDD ",
+    "      RR   RRRDDDDDDD  ",
+    "     RR   RRRRDDDDDD   ",
+    "    RRR   RRRDDDDDD    ",
+    "   RRRR  RRRRDDDDD     ",
+    "  RRRR  RRRRDDDDD      ",
+    " RRRRR  RRRRDDDD       ",
+    "RRRRRRRRRRRDDDD        ",
+    " RRRRRRRRRRDDD         ",
+    "  RRRRRRRRDDD          ",
+    "   RRRRRRRDD           ",
+    "    RRRRRDD            ",
+    "     RRRRD             ",
+    "      RRD              ",
+    "       R               "
+  ]
+}

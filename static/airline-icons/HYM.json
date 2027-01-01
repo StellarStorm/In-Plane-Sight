@@ -1,0 +1,22 @@
+{
+  "code": "HYM",
+  "label": "HiSky",
+  "palette": {
+    "N": "#3c84c8",
+    "O": "#ff9c28"
+  },
+  "rows": [
+    "       N                      ",
+    "        NO                    ",
+    "OO  OO OO  NNNNN NN           ",
+    "OO  OO O  NN     NN           ",
+    "OO  OO    NN     NN  NN       ",
+    "OOOOOO OO NNNNN  NN NN  NN  NN",
+    "OOOOOO OO  NNNNN NNNN   NN  NN",
+    "OO  OO OO     NN NNNN   NN  NN",
+    "OO  OO OO     NN NN NN  NN  NN",
+    "OO  OO OO NNNNN  NN  NN  NNNNN",
+    "                            NN",
+    "                        NNNNN "
+  ]
+}

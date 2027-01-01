@@ -1,0 +1,42 @@
+{
+  "code": "SUS",
+  "label": "Sun-Air of Scandinavia",
+  "palette": {
+    "W": "#e8e8e8",
+    "m": "#909090"
+  },
+  "rows": [
+    "         WWWWWWWW       W ",
+    "       WWWWWWWWWWWWW   W  ",
+    "     WWWWWWWWWWWWWWWW  W  ",
+    "    WWWWWWWWWWWWWWWWW W   ",
+    "   WWWWWWWWWWWWWWWWW W    ",
+    "   WWWWWWWWWWWWWWWWW W W  ",
+    "  WWWWWWWW      WWW W  WW ",
+    "  WWWWWW           W  WWW ",
+    "  WWWWWW           W  WWWW",
+    "  WWWWWW          W  WWWWW",
+    "  WWWWWW         WWWm     ",
+    "  WWWWWW         WWWW     ",
+    "  WWWWWWW  W    WmWWm     ",
+    "   WWWWWWW  WWWW          ",
+    "   WWWWWWW WWWWWW WW      ",
+    "    WWWWWW WWWWWW WWWW    ",
+    "     WWWWW WWWWWW WWWWW   ",
+    "       WWW WWWWWW WWWWWW  ",
+    "         W WWWWW  WWWWWWW ",
+    "          W       WWWWWWW ",
+    "         WWWm     WWWWWWWW",
+    "        WWWWW      WWWWWWW",
+    " WWWWW W mWWm      WWWWWWW",
+    " WWWW W            WWWWWWW",
+    " WWW W WW          WWWWWWW",
+    "  W W WWWW        WWWWWWW ",
+    "   W WWWWWW     WWWWWWWWW ",
+    "  W WWWWWWWWWWWWWWWWWWWW  ",
+    " W   WWWWWWWWWWWWWWWWWW   ",
+    "W     WWWWWWWWWWWWWWWW    ",
+    "       WWWWWWWWWWWWWW     ",
+    "          WWWWWWWW        "
+  ]
+}

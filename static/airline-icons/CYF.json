@@ -1,0 +1,24 @@
+{
+  "code": "CYF",
+  "label": "TUS Airways",
+  "palette": {
+    "O": "#ff8a20"
+  },
+  "rows": [
+    "                            OO",
+    "                       OOOOOOO",
+    "                  OOOOOOOOOOO ",
+    "             OOOOOOOOOOOOOOO  ",
+    "        OOOOOOOOOOOOOOOOOOO   ",
+    "   OOOOOOOOOOOOOOOOOOOOOOO    ",
+    "OOOOOOOOOOOOOOOOOOOOOOOOO     ",
+    "        OOOOOOOOOOOOOOOO      ",
+    "            OOOOOOOOOOO       ",
+    "              OOOOOOOO        ",
+    "                OOOOO         ",
+    "                OOOO          ",
+    "                 OO           ",
+    "                 O            ",
+    "                O             "
+  ]
+}

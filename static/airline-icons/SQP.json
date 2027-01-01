@@ -1,0 +1,37 @@
+{
+  "code": "SQP",
+  "label": "SkyUp Airlines",
+  "palette": {
+    "R": "#ff4428"
+  },
+  "rows": [
+    "      RR                     RR ",
+    "     RRRR                   RRRR",
+    "     RRRR                   RRRR",
+    "     RRRR                  RRRR ",
+    "    RRRR                   RRRR ",
+    "    RRRR   RRR    RRR     RRRR  ",
+    "   RRRR   RRRRR  RRRRR    RRRR  ",
+    "   RRRR   RRRRR  RRRRR   RRRR   ",
+    "  RRRR    RRRRR  RRRRR   RRRR   ",
+    "  RRRR     RRR    RRR   RRRR    ",
+    "  RRR                   RRRR    ",
+    " RRRR                  RRRR     ",
+    " RRRR                  RRRR     ",
+    " RRR                  RRRR      ",
+    "RRRR                 RRRRR      ",
+    "RRRR                 RRRR       ",
+    "RRRR                RRRR        ",
+    "RRR                RRRRR        ",
+    "RRR                RRRR         ",
+    "RRR               RRRR          ",
+    "RRRR             RRRRR          ",
+    "RRRR            RRRRR           ",
+    "RRRR          RRRRRR            ",
+    " RRRR        RRRRRR             ",
+    " RRRRRR    RRRRRRR              ",
+    "  RRRRRRRRRRRRRR                ",
+    "   RRRRRRRRRRRR                 ",
+    "     RRRRRRRR                   "
+  ]
+}

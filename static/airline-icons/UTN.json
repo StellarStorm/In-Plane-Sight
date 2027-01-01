@@ -1,0 +1,32 @@
+{
+  "code": "UTN",
+  "label": "Skyline Express",
+  "palette": {
+    "Y": "#ffc010",
+    "O": "#e48c1c",
+    "D": "#b85c14"
+  },
+  "rows": [
+    " Y                              ",
+    " Y                              ",
+    "YYYY                            ",
+    "YYYYYO                          ",
+    " YYYYOOO                        ",
+    "  YYYOOOOD                      ",
+    " Y  YOOOODD     OOOOY           ",
+    "YYYY  OOODDD   OOOOOYYYYY      Y",
+    "YYYYYO  ODDDD  OOOOOYYYYYYYYYYYY",
+    " YYYYOOO  DDDD       YYYYYYYYYYY",
+    "  YYYOOOOD DDDOOOOOOY    YYYYYY ",
+    " Y  YOOOODD DDOOOOOOYYYYY       ",
+    "YYYY  OOODDD DOOOOOOYYYYYYYYY   ",
+    "YYYYYO  ODDDD        YYYYYYYY   ",
+    " YYYYOOO  DDDOOOOOOOY    YYY    ",
+    "  YYYOOOOD DDOOOOOOOYYYYY       ",
+    "    YOOOODD DOOOOOOOYYYYY       ",
+    "      OOODDD         YYY        ",
+    "        ODDD                    ",
+    "          DD                    ",
+    "           D                    "
+  ]
+}

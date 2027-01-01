@@ -1,0 +1,31 @@
+{
+  "code": "IOS",
+  "label": "Isles of Scilly Skybus",
+  "palette": {
+    "N": "#3c6ce0",
+    "B": "#2c54c4",
+    "C": "#18a8f0",
+    "R": "#f42834",
+    "D": "#b41824"
+  },
+  "rows": [
+    " NNN N         N             ",
+    "N    N         N             ",
+    "N    N  N N  N NNN  N  N  NNN",
+    " NN  N N  N  N N  N N  N N   ",
+    "   N NN   N  N N  N N  N  NN ",
+    "   N N N  N  N N  N N  N    N",
+    "NNN  N  N  NNN NNN   NNN NNN ",
+    "             N               ",
+    "          NNN                ",
+    "                             ",
+    "            CCCCBBB          ",
+    "          CCC   BBBBB        ",
+    "                  BB         ",
+    "        CCCCBBB      RRRRDDDD",
+    "      CCC    BBBB  RRRRRDDD  ",
+    "              BB             ",
+    "                 RRRRRDDDD   ",
+    "               RRRRRDDDD     "
+  ]
+}

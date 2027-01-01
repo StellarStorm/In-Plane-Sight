@@ -1,0 +1,21 @@
+{
+  "code": "PEV",
+  "label": "People's",
+  "palette": {
+    "F": "#5c5c5c",
+    "G": "#c0c0c0"
+  },
+  "rows": [
+    " FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+    "F                          GGG F",
+    "F  GGG GGG GGG GGG G   GGG G   F",
+    "F  G G G G G G G G G   G G GGG F",
+    "F  G G G G G G G G G   G G   G F",
+    "F  G G GGG G G G G G   GGG GGG F",
+    "F  GGG G   G G GGG G   G       F",
+    "F  G   G G G G G   G   G G     F",
+    "F  G   GGG GGG G   GGG GGG     F",
+    "F                              F",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"
+  ]
+}

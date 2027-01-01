@@ -1,0 +1,26 @@
+{
+  "code": "CGF",
+  "label": "Cargo Air",
+  "palette": {
+    "B": "#1474d0",
+    "O": "#f48c38"
+  },
+  "rows": [
+    " BBB   BBBB   BBB  OOOO   OOOO ",
+    "BB BB BB  BB BBBB OO  OO OO  OO",
+    "BB        BB BB   OO  OO OO  OO",
+    "BB     BBBBB BB   OO  OO OO  OO",
+    "BB    BB  BB BB   OO  OO OO  OO",
+    "BB BB BB  BB BB   OO  OO OO  OO",
+    " BBB   BBBB  BB    OOOOO  OOOO ",
+    "                      OO       ",
+    "                  OO  OO       ",
+    " BBBB  BB  BBB     OOOO        ",
+    "BB  BB BB BBBB                 ",
+    "    BB BB BB                   ",
+    " BBBBB BB BB                   ",
+    "BB  BB BB BB                   ",
+    "BB  BB BB BB                   ",
+    " BBBB  BB BB                   "
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "code": "BGH",
+  "label": "BH Air",
+  "palette": {
+    "I": "#4c5cc8",
+    "B": "#0088dc",
+    "L": "#34b4f0",
+    "Y": "#ffe83c",
+    "O": "#ff9838",
+    "R": "#f43438"
+  },
+  "rows": [
+    "               IIIIIII          ",
+    "              IIIIIIII B        ",
+    "              IIIIIII BBBB      ",
+    "              IIIIII BBBBBBB    ",
+    "             IIIII BBBBBBBBB L  ",
+    "            IIII BBBBBBBBB LLLL ",
+    "          IIII BBBBBBBB LLLLLLLL",
+    "       IIII BBBBBBB LLLLLLLLLLLL",
+    " IIIII BBBBBBB LLLLLLLLLLLLLLLLL",
+    "                                ",
+    "YYYYYYYYYYYYYYYY OOOOOOO RRRRRRR",
+    "YYYYYYYYYYY OOOOOOO RRRRRR      ",
+    " YYYYYY OOOOOOOO RRRRR          ",
+    "  YY OOOOOOOOO RRRRR            ",
+    "    OOOOOOOO RRRRRR             ",
+    "     OOOOOO RRRRRR              ",
+    "      OOOO RRRRRRR              ",
+    "        O RRRRRRRR              ",
+    "            RRRRRR              "
+  ]
+}

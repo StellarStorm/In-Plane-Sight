@@ -1,0 +1,34 @@
+{
+  "code": "HAT",
+  "label": "Air Horizont",
+  "palette": {
+    "O": "#ffa020"
+  },
+  "rows": [
+    "            OOOOOOOO            ",
+    "         OOOOOOOOOOOOOO         ",
+    "       OOOOOOOOOOOOOOOOOO       ",
+    "      OOOOOOOOOOOOOOOOOOOO      ",
+    "     OOOOOOO        OOOOOOO     ",
+    "    OOOOOO            OOOOOO    ",
+    "   OOOOO                OOOOO   ",
+    "  OOOOO                  OOOOO  ",
+    "  OOOO                    OOOO  ",
+    " OOOOO                    OOOOO ",
+    " OOOO                      OOOO ",
+    " OOOO                      OOOO ",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    "OOOO                        OOOO",
+    " OOOO                      OOOO ",
+    " OOOO                      OOOO ",
+    " OOOOO                    OOOOO ",
+    "  OOOO                    OOOO  ",
+    "  OOOOO                  OOOOO  "
+  ]
+}

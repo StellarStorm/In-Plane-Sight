@@ -1,0 +1,35 @@
+{
+  "code": "NYX",
+  "label": "NyxAir",
+  "palette": {
+    "P": "#b048d0"
+  },
+  "rows": [
+    "P                              P",
+    " P                            P ",
+    " PP                          PP ",
+    "  P                          P  ",
+    "  PP                        PP  ",
+    "   PP                      PP   ",
+    "   PPPP                  PPPP   ",
+    "    PPPP                PPPP    ",
+    "     PPPP              PPPP     ",
+    "   P  PPPPP          PPPPP  P   ",
+    "    P  PPPPP        PPPPP  P    ",
+    "    PP  PPPPPP    PPPPPP  PP    ",
+    "     PP  PPPPPP  PPPPPP  PP     ",
+    "     PPP  PPPPPPPPPPPP  PPP     ",
+    "      PPPP  PPPPPPPP  PPPP      ",
+    "       PPPPPPPPPPPPPPPPPP       ",
+    "        PPPPPPPPPPPPPPPP        ",
+    "         PPPPPP  PPPPPP         ",
+    "       PPPPPPPPPPPPPPPPPP       ",
+    "      PPPP  PPPPPPPP  PPPP      ",
+    "     PPP   PPPPPPPPPP   PPP     ",
+    "    PP   PPPPPPPPPPPPPP   PP    ",
+    "   P   PPPPP        PPPPP   P   ",
+    "     PPPPP            PPPPP     ",
+    "    PPP                  PPP    ",
+    "   PP                      PP   "
+  ]
+}

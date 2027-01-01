@@ -1,0 +1,30 @@
+{
+  "code": "AEG",
+  "label": "Airest",
+  "palette": {
+    "N": "#8084b4",
+    "B": "#3c9ce8"
+  },
+  "rows": [
+    "       NNNNN        BBBBB       ",
+    "     NNNNNNNNN    BBBBBBBBB     ",
+    "   NNNN     NNNN BBB     BBBB   ",
+    "  NNN         NNN          BBB  ",
+    "  NN           NNN          BB  ",
+    " NN          BB NNN          BB ",
+    " NN         BBB  NNN         BB ",
+    "NN         BBB    NNN         BB",
+    "NN        BBB      NNN        BB",
+    "NN        BB        NNN       BB",
+    "NN       BBB        NNN       BB",
+    "NN        BBB      NNN        BB",
+    "NN         BBB    NNN         BB",
+    " NN         BBB   NN         BB ",
+    " NN          BBB NN          BB ",
+    "  NN          BBB           BB  ",
+    "  NNN          BBB         BBB  ",
+    "   NNNN      NN BBBB     BBBB   ",
+    "     NNNNNNNNNN  BBBBBBBBBBB    ",
+    "       NNNNNN      BBBBBBB      "
+  ]
+}

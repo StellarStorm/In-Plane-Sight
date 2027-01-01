@@ -1,0 +1,43 @@
+{
+  "code": "URG",
+  "label": "Air Urga",
+  "palette": {
+    "C": "#58a0d8",
+    "B": "#1478c8",
+    "Y": "#fff020",
+    "S": "#7088a8"
+  },
+  "rows": [
+    "             CCCCCCC            ",
+    "          CCC       CCC         ",
+    "        CC             CC       ",
+    "       C                 C      ",
+    "      C                   C     ",
+    "     C                     C    ",
+    "                            C   ",
+    "YYYYYYYYYYYYYYYYYYY          C  ",
+    "YYYYYYYYYYYYYYYYYYYYY        C  ",
+    "BBBBBBBBBBBBBBBBBBBYYY        C ",
+    "  C       BBBBBBBBBBYYY       C ",
+    "  C         BBBBBBBBBYYY      C ",
+    " C           BBBBBBBB YY       C",
+    " C            BBBBBBBBYY       C",
+    " C            BBBBBBBBYY       C",
+    " C            BBBBBBB YY       C",
+    " C           BBBBBBB YYY       C",
+    " C          BBBBBBBB YY        C",
+    " C                             C",
+    "  C                           C ",
+    "  C   BB  BB BBBBB   BBBBB    C ",
+    "  C   BB  BB BB  BB BB        C ",
+    "   C  BB  BB BBBBB  BB BBB   C  ",
+    "   C  BB  BB BB BB  BB  BB   C  ",
+    "    C  BBBB  BB  BB  BBBB   C   ",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+    "       C                 C      ",
+    "        CC             CC       ",
+    "          CCC       CCC         ",
+    "             CCCCCCC            "
+  ]
+}

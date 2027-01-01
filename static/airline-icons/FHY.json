@@ -1,0 +1,35 @@
+{
+  "code": "FHY",
+  "label": "Freebird Airlines",
+  "palette": {
+    "B": "#1470dc"
+  },
+  "rows": [
+    "    B                         ",
+    "   BB                         ",
+    "   BB                         ",
+    "   BB                         ",
+    "   BBB                        ",
+    "   BBB                        ",
+    "   BBBB                       ",
+    "   BBBBBB                     ",
+    "    BBBBBB                    ",
+    "     BBBBBBB            BBBB  ",
+    "      BBBBBBBBB        BBBBBB ",
+    "        BBBBBBBB      BBBBBBBB",
+    "          BBBBBBB    BBBBBBBBB",
+    "            BBBBB   BBBBBBBB  ",
+    "              BBB  BBBBBBBB   ",
+    "               BB BBBBBBBB    ",
+    "               B BBBBBBBB     ",
+    "                BBBBBBBB      ",
+    "               BBBBBBBB       ",
+    "              BBBBBBBB        ",
+    "B           BBBBBBBBBB        ",
+    " BB        BBBBBBBBB          ",
+    " BBBB    BBBBBBBBBB           ",
+    "  BBBBBBBBBBBBBBBB            ",
+    "   BBBBBBBBBBBBB              ",
+    "     BBBBBBBBB                "
+  ]
+}

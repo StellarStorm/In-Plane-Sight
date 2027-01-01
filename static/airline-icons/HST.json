@@ -1,0 +1,41 @@
+{
+  "code": "HST",
+  "label": "Heston Airlines",
+  "palette": {
+    "O": "#ff5c10"
+  },
+  "rows": [
+    "OOOOOOOOOOOOOOOOO          OOO  ",
+    "OOOOOOOOOOOOOOOO          OOOOO ",
+    "OO            OO         OO   OO",
+    "OO            OO         OO   OO",
+    "OO            OO         OO   OO",
+    "OO           OO         OO    OO",
+    "OO           OOOO       OO    OO",
+    "OO           OOOOOOO    OO    OO",
+    "OO          OO   OOOOOOOO     OO",
+    "OO          OO      OOOOOO    OO",
+    "OO          OO         OOOOOO OO",
+    "OO         OO             OOOOOO",
+    "OO         OO                OOO",
+    "OO         OO                 OO",
+    "OO        OO                  OO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+    "OO                  OO        OO",
+    "OO                 OO         OO",
+    "OOO                OO         OO",
+    "OOOOOO             OO         OO",
+    "OO OOOOOO         OO          OO",
+    "OO    OOOOOO      OO          OO",
+    "OO     OOOOOOOO   OO          OO",
+    "OO    OO    OOOOOOO           OO",
+    "OO    OO       OOOO           OO",
+    "OO    OO         OO           OO",
+    "OO   OO         OO            OO",
+    "OO   OO         OO            OO",
+    "OO   OO         OO            OO",
+    " OOOOO          OOOOOOOOOOOOOOOO",
+    "  OOO          OOOOOOOOOOOOOOOOO"
+  ]
+}

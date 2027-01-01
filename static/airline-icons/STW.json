@@ -1,0 +1,43 @@
+{
+  "code": "STW",
+  "label": "Southwind Airlines",
+  "palette": {
+    "T": "#ff3038",
+    "M": "#cc1c24",
+    "D": "#8c1018"
+  },
+  "rows": [
+    "             T   ",
+    "           TTT   ",
+    "          TTTTT  ",
+    "        TTTTTTT  ",
+    "      DTTTTTTTT  ",
+    "    DDDTTTTTTTT  ",
+    "   DDDDTTTTTTT   ",
+    "  MDDDDTTTTTTT   ",
+    " MMDDDDTTTTTT    ",
+    " MMDDDDTTTTT     ",
+    "MMMMDDDTTT       ",
+    "MMMMMDDT         ",
+    "MMMMMMMMMMMM     ",
+    "MMMMMMMMMMMMMM   ",
+    "MMMMMMMMMMMMMMM  ",
+    " MMMMMMMMMMMMMMM ",
+    " MMMMMMMMMMMMMMM ",
+    "  MMMMMMMMMMMMMM ",
+    "    MMMMMMMMMMMMM",
+    "         DMMMMMMM",
+    "        DDDDMMMMM",
+    "      TTDDDDDMMM ",
+    "    TTTTDDDDDDMM ",
+    "   TTTTTDDDDDDM  ",
+    "  TTTTTTDDDDDD   ",
+    "  TTTTTTDDDDD    ",
+    " TTTTTTTDDDD     ",
+    " TTTTTTTDD       ",
+    " TTTTTTT         ",
+    " TTTTT           ",
+    " TTTT            ",
+    "  T              "
+  ]
+}

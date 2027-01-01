@@ -1,0 +1,43 @@
+{
+  "code": "MAR",
+  "label": "Air Mediterranean",
+  "palette": {
+    "N": "#2068d0",
+    "L": "#40b8f8",
+    "Y": "#ffcc08"
+  },
+  "rows": [
+    "                       NN      ",
+    "                     NNLL      ",
+    "                   NNLLNN      ",
+    "                 NNLL N        ",
+    "               NNLL NN         ",
+    "             NN L NN           ",
+    "            N LL N             ",
+    "          NN LL N              ",
+    "         N  LL N               ",
+    "        N  LL N                ",
+    "       N  LL N                 ",
+    "       N LL N                  ",
+    "      N  LL N                  ",
+    "       N LL N                  ",
+    "       N LL N                  ",
+    "        N LL N                 ",
+    "        N LL N                 ",
+    "   NNN  N LL N                 ",
+    "  N   NNN L N             YYY  ",
+    " NNNN    L NN    NNNN    YYYYY ",
+    "     N     NNNNNN       YYYYYYY",
+    "    N N        LLLLL    YYYYYYY",
+    "  NNLL N  NNNN   LL     YYYYYYY",
+    " N LL N NN    NN  L      YYYYY ",
+    "N LL N          N L       YYY  ",
+    "N LL N           N             ",
+    "N LL N                         ",
+    " N LL N                        ",
+    " N  L N                        ",
+    "  N    N                       ",
+    "   N                           ",
+    "    N                          "
+  ]
+}

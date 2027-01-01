@@ -1,0 +1,26 @@
+{
+  "code": "GJM",
+  "label": "Airhub Airlines",
+  "palette": {
+    "W": "#e8e8e8",
+    "G": "#d09448"
+  },
+  "rows": [
+    "     W     W         W       ",
+    "           W         W       ",
+    " WW  W W W WWW  W  W WWW     ",
+    "   W W WW  W  W W  W W  W    ",
+    " WWW W W   W  W W  W W  W    ",
+    "W  W W W   W  W W  W W  W    ",
+    " WWW W W   W  W  WWW WWW     ",
+    "                             ",
+    "                             ",
+    "     G     G G               ",
+    "           G                 ",
+    " GG  G G G G G GGG   GG   GGG",
+    "   G G GG  G G G  G G  G G   ",
+    " GGG G G   G G G  G GGGG  GG ",
+    "G  G G G   G G G  G G       G",
+    " GGG G G   G G G  G  GGG GGG "
+  ]
+}

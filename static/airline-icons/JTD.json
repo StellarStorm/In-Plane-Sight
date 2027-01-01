@@ -1,0 +1,40 @@
+{
+  "code": "JTD",
+  "label": "Jettime",
+  "palette": {
+    "G": "#b0b0b4",
+    "B": "#2470d8",
+    "O": "#ffa010",
+    "o": "#a86408"
+  },
+  "rows": [
+    " GGG            GGG             ",
+    " GGG            GGG             ",
+    " GGG            GGG             ",
+    " GGG  GGGGGG  GGGGGGG           ",
+    " GGG GGGGGGGG GGGGGGG           ",
+    " GGG GGG  GGG   GGG             ",
+    " GGG GGG  GGG   GGG             ",
+    " GGG GGGGGGGG   GGG             ",
+    " GGG GGGGGGGG   GGG             ",
+    " GGG GGG        GGG             ",
+    " GGG GGGGGGGG   GGGGG           ",
+    " GGG  GGGGGG     GGGG           ",
+    "GGGG                            ",
+    "GGG      OOOOOooo               ",
+    "GG      OOOOOOOOOOOOOooo        ",
+    "        OOOOOOOOOOOOOOOOOOOOOOO ",
+    "  BBB   OOOOOOOOOOOOOooo        ",
+    "  BBB    OOOOOooo               ",
+    "  BBB                           ",
+    "BBBBBBB BBB BBBBBBBBB    BBBBBB ",
+    "BBBBBBB BBB BBBBBBBBBBB BBBBBBBB",
+    "  BBB   BBB BBBBBBBBBBB BBB  BBB",
+    "  BBB   BBB BBB BBB BBB BBB  BBB",
+    "  BBB   BBB BBB BBB BBB BBBBBBBB",
+    "  BBB   BBB BBB BBB BBB BBBBBBBB",
+    "  BBB   BBB BBB BBB BBB BBB     ",
+    "  BBBBB BBB BBB BBB BBB BBBBBBBB",
+    "   BBBB BBB BBB BBB BBB  BBBBBB "
+  ]
+}

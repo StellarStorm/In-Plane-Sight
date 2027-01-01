@@ -1,0 +1,41 @@
+{
+  "code": "EZZ",
+  "label": "ETF Airways",
+  "palette": {
+    "R": "#f42c2c",
+    "D": "#a01414"
+  },
+  "rows": [
+    "                 D  ",
+    "               RDD  ",
+    "              RRDD  ",
+    "             RRRD   ",
+    "            RRRRD   ",
+    "           RRRRRD   ",
+    "          RRRRRRD   ",
+    "         RRRRRRDD   ",
+    "         RRRRRRD    ",
+    "         DRRRRRDDD  ",
+    "        RDRRRRRDDD  ",
+    "        RDRRRRRDD   ",
+    "        RDRRRRRDD   ",
+    "  R     RDDRRRRDD   ",
+    " RRRR   RDDRRRRDD   ",
+    "RRRRRRRRRDDRRRRD    ",
+    " RRRRRRRRDDRRRDD    ",
+    "   RRRRRRDDDRRDD    ",
+    "    RRRRRRDDRRDD    ",
+    "    RRRRRRRDRRD     ",
+    "    RRRRRRRRRRD     ",
+    "     RRRRRRRRDD     ",
+    "     RRRRRRRRR      ",
+    "     RRRRRRRRR      ",
+    "      RRRRRRRR      ",
+    "      RRRRRRRRR     ",
+    "       RRRRRRRRDDDDD",
+    "         RRRRRRRDDDD",
+    "           RRRRRDDD ",
+    "             RRRDD  ",
+    "                R   "
+  ]
+}

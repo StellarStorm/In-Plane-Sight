@@ -1,0 +1,41 @@
+{
+  "code": "BBG",
+  "label": "Bluebird Airways",
+  "palette": {
+    "B": "#2468e0"
+  },
+  "rows": [
+    "                BBBB        ",
+    "               BBBBBB       ",
+    "       BBBBBB      BBB      ",
+    "     BBBBBBBBB      BB      ",
+    "    BBBBBBBBBBB     BB      ",
+    "    BBBB    BBB     BB      ",
+    "   BBB       BBB    BB      ",
+    "  BBB        BBB    BB      ",
+    "  BBB        BBB   BBBBBB   ",
+    " BBB         BBB     BBBBBB ",
+    " BBB         BBB        BBB ",
+    "BBB          BBB         BBB",
+    "BBB         BBBB          BB",
+    "BBB         BBBBBBB       BB",
+    "BBB         BBBBBBBB     BB ",
+    "BBB                BB    BB ",
+    "BBB                BBB  B   ",
+    "BBB                 BB      ",
+    "BBB                 BB      ",
+    "BBB                BBB      ",
+    " BBB               BBB      ",
+    " BBB              BBB       ",
+    " BBBB            BBB        ",
+    "  BBBB        BBBBB         ",
+    "  BBBB    BBBBBB            ",
+    "   BBBB                     ",
+    "    BBBB                    ",
+    "     BBBBB                  ",
+    "      BBBBBB                ",
+    "       BBBBBBBB             ",
+    "         BBBBBBBBBBB        ",
+    "           BBBBB            "
+  ]
+}

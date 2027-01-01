@@ -1,0 +1,35 @@
+{
+  "code": "RGN",
+  "label": "Cygnus Air",
+  "palette": {
+    "N": "#3c80b8",
+    "L": "#84ccf4"
+  },
+  "rows": [
+    "                      N         ",
+    "                     NN         ",
+    "                    NN          ",
+    "                   NN          L",
+    "                  NN          LL",
+    "                 NN          LL ",
+    "                NN          LL  ",
+    "      NNNNNN   NN     LLL  LL   ",
+    "   NNNNNNNNNNNNN    LLLLLLLL    ",
+    " NNNNNNNNNNNNNNN   LL  LLLLL    ",
+    "NNNNN   NNNNNNNN        LLLL    ",
+    "         NNNNNNNN       LLLLL   ",
+    "          NNNNNNN      LL  LL   ",
+    "          NNNNNNNN      L   L   ",
+    "         NNNNNNNNN          LL  ",
+    "        NNN  NNNNNN         LL  ",
+    "       NNNN   NNNNN         L   ",
+    "         NN    NNNN             ",
+    "                NNN             ",
+    "                NNN             ",
+    "                NNN             ",
+    "                 NN             ",
+    "                 NN             ",
+    "                 N              ",
+    "                 N              "
+  ]
+}

@@ -377,7 +377,9 @@
 
   function showTracked(tracked) {
     const aircraft = Object.assign({ icao: '' }, tracked.aircraft, {
-      callsign: tracked.callsign,
+      // An aircraft tracked by tail number may broadcast another callsign,
+      // which is the one that identifies its airline.
+      callsign: tracked.aircraft?.callsign || tracked.callsign,
       distance_nm: tracked.distance_nm,
       progress: tracked.progress
     });
