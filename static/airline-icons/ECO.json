@@ -1,0 +1,42 @@
+{
+  "code": "ECO",
+  "label": "EcoJet",
+  "palette": {
+    "B": "#00a4ee",
+    "M": "#4cc4f6",
+    "P": "#96e0fc"
+  },
+  "rows": [
+    "  B                             ",
+    "  BBB                           ",
+    "  BBBBB                         ",
+    "  BBMBBBB                       ",
+    "  BBMMMBBBB                     ",
+    "P BBMMMMMBBB                    ",
+    "PP BBMMMMMMB    BBBBBB          ",
+    "PP BBMMMMMMM  BBBBBBBBB         ",
+    " PP BBMMMMMM BBBBBBBBBBB        ",
+    " PP BBBMMMMMBBBBBBBBBBMMMM      ",
+    "P PP BBBMMMMBBBBBBBB      MMM   ",
+    "PP PP BBBMMMBBBBBBB          MMM",
+    " PP PPP BBBBBBBBBB              ",
+    " PPP PPPP  BBBBBBM              ",
+    "  PPP      BBBBBMM              ",
+    "   PPPPPP  BBBBMMM              ",
+    "     PPP   BBBMMMM              ",
+    "           BBBMMM               ",
+    "           BBMMMM               ",
+    "           BBMMM                ",
+    "           BMMMM                ",
+    "           BMMM                 ",
+    "          PPMM                  ",
+    "         PPPMM                  ",
+    "         PPPM                   ",
+    "        PPPP                    ",
+    "        PPPP                    ",
+    "       PPPP                     ",
+    "       PPP                      ",
+    "       PP                       ",
+    "       P                        "
+  ]
+}

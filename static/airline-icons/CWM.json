@@ -1,0 +1,43 @@
+{
+  "code": "CWM",
+  "label": "Air Marshall Islands",
+  "palette": {
+    "B": "#4038b0",
+    "O": "#ff8030",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "BBBBBBBBBB                     ",
+    "BBBBBBBBBBB                    ",
+    "BBBBBBBBBBB                    ",
+    "BBBBBBBBBBBB                   ",
+    "BBBBBBBBBBBBB                  ",
+    "BBBBBBBWBBBBB                  ",
+    "BBBBBWBWBWBBBB                 ",
+    "BBBWBWBWBWBWBBB                ",
+    "BBBBWBWWWBWBBBBB               ",
+    "BBWWBWWWWWBWWBBB               ",
+    "BBBBWWWWWWWBBBBBB              ",
+    "BWWWWWWWWWWWWWBBBB             ",
+    "BBBBWWWWWWWBBBBBBB             ",
+    "BBWWBWWWWWBWWBBBBBB            ",
+    "BBBBWBWWWBWBBBBBBBBB           ",
+    "BBBWBWBWBWBWBBBBBBBB           ",
+    "BBBBBWBWBWBBBBBBBBBBB          ",
+    "BBBBBBBWBBBBBBBBBBBBBB         ",
+    "BBBBBBBBBBBBBBBBBBBBBB         ",
+    "BBBBBBBBBBBBBBBBBBBBBBB        ",
+    "BBBBBBBBBBBBBBBBBBBBBBBB       ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBB      ",
+    "OOOOBBBBBBBBBBBBBBBBBBBBB      ",
+    "OOOOOOOOBBBBBBBBBBBBBBBBBB     ",
+    "OOOOOOOOOOOOBBBBBBBBBBBBBBB    ",
+    "OOOOOOOOOOOOOOOOOBBBBBBBBBB    ",
+    "WWWWWOOOOOOOOOOOOOOOOBBBBBBB   ",
+    "WWWWWWWWWWWOOOOOOOOOOOOOOBBBB  ",
+    "WWWWWWWWWWWWWWWWWOOOOOOOOOOOO  ",
+    "WWWWWWWWWWWWWWWWWWWWWWOOOOOOOO ",
+    "BBBBBBBBBBWWWWWWWWWWWWWWWWWWOOO",
+    "BBBBBBBBBBBBBBBBBBBBWWWWWWWWWWW"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "code": "ROR",
+  "label": "Roraima Airways",
+  "palette": {
+    "G": "#e0b020"
+  },
+  "rows": [
+    "           GGGGG                ",
+    "        GGGG G GGGG             ",
+    "      GGGG  GGG  GGGG           ",
+    "     GGGG  GGGGG  GGGG          ",
+    "    GGGG  GGG GGG  GGGG         ",
+    "   GGGG  GGG   GGG GGGG         ",
+    "  GGGGG GGG     GGG GGGG        ",
+    "  GGGGG GGGG   GGGG GGGG        ",
+    " GGGGG   GGGG GGGG  GGGGG       ",
+    " GGGGG    GGGGGGG   GGGGG       ",
+    " GGGGG   GGGGGGGGG  GGGGGGG     ",
+    "GGGGG   GGGGG GGGGG  GGGGGGGG   ",
+    "GGGGG  GGGG     GGGG   GGGGGGGG ",
+    "GGGGG GGGG       GGGG    GGGGGGG",
+    "GGGGG GGG         GGG      GGGGG",
+    "GGGGG GGG         GGG        GGG",
+    "GGGGG GGG         GGG          G",
+    "                                ",
+    "                                ",
+    "                                ",
+    "  GGG GGG GGG  G  G G   G  G    ",
+    "  G G G G G G G G G GG GG G G   ",
+    "  GG  G G GG  GGG G G G G GGG   ",
+    "  G G G G G G G G G G   G G G   ",
+    "  G G GGG G G G G G G   G G G   "
+  ]
+}

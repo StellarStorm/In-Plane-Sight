@@ -1,0 +1,37 @@
+{
+  "code": "CDA",
+  "label": "Aerocardal",
+  "palette": {
+    "R": "#e03a40",
+    "H": "#ff2830",
+    "B": "#1c88cc",
+    "S": "#4878c0"
+  },
+  "rows": [
+    "                               B",
+    "                               B",
+    "                            H BB",
+    "                            H B ",
+    "                           HHBB ",
+    " RR  RRRR RRR   RR        HHBBB ",
+    "R  R R    R  R R  R      HHBBBB ",
+    "R  R R    R  R R  R     HHBBBB  ",
+    "R  R RRR  RRR  R  R    HHBBBBB  ",
+    "RRRR R    R R  R  R   HHBBBBBB  ",
+    "R  R R    R  R R  R  HHBBBBBB   ",
+    "R  R RRRR R  R  RR  HHBBBBBBB   ",
+    "                                ",
+    "                                ",
+    "  RRR  RR  RRR  RRR   RR  R     ",
+    " R    R  R R  R R  R R  R R     ",
+    " R    R  R R  R R  R R  R R     ",
+    " R    R  R RRR  R  R R  R R     ",
+    " R    RRRR R R  R  R RRRR R     ",
+    " R    R  R R  R R  R R  R R     ",
+    "  RRR R  R R  R RRR  R  R RRRR  ",
+    "                                ",
+    "                                ",
+    "  SSSSS                  SSSSSS ",
+    "       SSSSSSSSSSSSSSSSSS       "
+  ]
+}

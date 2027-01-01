@@ -1,0 +1,29 @@
+{
+  "code": "WEW",
+  "label": "Rise Air",
+  "palette": {
+    "B": "#58b8ee",
+    "G": "#96969c"
+  },
+  "rows": [
+    "            BBBBBBB             ",
+    "BB       BBBBBBBBBBB            ",
+    "  BBBBBBBBB        BB           ",
+    "                    BB          ",
+    "  GGGGGGGGG GGGGGG  BB     BB   ",
+    "                    BB    BBBBBB",
+    "   GGGGGGGGG GGGGGG BB  BBBBBB  ",
+    "                    BBBBBBBB    ",
+    "    GGGGGGGG GGGGGG BBBBBB      ",
+    "                   BB BBB       ",
+    "     GGGGGGG BBBBB    BB        ",
+    "                BB   BB         ",
+    "               BB   BB          ",
+    "             BBB   BB           ",
+    "          BBBB   BBB            ",
+    "     BBBBBB    BBB              ",
+    "            BBBB                ",
+    "BBB     BBBBB                   ",
+    "  BBBBBBBB                      "
+  ]
+}

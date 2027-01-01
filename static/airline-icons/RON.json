@@ -1,0 +1,39 @@
+{
+  "code": "RON",
+  "label": "Nauru Airlines",
+  "palette": {
+    "B": "#3048b0",
+    "Y": "#ffc828",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                       BBBBBBBBB",
+    "                       BBBBBBBBB",
+    "                      BBBBBBBBB ",
+    "                     BBBBBBBBBB ",
+    "                    BBBBBBBBBBB ",
+    "                   BBBBBBBBBBB  ",
+    "                  BBBBBBBBBBBB  ",
+    "                 YYYYYYYYYYYYY  ",
+    "                 YYYYYYYYYYYY   ",
+    "                YYYYYYYYYYYYY   ",
+    "               BBBBBBBBBBBBBB   ",
+    "              BBBBBWBBBBBBBB    ",
+    "             BBBWBBWBBWBBBBB    ",
+    "            BBBBBWBWBWBBBBBB    ",
+    "           BBBWBBWWWWWBBWBBB    ",
+    "           BBBBWWWWWWWWWBBB     ",
+    "          BBBBBBWWWWWWWBBBB     ",
+    "         BBBBWWWWWWWWWWWWWB     ",
+    "        BBBBBBBBWWWWWWWBBB      ",
+    "       BBBBBBBBWWWWWWWWWBB      ",
+    "      BBBBBBBBWBBWWWWWBBWB      ",
+    "     BBBBBBBBBBBBWBWBWBBB       ",
+    "     BBBBBBBBBBBWBBWBBWBB       ",
+    "    BBBBBBBBBBBBBBBWBBBBB       ",
+    "   BBBBBBBBBBBBBBBBBBBBB        ",
+    "  BBBBBBBBBBBBBBBBBBBBBB        ",
+    " BBBBBBBBBBBBBBBBBBBBBBB        ",
+    "BBBBBBBBBBBBBBBBBBBBBBBB        "
+  ]
+}

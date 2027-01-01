@@ -1,0 +1,34 @@
+{
+  "code": "VTA",
+  "label": "Air Tahiti",
+  "palette": {
+    "R": "#f01038"
+  },
+  "rows": [
+    "          RRRRRRR               ",
+    "         RRRRRRRRR    RRRRRRRRRR",
+    "            RRRRRR    R     RRRR",
+    "              RRRR   R      RRR ",
+    "              RRRR  RR      RRR ",
+    "      RRRRR   RRR   RR  R   RRR ",
+    "     RRRRRRR  RRR  RR  RR  RRR  ",
+    "    RRR  RRR RRR  RRR  RR  RRR  ",
+    "   RRRR   RR RRR  RR   RRRRRR   ",
+    "   RRR    R RRR   RR   RRRRRR   ",
+    "  RRRR    R RRR  RRR            ",
+    "  RRR       RR   RRR            ",
+    " RRRR      RRR   RRRRRR         ",
+    " RRRRR     RRR  RRRRRRRRRRRR    ",
+    "RRRRRRRRRRRRR   RRRRRRRRRRR     ",
+    "RRRRRRRRRRRR    RRRRRRRRRR      ",
+    " RRRRRRRRRR                     ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "  R  R RR    RRR  R  R R R RRR R",
+    " R R R R R    R  R R R R R  R  R",
+    " RRR R RR     R  RRR RRR R  R  R",
+    " R R R R R    R  R R R R R  R  R",
+    " R R R R R    R  R R R R R  R  R"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "code": "DAP",
+  "label": "Aerovías DAP",
+  "palette": {
+    "W": "#ffffff",
+    "Y": "#ffb400",
+    "O": "#ff7a00",
+    "R": "#ff3810",
+    "P": "#d84a78",
+    "B": "#1468d0"
+  },
+  "rows": [
+    "                        WWWWWWWW",
+    "                       WWWWWWWW ",
+    "                     WWWWWWWWWW ",
+    "                    WWWWWWWWWW  ",
+    "YYYYYY            WWWWWWWWWWWW  ",
+    " YYYYYYY         WWWWWWWWWWWW   ",
+    "  OOOOOOO      WWWWWWWWWWWWWW   ",
+    "  OOOOOOOOO   WWWWWWWWWWWWWW    ",
+    "   RRRRRRRRRWWWWWWWWWWWWWWW     ",
+    "    RRRRRRRWWWWWWWWWWWWWWWW     ",
+    "    PPPPPWWWWWWWWWWWWWWWWW      ",
+    "     BBBWWWWWWWWWWWWWWWWWW      ",
+    "                   WWWWWW       ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "             WWW      W    WWWW ",
+    "             W  W    W W   W   W",
+    "             W   W   W W   W   W",
+    "             W   W  W   W  WWWW ",
+    "             W   W  WWWWW  W    ",
+    "             W  W   W   W  W    ",
+    "             WWW    W   W  W    "
+  ]
+}

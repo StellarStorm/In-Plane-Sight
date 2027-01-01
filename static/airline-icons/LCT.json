@@ -1,0 +1,29 @@
+{
+  "code": "LCT",
+  "label": "TAR Aerolíneas",
+  "palette": {
+    "T": "#9aa3a3",
+    "R": "#ff2c12",
+    "D": "#8c1408"
+  },
+  "rows": [
+    "                               R",
+    "                              RR",
+    "                             RR ",
+    "TTTTTTT TTTT   TTTTT        RRR ",
+    "TTTTTTT TTTT   TTTTTT      RRRR ",
+    "   TT  TT TT   TT  TT     RRDR  ",
+    "  TT   TT TT  TT   TT     RDRR  ",
+    "  TT  TT  TT  TTTTTTT    RRDRR  ",
+    "  TT  TTTTTT  TTTTTT     RDRR   ",
+    " TT   TTTTTT TT  TT     RDRRR   ",
+    " TT  TT   TT TT  TT     RDRR    ",
+    " TT  TT   TT TT   TT    RDR     ",
+    "                        DR      ",
+    "                       RD       ",
+    "                       RR       ",
+    "                       R        ",
+    "                       R        ",
+    "                       R        "
+  ]
+}

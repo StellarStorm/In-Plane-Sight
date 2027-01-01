@@ -1,0 +1,35 @@
+{
+  "code": "SWN",
+  "label": "West Atlantic",
+  "palette": {
+    "N": "#3c50c0",
+    "R": "#e01450",
+    "Y": "#ffcc08"
+  },
+  "rows": [
+    "                         NNN ",
+    "                  NNNNNNNN   ",
+    "             NNNNNNNNNNNN    ",
+    "         NNNNNNNNNNNNNN      ",
+    "      NNNNNNNNNNNNNNN  RRRRRR",
+    "    NNNNNNNNNNNNNRRRRRRRRRR  ",
+    "  NNNNNNNNNNNRRRRRRRRRRRR    ",
+    "NNNNNNNNNRRRRRRRRRRRRRR      ",
+    "NNNNNNRRRRRRRRRRRRRRR  YYYYYY",
+    " NNNRRRRRRRRRRRRRYYYYYYYYYY  ",
+    "  RRRRRRRRRRRYYYYYYYYYYYY    ",
+    " RRRRRRRRYYYYYYYYYYYYYYY     ",
+    "  RRRRYYYYYYYYYYYYYYYY       ",
+    "   RYYYYYYYYYYYYYYYYY        ",
+    "   YYYYYYYYYYYYYYYYY         ",
+    "   YYYYYYYYYYYYYYYY          ",
+    "    YYYYYYYYYYYYYYY          ",
+    "      YYYYYYYYYYYY           ",
+    "       YYYYYYYYYYY           ",
+    "         YYYYYYYYY           ",
+    "           YYYYYYY           ",
+    "             YYYYYY          ",
+    "               YYYY          ",
+    "                  YY         "
+  ]
+}

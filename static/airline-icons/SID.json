@@ -1,0 +1,40 @@
+{
+  "code": "SID",
+  "label": "Sideral Linhas Aéreas",
+  "palette": {
+    "B": "#5c6ae0"
+  },
+  "rows": [
+    "            B                  ",
+    "            BB                 ",
+    "             BB                ",
+    "       B      BB B             ",
+    "       BBB    BB  B B          ",
+    "        BBBB   BB B  B B       ",
+    "        BBBBBB BB  B B  B      ",
+    "         BBBBB BBB B  B B      ",
+    "         BBBBB  BB BB B B      ",
+    "         BBBBBB BB  B B BB     ",
+    "          BBBBB BB  B B BB     ",
+    "          BBBB  BBBBB B BB     ",
+    "          BBBB  BBBBB B B  B   ",
+    "    BBBBB  BBB BBBBBBBBBB B    ",
+    "BBBBB BBBBB B  BBBBBBBBBB B    ",
+    "  BBBBBBBBB   BBBBBBBBBBBBB    ",
+    "    BBBBBBBB BBBBBBBBBBBBBB    ",
+    "    BBBBBBBBBBBBBBBBBBBBBB     ",
+    "    BBBBBBBBBBBBBBBBBBBBBB     ",
+    "     BBBBBBBBBBBBBBBBBBBB      ",
+    "    BBBBBBBBBBBBBBBBBBBB   BB  ",
+    "    BBBBBBBBBBBBBBBBBBB   BBB  ",
+    "    BBBBBBBBBBBBBBBBBB    BBB  ",
+    "    BBBBBBBBBBBBBBBBBB     BB  ",
+    "    BB BBBB BBBBBBBBBBB     B  ",
+    "    BB  BBB  BBBBBBBBBBB     B ",
+    "    BBBB      BBB BBBBBBB     B",
+    "    BBB       BBB BB BBBB     B",
+    "   BBB       BBBB BB BBBBB    B",
+    "  BBBB      BBBB   B BBBBB   B ",
+    " BBBB      BBBB  B B BBBBBBBB  "
+  ]
+}

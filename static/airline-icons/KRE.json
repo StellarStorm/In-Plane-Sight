@@ -1,0 +1,30 @@
+{
+  "code": "KRE",
+  "label": "Aerosucre",
+  "palette": {
+    "R": "#f01848",
+    "O": "#f05420"
+  },
+  "rows": [
+    " R                              ",
+    " RR                             ",
+    " RR                             ",
+    "  RR                            ",
+    "R RRR                           ",
+    "RR RRR                          ",
+    "RR  RRR                         ",
+    " RR  RRR                        ",
+    " RRR   RRR                      ",
+    "O RRR    RRR             OOOOO  ",
+    "O  RRRR               OOOOOOOOOO",
+    "OO   RRRR           OOOOO       ",
+    "OOO     RRRR      OOOO          ",
+    "OOOO            OOOOO           ",
+    "OOOOOO        OOOOO             ",
+    "OOOOOOOOOOOOOOOOOO              ",
+    " OOOOOOOOOOOOOOO                ",
+    "  OOOOOOOOOOOO                  ",
+    "   OOOOOOOOO                    ",
+    "     OOOOO                      "
+  ]
+}

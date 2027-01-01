@@ -1,0 +1,42 @@
+{
+  "code": "TTL",
+  "label": "Total Linhas Aéreas",
+  "palette": {
+    "R": "#ff4014",
+    "B": "#2c50f0"
+  },
+  "rows": [
+    "  RRRRRRRRRR       RRRRRRRRRR   ",
+    "      RRRRRRRRRRRRRRRRRRR       ",
+    "          RRRRRRRRRRR           ",
+    "   BBBBB      RRR      BBBBB    ",
+    "     BBBBBBBB     BBBBBBBB      ",
+    "        BBBBBBBBBBBBBBB         ",
+    "           BBBBBBBBB            ",
+    "            BBBBBBB             ",
+    "            BBBBBBB             ",
+    "            BBBBBBB             ",
+    "            BBBBBBB             ",
+    "             BBBBB              ",
+    "             BBBBB              ",
+    "             BBBBB              ",
+    "             BBBBB              ",
+    "             BBBBB              ",
+    "              BBB               ",
+    "              BBB               ",
+    "              BBB               ",
+    "              BBB               ",
+    "               B                ",
+    "               B                ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "BBBBBB  BBBB  BBBBBB  RR    BB  ",
+    "BBBBBB BBBBBB BBBBBB BBRR   BB  ",
+    "  BB   BB  BB   BB   BBRR   BB  ",
+    "  BB   BB  BB   BB  BB  RR  BB  ",
+    "  BB   BB  BB   BB  BB  RR  BB  ",
+    "  BB   BBBBBB   BB BB    RR BBBB",
+    "  BB    BBBB    BB BB    RR BBBB"
+  ]
+}

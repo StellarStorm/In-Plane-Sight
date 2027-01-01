@@ -1,0 +1,38 @@
+{
+  "code": "WSG",
+  "label": "Wasaya Airways",
+  "palette": {
+    "R": "#e83830",
+    "Y": "#fff030",
+    "W": "#e8e8e8"
+  },
+  "rows": [
+    "    R R   R                     ",
+    "   RR R   R                     ",
+    "R R R  RR RRR                   ",
+    "   RR   R   R                   ",
+    "    R   R  R     R    R         ",
+    "                RYR  RYR        ",
+    "             R  RYR  RYR  R     ",
+    "             RR RYYRRYYR RR     ",
+    "             RYRYYYRRYYYRYR     ",
+    "         R   RYYYYYYYYYYYYR   R ",
+    "         RRRRYYYYYYYYYYYYYYRRRR ",
+    "          RYYYYYYYYYYYYYYYYYYR  ",
+    "           RYYYYYYRRRRYYYYYYR   ",
+    "           RYYYYYRRRRRRYYYYYR   ",
+    "         RRYYYYYRRRRRRRRYYYYYRR ",
+    "        RYYYYYYYRRRRRRRRYYYYYYYR",
+    "        RRRRRRRRRRRRRRRRRRRRRRRR",
+    "                                ",
+    " W   W                          ",
+    " W   W                          ",
+    " W   W  WWW  WW  WWW W  W  WWW  ",
+    " W W W W  W W   W  W W  W W  W  ",
+    " W W W W  W  W  W  W W  W W  W  ",
+    " WW WW W  W   W W  W W  W W  W  ",
+    " W   W  WWW WW   WWW  WWW  WWW  ",
+    "                        W       ",
+    "                     WWW        "
+  ]
+}

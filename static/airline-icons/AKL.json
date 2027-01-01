@@ -1,0 +1,39 @@
+{
+  "code": "AKL",
+  "label": "Air Kiribati",
+  "palette": {
+    "R": "#f04424",
+    "O": "#ffc814",
+    "Y": "#fff030",
+    "D": "#d81c30",
+    "K": "#4c4c5a",
+    "k": "#787882",
+    "B": "#1c60c8",
+    "W": "#ffffff"
+  },
+  "rows": [
+    " kk                           ",
+    "  kkk                         ",
+    "   kkk                        ",
+    "   kkkKRRRR                   ",
+    "    KKKRRORRR                 ",
+    "  RRRKKKOOOOORR               ",
+    "  RRRKKKYYYYYOR               ",
+    " RRROOKKKYYYYYOR      DDDD    ",
+    " RROOOKKKDDWYYYO     DDDDDD   ",
+    "RRROOKKKKDDYYYYYR   DD    DD  ",
+    "RRKKKKKKDDDKKYYYR  DD OOOOODD ",
+    "RRKKOYYYYYYKKKKYO DD OO   OOD ",
+    "RRROOYYYYYYYYKKKRDD OO  BBB OD",
+    "RRROOYYYYYYYYYKKKD O  BBBBBBBB",
+    " RROOOYYYYYYYYYOkkO BBB       ",
+    " RRROOOYYYYYYYOR O BB         ",
+    "  RRROOOYYYYYOR  OBBB         ",
+    "  RRRROOOOOOORR  BBB          ",
+    "    RRRRRORRR   BBB           ",
+    "  B   RRRRR   BBBB            ",
+    "   BB      BBBBB              ",
+    "    BBBBBBBBBBB               ",
+    "      BBBBBB                  "
+  ]
+}

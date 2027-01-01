@@ -1,0 +1,38 @@
+{
+  "code": "CLG",
+  "label": "Chalair Aviation",
+  "palette": {
+    "B": "#2080e0",
+    "R": "#ff2838",
+    "W": "#f0f0f0"
+  },
+  "rows": [
+    "               BBB  R           ",
+    "            BBBBBB  R           ",
+    "         BBBBBB     R           ",
+    "      BBBBBB       RRW          ",
+    "             R     RRW     R    ",
+    "            B R    RRW    R     ",
+    "         BBBB  RW RRRWW WR      ",
+    "      BBBBBB   RR RRRWW RR      ",
+    "   BBBBBB        RRRRWWR        ",
+    "               WWWRRRWWWWW      ",
+    "            WWWWWWWRRWWWWWWWW   ",
+    "      BB RRRRRRRRRRRRRRRRRRRRRRR",
+    "   BBBBB    RRRRRRRRRRRRRRRRR   ",
+    "BBBBBB         RRRRRRWRRRR      ",
+    "         BBB     RRRRWWR        ",
+    "      BBBBBB   RR RRRWW RW      ",
+    "   BBBBBB      RR RRRWW RR      ",
+    "BBBBBB        R    RRW    R     ",
+    "         BBB R     RRW     R    ",
+    "      BBBBBB       RRW          ",
+    "   BBBBBB      BBB  R           ",
+    "            BBBBBB  R           ",
+    "         BBBBBB     R           ",
+    "      BBBBBB                    ",
+    "               BBB              ",
+    "            BBBBBB              ",
+    "         BBBBBB                 "
+  ]
+}

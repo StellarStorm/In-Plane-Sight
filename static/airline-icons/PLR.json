@@ -1,0 +1,37 @@
+{
+  "code": "PLR",
+  "label": "Northwestern Air",
+  "palette": {
+    "W": "#e8e8e8",
+    "R": "#ff2850"
+  },
+  "rows": [
+    "    W   W            W  W       ",
+    "    WW  W            W  W       ",
+    "    WW  W            W  W       ",
+    "    W W W  WW  W WW WWW WWW     ",
+    "    W W W W  W WW    W  W  W    ",
+    "    W  WW W  W W     W  W  W    ",
+    "    W  WW W  W W     W  W  W    ",
+    "    W   W  WW  W     WW W  W    ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                W               ",
+    "                W               ",
+    "W   W  WW   WW WWW  WW  W W WWW ",
+    "W   W W  W W    W  W  W WW  W  W",
+    "W W W WWWW  W   W  WWWW W   W  W",
+    "W W W W      W  W  W    W   W  W",
+    " W W   WWW WW   WW  WWW W   W  W",
+    "                                ",
+    "                                ",
+    "         RRRRRRRRRRRRRRRRRRRRRRR",
+    "          RRR                   ",
+    "            RRR                 ",
+    "              RRR               ",
+    "                RRR             ",
+    "                  RRR           ",
+    "RRRRRRRRRRRRRRRRRRRRRR          "
+  ]
+}

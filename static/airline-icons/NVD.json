@@ -1,0 +1,34 @@
+{
+  "code": "NVD",
+  "label": "Avion Express",
+  "palette": {
+    "B": "#0c5ccc",
+    "C": "#00acf0"
+  },
+  "rows": [
+    "             BBBBBBB          ",
+    "           BBBBBBBBBBB        ",
+    "         BBBBBBBBBBBBBBB      ",
+    "        BBBBBBBBBB     BB     ",
+    "       BBBBBBBBB              ",
+    "       BBBBBBBBB              ",
+    "   C  BBBBBBBBBB              ",
+    "  C   BBBBBBBBB               ",
+    " CC  BBBBBBBBBBB              ",
+    " CC  BBBBBBBBBBB              ",
+    "CCC  BBBBBBBBBBBB            C",
+    "CCC  BBBBBBBBBBBBBB        CC ",
+    "CCCC  BBBBBBBBBBBBBB    CCC   ",
+    "CCCCC               CCCCCC    ",
+    " CCCCCCCC      CCCCCCCCC      ",
+    "  CCCCCCCCCCCCCCCCCCCC   BBB  ",
+    "    CCCCCCCCCCCCCCC   BBBBB   ",
+    "       CCCCCCCC    BBBBBBBB   ",
+    "                BBBBBBBBBB    ",
+    "        BBBBBBBBBBBBBBBBBB    ",
+    "         BBBBBBBBBBBBBBBB     ",
+    "          BBBBBBBBBBBBB       ",
+    "            BBBBBBBBBB        ",
+    "                BB            "
+  ]
+}

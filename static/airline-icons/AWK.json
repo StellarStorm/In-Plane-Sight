@@ -1,0 +1,39 @@
+{
+  "code": "AWK",
+  "label": "Airwork",
+  "palette": {
+    "B": "#4468e8"
+  },
+  "rows": [
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "             BBBBB             ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "              BBB              ",
+    "            BBBBBBB            ",
+    "            BBBBBBB            ",
+    "           BBBBBBBBB           ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "           BBBBBBBBB           ",
+    "            BBBBBBB            ",
+    "            BBBBBBB            ",
+    "              BBB              ",
+    "                               ",
+    "                               ",
+    "       B                    B  ",
+    "                            B  ",
+    "   BBB B B B B   B  BB  B B B B",
+    "  B  B B BB  B   B B  B BB  BB ",
+    "  B  B B B   B B B B  B B   B  ",
+    "  B  B B B   B B B B  B B   BB ",
+    "   BBB B B    B B   BB  B   B B"
+  ]
+}

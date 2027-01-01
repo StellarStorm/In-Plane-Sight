@@ -1,0 +1,41 @@
+{
+  "code": "GUM",
+  "label": "Gum Air",
+  "palette": {
+    "R": "#ff2414",
+    "O": "#ff8a00",
+    "Y": "#ffdc14"
+  },
+  "rows": [
+    "                           YY  ",
+    "                          YY   ",
+    "                        YYY    ",
+    "                       YYY     ",
+    "                    YYYYY      ",
+    "                 YYYYYY        ",
+    "                YYYYY          ",
+    "     RRRRRRRRR YYY   RRRRR     ",
+    "   RROOOOOOOO YYY OOOOOOOR     ",
+    "  ROOOOOO     YY OOOOOOOOR     ",
+    " ROOOR   YYYYYYY RRRRRROOOR    ",
+    " ROOR YYYYYYYYYY       ROOR    ",
+    " OO  YYY       Y       ROOR    ",
+    "   YYY  RRRRRRR  RRRRRROOOOR   ",
+    " YYY     ROOOOR  ROOOOOOOOOR   ",
+    "         ROOOOR  ROOOOOOOOOOR  ",
+    " ROOR     ROOOR RRRRRRRRROOOR  ",
+    " ROOOR     ROOR          ROOR  ",
+    " ROOOORRRRROOOR          ROOOR ",
+    "  ROOOOOOOOOORR          ROOOR ",
+    "   RROOOOOORR             ROOR ",
+    "     RRRRRR               RRRRR",
+    "                               ",
+    "                               ",
+    "                               ",
+    "RRRR R  R R   R   RRRR R RRR   ",
+    "R    R  R RR RR   R  R R R  R  ",
+    "R RR R  R R R R   RRRR R RRR   ",
+    "R  R R  R R   R   R  R R R R   ",
+    "RRRR RRRR R   R   R  R R R  R  "
+  ]
+}

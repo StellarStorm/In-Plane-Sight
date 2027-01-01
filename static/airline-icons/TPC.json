@@ -1,0 +1,41 @@
+{
+  "code": "TPC",
+  "label": "Air Calédonie",
+  "palette": {
+    "W": "#f0f0f0"
+  },
+  "rows": [
+    "            W            ",
+    "            W            ",
+    "            W            ",
+    "            W            ",
+    "            W            ",
+    "            W            ",
+    "            W            ",
+    "         WWWWWWW         ",
+    "       WWWWWWWWWWW       ",
+    "     WW  WWWWWWW  WW     ",
+    "    WW   WWWWWWW   WW    ",
+    "   W    WWWWWWWWW    W   ",
+    "  WW    WWWWWWWWW    WW  ",
+    "  W       WWWWW       W  ",
+    " W      W   W   W      W ",
+    " W      WWWWWWWWW      W ",
+    "WW          W          WW",
+    "W       WWWWWWWWW       W",
+    "W           W           W",
+    "W       WWWWWWWWW       W",
+    "W       W  WWW  W       W",
+    "W         WWWWW         W",
+    "WW      WWWWWWWWW      WW",
+    " W     W   WWW   W     W ",
+    " W     WW WWWWW WW     W ",
+    "  W     WW     WW     W  ",
+    "  WW     WWWWWWW     WW  ",
+    "   W       WWW       W   ",
+    "    WW   WW   WW   WW    ",
+    "     WW  WWWWWWW  WW     ",
+    "       WWWWWWWWWWW       ",
+    "         WWWWWWW         "
+  ]
+}

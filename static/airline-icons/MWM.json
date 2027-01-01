@@ -1,0 +1,43 @@
+{
+  "code": "MWM",
+  "label": "Modern Logistics",
+  "palette": {
+    "R": "#e83c44",
+    "Y": "#ffd820",
+    "B": "#00a8f0",
+    "G": "#98cc48"
+  },
+  "rows": [
+    "RRRR      RRRR   YYYYYYYYYYYYYY",
+    "RRRRR    RRRRR   YYYYYYYYYYYYYY",
+    "RRRRR    RRRRR             YYYY",
+    "RRRRR    RRRRR           YYYYYY",
+    "RR RRR  RRR RR        YYYYYYYY ",
+    "RR RRR  RRR RR     YYYYYYYY    ",
+    "RR  RR  RR  RR   YYYYYYY       ",
+    "RR  RRRRRR  RR   YYYYYYY       ",
+    "RR  RRRRRR  RR     YYYYYYYY    ",
+    "RR   RRRR   RR        YYYYYYYY ",
+    "RR   RRRR   RR           YYYYYY",
+    "RR   RRRR   RR             YYYY",
+    "RR    RR    RR   YYYYYYYYYYYYYY",
+    "RR    RR    RR   YYYYYYYYYYYYYY",
+    "                               ",
+    "                               ",
+    "                               ",
+    "BBBBBBBBBBBBBB   GG    GG    GG",
+    "BBBBBBBBBBBBBB   GG    GG    GG",
+    "BBBB             GG   GGGG   GG",
+    "BBBBBB           GG   GGGG   GG",
+    " BBBBBBBB        GG   GGGG   GG",
+    "    BBBBBBBB     GG  GGGGGG  GG",
+    "       BBBBBBB   GG  GGGGGG  GG",
+    "       BBBBBBB   GG  GG  GG  GG",
+    "    BBBBBBBB     GG GGG  GGG GG",
+    " BBBBBBBB        GG GGG  GGG GG",
+    "BBBBBB           GGGGG    GGGGG",
+    "BBBB             GGGGG    GGGGG",
+    "BBBBBBBBBBBBBB   GGGGG    GGGGG",
+    "BBBBBBBBBBBBBB   GGGG      GGGG"
+  ]
+}

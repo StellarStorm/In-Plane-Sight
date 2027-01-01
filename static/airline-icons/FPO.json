@@ -1,0 +1,28 @@
+{
+  "code": "FPO",
+  "label": "ASL Airlines France / ASL Airlines",
+  "palette": {
+    "B": "#1464c8",
+    "L": "#80ccf4"
+  },
+  "rows": [
+    "           BBBB    BBBBBBB BBB  ",
+    "          BBBBB   BBBBBBBB BBB  ",
+    "          BBBBB  BBB       BBB  ",
+    "         BB BBB  BBB       BBB  ",
+    "        BBB BBB  BBBBBBB  BBB   ",
+    "        BB  BBB   BBBBBBB BBB   ",
+    "        BBBBBBB       BBB BBB   ",
+    "       BBBBBBBB       BBB BBB   ",
+    "       BBB  BBB BBB  BBBB BBB   ",
+    "      BBB   BBB BBBBBBBB BBBBBBB",
+    "      BBB   BBB  BBBBBB  BBBBBBB",
+    "                                ",
+    "             LLLLLLLL           ",
+    "        LLLLLLLLLLLL            ",
+    "     LLLLLLLLLLLLLL             ",
+    "   LLLLLL  LLLLLLLL             ",
+    " LLLL         LLLL              ",
+    "LL              LL              "
+  ]
+}

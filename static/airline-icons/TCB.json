@@ -1,0 +1,33 @@
+{
+  "code": "TCB",
+  "label": "TAC Colombia",
+  "palette": {
+    "N": "#2c4cb0",
+    "R": "#d02038",
+    "Y": "#ffd010",
+    "C": "#40b4e8",
+    "T": "#ec1c28"
+  },
+  "rows": [
+    "  NNNNNN NNN CCC          RRRYC ",
+    "YYN        NCCCCCC       RRRYYC ",
+    "RRYYYY     CCNNNNCC      RRRYC  ",
+    "C   RYYY  CC   NNNCCN   RRRRYC  ",
+    "CC    RRYYCC     NNCCNNRRRRY    ",
+    " CCC    CCCYYYY    NCCRRRRR     ",
+    "   CCCCCCC RRYYYYYYYYRRRRR      ",
+    "     CC        RRRRRY           ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "TTTTTTTTTTT    TTTTT    TTTTTTTT",
+    "TTTTTTTTTTT   TTTTTTT  TTTTTTTTT",
+    "     TTT     TTT  TTT TTT       ",
+    "     TTT     TT   TTT TT        ",
+    "    TTT     TTT   TTT TT        ",
+    "    TTT     TTTTTTTTT TTT       ",
+    "   TTT     TTTTTTTTTT TTTTTTTTT ",
+    "   TTT     TTT    TTT  TTTTTTT  "
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "code": "ANS",
+  "label": "Andes Líneas Aéreas",
+  "palette": {
+    "R": "#d83a3c",
+    "G": "#8c8c90"
+  },
+  "rows": [
+    "           R                    ",
+    "            RR                  ",
+    "            RRRR                ",
+    "            RRRRRR              ",
+    "             RRRRRRR            ",
+    "              RRRRRRR           ",
+    "               RRRRRR           ",
+    "                RRRRR           ",
+    "                  RRR           ",
+    "                 G RR           ",
+    "                GGGG            ",
+    "                GGG             ",
+    "                GG              ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "                 RR             ",
+    "                 RR             ",
+    " RRRR   RRR   RRRRR  RRRR   RRRR",
+    "RRRRRR RRRRR RRRRRR RRRRRR RRRRR",
+    "RR  RR RR RR RR  RR RR  RR RR   ",
+    "RR  RR RR RR RR  RR RRRRRR  RRR ",
+    "RR  RR RR RR RR  RR RR        RR",
+    "RRRRRR RR RR RRRRRR RRRRRR RRRRR",
+    " RRRRR RR RR  RRRRR  RRRR  RRRR "
+  ]
+}

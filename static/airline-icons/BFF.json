@@ -1,0 +1,28 @@
+{
+  "code": "BFF",
+  "label": "Air Nunavut",
+  "palette": {
+    "W": "#f4f4f4",
+    "K": "#50545f",
+    "B": "#1c96e4"
+  },
+  "rows": [
+    "  W W          BBB        W W  ",
+    " WW WK    BBB BBBB       KW WW ",
+    "WWW WKK   BBB BBBBB     KKW WWW",
+    "WWWWWKKKK BBB BBBBBBB KKKKWWWWW",
+    " WWWWWKKKKKKKKKKKKKKKKKKKWWWWW ",
+    "  WWWWWKKKKKWWW WWWKKKKKWWWWW  ",
+    "   WWWWWKKKKW WWW WKKKKWWWWW   ",
+    "     WWWWWKKWWW WWWKKWWWWW     ",
+    "       WWWWWKWWWWWKWWWWWBBB    ",
+    "         WWWWKKKKKWWWWBBBBBB   ",
+    "           WWKWKWKWW BBB  BB   ",
+    "           WWKWKWKWWBBBB       ",
+    "            WWKKKWW BBBBBB     ",
+    "             WWWWW BBBBBBBB    ",
+    "                  B  BBBBBB    ",
+    "                      BBBBBB   ",
+    "                       BBBB    "
+  ]
+}

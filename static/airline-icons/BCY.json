@@ -1,0 +1,34 @@
+{
+  "code": "BCY",
+  "label": "CityJet",
+  "palette": {
+    "W": "#ece6d8",
+    "T": "#b8926a",
+    "R": "#b01828"
+  },
+  "rows": [
+    "  WWWWW   WW  WWWWWWW  WW   WW  ",
+    " WWWWWWW  WW  WWWWWWW  WW   WW  ",
+    " WW   WW  WW    WW     WW   WW  ",
+    " WW       WW    WW      WW WW   ",
+    " WW       WW    WW      WWWWW   ",
+    "WW       WW    WW       WWW     ",
+    "WW       WW    WW       WW      ",
+    "WW   WW  WW    WW       WW      ",
+    "WWWWWWW  WW    WW       WW      ",
+    " WWWWW   WW    WW       WW      ",
+    "                                ",
+    "                                ",
+    "                                ",
+    "           RRRRR  TTTTTT  TTTTTT",
+    "           RRRRR  TTTTTT  TTTTTT",
+    "             RRR  TT        TT  ",
+    "            RRR  TT        TT   ",
+    "            RRR  TTTTT     TT   ",
+    "            RRT  TTTTT     TT   ",
+    "            RTT  TT        TT   ",
+    "       TT   TTT  TT        TT   ",
+    "      TTTTTTT   TTTTTT    TT    ",
+    "       TTTTT    TTTTTT    TT    "
+  ]
+}

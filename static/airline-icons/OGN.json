@@ -1,0 +1,27 @@
+{
+  "code": "OGN",
+  "label": "Originair",
+  "palette": {
+    "G": "#a4aaae",
+    "Y": "#ffec20"
+  },
+  "rows": [
+    "        GGG                GGG  ",
+    "       GYYYG              GYYYG ",
+    "       GYYYGGGGGGGGGGGGGGGGYYYG ",
+    "       GYYYG              GYYYG ",
+    "        GGG                GGG  ",
+    "                                ",
+    "                                ",
+    " GGG                            ",
+    "G   G                           ",
+    "G   G GG G  GGG G GGG   GGG G GG",
+    "G   G G  G G  G G G  G    G G G ",
+    "G   G G  G G  G G G  G  GGG G G ",
+    "G   G G  G G  G G G  G G  G G G ",
+    "G   G G  G G  G G G  G G  G G G ",
+    " GGG  G  G  GGG G G  G  GGG G G ",
+    "              G                 ",
+    "           GGG                  "
+  ]
+}

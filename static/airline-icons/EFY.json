@@ -1,0 +1,30 @@
+{
+  "code": "EFY",
+  "label": "Clic Air",
+  "palette": {
+    "R": "#f0104c"
+  },
+  "rows": [
+    "             RR     RR          ",
+    "            RRRR   RRRR         ",
+    "            RRRR   RRRR         ",
+    "            RRRR    RR       RR ",
+    "            RRR            RRRRR",
+    "            RRR  RRR     RRRRRR ",
+    "            RRR  RRR    RRRRR   ",
+    "       RRR RRR   RRR   RRRR     ",
+    "     RRRRR RRR   RRR  RRRR      ",
+    "   RRRRRR  RRR   RRR  RRR       ",
+    "  RRRR     RRR   RRR  RRR       ",
+    " RRRR      RRR   RRR  RRR    RR ",
+    " RRR       RRR   RR   RRRR RRRRR",
+    "RRR        RRR   RR    RRRRRRRR ",
+    "RRR        RRR   RR     RRRRR   ",
+    "RRR        RRR   RR             ",
+    "RRR   RRR  RRR   RRR            ",
+    "RRRRRRRRR   RRR   RR            ",
+    " RRRRRRR    RRR                 ",
+    "   RRR      RRR                 ",
+    "             RR                 "
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "TOK",
+  "label": "PNG Air",
+  "palette": {
+    "W": "#e8e8e8",
+    "R": "#ff3828"
+  },
+  "rows": [
+    "              W              ",
+    "              W              ",
+    "             WWW             ",
+    "       WWW   WWW   WWW       ",
+    "      WWWW  WW WW  WWWW      ",
+    "     WWWWW  W W W  WWWWW     ",
+    "    WWWWWW  WW WW  WWWWWW    ",
+    "   WWWWWWW  WWWWW  WWWWWWW   ",
+    "  WWWWWWWW   WWW   WWWWWWWW  ",
+    "  WWWWWWWW   WWW   WWWWWWWW  ",
+    " WWWWWWWWW   WWW   WWWWWWWWW ",
+    " WWWWWWWWW  WWWWW  WWWWWWWWW ",
+    " WWWWWWWWW  WWWWW  WWWWWWWWW ",
+    "WWWWWWWWWW WWWWWWW WWWWWWWWWW",
+    "WWWWWWWWWW WWWWWWW WWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    " WWWWWWWWWWWWWWWWWWWWWWWWWWW ",
+    " WWWWWWWWWWWWWWWWWWWWWWWWWWW ",
+    " WWWWWWWWWWWWWWWWWWWWWWWWWWW ",
+    "  WWWWWWWWWWWWWWWWWWWWWWWWW  ",
+    "  WWWWWWWWWWWWWWWWWWWWWWWWW  ",
+    "   WWWWWWWWWWWWWWWWWWWWWWW   ",
+    "    WWWWW WWWWWWWWW WWWWW    ",
+    "     WWWW WWWWWWWWW WWWW     ",
+    "      WWW WWWWWWWWW WWW      ",
+    "       WW  WWWWWWW  WW       ",
+    "            WWWWW            ",
+    "           RRWWWRR           ",
+    "          RRRRWRRRR          "
+  ]
+}

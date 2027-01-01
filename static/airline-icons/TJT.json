@@ -1,0 +1,39 @@
+{
+  "code": "TJT",
+  "label": "Twin Jet",
+  "palette": {
+    "W": "#f4f4f4",
+    "B": "#68bcec",
+    "G": "#6c7884"
+  },
+  "rows": [
+    "                    WWWWGW      ",
+    "                 WWWWWGGGGWW    ",
+    "                WWWWWWWWWWWWWWW ",
+    "              WWWWWWWWWBBBBBBBWW",
+    "       BBBBBBWWWWWWBBBBBBBBBBBW ",
+    "    BBBBBBBBWWWWWBBBBB          ",
+    " BBBBBBBBBBWWWWBBBBB            ",
+    "GGGGGGGGGWWWWBBBBBBB            ",
+    "         BWBBB  GGGBB           ",
+    "        BBBB      GGGB          ",
+    "       BBBB         GG          ",
+    "      BBBBBB                    ",
+    "     BBB                        ",
+    "        G                       ",
+    "        G                       ",
+    "        G                       ",
+    "         G                      ",
+    "          G                     ",
+    "           GGG                  ",
+    "              GGGG              ",
+    "                                ",
+    " WWW W   W W W  W     W WWW WWW ",
+    "  W  W   W W WW W     W W    W  ",
+    "  W  W   W W WW W     W W    W  ",
+    "  W  W W W W W WW     W WW   W  ",
+    "  W  W W W W W WW     W W    W  ",
+    "  W  WW WW W W  W   W W W    W  ",
+    "  W  W   W W W  W    W  WWW  W  "
+  ]
+}

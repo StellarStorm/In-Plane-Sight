@@ -1,0 +1,41 @@
+{
+  "code": "KEW",
+  "label": "Keewatin Air",
+  "palette": {
+    "R": "#e01c0c",
+    "O": "#ff8a30"
+  },
+  "rows": [
+    "            OOOOOOO            ",
+    "         OOOOOOOOOOOOO         ",
+    "       OOOOOOOOOOOOOOOOO       ",
+    "      OOOOOOOOOOOOOOOOOOO      ",
+    "     OOOOOOOOOOOOOOOOOOOOO     ",
+    "    O      OOOOOOOOOOOOOOOO    ",
+    "   RRRR      OOOOOOOOOOOOOOO   ",
+    "  RRRRRRR     OOO    OOOOOOOO  ",
+    "  RRRRRRRR            OOOOOOO  ",
+    " RRR   RRRR      OOOO   OOOOOO ",
+    " RRRR    RRR      OOOOO     OO ",
+    " RRRRRR     R      OOOOOOOOOOO ",
+    "RRRRRRRRRRRRRRR    OOOOOOOOOOOO",
+    "RRRRRRRRRRRRRRRR    OOOOOOOOOOO",
+    "RRRRRRRRRRRRRRRRR     OOOOOOOOO",
+    "RRRRRRRRRRRRRRRRRR     OOOOOOOO",
+    "RRRRRRRRRRRRRRRRRRRR      OOOOO",
+    "RRRRRRRRRRRRRRRRRRRRRRR        ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    " RRRRRRRRRRRRRRRRRRRRRRRRRRRRR ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "  RRRRRRRRRRRRRRRRRRRRRRRRRRR  ",
+    "   RRRRRRRRRRRRRRRRRRRRRRRRR   ",
+    "    RRRRRRRRRRRRRRRRRRRRRRR    ",
+    "     RRRRRRRRRRRRRRRRRRRRR     ",
+    "      RRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRR       ",
+    "         RRRRRRRRRRRRR         ",
+    "            RRRRRRR            "
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RER",
+  "label": "Aeroregional",
+  "palette": {
+    "B": "#1ca4e8",
+    "L": "#b4d4f4",
+    "N": "#4a60e4"
+  },
+  "rows": [
+    "            NNNNN  N          ",
+    "          NNNNNNNNNN          ",
+    "         NNN     NNNBB        ",
+    "        NNN       NN BB       ",
+    "        NNN        N   B      ",
+    "     B NNN         N   BB     ",
+    "     B NNN              B     ",
+    "     L NNN              B     ",
+    "    LL NNN   NNNNNNNNNNNNNNNN ",
+    "  BBLL NNN    NNNNNNN         ",
+    " BB LL NNN      NNNN          ",
+    "BB   LL NNN      NNN          ",
+    "B    LL NNN      NNNB        B",
+    "B     LB NNNN   NNN BB       B",
+    "B     LBB  NNNNNN   BBB      B",
+    "B      BBBB      BBBBBBBL    B",
+    "B      BBBBBB    BBBBBBBLL   B",
+    "BB      B   B          BLLL BB",
+    " BL        BBBBBBBB  B   LLLB ",
+    " LLLLLBBBBBBB BB BBBBB    LL  ",
+    "  BLLLLBBBBB  BB  BBBB     L  ",
+    "  B LLLLBBBB  BB   BBB     B  ",
+    " BB       BB  BBBB BBB     BB ",
+    "  B          BBBBB BBL     B  ",
+    "  B         BBBB   BLL     B  ",
+    "  BB       LBBL     LL    BB  ",
+    "   BB     LLLL      LL   BB   ",
+    "    BBBBLLLLL       LLBBBB    ",
+    "       BLLL        LL B       ",
+    "          B        B          ",
+    "           BB    BB           ",
+    "            BBBBBB            "
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "code": "SWT",
+  "label": "Swiftair",
+  "palette": {
+    "R": "#e03040",
+    "W": "#f4f4f4",
+    "B": "#1c60c0"
+  },
+  "rows": [
+    "              RR  RRR         ",
+    "              RR RRRR  RR     ",
+    "                 RR    RR     ",
+    " RRRR RR R RR RR RRRR RRRR    ",
+    "RRRRR RR R RR RR RRRR RRRR    ",
+    "RR    RR R RR RR RR    RR     ",
+    " RRR  RR R RR RR RR    RR     ",
+    "   RR RRRRRRR RR RR    RR     ",
+    "RRRRR RRRRRRR RR RR    RRR    ",
+    "RRRR   RR RR  RR RR     RR    ",
+    "                              ",
+    "         WW                   ",
+    "         WW    BBBBBBBBB      ",
+    "                      BBBBB   ",
+    "  WWWW   WW  WW WW      BBBB  ",
+    " WWWWWW  WW  WWWWW       BBBB ",
+    "     WW  WW  WWW          BBBB",
+    "  WWWWW  WW  WW     BB    BBBB",
+    " WW  WW  WW  WW    BBB   BBBB ",
+    " WWWWWW  WW  WW   BBB    BBB  ",
+    "  WWWWW  WW  WW  BBB    BBB   ",
+    "                BBB   BBBB    ",
+    "   BBB        BBBB   BBB      ",
+    "   BBBB     BBBB              ",
+    "    BBBBBBBBBB                ",
+    "      BBBBBB                  "
+  ]
+}

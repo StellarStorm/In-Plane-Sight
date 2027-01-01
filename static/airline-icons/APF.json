@@ -1,0 +1,38 @@
+{
+  "code": "APF",
+  "label": "PopulAir",
+  "palette": {
+    "W": "#e8e8e8",
+    "G": "#1fa030"
+  },
+  "rows": [
+    "                        WW ",
+    "                        WW ",
+    "                        WW ",
+    "WWWW   WWW  WWWW  WW WW WW ",
+    "WWWWW WWWWW WWWWW WW WW WW ",
+    "WW WW WW WW WW WW WW WW WW ",
+    "WW WW WW WW WW WW WW WW WW ",
+    "WW WW WW WW WW WW WW WW WW ",
+    "WWWWW WWWWW WWWWW WWWWW WW ",
+    "WWWW   WWW  WWWW   WWWW WW ",
+    "WW          WW             ",
+    "WW          WW             ",
+    "                           ",
+    "                           ",
+    "          GGG      WW      ",
+    "          GGW      WW      ",
+    "         GWWGG             ",
+    "         GGWWG             ",
+    "         GGGGW     WW WW WW",
+    "        GGGWWGG    WW WWWWW",
+    "        GWWGGGG    WW WWW  ",
+    "        GGWWWGG    WW WW   ",
+    "       GGGGGGWWG   WW WW   ",
+    "       GGGGWWGGG   WW WW   ",
+    "       GGWWGGGGG   WW WW   ",
+    "      GGWGGGGGGGG  WW WW   ",
+    "      GGG     GGG  WW WW   ",
+    "      GGG     GGG  WW WW   "
+  ]
+}

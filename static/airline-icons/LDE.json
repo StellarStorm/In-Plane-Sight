@@ -1,0 +1,43 @@
+{
+  "code": "LDE",
+  "label": "LADE",
+  "palette": {
+    "B": "#4048d0",
+    "W": "#f0f0f0",
+    "C": "#28b4e8"
+  },
+  "rows": [
+    "    B                           ",
+    "    BB                          ",
+    "  B BB                          ",
+    "  BB BB                         ",
+    "B  BB BB                        ",
+    "BB  BBBB                        ",
+    " BB BBBB                        ",
+    "B BBBBBBB                       ",
+    "BBBBBBBBBB                      ",
+    " BBBBBBBB BB                    ",
+    "  BBBBBBBB  B                   ",
+    "   BBBBBBBB  B                  ",
+    "    BBBBBBBBB B                W",
+    "     BBBBBBBBB B           WW WW",
+    "      BBBBBBBBBBB      WW WW WW ",
+    "        BBBBBBBB B  WWWWWWWWWWB ",
+    "         BBBBBBBB BBWWWWWWWWWB  ",
+    "     B     BBBBBBB WWWWWWWWWB   ",
+    "    BBB    BBBBBBBBWWWWBBBBB    ",
+    "    BBBBB      BBBBWWW W        ",
+    "     BBB  BBBB  BBBBBWWW        ",
+    "      B BBCCCCBB B   BWW        ",
+    "       BCCCCCCCCB      W        ",
+    "       BCCCCCCCCB               ",
+    "      BWWWWWWWWWWB              ",
+    "      BWWWWWWWWWWB              ",
+    "      BWWWWWWWWWWB              ",
+    "      BWWWWWWWWWWB              ",
+    "       BCCCCCCCCB               ",
+    "       BCCCCCCCCB               ",
+    "        BBCCCCBB                ",
+    "          BBBB                  "
+  ]
+}

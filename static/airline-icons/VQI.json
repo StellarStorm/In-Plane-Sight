@@ -1,0 +1,35 @@
+{
+  "code": "VQI",
+  "label": "Villa Air",
+  "palette": {
+    "B": "#0c8ce0",
+    "T": "#40c4d4"
+  },
+  "rows": [
+    "B                        ",
+    " BB                      ",
+    "  BB                     ",
+    "   BB                    ",
+    "    BB                   ",
+    "     BB                  ",
+    "      BB                 ",
+    "      BBB                ",
+    "       BBB               ",
+    "       BBBB              ",
+    "        BBBB             ",
+    "        BBBBB            ",
+    "         BBBBB          T",
+    "         BBBBB         T ",
+    "          BBBBB      TT  ",
+    "          BBBBBB    TT   ",
+    "          BBBBBBB  TT    ",
+    "           BBBBBB TT     ",
+    "           BBBBB TT      ",
+    "           BBBB TTT      ",
+    "            BB TTT       ",
+    "            B TTTT       ",
+    "             TTTT        ",
+    "             TTT         ",
+    "              TT         "
+  ]
+}

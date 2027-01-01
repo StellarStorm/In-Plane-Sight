@@ -1,0 +1,40 @@
+{
+  "code": "VTU",
+  "label": "Turpial Airlines",
+  "palette": {
+    "W": "#e8e8e8",
+    "Y": "#ffc418"
+  },
+  "rows": [
+    " WW                  YY       YY",
+    " WW                           YY",
+    "WWWW WW WW YYY YYYY  YY YYYY  YY",
+    "WWWW WW WW YYY YYYYY YY YYYYY YY",
+    " WW  WW WW YY  YY YY YY    YY YY",
+    " WW  WW WW YY  YY YY YY  YYYY YY",
+    " WW  WW WW YY  YY YY YY YY YY YY",
+    " WWW WWWWW YY  YYYYY YY YYYYY YY",
+    "  WW  WWWW YY  YYYY  YY  YYYY YY",
+    "               YY               ",
+    "               YY    WWWWWWW    ",
+    "                   WWWW    WWW  ",
+    "                  WW            ",
+    "                 W      WW   YYY",
+    "                        WW YYYY ",
+    "                          YYY   ",
+    "                         YY     ",
+    "                        YY      ",
+    "                       YY       ",
+    "                     YYY        ",
+    "                   YYY          ",
+    "                                ",
+    "                                ",
+    "       W     W W                ",
+    "             W                  ",
+    "   WWW W W W W W WWW   WW   WW  ",
+    "  W  W W WW  W W W  W W  W W    ",
+    "  W  W W W   W W W  W WWWW  W   ",
+    "  W  W W W   W W W  W W      W  ",
+    "   WWW W W   W W W  W  WWW WW   "
+  ]
+}

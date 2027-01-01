@@ -1,0 +1,37 @@
+{
+  "code": "TNZ",
+  "label": "Texel Air",
+  "palette": {
+    "N": "#3c60a8",
+    "B": "#00a8f0",
+    "L": "#84d8fc"
+  },
+  "rows": [
+    "NN                             ",
+    " NNNNN                         ",
+    "    NNNNNN     NNNNNNNNN       ",
+    "        NNNNNNNNNNNNNNNNN      ",
+    "           NNNNNNNNNNNNNNNN    ",
+    "               NNNNNNNNNNNNN   ",
+    "     BBBBBB       NNNNNNNNNNN  ",
+    "       BBBBBBLL     NNNNNNNNN  ",
+    "           BBLLLLL    NNNNNNNN ",
+    "              LLLLLL    NNNNNN ",
+    "        BB      LLLLLL    NNNNN",
+    "        BBBBB     LLLLLL   NNNN",
+    "        BBBBBBLL    LLLLB   NNN",
+    "       BBB  BBLLLLL   LLBBB  NN",
+    "        BB     LLLLL   LBBBB  N",
+    "        BBB      LLLLL   BBB   ",
+    "        BBBBBB     LLLB   BBB  ",
+    "        BBBBBBBBB    LBB  BBBB ",
+    "         BBBBBBBBBB   BBB  BBB ",
+    "         BBBBBBBBBBB   BBB  B  ",
+    "          BBBBBBBBBBB   BB  B  ",
+    "           BBBBBBBBBBB  BBB    ",
+    "            BBBBBBBBBBB  BB    ",
+    "             BBBBBBBBBB  B     ",
+    "               BBBBBBBB        ",
+    "                  BB           "
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "GJT",
+  "label": "GetJet Airlines",
+  "palette": {
+    "O": "#c88838"
+  },
+  "rows": [
+    "                              OO",
+    "                             OOO",
+    "                            OOO ",
+    "                           OOO  ",
+    "                          OOO   ",
+    "                         OOO    ",
+    "                        OOO     ",
+    "                     OOOOO      ",
+    "                  OOOOOOO       ",
+    "               OOOOOOOOOO       ",
+    "           OOOOOOOOOOOOOO       ",
+    "        OOOOOOOOO  OOOOO        ",
+    "     OOOOOOOOO    OOOOOO        ",
+    " OOOOOOOOOO      OOO OOO        ",
+    "OOOOOOO         OOO  OO         ",
+    "OOOO           OOO  OOO         ",
+    "              OOO   OOO         ",
+    "             OOO    OO          ",
+    "            OOO    OOO          ",
+    "           OOO     OOO          ",
+    "          OOO      OOO          ",
+    "         OOO      OOO           ",
+    "        OOO       OOO           ",
+    " OOOOOOOOO        OOO           ",
+    " OOOOOOOO        OOO            ",
+    " OOOOO OO        OOO            ",
+    "      OOO        OOO            ",
+    "      OOO        OO             ",
+    "      OOO       OOO             ",
+    "      OOO       OOO             ",
+    "      OOO       OO              ",
+    "                OO              "
+  ]
+}
