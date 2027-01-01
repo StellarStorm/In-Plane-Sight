@@ -1,0 +1,30 @@
+{
+  "code": "RWZ",
+  "label": "Red Wings Airlines",
+  "palette": {
+    "R": "#f43440",
+    "D": "#c42430"
+  },
+  "rows": [
+    "      RRRRRRRRRRRRRRRRDDDDDDDDDD",
+    "    RRRRRRRRRRRRRRRRRDDDDDDDDDD ",
+    "  RRRRRRRRRRRRRRRRRRRDDDDDDDDDD ",
+    " RRRRRRRRRRRRRRRRRRRDDDDDDDDDD  ",
+    " RRRRRRRRRRRRRRRRRRDDDDDDDDDD   ",
+    "RRRRRRRRRRRRRRRRRRRDDDDDDDDDD   ",
+    "RRRRRRRRRRRRRRRRRRDDDDDDDDDD    ",
+    "RRRRRRRRRRRRRRRRRDDDDDDDDDD     ",
+    " RRRRRRRRRRRRRRRRDDDDDDDDDD     ",
+    " RRRRRRRRRRRRRRRDDDDDDDDDD      ",
+    "  RRRRRRRRRRRRRDDDDDDDDDD       ",
+    "   RRRRRRRRRRRRDDDDDDDDDD       ",
+    "   RRRRRRRRRRRDDDDDDDDDD        ",
+    "    RRRRRRRRR  DDDDDDDD         ",
+    "     RRRRRRRR  DDDDDDDD         ",
+    "     RRRRRRR    DDDDDD          ",
+    "      RRRRR      DDDD           ",
+    "       RRRR      DDDD           ",
+    "       RRR        DD            ",
+    "        R         D             "
+  ]
+}

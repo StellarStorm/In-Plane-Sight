@@ -1,0 +1,34 @@
+{
+  "code": "SDM",
+  "label": "Rossiya Airlines",
+  "palette": {
+    "R": "#f01c38"
+  },
+  "rows": [
+    "                 RRR            ",
+    "              RRRRR             ",
+    " RRRRRRRRRRRRRRRRRRRRRRR        ",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRR     ",
+    "                     RRRRRRRR   ",
+    "                       RRRRRRR  ",
+    "                       RRRRRRR  ",
+    "                       RRRRRRR  ",
+    "                       RRRRRRR  ",
+    "                       RRRRRRR  ",
+    "                      RRRRRRR   ",
+    "                 RRRRRRRRRRR    ",
+    "         RRRRRRRRRRRRRRRR       ",
+    "          RRRRRRRRRRR           ",
+    "           RRRRRRRRRRR          ",
+    "            RRRRRRRRRRR         ",
+    "             RRRRRRRRRRR        ",
+    "              RRRRRRRRRRR       ",
+    "               RRRRRRRRRRR      ",
+    "                RRRRRRRRRRR     ",
+    "                 RRRRRRRRRRR    ",
+    "                   RRRRRRRRRR   ",
+    "                     RRRRRRRRR  ",
+    "                        RRRRRRR ",
+    "                            RRRR"
+  ]
+}

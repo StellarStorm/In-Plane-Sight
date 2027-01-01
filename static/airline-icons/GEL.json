@@ -1,0 +1,41 @@
+{
+  "code": "GEL",
+  "label": "Geosky",
+  "palette": {
+    "N": "#5040d0"
+  },
+  "rows": [
+    "            NNNNNNNN            ",
+    "         NNNNNNNNNNNNNN         ",
+    "       NNNNNNNNNNNNNNN          ",
+    "      NNNNNNNN  NNNN            ",
+    "     NNNNNNN   NN               ",
+    "    NNNNNNN   NN                ",
+    "   NNNNNNN   N      NNNNNNNNN   ",
+    "  NNNNNNN        NNNNNNNNNNNNN  ",
+    "  NNNNNNN        NNNNNNNNNNNNN  ",
+    " NNNNNN         NNNNNNNNNNNNNNN ",
+    " NNNNNN                      NN ",
+    " NNNNN  NNN                     ",
+    "NNNNN                           ",
+    "NNNN          NNNNNNNNNNNNN     ",
+    "NNN           NNNNNNNNNNNNNNN   ",
+    "NNN           NNNNNNNNNNNNNNNN  ",
+    "NNNNN     NNNNNNNNNNN   NNNNNNN ",
+    "NNNN     NNNNNNNNNNNNN    NNNNNN",
+    "NNNNN      NNNNNNNNNNNN    NNNNN",
+    "NNNNNN NNNNNNNNNNN NNNNN    NNNN",
+    " NNNNN   NNNNNNNNN  NNNNN    NN ",
+    " NNNNN    NNNNNNNNN  NNNNN    N ",
+    " NNNNNN  NNNNNN NNN   NNNN      ",
+    "  NNNNNNNNNNNNN NNNN  NNNNN     ",
+    "   NNNNNNNNNNNN NNNN   NNNN     ",
+    "   NNNNNNNNNNN  NNNN   NNNN     ",
+    "    NNNNNNNNN   NNNN   NNNNN    ",
+    "     NNNNNNN    NNNN   NNNN     ",
+    "      NNNNN     NNNN    NN      ",
+    "       NNN     NNNNN    N       ",
+    "              NNNNNN            ",
+    "              NNNNN             "
+  ]
+}

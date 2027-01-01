@@ -1,0 +1,27 @@
+{
+  "code": "AVJ",
+  "label": "Avia Traffic Company",
+  "palette": {
+    "N": "#4c50d4",
+    "B": "#00aef0",
+    "L": "#a8d8f8"
+  },
+  "rows": [
+    "      NNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "    NNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "   NNNNNNNNNNNNNNNNNNNNNNNNNNNN ",
+    "   NNNNNNNNNNNNNNNNNNNNNNNNNN   ",
+    "  NN                            ",
+    "  N  BBBBBBBBBBBBBBBBBBBBBBB    ",
+    "   BBBBBBBBBBBBBBBBBBBBBBBBB    ",
+    "  BBBBBBBBBBBBBBBBBBBBBBBBB     ",
+    "  BBBBBBBBBBBBBBBBBBBBBBB       ",
+    " BB                             ",
+    " B  LLLLLLLLLLLLLLLLLLLL        ",
+    "  LLLLLLLLLLLLLLLLLLLLLL        ",
+    " LLLLLLLLLLLLLLLLLLLLLL         ",
+    " LLLLLLLLLLLLLLLLLLLL           ",
+    "LL                              ",
+    "L                               "
+  ]
+}

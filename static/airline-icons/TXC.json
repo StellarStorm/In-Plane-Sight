@@ -1,0 +1,38 @@
+{
+  "code": "TXC",
+  "label": "TransAVIAexport Airlines",
+  "palette": {
+    "N": "#4460d8"
+  },
+  "rows": [
+    "                              N",
+    "             NNNNNNNN       NN ",
+    "           NNN      NNN    NNN ",
+    "         NN            NNNNNNN ",
+    "        NN              NNNNNN ",
+    "       N               NNNNNN  ",
+    "      N               NNNNNNN  ",
+    "     NN             NNNNNNNNN  ",
+    "     N             NNNNNNNN N  ",
+    "    N            NNNNNNNN    N ",
+    "    N           NNNNNNNN     N ",
+    "   NN          NNNNNNN       NN",
+    "   N          NNNNNN     NNN  N",
+    "   N          NNN     NNNNN   N",
+    "   N         NN    NNNNNNNN   N",
+    "   N             NNNNNNNNN    N",
+    "   N          NNNNNNNNNNN     N",
+    "   N        NNNNNNNNNNNN      N",
+    "   NN     NNNNNNNNNNNN       NN",
+    "    N    NNNNNNNNNN          N ",
+    "    N   NNNNNNNN             N ",
+    "     N NNNNN       NNN      N  ",
+    "     NN       NNNNNNN      NN  ",
+    "      N NNNNNNNNNNNN       N   ",
+    "   NNNNNNNNNNNNNNNN       N    ",
+    "  NNNNNNNNNNNNNNN       NN     ",
+    " NNNNNNNNNNNNNN        NN      ",
+    "NNNNNNNNNNNNNN      NNN        ",
+    "             NNNNNNNN          "
+  ]
+}

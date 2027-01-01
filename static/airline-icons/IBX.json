@@ -1,0 +1,22 @@
+{
+  "code": "IBX",
+  "label": "Ibex Airlines",
+  "palette": {
+    "W": "#ffffff",
+    "P": "#f41490"
+  },
+  "rows": [
+    "WWWW PPPPPP  WWWWWWW  WWWWW WWWW",
+    " WW   PP  PP  WW   W   WWW   WW ",
+    " WW   PP  PP  WW   W    WWW  W  ",
+    " WW   PP  PP  WW         WWW W  ",
+    " WW   PP  PP  WW  W      WWWW   ",
+    " WW   PPPPP   WWWWW       WWW   ",
+    " WW   PP  PP  WW  W       WWW   ",
+    " WW   PP  PP  WW         W WWW  ",
+    " WW   PP  PP  WW    W   W  WWW  ",
+    " WW   PP  PP  WW    W   W   WWW ",
+    " WW   PP  PP  WW   WW  WW   WWW ",
+    "WWWW PPPPPP  WWWWWWWW WWWW WWWWW"
+  ]
+}

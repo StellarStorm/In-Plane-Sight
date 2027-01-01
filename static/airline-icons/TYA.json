@@ -1,0 +1,43 @@
+{
+  "code": "TYA",
+  "label": "NordStar",
+  "palette": {
+    "P": "#6c64d0",
+    "B": "#1078d0",
+    "M": "#1c94e0",
+    "C": "#14c8f0"
+  },
+  "rows": [
+    "                   M    BB      ",
+    "               C  MM   BB       ",
+    "              C  MM   BB     PPP",
+    "P             C  MM   BB   PPP  ",
+    " PPP          CC MM  BB   PPP   ",
+    " PPPPPPPPPP   CC MMM BB  PPP    ",
+    "   PPPPPPPPPP  CC MM BB PPPP    ",
+    "       PPPPPPP CC MM BB PPP     ",
+    "            PP  C M BB PPP      ",
+    "       BBBBB P C M BB PPP       ",
+    " B BBBBBBBBBB PCMBB PPPP        ",
+    "  BBBBB      BP   PPPP          ",
+    "         MMMM B   CC            ",
+    "        MMM  MM   M CCCC        ",
+    "      MMMM   CCCPB M  CCC       ",
+    "    MMMM    CC P B MM   CC      ",
+    "           CC PP BB MM   C      ",
+    "          CC PPP BB MMM         ",
+    "        CCC  PPP BBB MMM        ",
+    "             PPP  BB   MM       ",
+    "             PPP  BBB   M       ",
+    "              PPP  BBB  M       ",
+    "              PPP   BB          ",
+    "               PPP  BBB         ",
+    "               PPP   BB         ",
+    "                PP   B          ",
+    "                PP              ",
+    "                PP              ",
+    "                 P              ",
+    "                 P              ",
+    "                P               "
+  ]
+}

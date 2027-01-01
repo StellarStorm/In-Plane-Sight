@@ -1,0 +1,25 @@
+{
+  "code": "SSJ",
+  "label": "KrasAvia",
+  "palette": {
+    "A": "#1c5cd4",
+    "B": "#2488e8",
+    "C": "#00c0f4",
+    "D": "#7cd0f8",
+    "E": "#c0e8fc"
+  },
+  "rows": [
+    "AAAAAAAAAA                      ",
+    " BBBBBBBBAAA                    ",
+    "  CCCCCCBBBAA                   ",
+    "       DDCCBBAA                 ",
+    "        DDCCBBAA                ",
+    "          DDCCBBAA     DDCCBBBAA",
+    "          EDDCCBBAA  DDCCBBAA   ",
+    "            EDDCCBBAA CBBAA     ",
+    "             EDDCCBBAA BAA      ",
+    "               EDDCCBBAA        ",
+    "                EDDCCBBAA       ",
+    "                  EDD           "
+  ]
+}

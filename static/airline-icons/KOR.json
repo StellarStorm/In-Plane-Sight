@@ -1,0 +1,30 @@
+{
+  "code": "KOR",
+  "label": "Air Koryo",
+  "palette": {
+    "B": "#2878ff"
+  },
+  "rows": [
+    "                         B      ",
+    "                         B      ",
+    "                        BB      ",
+    "                        BB      ",
+    "                       BBB      ",
+    "                      BBBB      ",
+    "                    BBBBBB      ",
+    "                   BBBBBB       ",
+    "                  BBBBBB  B     ",
+    "                  BBBBB  BB     ",
+    "                  BBBB  BB      ",
+    "                  BBB  BB       ",
+    "                 BBB  BB        ",
+    "                 BB BB  BB      ",
+    "                  BBB  BB       ",
+    "                BBB  BBB        ",
+    "   BBB            BBBB          ",
+    "BBBBBBB       BBBBB             ",
+    "      BBBBBB         BB         ",
+    "          BBBBBBBBBBBBBB        ",
+    "                BBBBBBBBBBBBBBBB"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "MML",
+  "label": "Hunnu Air",
+  "palette": {
+    "P": "#c83cd0"
+  },
+  "rows": [
+    "           PPPPPPPPP           ",
+    "         PP PPPP   PPP         ",
+    "       PP  PPPPP P  PPP        ",
+    "      PP   PPPPP PP PPP PP     ",
+    "     PP     PPP  PP PP  PP     ",
+    "          P      PP PPPPPP     ",
+    "          P     PPP PP         ",
+    "          PPPPPPPP PP    PPPP  ",
+    "           PPPPP   PP   P   P  ",
+    "    PPP     PP    PPP  P       ",
+    "   PPPPPP    PPPPPPPP PP    PPP",
+    "       PPPP    PPPPPPPPP   P  P",
+    "   PP   PPPPP  PPPPPPPPPP  P   ",
+    "   PPPPPPPPPPPPPPPPPPPPPPPPPP  ",
+    " P         PPPP   PP    PPPPPP ",
+    "P P          PP   PPP      PPPP",
+    "P              PP  PPPPPPP  PPP",
+    "P               PPPPP    PP  PP",
+    "P               PPP       PP PP",
+    "P  P     PPPP    PP        P PP",
+    " PPP   PPP  PPPP PPP         PP",
+    " P    PPPPP PPPPPPPPPP       P ",
+    "  P P PPPPPPPPP   PPPPP        ",
+    "  PPP PPPPPPPPP    PPPPPP    P ",
+    "   P      PPPP      PPPPPPPPPP ",
+    "   PP   P  PPPP     PPPPPPPPP  ",
+    "    PPPP    PPP      PPPPPPP   ",
+    "     PP     PPP      PPPPP     ",
+    "      PPP   PPP  PP  PPPPP     ",
+    "       PPPPPPPPP PPPPPPPP      ",
+    "         PPPPPPP   PPPP        ",
+    "           PPPPPPP             "
+  ]
+}

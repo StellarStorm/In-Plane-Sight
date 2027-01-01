@@ -1,0 +1,41 @@
+{
+  "code": "GZP",
+  "label": "Gazpromavia",
+  "palette": {
+    "B": "#1488e0"
+  },
+  "rows": [
+    "              B    ",
+    "              B    ",
+    "             B B   ",
+    "             B B   ",
+    "            B   B  ",
+    "            B B B  ",
+    "            B B B  ",
+    "           B  B  B ",
+    "           B BBB B ",
+    "           B BBB B ",
+    "        BB B BBB B ",
+    "      BBBB B BBB B ",
+    "    BBBBBB B B B B ",
+    "   BBBBBBB B B B B ",
+    "  BBBBBBBB  BB BB  ",
+    "  BBBBBBBB  BB BB  ",
+    " BBBBBBBBB  BB BB  ",
+    " BBBBBBBBB   B B   ",
+    "BBBBBBBBBB   BBB   ",
+    "BBBBBBBB      B    ",
+    "BBBBBBB            ",
+    "BBBBBB     BBBBBBBB",
+    "BBBBB      BBBBBBBB",
+    "BBBBB      BBBBBBBB",
+    "BBBBB          BBBB",
+    " BBBB           BBB",
+    " BBBB           BBB",
+    "  BBBB          BBB",
+    "   BBBB         BBB",
+    "    BBBB       BBB ",
+    "     BBBBBBBBBBBB  ",
+    "        BBBBBB     "
+  ]
+}

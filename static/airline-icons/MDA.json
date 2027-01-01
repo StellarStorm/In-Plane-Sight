@@ -1,0 +1,38 @@
+{
+  "code": "MDA",
+  "label": "Mandarin Airlines",
+  "palette": {
+    "A": "#ffd200",
+    "B": "#feca02",
+    "C": "#fdc204",
+    "D": "#fcba06",
+    "E": "#fbb208",
+    "F": "#faaa0a",
+    "G": "#f9a20c",
+    "H": "#f89a0e"
+  },
+  "rows": [
+    "                   EFFFF        ",
+    "                  EEFFFFG       ",
+    "                 EEEFFFFGG      ",
+    "         CCC     EEEFFFFGGG     ",
+    "    BBBB  CCDD  EEEEFFFFGGG     ",
+    "  AABBBBC  CDDD EEEEFFFFGGG     ",
+    " AAABBBBCC  DDDDEE   FFFGGG     ",
+    "AAAABBBBCCC DDDDE     FFGGG     ",
+    "AAAABBBBCCC DDDD      FFGGG     ",
+    "AAAABBB   CCDDDD       FGGGG    ",
+    "AAAABB     CDDDDE      FGGGG    ",
+    "AAAABB      DDDDE       GGGG    ",
+    " AAABB      DDDDEE      GGGGH   ",
+    " AAABBB      DDDEEE      GGGHH  ",
+    "  AABBB      DDDEEEE      GGHH  ",
+    "   ABBBB      DDEEEEF      GHHH ",
+    "    BBBBC      DEEEEFFF     HHHH",
+    "     BBBCC      EEEEFFFFG       ",
+    "      BBCCC      EEEFFFFGGG     ",
+    "       BCCCC      EEFFF         ",
+    "        CCCCDD                  ",
+    "           CDDDD                "
+  ]
+}

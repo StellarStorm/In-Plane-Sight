@@ -1,0 +1,29 @@
+{
+  "code": "AZV",
+  "label": "Azur Air",
+  "palette": {
+    "R": "#f02834",
+    "E": "#cc1c28",
+    "D": "#a4141c",
+    "N": "#2c78c0"
+  },
+  "rows": [
+    "                       RRRRRRRR",
+    "                     RRRRRRRRR ",
+    "                    RRRRRRRRRR ",
+    "                   RRRRRRRRRR  ",
+    "                   RRRRRRRRR   ",
+    "                  RRRRRRRRRR   ",
+    "                 RRRRRRRRRR    ",
+    "                 RRRRRRRRR     ",
+    "NNNNNNN         RRRRRRRRRR     ",
+    "NNNNNNNNN      RRRRRRRRRR      ",
+    " NNNNNNNNN     EEEEEEEEE       ",
+    "  NNNNNNNN    EEEEEEEEEE       ",
+    "  NNNNNNNNN  EEEEEEEEEE        ",
+    "   NNNNNNNNN EEEEEEEEE         ",
+    "    NNNNNNNN DDDDDDDD          ",
+    "     NNNNNNNN DDDDDD           ",
+    "       NNNNNNN DDD             "
+  ]
+}

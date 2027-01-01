@@ -1,0 +1,35 @@
+{
+  "code": "UVT",
+  "label": "UVT Aero",
+  "palette": {
+    "R": "#f0242c"
+  },
+  "rows": [
+    "             RRRRR           RRR",
+    "         RRRRRRRRRRRR      RRRR ",
+    "       RRRRRRRRRRRRRRRR   RRRR  ",
+    "      RRRR    RRRRRRRRR  RRRR   ",
+    "     RRR         RRRRR  RRRRR   ",
+    "    RRR            RRR RRRRR    ",
+    "   RRR              R RRRRRR    ",
+    "  RRRR               RRRRRRR    ",
+    " RRRR               RRRRRRRRR   ",
+    " RRRR              RRRRRRRRRR   ",
+    " RRRR             RRRRRRRRRRRR  ",
+    "RRRRR            RRRRRRRRRRRRR  ",
+    "RRRRR           RRRRRRR RRRRRR  ",
+    "RRRRR          RRRRRRRR RRRRRR  ",
+    "RRRRRR        RRRRRRRR   RRRRR  ",
+    " RRRRR      RRRRRRRRR    RRRRR  ",
+    "   RRRR    RRRRRRRRR     RRRRR  ",
+    "         RRRRRRRRRRR     RRRR   ",
+    "RRRRRRRRRRRRRRRRRRR      RRRR   ",
+    "RRRRRRRRRRRRRRRRRR       RRRR   ",
+    " RRRRRRRRRRRRRRRR       RRRR    ",
+    " RRRRRRRRRRRRRRRR       RRR     ",
+    "  RRRRRRRRRRRRRR       RRR      ",
+    "  RRRRRRRRRRRRR        RR       ",
+    "   RRRRRRRRRRR        R         ",
+    "        RRRR                    "
+  ]
+}

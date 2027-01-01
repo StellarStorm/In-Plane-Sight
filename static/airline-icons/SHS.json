@@ -1,0 +1,39 @@
+{
+  "code": "SHS",
+  "label": "Shirak Avia",
+  "palette": {
+    "R": "#e43c50",
+    "N": "#4450cc",
+    "B": "#2c80d4",
+    "L": "#54bcff",
+    "Y": "#ffc460"
+  },
+  "rows": [
+    "              BBBBBB            ",
+    "                BBBBBB          ",
+    "                  BBBBBB        ",
+    "       RRRRR       BBBBBB       ",
+    "     RRRRRRRRR      BBBBB       ",
+    "    RRRRRRRRRRR     BBBBBB      ",
+    "   RRRRRRRRRRRRR     BBBBB      ",
+    "  RRRRRRRRRRRRRRR    BBBBB      ",
+    " RRRRRRRRRRRRRRRRR   BBBBB      ",
+    " RRRRRRRRRRRRRRRRR   BBBBB      ",
+    "RRRRRRRRRRRRRRRRRRR  BBBB      Y",
+    "RRRRRRRRRRRRRRRRRRR  BBBB    YYY",
+    "RRRRRLLL L   RRRRRRR BBB   YYYY ",
+    "RRLLLN         RRRRR BB    YYYY ",
+    "LLNNNNNNNN       RR BBB   YYYY  ",
+    "LNNNNNNNNNN         BB  YYYY    ",
+    "NNNNNNNNNNN           YYYY      ",
+    "NNNNNNNNNNNN                    ",
+    "NNNNNNNNNNNN                    ",
+    " NNNNNNNNNNNN                   ",
+    " NNNNNNNNNNNNN                  ",
+    "  NNNNNNNNNNNNN     N           ",
+    "   NNNNNNNNNNNNNNNNNN           ",
+    "    NNNNNNNNNNNNNNNN            ",
+    "      NNNNNNNNNNNN              ",
+    "        NNNNNNN                 "
+  ]
+}

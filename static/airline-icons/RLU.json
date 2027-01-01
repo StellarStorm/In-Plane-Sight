@@ -1,0 +1,37 @@
+{
+  "code": "RLU",
+  "label": "RusLine",
+  "palette": {
+    "R": "#ff2c34"
+  },
+  "rows": [
+    "                      RR  RR    ",
+    "RR                    RRR  R    ",
+    " RRRRRRRRRRR         RRR  RR    ",
+    "  RRRRRRRRRRRR      RRRR        ",
+    "   RRRRRRRRRRRR    RRRRRR R    R",
+    "    RRRRRRRRRRRR   RR RRRR  RRRR",
+    "                RR  RRRRRRR RRR ",
+    "     RRRRRRRRRR    R    RRR     ",
+    "      RRRRRRRRRRRR       RR  RRR",
+    "       RRRRRRRRRRRR      RRR RR ",
+    "                   RR   RRRR    ",
+    "                      RRRRRR RR ",
+    "   RRRR   RRRR     R R RRRRR R  ",
+    " RRRR  R RRRRRR    R R RRRR     ",
+    " RRRR    RRRRR    RR R RRRR     ",
+    "RRRRR    RRRRR   RR RR RRR      ",
+    "RRRRR    RRRRRRRRR  RR RR       ",
+    "RRRRR     RRRRRRR  RR RR        ",
+    "RRRRRR     RRRR   RRR R         ",
+    " RRRRRR          RRR            ",
+    " RRRRRRRR      RRRR             ",
+    "  RRRRRRRRRRRRRRRRR R           ",
+    "   RRRRRRRRRRRRRRR RR           ",
+    "    RRRRRRRRRRRR  RR            ",
+    "      RRRRRRRR   RR             ",
+    "               RR               ",
+    "       RR    RRR                ",
+    "         RRRRR                  "
+  ]
+}

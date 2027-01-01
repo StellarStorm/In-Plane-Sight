@@ -1,0 +1,32 @@
+{
+  "code": "CQN",
+  "label": "Chongqing Airlines",
+  "palette": {
+    "R": "#ff1c40",
+    "B": "#40b4ff"
+  },
+  "rows": [
+    "                  RRRRRRRR      ",
+    "               RRRRRRRRRRRRR    ",
+    "             RRRRRRRRRRRRRRRR   ",
+    "           RRRRRRRRRRR      RR  ",
+    "          RRRRRRRRRR          R ",
+    "         RRRRRRRRRR            R",
+    "        RRRRRRRRRR              ",
+    "       RRRRRRRRRR    BBB        ",
+    "      RRRRRRRRRR   BBBBBB       ",
+    "      RRRRRRRRRR  BBBBBBBB      ",
+    "      RRRRRRRRR  BBBBBBBBB      ",
+    "      RRRRRRRRR  BBBBBBBBB      ",
+    "      RRRRRRRR  BBBBBBBBBB      ",
+    "       RRRRRR   BBBBBBBBBB      ",
+    "        RRR    BBBBBBBBBB       ",
+    "              BBBBBBBBBB        ",
+    "B            BBBBBBBBBB         ",
+    " B          BBBBBBBBBB          ",
+    "  BB      BBBBBBBBBBB           ",
+    "   BBBBBBBBBBBBBBBB             ",
+    "    BBBBBBBBBBBBB               ",
+    "      BBBBBBBB                  "
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "code": "MFX",
+  "label": "Centrum Air",
+  "palette": {
+    "B": "#2c64f0",
+    "W": "#ffffff",
+    "P": "#f418b4"
+  },
+  "rows": [
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB ",
+    "       BBBBBBBBBBBBBBBBBBBBBBWWB",
+    "              BBBBBBBBBBBBBBWWP ",
+    "                     BBBBBBBBP  ",
+    "                     BBBBBBBB   ",
+    "                BBBBBBBBBBBB    ",
+    "           BBBBBBBBBBBBBB       ",
+    "      BBBBBBBBBBBB              "
+  ]
+}

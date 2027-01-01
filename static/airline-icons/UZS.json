@@ -1,0 +1,40 @@
+{
+  "code": "UZS",
+  "label": "Air Samarkand",
+  "palette": {
+    "B": "#2c6cf0"
+  },
+  "rows": [
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "    B          B          B    ",
+    "     B        BBB        B     ",
+    "      B       BBB       B      ",
+    "       BB    BBBBB    BB       ",
+    "       B BB  BBBBB  BB B       ",
+    "        B  BBBBBBBBB  B        ",
+    "        B  BBBBBBBBB  B        ",
+    "         BBBBBBBBBBBBB         ",
+    "         BBBBBBBBBBBBB         ",
+    "       BBBBBBBBBBBBBBBBB       ",
+    "     BBBBBBBBBBBBBBBBBBBBB     ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "     BBBBBBBBBBBBBBBBBBBBB     ",
+    "       BBBBBBBBBBBBBBBBB       ",
+    "         BBBBBBBBBBBBB         ",
+    "         BBBBBBBBBBBBB         ",
+    "        B  BBBBBBBBB  B        ",
+    "        B  BBBBBBBBB  B        ",
+    "       B BB  BBBBB  BB B       ",
+    "       BB    BBBBB    BB       ",
+    "      B       BBB       B      ",
+    "     B        BBB        B     ",
+    "    B          B          B    ",
+    "               B               ",
+    "               B               ",
+    "               B               ",
+    "               B               "
+  ]
+}

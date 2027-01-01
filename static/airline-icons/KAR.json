@@ -1,0 +1,37 @@
+{
+  "code": "KAR",
+  "label": "Ikar / Pegas Fly",
+  "palette": {
+    "B": "#1c84d8",
+    "G": "#3cac30",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "  BBBB   BBB   BBBB  BBB   BBBB ",
+    "  BB BB BB BB BB BB B  BB BB    ",
+    "  BB BB BB BB BB BB    BB BB    ",
+    "  BB BB BBBBB BB BB  BBBB  BBB  ",
+    " BB BB BB    BB BB BB BB    BB  ",
+    " BB BB BB  B BB BB BB BB    BB  ",
+    " BBBB   BBB   BBBB  BBBB BBBB   ",
+    "BB             BB               ",
+    "BB          B  BB               ",
+    "BB          BBBB                ",
+    "                     GGGGGGG    ",
+    "                  GGGGGGGGGGGG  ",
+    "               GGGGGGGGGGGGGGGG ",
+    "              GGGGGGGGGGGGGGGGGG",
+    "            GGGGWWGWWGGGGGGGGGGG",
+    "           GGGGWWGGWWGGGGGGGGGGG",
+    "          GGGGGWWGGWWGGGGGGGGGGG",
+    "          GGGWWWWGWWGWWGWWGGGGG ",
+    "         GGGGGWWGGWWGWWGWWGGGGG ",
+    "         GGGGGWWGGWWGWWGWWGGGG  ",
+    "         GGGGGWWGGWWGWWGWWGGG   ",
+    "         GGGGWWGGWWGGWWWGGGG    ",
+    "          GGGWWGGWWGGWWWGG      ",
+    "          GGGWWGGWWGGGWGG       ",
+    "           GGGGGGGGGGWW         ",
+    "              GGGGGGWW          "
+  ]
+}

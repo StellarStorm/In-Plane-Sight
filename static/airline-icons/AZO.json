@@ -1,0 +1,32 @@
+{
+  "code": "AZO",
+  "label": "Azimuth",
+  "palette": {
+    "O": "#ff7a10",
+    "N": "#1464c8",
+    "C": "#10bce8"
+  },
+  "rows": [
+    "                              O",
+    "                            OO ",
+    "                         OOOO  ",
+    "                      OOOOOO   ",
+    "                   OOOOOOOO    ",
+    "                OOOOOOOOOO     ",
+    "             OOOOOOOOOOOO      ",
+    "          OOOOOOOOOOOOOO       ",
+    "       OOOOOOOOOOOOOOO         ",
+    "    OOOOOOOOOOOOOOOO           ",
+    " OOOOOOOOOOOOOOOOO             ",
+    "NNNNNNNNOOOOOOOO               ",
+    " NNNNNNNNNNOOO                 ",
+    "  NNNNNNNNNNC                  ",
+    "   NNNNNNCCCCCC                ",
+    "    NNNCCCCCCCCCC              ",
+    "       CCCCCCCCCCCC            ",
+    "          CCCCCCCCCC           ",
+    "             CCCCCCCC          ",
+    "                CCCCCC         ",
+    "                   CCCC        "
+  ]
+}

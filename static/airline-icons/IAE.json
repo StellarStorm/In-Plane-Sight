@@ -1,0 +1,37 @@
+{
+  "code": "IAE",
+  "label": "IrAero",
+  "palette": {
+    "A": "#2c5cff",
+    "B": "#4470ff",
+    "C": "#5c84ff",
+    "D": "#7898ff",
+    "E": "#94b0ff",
+    "F": "#b0c4ff"
+  },
+  "rows": [
+    "                              AA",
+    "                           AAAA ",
+    "                        AAAAAAA ",
+    "                     AAAAAAAAA  ",
+    "                  BBBBBBBBBBB   ",
+    "               BBBBBBBBBBBBBB   ",
+    "            BBBBBBBBBBBBBBBB    ",
+    "         BBBBBBBBBBBBBBBBBB     ",
+    "      CCCCCCCCCCCCCCCCCCCCC     ",
+    "   CCCCCCCCCCCCCCCCCCCCCCC      ",
+    "CCCCCCCCCCCCCCCCCCCCCCCCC       ",
+    " CCCCCCCCCCCCCCCCCCCCCCCC       ",
+    "   DDDDDDDDDDDDDDDDDDDDD        ",
+    "    DDDDDDDDDDDDDDDDDDD         ",
+    "     DDDDDDDDDDDDDDDDDD         ",
+    "       DDDDDDDDDDDDDDD          ",
+    "        EEEEEEEEEEEEE           ",
+    "         EEEEEEEEEEEE           ",
+    "           EEEEEEEEE            ",
+    "            FFFFFFF             ",
+    "             FFFFFF             ",
+    "               FFF              ",
+    "                F               "
+  ]
+}

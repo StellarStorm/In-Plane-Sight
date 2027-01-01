@@ -1,0 +1,41 @@
+{
+  "code": "JYH",
+  "label": "9 Air",
+  "palette": {
+    "M": "#ff1c88"
+  },
+  "rows": [
+    "          MMMMMM          ",
+    "       MMMMMMMMMMMM       ",
+    "     MMMMMMMMMMMMMMM      ",
+    "    MMMMMMMMMMMMMMMMM     ",
+    "   MMMMMMMMMMMMMMMMMMM    ",
+    "  MMMMMMMMMMMMMMMMMMMMM   ",
+    "  MMMMMMMMMMMMMMMMMMMMMM  ",
+    " MMMMMMMMM     MMMMMMMMM  ",
+    " MMMMMMMM        MMMMMMMM ",
+    " MMMMMMM          MMMMMMM ",
+    "MMMMMMMM          MMMMMMM ",
+    "MMMMMMM           MMMMMMM ",
+    "MMMMMMM            MMMMMMM",
+    "MMMMMMM            MMMMMMM",
+    "MMMMMMM           MMMMMMM ",
+    " MMMMMMM          MMMMMMM ",
+    " MMMMMMM         MMMMMMMM ",
+    " MMMMMMMM       MMMMMMMMM ",
+    "  MMMMMMMMM    MMMMMMMMM  ",
+    "    MMMMMMM    MMMMMMMMM  ",
+    "              MMMMMMMMM   ",
+    "             MMMMMMMMM    ",
+    "            MMMMMMMMMM    ",
+    "           MMMMMMMMMM     ",
+    "          MMMMMMMMMM      ",
+    "         MMMMMMMMMM       ",
+    "        MMMMMMMMMM        ",
+    "        MMMMMMMMM         ",
+    "         MMMMMMM          ",
+    "          MMMMM           ",
+    "           MMM            ",
+    "            M             "
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "SSF",
+  "label": "Severstal Avia",
+  "palette": {
+    "N": "#2c6cc4"
+  },
+  "rows": [
+    "                    NNNNNNN   ",
+    "             NNNN    NNNNNNN  ",
+    "          NNNNNNNN   NNNNNNNN ",
+    "       NNNNNNNNNNNN   NNNNNNNN",
+    "     NNNNNNNNNNNNNN   NNNNNNNN",
+    "   NNNNNNNNNNNNNNNNN  NNNNNNNN",
+    "  NNNNNNNNNNNNNNNNNN  NNNNNNNN",
+    " NNNNNNNNNNNNNNNNNNN  NNNNNNNN",
+    "NNNNNNNNNNNNNNNNN     NNNNNNNN",
+    "NNNNNNNNNNNNNN        NNNNNNNN",
+    "NNNNNNNNNNN           NNNNNNNN",
+    "NNNNNNNNN             NNNNNNNN",
+    "NNNNNNN               NNNNNNNN",
+    " NNNNN               NNNNNNNNN",
+    " NNNN   NN           NNNNNNNN ",
+    "  NN   NNNN          NNNNNNNN ",
+    "  N   NNNNNN         NNNNNNNN ",
+    "     NNNNNNNN       NNNNNNNNN ",
+    "     NNNNNNNNN      NNNNNNNN  ",
+    "     NNNNNNNNNN     NNNNNNNN  ",
+    "     NNNNNNNNNNNN    NNNNNNN  ",
+    "      NNNNNNNNNNNNN    NNNN   ",
+    "       NNNNNNNNNNNNNN         ",
+    "        NNNNNNNNNNNNNNN       ",
+    "         NNNNNNNNNNNNNNNNN    ",
+    "          NNNNNNNNNNNNNNNN    ",
+    "           NNNNNNNNNNNNNN     ",
+    "             NNNNNNNNNNN      ",
+    "               NNNNNNNN       ",
+    "                 NNNN         "
+  ]
+}

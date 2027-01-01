@@ -1,0 +1,24 @@
+{
+  "code": "TUP",
+  "label": "Aviastar-TU",
+  "palette": {
+    "N": "#2c5cb8",
+    "O": "#ff6430"
+  },
+  "rows": [
+    "                     OO         ",
+    "                      OOOOOOOOOO",
+    "       NNN            OOOOOOOOO ",
+    "      NNNN   NNNNNNN     OOO    ",
+    "     NNNNN  NNNNNNN     OO      ",
+    "     NNNNN  NNNNNNN             ",
+    "    NNNNNN    NNN  NNN  NNN     ",
+    "   NNN NNN    NNN  NNN  NNN     ",
+    "   NN  NNN   NNN  NNN  NNN      ",
+    "  NNNNNNNN   NNN  NNN  NNN      ",
+    " NNNNNNNNN   NNN  NNN  NNN      ",
+    " NNNNNNNNN  NNN  NNN  NNN       ",
+    "NNNN   NNN  NNN  NNNNNNN        ",
+    "NNN    NNN  NNN   NNNNN         "
+  ]
+}

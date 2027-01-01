@@ -1,0 +1,38 @@
+{
+  "code": "LLM",
+  "label": "Yamal Airlines",
+  "palette": {
+    "L": "#3c80dc",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "     LLLLLLLL  LLLLL       LLLLL",
+    "  LLLLLLLLLLL  LLLLL      LLLLLL",
+    " LLWWWWWWLLLL  LLLLLL     LLLLLL",
+    " LLWWWWWWWLLL  LLLLLL     LLLLLL",
+    "LLLLWWWWWWWWL  LLLLLLL   LLLLLLL",
+    "LLLLLLWWWWWWWWWWWWLLLL   LLL LLL",
+    "LLLLLLLWWWWWWWWWWWWLLL   LLL LLL",
+    " LLLLLLLWWWWWWWWWWWWLLL LLLL LLL",
+    " LLLLLLWWWWWWWWWWWWWLLL LLLL LLL",
+    "  LLLLLWWWWWWWWWWWWWWLLLLLL  LLL",
+    "    LLWWWWLWWWWWWWWWWLLL LL  LLL",
+    "  LLLWWWWLLWW WWWLWWWWLLLLL  LLL",
+    " LLLWWWWLLLWW WWWLLWWWLLL L  LLL",
+    "                                ",
+    "                                ",
+    "       LLL              LLL     ",
+    "      LLLLL           L LLL     ",
+    "      LLL LL         LL LLL     ",
+    "     LLLL LL         LLL LLL    ",
+    "     LLL  LLL        LLL LLL    ",
+    "     LLL  LLL       LLL  LLLL   ",
+    "    LLLL  LLL       LLL   LLL   ",
+    "    LLL LLLLLL     LLL    LLL   ",
+    "   LLLL LLLLLL     LLL     LLL  ",
+    "   LLL LLLLLLLL    LLL     LLL  ",
+    "   LLL LLLLLLLL   LLL      LLLL ",
+    "  LLLL      LLL   LLL       LLL ",
+    "  LLL        LLL LLLL       LLL "
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "code": "UIA",
+  "label": "Uni Air",
+  "palette": {
+    "G": "#10a850",
+    "O": "#ff6c18",
+    "W": "#ffffff"
+  },
+  "rows": [
+    "                GGGGGGGGGGG OO",
+    "               GGGGGGGGGGGG OO",
+    "              GGGGGGGGGGGGG OO",
+    "              GGGGGGGGGGGG OO ",
+    "             GGGGGGGGGGGGG OO ",
+    "            GGGGWGGGGGGGGG OO ",
+    "           GGGGGWGGGGGGGG OO  ",
+    "           GGGGGWGGGGGGGG OO  ",
+    "          GGGGGGWGGGGGGGG OO  ",
+    "         GGGGWGGWGGWGGGG OO   ",
+    "        GGGGGGWWWWWGGGGG OO   ",
+    "        GGGGGGWWWWWGGGGG OO   ",
+    "       GGGGWWWWWWWWWWWG OO    ",
+    "      GGGGGGGGWWWWWGGGG OO    ",
+    "     GGGGGGGGGWWWWWGGGG OO    ",
+    "     GGGGGGGGWGGWGGWGG OO     ",
+    "    GGGGGGGGGGGGWGGGGG OO     ",
+    "   GGGGGGGGGGGGGWGGGGG OO     ",
+    "  GGGGGGGGGGGGGGWGGGG OO      ",
+    "  GGGGGGGGGGGGGGWGGGG OO      ",
+    " GGGGGGGGGGGGGGGGGGGG OO      ",
+    "GGGGGGGGGGGGGGGGGGGG OO       "
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "UTA",
+  "label": "Utair",
+  "palette": {
+    "A": "#ccd8f4",
+    "B": "#a8bcec",
+    "C": "#809ce4",
+    "D": "#587cdc",
+    "E": "#3860d4",
+    "F": "#1c4cd0"
+  },
+  "rows": [
+    "       AAAAA               FFFFF",
+    "       AAAAA               FFFFF",
+    "      AAAAA               FFFFF ",
+    "      AAAAA               FFFFF ",
+    "     BBBBB               FFFFF  ",
+    "     BBBBB               FFFFF  ",
+    "    BBBBB               FFFFF   ",
+    "    BBBBB               FFFFF   ",
+    "   CCCCC               FFFFF    ",
+    "   CCCCC               FFFFF    ",
+    "  CCCCC               FFFFF     ",
+    "  CCCCC               FFFFF     ",
+    " DDDDD               FFFFF      ",
+    " DDDDD               FFFFF      ",
+    " DDDDD              FFFFF       ",
+    "DDDDD               FFFFF       ",
+    "EEEEE              FFFFF        ",
+    "EEEEE              FFFFF        ",
+    "EEEEE             FFFFF         ",
+    "EEEEE             FFFFF         ",
+    "FFFFF            FFFFF          ",
+    "FFFFFF          FFFFFF          ",
+    " FFFFFF        FFFFFF           ",
+    " FFFFFFFF    FFFFFFFF           ",
+    "  FFFFFFFFFFFFFFFFFF            ",
+    "   FFFFFFFFFFFFFFFF             ",
+    "     FFFFFFFFFFFF               ",
+    "       FFFFFFFF                 "
+  ]
+}

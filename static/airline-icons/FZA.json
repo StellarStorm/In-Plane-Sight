@@ -1,0 +1,40 @@
+{
+  "code": "FZA",
+  "label": "Fuzhou Airlines",
+  "palette": {
+    "R": "#f41c1c"
+  },
+  "rows": [
+    "            RRRRRRR             ",
+    "         RRRRRRRRRRRRR          ",
+    "        RRRRRRRRRRRRRRRR        ",
+    "      RRRRRRRR RRRRRRRRR        ",
+    "     RR       RRR         R     ",
+    "    R    RRRRRRR        RRRR    ",
+    "   RR      RRRR           RRR   ",
+    "   R        R              RR   ",
+    "  RRRRRRR    R   RRRRRRR   RRR  ",
+    " RRRRRRRR   RRRRRRRRRR     RRR  ",
+    " RRRRRRR    RRRRRRR       RRRRR ",
+    " RRRRRR    RRRRR         RRRRRR ",
+    " RRRR     RRRRR      RRRRRRRRR  ",
+    "RRRR     RRRR     RRRRRRRRRR    ",
+    "RRR      RRR    RRRRRRRRR     RR",
+    "RR      RRR    RRRRR         RRR",
+    "R   R   RR    RRRR          RRRR",
+    "   RR  RRR   RRRR           RRRR",
+    "  RR   RRR   RRR    RRRRR    RRR",
+    " RRR   RRR   RRR    RRRRRR   RR ",
+    " RRR   RR    RRR     RRRRR   RR ",
+    " RRR   RRR   RRRR     RRRR   RR ",
+    "  RRR  RRR   RRRRR   RRRRR   R  ",
+    "  RRR  RRR    RRRRRRRRRRR   RR  ",
+    "   RR   RRR    RRRRRRRRR    R   ",
+    "   RRR  RRR      RRRRR     RR   ",
+    "    RRR  RRR              RR    ",
+    "     RRR  RRRR          RRR     ",
+    "       RR  RRRRRR    RRRR       ",
+    "        RR   RRRRRRRRRR         ",
+    "          RR     RRR            "
+  ]
+}

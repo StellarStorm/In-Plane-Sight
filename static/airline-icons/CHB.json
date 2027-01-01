@@ -1,0 +1,36 @@
+{
+  "code": "CHB",
+  "label": "West Air",
+  "palette": {
+    "P": "#8c48cc",
+    "R": "#f4343c"
+  },
+  "rows": [
+    "    P           RRRRRR     PP   ",
+    "   PP          RRRRR       PP   ",
+    "   PPP         RRR        PPPP  ",
+    "  PPPP        RRPP        PPPP  ",
+    "  PPPPP       RPPPP      PPPPPP ",
+    " PPPPPP      RPPPPP      PPPPPP ",
+    " PPPPPPP     PPPPPPP    PPPPPPPP",
+    "PPPPPPPP    PPPPPPPP    PPPPPPPP",
+    "PPPPPPPPP   PPPPPPPPP   PPPPPPPP",
+    "PPPPPPPPP   PPPPPPPPP   PPPPPPPP",
+    " PPPPPPPPP   PPPPPPPPP   PPPPPP ",
+    " PPPPPPPPP   PPPPPPPPP   PPPPPP ",
+    "  PPPPPPPPP   PPPPPPPPP   PPPP  ",
+    "  PPPPPPPPP   PPPPPPPPP   PPPP  ",
+    "   PPPPPPPPP   PPPPPPPPP   PP   ",
+    "   PPPPPPPPP   PPPPPPPPP   PP   ",
+    "    PPPPPPPPP   PPPPPPPPP       ",
+    "    PPPPPPPPP   PPPPPPPPP       ",
+    "     PPPPPPPPP   PPPPPPPPP      ",
+    "     PPPPPPPPP   PPPPPPPPP      ",
+    "      PPPPPPP     PPPPPPP       ",
+    "      PPPPPPP     PPPPPPP       ",
+    "       PPPPP       PPPPP        ",
+    "       PPPPP       PPPPP        ",
+    "        PPP         PPP         ",
+    "         P           P          "
+  ]
+}

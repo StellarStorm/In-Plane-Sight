@@ -1,0 +1,41 @@
+{
+  "code": "OKA",
+  "label": "Okay Airways",
+  "palette": {
+    "O": "#ff8820"
+  },
+  "rows": [
+    "            OOOOO            ",
+    "          OOOOOOOOO          ",
+    "        OOOOOOOOOOOO         ",
+    "        OOOOO   OOOO         ",
+    "       OOOOOO        OOOO    ",
+    "       OOOOO       OOOOOOOO  ",
+    "      OOOOOO       OOOOOOOOO ",
+    "      OOOOOO     OOOO    OOOO",
+    "     OOOOOOO    OOOOO     OOO",
+    "     OOOOOO    OOOOO  OOO OOO",
+    "     OOOOOO    OOOO  OOOO OOO",
+    "    OOOOOO    OOOO   OOO  OOO",
+    "   OOOOOOO    OOOO   OOOOOOOO",
+    "  OOOOOOO    OOOOO    OOOOOO ",
+    "  OOOOOO    OOOOO      OOOO  ",
+    "OOOOOOO     OOOOO            ",
+    "OOOOOOO     OOOOO            ",
+    "  OOOOOO    OOOOO      OOOO  ",
+    "  OOOOOOO    OOOOO    OOOOOO ",
+    "   OOOOOOO    OOOO   OOOOOOOO",
+    "    OOOOOO    OOOO   OOO  OOO",
+    "     OOOOOO    OOOO  OOOO OOO",
+    "     OOOOOO    OOOOO  OOO OOO",
+    "     OOOOOOO    OOOOO     OOO",
+    "      OOOOOO     OOOO    OOOO",
+    "      OOOOOO       OOOOOOOOO ",
+    "       OOOOO       OOOOOOOO  ",
+    "       OOOOOO        OOOO    ",
+    "        OOOOO   OOOO         ",
+    "        OOOOOOOOOOOO         ",
+    "          OOOOOOOOO          ",
+    "            OOOOO            "
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "MYW",
+  "label": "MyWay Airlines",
+  "palette": {
+    "R": "#f03880",
+    "B": "#2c88d4"
+  },
+  "rows": [
+    "BBBB                            ",
+    "  BBBB                  R       ",
+    "   BBBB                RR       ",
+    "    BBBBB             RRRR      ",
+    "     BBBBB          RRRRRR      ",
+    "     BBBBBB       RRRRRRRR      ",
+    "      BBBBBB    RRRRRRRRRR      ",
+    "       RBBBBRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRRR      ",
+    "       RRRRRRRRRRRRRRRRRRR      ",
+    "        RRRRRRRRRRRRRRRRRR      ",
+    "        RRRRRRRRRRRRRRRRRR      ",
+    "         RRRRRRRRRRRRRRRRR      ",
+    "         RRRRRRRRRRRRRRRR       ",
+    "          RRRRRRRRRRRRRRR       ",
+    "          RRRRRRRRRRRRRRR       ",
+    "           RRRRRRRRRRRRR        ",
+    "            RRRRRRRRRRRR        ",
+    "            RRRRRRRRRRR         ",
+    "             RRRRRRRRRRBBB      ",
+    "              RRRRRRRRBBBBBBB   ",
+    "               RRRRRRRBBBBBBBBBB",
+    "                 RRRRBBBBBBBBB  ",
+    "                   RBBBBBBBB    ",
+    "                      BBB       "
+  ]
+}

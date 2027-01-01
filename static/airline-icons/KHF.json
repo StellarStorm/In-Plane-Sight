@@ -1,0 +1,36 @@
+{
+  "code": "KHF",
+  "label": "Khabarovsk Airlines",
+  "palette": {
+    "B": "#1870d0",
+    "G": "#58c03c"
+  },
+  "rows": [
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "                                ",
+    "  BB  BB     BBB  BBBBB         ",
+    "  BB BB    BBBBB BBBBBBB        ",
+    "  BBBBB   BBBBBB BBBBBBB        ",
+    "   BBB   BBB  BB BB             ",
+    "   BBB   BB  BBB BBBBB          ",
+    "  BBBB  BBBBBBBB BB BBB         ",
+    "  BBBB  BBBBBBB  BB  BBB        ",
+    " BBB BB BBB  BB  BB  BBB        ",
+    " BB  BB BBB  BB  BBBBBBB        ",
+    "BB   BB  BB  BB  BBBBBB         ",
+    "         BB                     ",
+    "    GGG  GGGGG   GG   GG    GGG ",
+    "  GGGGGG GGGGGG  GG  GGG  GGGGGG",
+    " GGGGGG  GGGGGG  GG  GGG GGGGGG ",
+    " GG  GG  GG  GG  GG  GG  GG  GG ",
+    "GGG  GG  GGGGG  GGG GGG GGG  GG ",
+    "GGGGGGG  GG GGG GGGGGGG GGGGGGG ",
+    "GGGGGGG GGG  GG GGGGGGG GGGGGGG ",
+    "GG   GG GGGGGGG GGGG GG GG   GG ",
+    "GGG  GG GGGGGGG GGG  GG GGG  GG ",
+    " GG  G   GGGG   GG   G  GGG  G  ",
+    " G                       G      ",
+    "                                ",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+  ]
+}
